@@ -7,6 +7,9 @@ const NIPLOCK={n:0,until:0};
 function nipHash(v){return h32("colibri-nip:"+v)}
 function nipOn(){return !!(S.nip&&S.nip.h)}
 function nipWeak(v){return /^(\d)\1{3}$/.test(v)||"0123456789".includes(v)||"9876543210".includes(v)}
+/* Al tocar una tecla solo se cambia el contenido de la ventana: antes se volvía a crear y repetía su animación de entrada
+   (por eso «parpadeaba» con cada número). */
+function gateSheet(h){const el=$("#sheet"),inn=el&&!el.hidden&&el.querySelector(".sheet-in.gatebox");if(inn){inn.innerHTML=h;return}sheet(h);const n=el&&el.querySelector(".sheet-in");if(n)n.classList.add("gatebox")}
 gate=function(){GATE=nipOn()?{mode:"nip",v:"",msg:""}:{mode:"mul",v:"",msg:"",a:rnd(12,19),b:rnd(6,9)};drawGate()};
 drawGate=function(){const G=GATE,dots=G.mode!=="mul"&&G.mode!=="rec";
  const head={nip:`<h2>Zona de papás</h2><p>Escribe el NIP de papás.</p>`,
@@ -15,7 +18,7 @@ drawGate=function(){const G=GATE,dots=G.mode!=="mul"&&G.mode!=="rec";
   "new":`<h2>Nuevo NIP de papás</h2><p>Escribe 4 números que tus hijos no sepan.</p>`,
   new2:`<h2>Nuevo NIP de papás</h2><p>Escríbelo otra vez para confirmar.</p>`}[G.mode];
  const box=dots?`<div class="numbox nipbox" aria-label="${G.v.length} de 4 números">${"●".repeat(G.v.length)}${"○".repeat(4-G.v.length)}</div>`:`<div class="numbox">${G.v||"&nbsp;"}</div>`;
- sheet(`${head}${box}<p class="gate-msg" role="status">${G.msg||""}</p><div class="keypad">${[1,2,3,4,5,6,7,8,9].map(k=>`<button class="key" data-act="gk" data-v="${k}">${k}</button>`).join("")}<button class="key alt" data-act="gk" data-v="del">Borrar</button><button class="key" data-act="gk" data-v="0">0</button><button class="key go" data-act="gk" data-v="ok" aria-label="Aceptar">✓</button></div>${G.mode==="nip"?`<button class="btn ghost" data-act="nipolv" style="--sc:var(--mat)">Olvidé el NIP</button>`:""}<button class="btn ghost" data-act="close" style="--sc:var(--mat)">Cancelar</button>`)};
+ gateSheet(`${head}${box}<p class="gate-msg" role="status">${G.msg||""}</p><div class="keypad">${[1,2,3,4,5,6,7,8,9].map(k=>`<button class="key" data-act="gk" data-v="${k}">${k}</button>`).join("")}<button class="key alt" data-act="gk" data-v="del">Borrar</button><button class="key" data-act="gk" data-v="0">0</button><button class="key go" data-act="gk" data-v="ok" aria-label="Aceptar">✓</button></div>${G.mode==="nip"?`<button class="btn ghost" data-act="nipolv" style="--sc:var(--mat)">Olvidé el NIP</button>`:""}<button class="btn ghost" data-act="close" style="--sc:var(--mat)">Cancelar</button>`)};
 function nipEnter(msg){closeSheet();PCONF=null;parents();scrollTo(0,0);if(msg)setTimeout(()=>{const n=document.querySelector("#nippanel .gate-msg");if(n)n.textContent=msg},30)}
 function nipSave(h){S.nip={h:h,t:Date.now()};save();try{syncPush(true)}catch(e){}}
 function nipCheck(){const G=GATE,v=G.v;
@@ -38,3 +41,8 @@ Object.assign(ACT,{
 /* El NIP viaja con la sincronización: gana el cambio más reciente (crear, cambiar o quitar) */
 {const _cp=cloudPayload;cloudPayload=function(){const p=_cp.apply(this,arguments);if(S.nip&&S.nip.t)p.nip={h:S.nip.h||null,t:S.nip.t};return p};
  const _sa=syncApply;syncApply=function(r){if(r&&r.nip&&r.nip.t&&(r.nip.t>((S.nip&&S.nip.t)||0)))S.nip={h:r.nip.h||null,t:r.nip.t};return _sa.apply(this,arguments)}}
+/* Teclado de las lecciones: al tocar un número solo cambia la cajita de la respuesta (antes se redibujaba todo el ejercicio
+   y las imágenes podían parpadear en el celular) */
+{const _key=ACT.key;ACT.key=function(v){const box=document.querySelector(".numwrap:not(.colwrap) .numbox");
+ if(!X||X.done||!box||(X.col&&colMode(X.ex))||!X.ex||X.ex.k!=="n")return _key.apply(this,arguments);
+ if(v==="del")X.num=X.num.slice(0,-1);else if(X.num.length<5)X.num=(X.num==="0"?"":X.num)+v;try{SND.tap()}catch(e){}box.innerHTML=X.num||"&nbsp;"}}

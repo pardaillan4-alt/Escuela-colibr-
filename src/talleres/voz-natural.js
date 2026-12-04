@@ -12,8 +12,18 @@ function vozId(v){return v.voiceURI||v.name}
 function vozCalidad(v){const u=(v.voiceURI||"")+" "+v.name;return/premium/i.test(u)?" (premium) ⭐":/enhanced|mejorad/i.test(u)?" (mejorada) ⭐":/siri/i.test(u)?" (Siri) ⭐":/compact/i.test(u)?" (básica)":VOZ_BUENA.test(u)?" ⭐":""}
 function vozElegida(pref){const k=pref==="es"?"voiceName":"voiceNameEn";if(S&&S[k]){const v=VOICES.find(v=>vozId(v)===S[k])||VOICES.find(v=>v.name===S[k]);if(v)return v}return vocesDe(pref)[0]||null}
 const ES_IOS=typeof navigator!=="undefined"&&/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent||"")&&typeof document!=="undefined"&&"ontouchend" in document;
-say=function(t,force){if(!force&&!S.voice)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(clean(t));const v=vozElegida("es");if(v){u.voice=v;u.lang=v.lang}else u.lang="es-MX";u.rate=ES_IOS?1:.92;u.pitch=1;speechSynthesis.speak(u)}catch(e){}};
-if(typeof sayEn==="function")sayEn=function(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);const v=vozElegida("en");if(v){u.voice=v;u.lang=v.lang}else u.lang="en-US";u.rate=ES_IOS?.9:.8;u.pitch=1;speechSynthesis.speak(u)}catch(e){}};
+/* Los textos largos (biografías de santos, oraciones, lecturas) se leen por partes: Chrome y Android cortan la voz
+   cuando un solo enunciado dura más de unos 15 segundos o pasa de cierto largo, y entonces «ya no suena». */
+function vozPartes(t,max){max=max||160;const out=[];String(t).replace(/\s+/g," ").trim().replace(/([.!?;:…»)])\s+/g,"$1\n").split("\n").forEach(f=>{
+ while(f.length>max){let k=f.lastIndexOf(", ",max);if(k<max*.4)k=f.lastIndexOf(" ",max);if(k<1)k=max;out.push(f.slice(0,k+1).trim());f=f.slice(k+1).trim()}
+ if(!f)return;const L=out.length?out[out.length-1]:null;if(L!==null&&L.length+f.length+1<=max&&L.length<60)out[out.length-1]=L+" "+f;else out.push(f)});return out}
+let VOZTOK=0;
+function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozElegida(pref),ps=vozPartes(t);
+ ps.forEach(f=>{const u=new SpeechSynthesisUtterance(f);if(v){u.voice=v;u.lang=v.lang}else u.lang=pref==="es"?"es-MX":"en-US";u.rate=rate;u.pitch=1;speechSynthesis.speak(u)});
+ /* Chrome de escritorio a veces se queda en pausa entre partes: un empujón cada 10 s lo mantiene despierto */
+ if(!ES_IOS&&!/Android/i.test(navigator.userAgent||"")&&ps.length>1){const iv=setInterval(()=>{if(tok!==VOZTOK||!speechSynthesis.speaking)return clearInterval(iv);try{speechSynthesis.pause();speechSynthesis.resume()}catch(e){}},10000)}}
+say=function(t,force){if(!force&&!S.voice)return;try{vozCola(clean(t),"es",ES_IOS?1:.92)}catch(e){}};
+if(typeof sayEn==="function")sayEn=function(t){try{vozCola(t,"en",ES_IOS?.9:.8)}catch(e){}};
 /* ajuste en la Zona de papás */
 function vozPanel(){try{loadVoices()}catch(e){}const vs=vocesDe("es"),cur=vozElegida("es");
  return`<section class="panel"><h2>🗣️ Voz de la app</h2>${vs.length?`<label class="voz-l">Voz en español: <select id="optvozname"><option value="">Automática (la más natural${cur?": "+esc(cur.name):""})</option>${vs.map(v=>`<option value="${esc(vozId(v))}"${S.voiceName===vozId(v)||S.voiceName===v.name&&!vs.some(w=>vozId(w)===S.voiceName)&&vs.find(w=>w.name===v.name)===v?" selected":""}>${esc(v.name)} · ${esc(v.lang)}${vozCalidad(v)}</option>`).join("")}</select></label><p class="note">Este dispositivo le da a la app ${vs.length} ${vs.length===1?"voz":"voces"} en español. ${ES_IOS?"En iPad y iPhone, Apple solo deja que las páginas web usen algunas voces: las de Siri nunca aparecen, y si abriste la escuelita desde el icono de la pantalla de inicio pueden salir menos que en Safari.":""}</p><div class="row"><button class="btn ghost" data-act="vozprobar">▶️ Probar la voz</button></div>`:`<p class="note">Este dispositivo todavía no muestra voces en español.</p>`}
