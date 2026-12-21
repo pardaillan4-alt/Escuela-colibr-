@@ -17,13 +17,13 @@ const ES_IOS=typeof navigator!=="undefined"&&/iPad|iPhone|iPod|Macintosh/.test(n
 function vozPartes(t,max){max=max||160;const out=[];String(t).replace(/\s+/g," ").trim().replace(/([.!?;:…»)])\s+/g,"$1\n").split("\n").forEach(f=>{
  while(f.length>max){let k=f.lastIndexOf(", ",max);if(k<max*.4)k=f.lastIndexOf(" ",max);if(k<1)k=max;out.push(f.slice(0,k+1).trim());f=f.slice(k+1).trim()}
  if(!f)return;const L=out.length?out[out.length-1]:null;if(L!==null&&L.length+f.length+1<=max&&L.length<60)out[out.length-1]=L+" "+f;else out.push(f)});return out}
-let VOZTOK=0,VOZU=[];
+let VOZTOK=0,VOZU=[],VOZVIVA=0;
 /* Una parte a la vez: la siguiente empieza cuando termina la anterior. Algunos celulares tiran la cola si se mandan
    todas juntas. Se guardan las partes en VOZU para que Chrome no las borre a medio camino, y si el celular nunca avisa
    que terminó una parte, se sigue con la otra cuando ya no está hablando. */
 try{const _c=speechSynthesis.cancel.bind(speechSynthesis);speechSynthesis.cancel=function(){VOZTOK++;return _c()}}catch(e){}
-function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozElegida(pref),ps=vozPartes(t);VOZU=[];if(!ps.length)return;let i=0,wd=0;
- const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length)return;const f=ps[i++],u=new SpeechSynthesisUtterance(f);VOZU.push(u);
+function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozElegida(pref),ps=vozPartes(t);VOZU=[];if(!ps.length)return;VOZVIVA=tok;let i=0,wd=0;
+ const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length){if(VOZVIVA===tok)VOZVIVA=0;return}const f=ps[i++],u=new SpeechSynthesisUtterance(f);VOZU.push(u);
   if(v){u.voice=v;u.lang=v.lang}else u.lang=pref==="es"?"es-MX":"en-US";u.rate=rate;u.pitch=1;
   let gone=false;const go=()=>{if(gone)return;gone=true;clearInterval(wd);if(tok===VOZTOK)setTimeout(next,40)};
   u.onend=go;u.onerror=e=>{if(e&&(e.error==="interrupted"||e.error==="canceled"))return;go()};
