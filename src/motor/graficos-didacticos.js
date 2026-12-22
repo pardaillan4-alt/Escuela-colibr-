@@ -112,6 +112,7 @@ m:{n:"Mateo",k:1,s:"#c98a5e",h:"#33231a",hs:"corto",c:"#2f7fd8",p:"#3a4a6b"},
 l:{n:"Lucía",k:1,s:"#d79c70",h:"#4a2c1a",hs:"coletas",c:"#e2447d",p:"#7b4bb3",f:1},
 t:{n:"Toño",k:1,s:"#a8703f",h:"#1f1611",hs:"rizos",c:"#f0a31c",p:"#2c6e5a"},
 s:{n:"Sofía",k:1,s:"#e6b48c",h:"#8a4f24",hs:"trenza",c:"#1f9d76",p:"#c8553d",f:1},
+rb:{n:"el robot",k:1,s:"#aebccc",h:"#5b6b7d",hs:"robot",c:"#8fa3b8",p:"#64778c"},
 bb:{n:"el bebé",k:1,b:1,s:"#d79c70",h:"#4a2c1a",hs:"bebe",c:"#8fc7ee",p:"#8fc7ee"},
 ma:{n:"mamá",s:"#c98a5e",h:"#33231a",hs:"largo",c:"#1f9d76",p:"#245a78",f:1},
 pa:{n:"papá",s:"#b9784d",h:"#241812",hs:"hombre",c:"#d9822b",p:"#37465f",mu:1},
@@ -154,6 +155,7 @@ in:[{ma:"#c4573a",s:"#b9784d"},{ma:"#5f9a7a",s:"#8f5c34"}],iw:[{c:"#fbf6ea",p:"#
 hg:[],ca:[{c:"#dbe8f2",p:"#7a5a3a",s:"#b9784d"},{c:"#f7e2b8",p:"#4f6f8a",s:"#c98a5e"}],fr:[{h:"#2c1c12",s:"#c98a5e"}]};
 /* heads nuevas: devuelven [atrás, adelante] */
 const PJX={
+robot:()=>[`<path d="M0-20V-30" stroke="#64778c" stroke-width="3"/><circle cy="-32" r="4.500" fill="#e5484d"/>`,`<rect x="-22" y="-21" width="44" height="40" rx="10" fill="#c9d6e4" stroke="#64778c" stroke-width="2"/><rect x="-16" y="-7" width="32" height="15" rx="7.500" fill="#f2f8ff" stroke="#8fa3b8" stroke-width="1.300"/><path d="M-9 13.500H9" stroke="#8fa3b8" stroke-width="1.300"/>`],
 jesus:(H)=>[`<path d="M-22 26C-32-6-22-27 0-27S32-6 22 26z" fill="${H}"/>`,`<path d="M-20 5C-25-21-9-27 0-18C9-27 25-21 20 5C17-7 9-12 0-14C-9-12-17-7-20 5z" fill="${H}"/>${PJB(H,26)}`],
 barba:(H)=>["",`<path d="M-20 0C-23-27 23-27 20 0C16-10 9-11 2-10C-8-9-15-8-20 0z" fill="${H}"/>${PJB(H,26)}`],
 anciano:(H,P)=>[`<path d="M-24 28C-31-8-20-28 0-28S31-8 24 28z" fill="${P.v}"/>`,`<path d="M-21 5C-25-26 25-26 21 5C17-11-17-11-21 5z" fill="${P.v}"/><path d="M-19.500-6Q0-17 19.500-6" fill="none" stroke="#8a5a34" stroke-width="3.500"/>${PJB(H,38)}`],
