@@ -13,7 +13,8 @@ const round=s=>s.replace(/-?\d*\.\d+/g,x=>{let v=(+x).toFixed(2).replace(/0+$/,'
 /* junta números sin romper la sintaxis de los trazos: «1.20-3.4» o «0.5 0.5» */
 const fixPath=b=>b.replace(/ d="([^"]+)"/g,(m,d)=>' d="'+d.replace(/-?\d*\.\d+(?:e-?\d+)?|-?\d+/g,x=>x.includes('.')?' '+round(x):' '+x).replace(/\s+/g,' ').replace(/ ?([a-zA-Z]) ?/g,'$1').replace(/ -/g,'-').trim()+'"');
 const out={};let miss=[],tot=0;
-const pick=h=>{const base=h.split('-')[0];/* personas: tono de piel medio */
+const ALIAS={'1f9d2':'1f466'};/* 🧒 se dibuja como niño: en la app acompaña a «el niño» */
+const pick=h=>{h=ALIAS[h]||h;const base=h.split('-')[0];/* personas: tono de piel medio */
  const withTone=[base+'-1f3fd'+(h.length>base.length?h.slice(base.length):'')];for(const t of withTone)if(chars[t]&&icons.icons[chars[t]])return chars[t];
  if(chars[h]&&icons.icons[chars[h]])return chars[h];const h2=h.replace(/-200d-(2640|2642)$/,'');if(chars[h2])return chars[h2];return null};
 /* dibujos propios: lo que Fluent no trae (mano a la derecha y banderas sencillas) */

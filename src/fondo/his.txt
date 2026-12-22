@@ -256,6 +256,9 @@ Mucha gente dice que el mapa de México parece un **cuerno de la abundancia**. A
 + Nuestros símbolos
 Hay tres cosas que representan a todo el país. Se llaman **símbolos patrios** y se respetan siempre:
 >lista 🇲🇽 La bandera: verde, blanco y rojo|🦅 El escudo: un águila sobre un nopal devorando una serpiente|🎶 El himno: se canta de pie y en posición de firmes
++m ¿Dónde está México en el mundo?
+Gira el globo con tu dedo. México está pintado de **rojo**.
+>sim globo
 :v 🗺️ entidad = cada uno de los 32 pedazos de México; ⭐ capital = la ciudad donde está el gobierno; 🇲🇽 símbolos patrios = bandera, escudo e himno
 #h7
 =1

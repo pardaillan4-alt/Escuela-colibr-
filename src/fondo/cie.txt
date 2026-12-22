@@ -96,6 +96,9 @@ Todo el frotado dura **20 segundos**: lo que tardas en rezar un Ave María con c
 ! Mis manos se ven limpias, no hace falta lavarlas. | Los microbios no se ven. Aunque parezcan limpias, me las lavo antes de comer.
 +h El experimento de la pimienta
 >prueba 🍽️ un plato con agua, 🌶️ pimienta molida, 🧼 jabón líquido|Espolvorea pimienta sobre el agua. Imagina que son microbios.|Mete un dedo seco: ¿qué pasa?|Ahora ponte una gotita de jabón en el dedo y vuelve a tocar el centro.||¡La pimienta sale huyendo hacia la orilla!||El jabón rompe la «piel» del agua y la empuja hacia afuera. En tus manos, el jabón también ayuda a despegar la mugre y los microbios.
++m ¡Se multiplican!
+Una sola bacteria se parte en dos. Y esas dos, en cuatro… Mueve el tiempo y luego lávate.
+>sim bacterias
 :v 🦠 microbio = ser vivo tan pequeño que solo se ve con microscopio; 🧼 higiene = costumbres para estar limpios y sanos; 🔬 microscopio = aparato para ver cosas muy pequeñas
 #c3
 =1
@@ -245,6 +248,9 @@ Vuelan unos **4 000 kilómetros**, ¡y pesan menos que un clip!
 + Cómo cuido a un animal de casa
 Una mascota no es un juguete: siente hambre, frío, miedo y dolor.
 >flujo 🥣 Comida y agua limpia: todos los días|🧹 Su lugar limpio|🚶 Paseo y juego|🩺 Veterinario: para sus vacunas|❤️ Cariño: sin jalarle la cola
++m Todos se necesitan
+El coyote come conejos, y el conejo come pasto. ¿Qué pasa si falta alguien?
+>sim ecosistema
 :v 🐄 herbívoro = come plantas; 🐆 carnívoro = come otros animales; 🐻 omnívoro = come plantas y animales; 🐕 doméstico = vive con las personas
 #c19
 =1
@@ -264,6 +270,9 @@ Porque cada ser vivo tiene hijos **de su misma clase**. De una semilla de giraso
 + Tú también creces
 >tiempo Recién nacido 👶 Bebé: duerme y toma leche|1 año 🧒 Primeros pasos: empieza a caminar y a hablar|6 años 🎒 Escolar: lee, corre y se le caen los dientes|18 años 🧑 Joven: ya casi termina de crecer|Adulto 👨‍👩‍👧 Puede casarse y formar una familia|Anciano 👴 Tiene mucha sabiduría
 Cada etapa es valiosa. Los abuelitos necesitan que les tengas paciencia, como ellos te la tuvieron a ti.
++m De semilla a planta
+Mueve los días. Luego pruébala sin agua y sin luz.
+>sim planta
 :v 🦋 metamorfosis = cambio muy grande de un animal al crecer; 🐣 cría = hijo pequeño de un animal; 🔄 ciclo de vida = nacer, crecer, reproducirse y morir
 #c20
 =1
@@ -302,6 +311,9 @@ Los animales que despiertan de noche se llaman **nocturnos**.
 ? ¿A dónde se van las estrellas de día? | A ningún lado: ahí siguen. La luz del Sol es tan fuerte que no nos deja verlas.
 +h Haz tu propio día y noche
 >prueba 🔦 una linterna, 🏀 una pelota, 📌 un papelito|Pega el papelito en la pelota: es tu casa.|En un cuarto oscuro, alumbra la pelota con la linterna: es el Sol.|Gira la pelota despacio, sin mover la linterna.||El papelito pasa de la luz a la sombra y vuelve a la luz.||La linterna nunca se movió. Lo mismo pasa con la Tierra: al girar, tu casa entra a la luz (día) y sale de ella (noche).
++m La Tierra gira
+El Sol no se mueve de su lugar: **la que da vueltas es la Tierra**. Mueve la hora y sigue a México.
+>sim globo dia
 :v 🌍 girar = dar vueltas sobre uno mismo; 🌅 amanecer = cuando empieza el día; 🌇 atardecer = cuando termina; 🦉 nocturno = que está despierto de noche
 #c21
 ~1 El Sol, nuestra estrella
@@ -324,6 +336,9 @@ La Luna siempre es redonda. Al girar alrededor de la Tierra, el Sol le alumbra u
 ! Me asomo a ver el eclipse con lentes oscuros. | Los lentes de sol no protegen. Un eclipse de Sol solo se ve con lentes especiales y con un adulto.
 +h Diario de la Luna
 >prueba 📓 cuaderno, ✏️ lápiz|Cada noche, a la misma hora, busca la Luna con un adulto.|Dibuja su forma y anota la fecha.|Hazlo durante dos semanas.||La Luna va creciendo o achicándose un poquito cada noche.||Conforme gira alrededor de la Tierra, vemos más o menos de su parte iluminada.
++m La Luna cambia de forma
+La Luna no se encoge ni se muerde. Siempre es redonda, pero a veces solo vemos un pedacito iluminado. Arrástrala con tu dedo:
+>sim luna
 :v ⭐ estrella = bola enorme de gas que da su propia luz; 🪞 reflejar = devolver la luz, como un espejo; 🌗 fases = las formas en que vemos la Luna
 #c9
 =1
@@ -348,6 +363,9 @@ Antes de salir, asómate a la ventana o pregunta cómo va a estar el día.
 >tabla 🥶 Hace frío|🌧️ Llueve|🥵 Hace calor||Me pongo: suéter, chamarra, gorro|impermeable y botas|ropa ligera y gorra||Me cuido: me tapo la boca y la nariz|no piso charcos con cables cerca|tomo agua y busco la sombra
 +h Mi calendario del tiempo
 >prueba 📅 un calendario, 🖍️ colores|Cada mañana mira el cielo.|Dibuja en el día un sol, una nube o gotas de lluvia.|Al terminar el mes, cuenta cuántos días hubo de cada uno.||Descubres qué tiempo hubo más en tu ciudad.||Así trabajan los meteorólogos: registran cada día para poder decir qué puede pasar mañana.
++m El viaje de la Tierra
+La Tierra le da una vuelta al Sol en **un año**. Por eso cambian las estaciones. Mueve la barra y mira el arbolito.
+>sim estaciones
 :v 🌷 estación = cada una de las cuatro partes del año; 🌡️ termómetro = aparato que mide el calor; 🌦️ estado del tiempo = cómo está el cielo hoy
 #c22
 =1
@@ -371,6 +389,9 @@ El calor siempre se va de lo más caliente a lo más frío. Por eso la sopa se e
 Si te quemas: pon la quemadura bajo el chorro de **agua fresca** y avisa. No le pongas pasta de dientes ni mantequilla.
 +h Teatro de sombras
 >prueba 🔦 una linterna, 🧱 una pared blanca, 🖐️ tus manos|Apaga la luz y alumbra la pared con la linterna.|Pon tus manos en medio y haz un perro o una paloma.|Acerca y aleja las manos de la linterna.||Si acercas la mano a la linterna, la sombra crece. Si la alejas, se hace chiquita.||Entre más cerca estás de la luz, más luz tapas.
++m Juega con tu sombra
+La luz viaja derechita. Cuando algo le tapa el paso, se forma una **sombra**. Mueve el Sol:
+>sim sombra
 :v 💡 fuente de luz = algo que da luz; 👤 sombra = lugar oscuro donde no llega la luz; 🧊 derretir = pasar de duro a líquido por el calor
 #c25
 =1
@@ -391,6 +412,9 @@ Una llave que gotea parece poca cosa. Pero gota a gota, en un día puede llenar 
 ? ¿Se puede tomar agua de la llave? | Mejor no. Bebe agua hervida, de garrafón o filtrada, para que no te dé dolor de panza.
 +h Atrapa la lluvia escondida
 >prueba 🥣 un tazón con agua, 🎞️ plástico para envolver, 🥛 un vaso chico, 🪨 una piedrita|Pon el vaso vacío dentro del tazón con agua.|Tapa el tazón con el plástico y pon la piedrita en medio, sobre el vaso.|Déjalo al sol unas horas.||¡Aparecen gotas en el plástico y caen dentro del vaso!||El Sol evaporó el agua, el vapor chocó con el plástico, se enfrió y se hizo gotas: es una lluvia en chiquito.
++m El viaje de una gota
+El agua nunca se queda quieta. Sigue el viaje:
+>sim agua
 :v 💧 agua potable = agua limpia que se puede beber; ☁️ evaporarse = cuando el agua se hace vapor y sube; 🔧 fuga = agua que se escapa por una tubería rota
 #c10
 =1
@@ -433,6 +457,9 @@ Una botella de plástico tarda **cientos de años** en deshacerse. Una cáscara 
 >escala rápido>lentísimo|🍌 Cáscara: unas semanas|📄 Papel: unos meses|🥫 Lata: 50 años|🧴 Botella: cientos de años
 Por eso es mejor usar cosas que duren y no tirar lo que todavía sirve.
 ! Las cosas de vidrio son más duras, así que no se rompen. | El vidrio es duro, pero **frágil**: si se cae, se quiebra. Duro y resistente no es lo mismo.
++m ¿Qué jala el imán?
+El imán atrae las cosas de **hierro**. ¿Y las demás? Pruébalo.
+>sim iman
 :v 🔎 propiedad = algo que distingue a un material: duro, liso, pesado…; 🥚 frágil = que se rompe con facilidad; 🎀 flexible = que se dobla sin romperse
 #c11
 =1
@@ -477,6 +504,9 @@ Una **rutina** es hacer las mismas cosas en el mismo orden. Así tu cuerpo entie
 + Descansar también es de Dios
 Dios trabajó seis días en la creación y el séptimo descansó. Por eso el **domingo** es especial: vamos a Misa, convivimos en familia y descansamos.
 ! Entre más juegue sin parar, más fuerte me pongo. | El cuerpo se pone fuerte cuando juega **y** cuando descansa. Necesita las dos cosas.
++m Mi corazón trabaja
+Cuando corres, tu corazón bombea más rápido. Compara:
+>sim latido
 :v 💦 sudar = sacar agua por la piel para enfriarse; 🤸 flexible = que se dobla y se estira con facilidad; 📋 rutina = hacer lo mismo en el mismo orden cada día
 #c17
 =1 >arbol =Los alimentos vienen de…|🌱 Las plantas: 🌽 maíz, 🍎 fruta, 🫘 frijol, 🥕 verdura, 🍚 arroz|🐄 Los animales: 🥛 leche, 🥚 huevo, 🍗 pollo, 🐟 pescado, 🍯 miel

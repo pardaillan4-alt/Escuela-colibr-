@@ -3,18 +3,18 @@
    Al abrir una lección se arman sus páginas. Formato (una línea = un bloque):
      =3            la página 3 que ya existía va aquí           =3 >gráfico   …con un dibujo nuevo
      ~3 Título     se reescribe la página 3 (conserva su dibujo si no se da otro)      -3   se quita la página 3
-     + Título      página nueva    +p ¿Por qué?   +c Cuento   +o Errores comunes   +s ¿Sabías que…?   +e Otro ejemplo   +h Haz la prueba
+     + Título      página nueva    +p ¿Por qué?   +c Cuento   +o Errores comunes   +s ¿Sabías que…?   +e Otro ejemplo   +h Haz la prueba   +m Muévelo tú (simulador)
      texto · - lista · * dato curioso · ! mal | bien · ? pregunta | respuesta · >gráfico
      :v 🦠 microbio = ser vivo muy chiquito; higiene = …      (página «Palabras nuevas») */
 const FDX={};function FONDO(D){for(const id in D)FDX[id]=(FDX[id]?FDX[id]+"\n":"")+D[id]}
-const FDK={p:["🤔","¿Por qué?"],c:["📖","Para imaginarlo"],o:["⚠️","¡Ojo!"],s:["✨","¿Sabías que…?"],e:["✏️","Otro ejemplo"],h:["🧪","Haz la prueba"],v:["🔤","Palabras nuevas"],chk:["🎯","Alto"],f:["🔎","A fondo"]};
+const FDK={p:["🤔","¿Por qué?"],c:["📖","Para imaginarlo"],o:["⚠️","¡Ojo!"],s:["✨","¿Sabías que…?"],e:["✏️","Otro ejemplo"],h:["🧪","Haz la prueba"],m:["🕹️","Muévelo tú"],v:["🔤","Palabras nuevas"],chk:["🎯","Alto"],f:["🔎","A fondo"]};
 function fdParse(txt){const out=[];let pg=null;const add=b=>{if(!pg){pg={k:"f",h:"",b:[]};out.push(pg)}const L=pg.b[pg.b.length-1],t=Object.keys(b)[0];if(L&&L[t]&&Array.isArray(b[t])&&"lor".includes(t))L[t].push(...b[t]);else pg.b.push(b)};
  for(let ln of String(txt).split("\n")){ln=ln.trim();if(!ln||ln.startsWith("//"))continue;let m;
   if((m=ln.match(/^=(\d+)(?:\s+>?([\s\S]+))?$/))){out.push({ref:+m[1]-1,nv:m[2]});pg=null}
   else if((m=ln.match(/^~(\d+)(?:\s+([\s\S]+))?$/))){pg={ref:+m[1]-1,re:1,k:"f",h:m[2]||"",b:[]};out.push(pg)}
   else if((m=ln.match(/^-(\d+)$/)))out.push({del:+m[1]-1});
   else if((m=ln.match(/^:v\s+([\s\S]+)$/))){out.push({k:"v",h:"Palabras nuevas",b:[{voc:m[1].split(";").map(x=>x.trim()).filter(Boolean).map(x=>{const q=x.match(/^([^=]+)=\s*([\s\S]+)$/),it=gdItem(q?q[1]:x);return[it.i[0]||"",it.t,q?q[2].trim():""]})}]});pg=null}
-  else if((m=ln.match(/^\+([pcosehf])?\s+([\s\S]+)$/))){pg={k:m[1]||"f",h:m[2],b:[]};out.push(pg)}
+  else if((m=ln.match(/^\+([pcosehfm])?\s+([\s\S]+)$/))){pg={k:m[1]||"f",h:m[2],b:[]};out.push(pg)}
   else if(ln[0]===">")add({g:ln.slice(1).trim()});
   else if((m=ln.match(/^-\s+([\s\S]+)$/)))add({l:[m[1]]});
   else if((m=ln.match(/^\*\s+([\s\S]+)$/)))add({d:m[1]});
