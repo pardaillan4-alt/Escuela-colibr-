@@ -36,7 +36,23 @@ const LABS=[
  ["area","🟦","Área y perímetro",["Haz dos rectángulos diferentes con la misma área.","¿Pueden tener la misma área y distinto perímetro?"]],
  ["volumen","📦","Volumen",["Arma una caja de 24 cubitos.","¿Qué pasa si duplicas el alto?"]],
  ["circunferencia","🛞","La rueda y el número pi",["¿Cuántos diámetros mide la orilla?","Pruébalo con un hilo y una tapa de verdad."]],
- ["azar","🎲","El azar",["Lanza la moneda 10 veces. ¿Salió mitad y mitad?","¿Y con 100 veces?","En la bolsa, ¿qué color sale más?"]]]]];
+ ["azar","🎲","El azar",["Lanza la moneda 10 veces. ¿Salió mitad y mitad?","¿Y con 100 veces?","En la bolsa, ¿qué color sale más?"]]]],
+["Matemáticas para grandes","mat",[
+ ["abaco 45308","🧮","El ábaco",["Pon 9 en las unidades y sube una más. ¿Qué pasa?","Forma el número que sale en tu recibo de luz.","¿Qué pasa si subes una cuenta en 99 999?"]],
+ ["romanos","🏛️","Números romanos",["Escribe tu edad y la de tus abuelos.","Escribe el año en que naciste.","¿Por qué no se vale IIII?"]],
+ ["siglos 1531","📅","¿En qué siglo?",["¿En qué siglo naciste tú?","El año 1900, ¿es del siglo XIX o del XX?"]],
+ ["multiplica 23x14","🟩","Multiplicar es medir",["¿Cuál de los cuatro pedazos es el más grande? ¿Y el más chico?","Haz 25 × 25. Luego 24 × 26. ¿Por cuánto se llevan?"]],
+ ["divide","💰","Dividir es repartir",["¿Por qué se empieza por los billetes grandes?","¿Qué se hace con lo que sobra de cada paso?"]],
+ ["criba","🔢","Múltiplos",["Toca el 3 y el 5. ¿Cuál es el primero con dos colores?","¿Qué dibujo hacen los múltiplos de 9? ¿Y los de 11?"]],
+ ["criba primos","✨","Números primos",["¿Cuántos primos hay hasta el 20?","¿Por qué solo hay un primo que es par?"]],
+ ["equivale","🍫","Fracciones equivalentes",["Encuentra tres nombres para un medio.","¿Se mueve el punto rojo de la recta?"]],
+ ["lupa","🔍","Lupa de decimales",["¿Qué números hay entre 2.6 y 2.7?","Busca el 2.07 y luego el 2.7. ¡No son iguales!"]],
+ ["triangulo","🔺","Ángulos del triángulo",["¿Puedes hacer un triángulo con dos ángulos rectos?","Haz uno que sea isósceles y rectángulo a la vez."]],
+ ["cuadri","🔷","Geoplano",["Convierte un cuadrado en rombo moviendo pocas esquinas.","Haz un trapecio con dos esquinas rectas."]],
+ ["espejo","🪞","El espejo",["Pinta la mitad de una cara y mira el resto.","Usa los dos espejos y haz un azulejo.","Completa la mariposa."]],
+ ["reloj","🕰️","El reloj",["Da una vuelta completa a la manecilla grande. ¿Qué hizo la chica?","Pon la hora en que te levantas."]],
+ ["reloj dura 10:30 75","⏱️","¿Cuánto dura?",["Si la Misa empieza a las 12:00 y dura 55 minutos, ¿a qué hora sales?","Pon la hora en que empieza tu programa y cuánto dura."]],
+ ["grafica","📊","Gráfica de barras",["Haz que haya un empate de tres.","Pregunta en tu familia y pon los datos de verdad."]]]]];
 const labCard=()=>`<section class="reto lab-c" style="--sc:var(--com);border-color:var(--com)"><span class="sic" style="--sc:var(--com)" aria-hidden="true">${ilu("🔬")}</span><div><h3>Laboratorio</h3><p>${LABS.reduce((a,g)=>a+g[2].length,0)} simuladores para mover, probar y descubrir.</p></div><button class="btn" data-act="lab" style="--sc:var(--com)">Entrar</button></section>`;
 function labView(){LS=null;begin();app(`<button class="back" data-act="home">${ui("back")} Inicio</button><header class="vhead" style="--sc:var(--com);--ss:var(--com-s)"><span class="sic" aria-hidden="true">${ilu("🔬")}</span><div><h1>Laboratorio</h1><p>Mueve, prueba y descubre. ¡Aquí no hay respuestas malas!</p></div></header>${LABS.map(([t,c,L],i)=>`<h2 class="sec">${t}</h2><div class="lab-g" style="--sc:var(--${c});--ss:var(--${c}-s)">${L.map((x,j)=>`<button type="button" data-act="labo" data-v="${i}:${j}">${ilu(x[1])}<b>${x[2]}</b></button>`).join("")}</div>`).join("")}`);scrollTo(0,0)}
 function labOpen(v){const[i,j]=v.split(":").map(Number),g=LABS[i],x=g&&g[2][j];if(!x)return labView();LS=null;begin();const q=gd("sim "+x[0]),nx=g[2][j+1]?`${i}:${j+1}`:LABS[i+1]?`${i+1}:0`:"0:0",[a,b]=nx.split(":").map(Number);
