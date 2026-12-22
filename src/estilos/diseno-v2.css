@@ -235,7 +235,7 @@ body.focus #tabs{display:none}
 .tile{display:flex;flex-direction:column;align-items:flex-start;gap:9px;text-align:left;background:var(--card);border:0;border-radius:var(--r-lg);padding:14px;cursor:pointer;box-shadow:0 4px 0 var(--lip),var(--sh1);transition:transform .1s,box-shadow .1s;color:var(--ink);font-family:var(--body);min-width:0}
 .tile:hover{transform:translateY(-2px)}
 .tile:active{transform:translateY(3px);box-shadow:0 1px 0 var(--lip)}
-.tile h3{color:var(--ink);font-size:17px;line-height:1.18;min-width:0;flex:1;hyphens:auto}
+.tile h3{color:var(--ink);font-size:17px;line-height:1.18;min-width:0;flex:1;hyphens:manual;text-wrap:wrap}
 .tile .tmeta{width:100%;display:flex;align-items:center;gap:8px;font:700 13px var(--body);color:var(--soft);font-variant-numeric:tabular-nums}
 .tile .tbar{flex:1}
 .tile.done .tmeta{color:var(--ok)}

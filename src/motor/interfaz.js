@@ -57,7 +57,7 @@ ${feTeaser()}${prayerBox()}${reviewCard()}
 ${todayCard()}
 <div class="gradebar"><h2 class="sec">Materias de ${gName(g)}</h2><div class="gsw" role="group" aria-label="Grado">${GRADES.map(([n,t])=>`<button class="gbtn${n===g?" on":""}" data-act="grade" data-v="${n}" aria-pressed="${n===g}" aria-label="${t} grado">${t}</button>`).join("")}</div></div>
 ${subjGroups(g)}
-${retoCard(p)}`)}
+${typeof labCard==="function"?labCard():""}${retoCard(p)}`)}
 
 /* ---------- Pestaña Fe ---------- */
 function feView(){LS=null;TAB="fe";begin();const g=curG(),fe=gSubj(g).filter(s=>SFE.includes(skey(s))).sort((a,b)=>SFE.indexOf(skey(a))-SFE.indexOf(skey(b)));
@@ -74,7 +74,7 @@ const st=totalStars(p),lv=level(st),rc=racha(p),done=Object.values(p.prog).filte
 app(`<header class="vhead" style="--sc:var(--sun-d);--ss:var(--sun-s)"><span class="sic" aria-hidden="true">${TABICON.retos}</span><div><h1>Retos</h1><p>Juega un poquito cada día y mira cuánto has crecido.</p></div></header>
 <div class="stats"><div class="stat"><b>${st}</b><span>estrellas</span></div><div class="stat"><b>${done}</b><span>${done===1?"lección":"lecciones"}</span></div><div class="stat"><b>${rc}</b><span>${rc===1?"día seguido":"días seguidos"}</span></div><div class="stat wide"><b>${lv.name}</b><span>tu nivel</span></div></div>
 ${retoCard(p)}${reviewCard()||`<section class="reto rev done"><span class="sic sun" aria-hidden="true">${icon("star",30)}</span><div><h3>Repaso del día</h3><p>No tienes preguntas pendientes. Cuando falles alguna, aquí volverá para que la domines.</p></div></section>`}
-${typeof trazoCard==="function"?trazoCard():""}${typeof misionHomeCard==="function"?misionHomeCard():""}
+${typeof labCard==="function"?labCard():""}${typeof trazoCard==="function"?trazoCard():""}${typeof misionHomeCard==="function"?misionHomeCard():""}
 ${tal.length?`<h2 class="sec">Talleres</h2><div class="subjects">${tal.map(tileHTML).join("")}</div>`:""}
 <section class="reto" style="border-color:var(--rel)"><span class="sic" style="--sc:var(--rel)" aria-hidden="true">${SICON.lec}</span><div><h3>Cuaderno para imprimir</h3><p>Hojas de trabajo de ${gName(g)} grado para hacer con lápiz.</p></div><a class="btn" style="--sc:var(--rel)" href="${CUAD}Cuaderno-${g}o-primaria.pdf" target="_blank" rel="noopener">Abrir</a></section>`);scrollTo(0,0)}
 
@@ -85,7 +85,7 @@ function flor(st){if(st==="done")return`<svg class="fl" viewBox="0 0 48 48" aria
 function subj(id){const s=SUBJ.find(x=>x.id===id);if(!s)return home();LS=null;begin();const p=me().prog,nx=nextLesson(s),pr=subjProg(s);let n=0;
 const stt=allLessons(s).reduce((a,l)=>a+((p[l.id]||{}).stars||0),0),pc=pr.t?Math.round(pr.d/pr.t*100):0;
 let h=`<button class="back" data-act="home">${ui("back")} Inicio</button><section class="sband" style="${sv(s)}"><div class="sb-top">${sicon(s)}<div class="sb-t"><p class="eyebrow">${s.campo||""}</p><h1>${s.n}</h1></div></div><p class="sb-d">${s.d||""}</p><div class="sb-prog"><span class="tbar" role="img" aria-label="${pr.d} de ${pr.t} lecciones"><i style="width:${pc}%"></i></span><span class="sb-n">${pr.d} de ${pr.t} lecciones</span><span class="sb-st">${icon("star",18)} ${stt}</span></div>${nx?`<button class="btn sb-go" data-act="open" data-v="${nx.id}"><span class="sb-gl">${pr.d?"Continuar":"Empezar"}</span><span class="sb-gt">${esc(nx.t)}</span>${ui("fwd")}</button>`:`<p class="sb-fin">${icon("star",22)} ¡Terminaste todas las lecciones! Puedes repasar la que quieras.</p>`}</section>`;
-const nInf=allLessons(s).filter(l=>l.learn.some(q=>q.info)).length;if(nInf)h+=`<button class="btn ghost sm" data-act="gal" data-v="${s.key||s.id}" style="${sv(s)};align-self:flex-start">Ver las ${nInf} infografías</button>`;
+const nInf=allLessons(s).filter(l=>l.learn.some(q=>q.info)).length;if(nInf)h+=`<button class="btn ghost sm" data-act="gal" data-v="${s.key||s.id}" style="${sv(s)};align-self:flex-start">Ver las ${nInf} infografías</button>`;if(typeof labCard==="function"&&/^(cie|geo|mat|hig)$/.test(skey(s)))h+=`<button class="btn ghost sm" data-act="lab" style="${sv(s)};align-self:flex-start">Laboratorio de simuladores</button>`;
 s.units.forEach((u,ui2)=>{const dn=u.ls.filter(l=>p[l.id]&&p[l.id].done).length;h+=`<section class="unit" style="${sv(s)}"><header class="uh"><span class="un">Unidad ${ui2+1}</span><h2>${u.t}</h2><span class="up${dn===u.ls.length?" all":""}" aria-label="${dn} de ${u.ls.length} lecciones terminadas">${dn}/${u.ls.length}</span></header><ol class="lessons vine">`;
  u.ls.forEach(l=>{n++;const r=p[l.id],cur=nx&&nx.id===l.id,st=r&&r.done?"done":cur?"cur":"todo";h+=`<li class="${st}"><button class="lrow${st==="done"?" done":""}${cur?" cur":""}" data-act="open" data-v="${l.id}"><span class="num">${flor(st)}<b>${n}</b></span><span class="lt">${esc(l.t)}${cur?"<em>¡Sigue aquí!</em>":""}</span>${st==="done"?stars(r.stars,20):`<span class="chev" aria-hidden="true">${ui("fwd")}</span>`}</button>${cur?bird("vb"):""}</li>`});
  h+=(s.noExam?"":examRow(s,ui2))+"</ol></section>"});app(h);scrollTo(0,0)}
