@@ -50,6 +50,7 @@
 .fd-q .o button:disabled{cursor:default;color:var(--ink)}
 .fd-q .f{padding:11px 15px;border-radius:14px;font-size:17.5px;line-height:1.45;background:var(--okbg)}
 .fd-q .f.t{background:var(--revbg)}
+.vis{margin-inline:-3px;padding-inline:3px;max-width:calc(100% + 6px);box-sizing:border-box}
 .vis>.pg{padding-top:11px}
 /* Índice y marcador */
 button.lh-pg{border:0;cursor:pointer;color:inherit;display:inline-flex;align-items:center;gap:7px;min-height:38px}
