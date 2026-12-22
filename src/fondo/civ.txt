@@ -85,6 +85,7 @@ Las familias se hacen fuertes con cosas sencillas que se repiten:
 >lista 🍽️ Comer juntos sin celular|⛪ Ir a Misa el domingo|🎲 Una tarde de juegos|🌙 Rezar antes de dormir
 + La Sagrada Familia
 Jesús quiso nacer y crecer en una familia. María cocinaba y lavaba, José trabajaba la madera y Jesús los obedecía. Tu casa también puede parecerse a la de **Nazaret**.
+>tabla 🏡 En Nazaret|🏠 En mi casa||La mamá: María preparaba el pan|mamá nos cuida||El papá: José trabajaba la madera|papá trabaja por nosotros||Los hijos: Jesús obedecía y ayudaba|¡me toca a mí!
 :v 👨‍👩‍👧 matrimonio = la unión para siempre de un hombre y una mujer que se aman; 🤝 ceder = dejar que el otro vaya primero; 🏡 hogar = la casa donde vive una familia que se quiere
 #v10
 =1
@@ -199,6 +200,7 @@ Todo lo que haces tiene una **consecuencia**. No es para humillarte, sino para q
 >causas 🖍️ Rayé la pared >> 🧽 Me toca limpiarla >> 💡 Aprendo que cuesta trabajo|📄 La próxima vez uso una hoja
 + Diez reglas para ser feliz
 Dios también nos dio reglas: los **Diez Mandamientos**. No son para fastidiarnos: son como las barandillas de un puente, para que no nos caigamos.
+>antes Los tres primeros: ❤️ Amar a Dios sobre todo|🙏 Respetar su nombre|⛪ Santificar el domingo || Los otros siete: 👨‍👩‍👧 Honrar a papá y mamá|🕊️ No hacer daño a nadie|🤲 No robar|🗣️ No mentir
 :v 📋 regla = lo que se debe hacer para convivir bien; 🤝 acuerdo = regla que decidimos entre todos; ➡️ consecuencia = lo que pasa después de lo que hago
 #v13
 ~1 Compartir
@@ -256,6 +258,7 @@ Los animales no son personas, pero **sienten** dolor, hambre y miedo. Dios nos l
 >sino 🥣 Darle agua y comida a mi mascota|👀 Observar a los pájaros|🕸️ Dejar tranquilas a las arañas del jardín||🪨 Aventar piedras|🐱 Jalarle la cola al gato|🐦 Sacar los huevos de un nido
 + San Francisco, amigo de la creación
 San Francisco de Asís llamaba «hermano» al Sol y «hermana» al agua, porque todos tenemos al mismo **Creador**. No adoraba a la naturaleza: le daba gracias a Dios por ella.
+>escena campo|re.arriba@24=San Francisco|🐦@44,18,64|🐦@56,16,54|🐇@50,26|🐺@70,40|🌻@90,34
 :v 🌍 casa común = la Tierra, donde vivimos todos; ♻️ reciclar = hacer algo nuevo con lo que ya se usó; 🌱 creación = todo lo que Dios hizo
 #v7
 ~1 Mis datos importantes
