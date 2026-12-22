@@ -140,7 +140,7 @@ Hay trabajos que hacen **cosas** y trabajos que **ayudan**.
 ? ¿Una cocinera hace un bien o un servicio? | ¡Los dos! Hace comida, que es un **bien**, y te atiende, que es un **servicio**.
 =2
 + ¿Qué se produce y dónde?
->mx =Cada estado aporta algo|mic=Aguacate|ver=Café|zac=Plata|jal=Agave|son=Ganado|tab=Cacao
+>mx =Cada estado aporta algo|mic=Aguacate|ver=Café|zac=Plata|jal=Agave|son=Ganado|tab=Cacao|+🥑@mic|+☕@ver|+⛏️@zac|+🌵@jal|+🐄@son|+🍫@tab
 Busca tu estado: ¿qué sabes que se produce ahí?
 +p ¿Por qué las cosas cuestan dinero?
 Porque llevan **trabajo**. Cuando compras un kilo de tortillas, le pagas un poquito a cada persona que ayudó.

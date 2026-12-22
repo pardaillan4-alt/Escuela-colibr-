@@ -269,7 +269,7 @@ Si falta **una** sola cosa, tiene que irse.
 =2
 + México tiene de todo
 Somos uno de los países con más plantas y animales del mundo. Mira dónde está cada hábitat:
->mx =Hábitats de México|chp,cam,qroo=Selva|son,bc,coa,chh=Desierto|dgo,mic,mex=Bosque
+>mx =Hábitats de México|chp,cam,qroo=Selva|son,bc,coa,chh=Desierto|dgo,mic,mex=Bosque|+🐒@chp|+🌵@son|+🌲@dgo|+🦋@mic|+🐻@coa|+🐆@cam
 + Dos vecinos muy distintos
 >tabla 🏜️ Desierto|🌴 Selva||Lluvia: casi nunca|casi todos los días||De día: muchísimo calor|calor y humedad||De noche: ¡hace frío!|sigue calientito||Plantas: gordas y con espinas|altas y con hojas enormes||Animales: salen de noche|muchos viven en los árboles
 =3 >pares 🐪 joroba con grasa=aguanta días sin comer|🐻‍❄️ pelo grueso=no siente el hielo|🦎 color de arena=nadie lo ve|🐒 cola que agarra=no se cae del árbol
@@ -506,7 +506,7 @@ Sí, pero hay que darle **tiempo**. Si cortas diez y siembras uno, se acaban.
 >balanza árboles que corto=árboles que siembro
 Cuando lo que tomamos y lo que devolvemos está parejo, alcanza para todos.
 + México, un país rico
->mx =Algunos tesoros de México|zac=Plata|ver=Caña y petróleo|chp=Café y selva|son=Cobre|bc=Trigo
+>mx =Algunos tesoros de México|zac=Plata|ver=Caña y petróleo|chp=Café y selva|son=Cobre|bc=Trigo|+⛏️@zac|+🛢️@ver|+☕@chp|+🪙@son|+🌾@bc
 México es de los países que más **plata** produce en el mundo.
 + Las piedras y la tierra también
 El suelo donde crece tu comida tarda **cientos de años** en formar unos cuantos centímetros.

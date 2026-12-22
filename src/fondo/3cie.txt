@@ -298,7 +298,7 @@ La estrella de mar no tiene lado derecho ni izquierdo. Puedes **girarla** y se v
 + La selva tiene pisos
 >esquema selva
 + ¿Dónde está cada ecosistema?
->mx =Ecosistemas de México|son,bc,bcs,chh,coa=🌵 Desierto y matorral|dgo,jal,mic,mex,oax=🌲 Bosque de montaña|chp,cam,roo,tab=🌴 Selva húmeda
+>mx =Ecosistemas de México|son,bc,bcs,chh,coa=Desierto y matorral|dgo,jal,mic,mex,oax=Bosque de montaña|chp,cam,roo,tab=Selva húmeda|+🌵@son|+🦎@chh|+🌲@dgo|+🦋@mic|+🦜@chp|+🐆@cam
 En **un solo día** de viaje puedes pasar del desierto a la nieve y luego a la playa.
 +m Cambia una pieza y mira qué pasa
 >sim ecosistema

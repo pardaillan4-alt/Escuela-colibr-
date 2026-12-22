@@ -1,0 +1,532 @@
+// Historia y Geografía de 3.º a fondo
+#3h1
+=1 >capas 🌎 El mundo: casi 200 países|🗺️ México: 32 entidades|📍 Mi entidad: muchos municipios|🏘️ Mi municipio o alcaldía: pueblos y colonias|🏠 Mi casa
++ ¿Cuántas caben?
+Las entidades no son del mismo tamaño. **Chihuahua** es la más grande. La **Ciudad de México** es la más chica… ¡y cabría 165 veces dentro de Chihuahua!
+>mx =Grandotas y chiquitas|chh=Chihuahua, la más grande|son=Sonora, la segunda|cdmx=Ciudad de México, la más chica|tla=Tlaxcala, el estado más chico
+* Oaxaca tiene **570 municipios**. Baja California Sur, que es más grande, tiene solo **cinco**.
++ Todos tenemos vecinos
+Las entidades **colindan**: se tocan, como las casas de una calle. Mira a los cinco vecinos de Querétaro.
+>mx =Querétaro y sus vecinos|qro=Querétaro|slp,gto,hgo,mex,mic=Sus vecinos|z:-102.6,18.6,-97.6,23
+? ¿Con qué rumbo dirías que San Luis Potosí está de Querétaro? | Al **norte**: en el mapa queda arriba.
+=2
++e Mide con la escala
+En este mapa, **un** centímetro vale **diez** kilómetros. Es como una tabla de multiplicar.
+>tabla 📏 En el mapa|🚗 En la carretera||1 cm|10 km||2 cm|20 km||5 cm|50 km||10 cm|100 km
+¿Y si el camino tiene curvas? Acuesta un **hilo** sobre la carretera, estíralo y mídelo.
++p ¿Por qué hay mapas con más detalle que otros?
+Porque depende de cuánto se encoge la realidad. Mientras **más** se encoge, más lugares caben, pero menos detalles se ven.
+>flujo 🌎 Mapa del mundo: no se ve tu ciudad|🗺️ Mapa de México: tu ciudad es un puntito|📍 Mapa de tu estado: ya hay carreteras|🏘️ Plano de tu colonia: ¡ahí está tu calle!
+=3
++ La ficha de mi entidad
+Así se presenta una entidad. Haz tú la de la **tuya** con ayuda de tus papás.
+>doc 📍 Querétaro|Capital: Santiago de Querétaro|Municipios: 18|Colinda con: cinco estados|¿Tiene mar?: no|A su gente se le dice: queretanos|Es famoso por: su acueducto y su queso
++h El mapa del tesoro… de mi estado
+>prueba 📄 papel delgado, 🗺️ un mapa de México, 🖍️ colores|Pon el papel sobre el mapa y calca tu entidad.|Marca con una estrella la capital.|Marca con un corazón el lugar donde vives.|Escribe alrededor los nombres de tus vecinos.|Tápalo y trata de decirlos de memoria.||¿Cuántos vecinos recordaste?||Al calcar, tu mano aprende la forma y tu memoria la guarda mejor.
+:v 📍 entidad federativa = cada uno de los 31 estados y la Ciudad de México; 🏘️ municipio = pedazo de un estado con su propio gobierno; 🤝 colindar = estar pegado a otro; ⭐ capital = ciudad donde está el gobierno
+
+#3h2
+=1 >esquema relieve
++ Como arrugar una hoja
+Pon una hoja sobre la mesa y empújala de los dos lados. ¡Se levanta en medio! Así nacieron muchas **montañas**: dos pedazos enormes de la Tierra se empujaron por millones de años.
++m Empuja las placas
+>sim placas chocan
+=2
++ Las cuatro grandes cadenas
+Una **sierra** es una fila larguísima de montañas. México tiene cuatro muy importantes. ¡Por eso hay tantas curvas en las carreteras!
+>mx =Las sierras de México|^-108.7;30.2,-108.2;28.9,-107.6;27.6,-106.9;26.3,-106.1;25,-105.3;23.8,-104.7;22.7=Sierra Madre Occidental|^-101.6;26.6,-100.6;25.3,-99.9;24.1,-99.4;22.8,-98.8;21.5,-98.0;20.4=Sierra Madre Oriental|^-104.2;19.7,-102.7;19.6,-101.2;19.5,-99.8;19.3,-98.5;19.2,-97.2;19.1=Eje Neovolcánico|^-102.2;18.4,-100.8;17.7,-99.4;17.3,-98;17,-96.8;16.6=Sierra Madre del Sur
+_Oriental_ quiere decir «del lado donde **sale** el Sol». _Occidental_, «del lado donde se **mete**».
++ El techo de México
+La altura se mide desde el nivel del **mar**. El mar vale cero.
+>barras =Metros sobre el nivel del mar|Orizaba 5600|Popo 5400|Iztaccíhuatl 5200|CDMX 2240|Veracruz 10
+* En la punta del **Pico de Orizaba** hay hielo todo el año, ¡y está a cien kilómetros de la playa!
++c La mujer dormida
+Cuentan los abuelos que un guerrero amaba a una princesa. A él lo mandaron lejos, y a ella le dijeron que había muerto. De tristeza, ella se quedó **dormida** para siempre. El guerrero la llevó a la montaña y se quedó a cuidarla con una antorcha encendida.
+>escena valle|ma.senala@20"¿Ves su silueta?"|l.sorpresa@36
+Es una leyenda, no historia. Pero si miras el **Iztaccíhuatl**, de verdad parece una mujer acostada. Y el **Popocatépetl** todavía echa humo.
++p ¿Por qué hace frío allá arriba si está más cerca del Sol?
+Porque el Sol calienta el **suelo**, y el suelo calienta el aire. Arriba el aire es delgadito y no guarda el calor.
+>termometro -10..40|28=🏖️ Acapulco|17=🏙️ Ciudad de México|12=⛰️ Toluca|-3=🏔️ Pico de Orizaba
+Cada mil metros que subes, la temperatura baja unos **seis** grados.
++ ¿Dónde escogió vivir la gente?
+>tabla 🗻 Forma|👨‍👩‍👧 ¿Qué se hace ahí?||Valle: tierra buena y agua|ciudades y siembras||Llanura: plana y calientita|ganado, caña y arroz||Meseta: plana y alta|trigo, maíz y ciudades grandes||Montaña: fría y empinada|bosques, minas y ovejas
++h Un mapa que se toca
+>prueba 🧂 una taza de sal, 🌾 dos tazas de harina, 💧 una taza de agua, 🎨 pinturas|Mezcla todo hasta tener una masa suave.|Sobre un cartón forma una costa, una llanura, un valle y dos montañas.|Déjalo secar dos días.|Pinta de **verde** lo bajo, de **amarillo** lo de en medio y de **café** lo más alto.||¡Tienes un mapa en relieve!||Los mapas usan esos mismos colores: así sabes qué tan alto es un lugar sin tocarlo.
+:v 🗻 sierra = fila larga de montañas; 🏞️ valle = tierra baja entre montañas; 📏 altitud = qué tan alto está un lugar desde el mar; 🟫 meseta = tierra plana y alta, como mesa
+
+#3h3
+=1
++ Cuatro ríos con historia
+>mx =Ríos grandes de México|>-106.4;31.7,-104.4;29.5,-102.7;29.7,-100.6;28.9,-99.3;26.6,-97.3;25.9=Bravo: es la frontera con Estados Unidos|>-99.7;19.3,-101;20.2,-102.9;20.3,-103.6;21.1,-105.2;21.6=Lerma-Santiago: pasa por el lago de Chapala|>-92.4;15.8,-93.2;16.9,-93.4;17.9,-92.7;18.5=Grijalva: el del Cañón del Sumidero|>-90.9;16.2,-91.5;17.4,-92.4;18.5=Usumacinta: el que lleva más agua
+Casi todos **nacen** en las montañas y **bajan** hasta el mar. ¡El agua nunca sube sola!
++ Tres mares nos rodean
+México tiene más de once mil kilómetros de **costa**. ¡Es más que la distancia de aquí a España!
+>tabla 📍 ¿Dónde?|🐠 Es famoso por||Pacífico: al oeste y al sur|olas grandes y ballenas||Golfo de México: al este|puertos y petróleo||Mar Caribe: en Quintana Roo|arrecifes de coral
++p ¿De dónde sale el agua donde no hay ríos?
+En **Yucatán** casi no hay ríos. El agua se cuela por el suelo, que está lleno de hoyitos, y corre por **debajo**. Cuando el techo de una cueva se cae, aparece un **cenote**.
+>capas ☀️ Cae la lluvia|🌿 El suelo la deja pasar, como coladera|💧 Río escondido bajo la tierra|🪨 Roca dura
+=2
++ ¿Tiempo o clima?
+Son diferentes. El **tiempo** cambia hoy. El **clima** es como se porta un lugar casi todos los años.
+>sino =Tiempo/Clima|🌧️ «Hoy llovió»|🥵 «¡Qué calor hizo ayer!»|🌬️ «Mañana habrá viento»||🌵 «En Sonora casi no llueve»|🌴 «En Tabasco llueve mucho»|🏔️ «En Toluca hace frío»
+Un truco: el **tiempo** te dice qué ropa ponerte hoy. El **clima**, qué ropa tener en el clóset.
++ Las tres llaves del clima
+¿Por qué unos lugares son calientes y otros fríos? Pregunta estas tres cosas:
+>tarjetas 📏 ¿Qué tan alto está?: mientras más alto, más frío|🌊 ¿Está cerca del mar?: el mar suaviza el calor y trae lluvia|🌎 ¿Qué tan cerca del ecuador?: ahí el Sol pega más derecho
+? Un pueblo está muy alto, lejos del mar. ¿Será cálido y lluvioso? | No. Lo más probable es que sea **frío** o templado.
++ El clima manda en la casa y en la comida
+>tabla 🏠 Casa|🍲 Comida||🌴 Cálido húmedo: techo de palma y ventanas grandes|pescado, plátano, coco||🌵 Seco: paredes gruesas de adobe|carne asada, trigo, queso||🌳 Templado: de ladrillo o piedra|maíz, frijol, nopales||🏔️ Frío: techo inclinado, de madera|sopas calientes, papas, trucha
++h Adivina adónde voy
+>prueba 📄 cuatro papelitos, ✏️ lápiz|Escribe en cada papel un clima: cálido, seco, templado y frío.|Saca uno sin que lo vean.|Haz como que empacas tu maleta: «Llevo gorra, agua y mangas largas…».|Que tu familia adivine a qué clima vas.||Cambien de turno.||La ropa, la casa y la comida son pistas del clima de un lugar.
+:v 🌊 costa = orilla donde se juntan tierra y mar; 🕳️ cenote = pozo natural de agua, en una cueva sin techo; 🌡️ clima = cómo se porta el tiempo en un lugar durante años; 🧭 ecuador = línea imaginaria a la mitad de la Tierra
+
+#3h10
+=1
++ Tres clases de tesoros
+No todos los recursos se portan igual. Unos vuelven a nacer. Otros se acaban **para siempre**.
+>tabla ❓ ¿Qué pasa si los uso?|💡 Ejemplos||🌱 Renovables: vuelven, si les das tiempo|árboles, peces, suelo||⛏️ No renovables: se acaban|plata, petróleo, gas||☀️ Inagotables: no se gastan|sol, viento, olas
++ Un tesoro bajo la montaña
+México saca más **plata** que ningún otro país del mundo. En lugares como Zacatecas y Guanajuato se saca desde hace casi **quinientos** años. Así es una mina:
+>esquema mina
++ ¿Qué hay en cada lugar?
+>mx =Algunos recursos|zac=Plata|cam=Petróleo|dgo=Madera de los bosques|sin=Pescado y camarón|oax=Viento para hacer electricidad|+⛏️@zac|+🛢️@cam|+🌲@dgo|+🐟@-109.2;24.4|+💨@oax
+¿Cuál de estos recursos se acaba y no vuelve? ¡Dos de ellos!
+=2
++e El cuento de los cien peces
+En un lago hay **100** peces. Cada año nacen **20**. Dos pueblos pescan de manera distinta. ¿Qué pasa?
+>tabla 😊 Pueblo sabio|😟 Pueblo con prisa||Cada año saca: 20 peces|40 peces||Año 1: quedan 100|quedan 80||Año 2: quedan 100|quedan 60||Año 3: quedan 100|quedan 40||Año 5: quedan 100|¡quedan 0!
+Eso es ser **sustentable**: sacar solo lo que la naturaleza alcanza a reponer.
++p ¿De quién es el mar?
+De **Dios**, que lo hizo. Él nos lo prestó a **todos**: a los que viven hoy y a los que van a nacer. Un buen huésped cuida la casa que le prestan.
+>cita La tierra nos precede y nos ha sido dada. | Papa Francisco, Laudato si’
++ Un ejemplo de verdad: la tortuga lora
+En 1985 casi no quedaban tortugas lora en Tamaulipas: apenas unos setecientos nidos. Las personas empezaron a **cuidar** las playas y los barcos cambiaron sus redes.
+>antes En 1985: 🐢 unos 700 nidos|😢 Casi se acaban || Años después: 🐢🐢 Más de veinte mil nidos|💚 ¡Sí se puede!
++h La ruta de una cosa
+>prueba 🪑 una cosa de tu casa, 📄 una hoja|Escoge algo: una cuchara, una silla o una playera.|Pregunta: ¿de qué está hecha?|Averigua de qué recurso viene: ¿árbol, mina, petróleo, planta o animal?|Decide si ese recurso es renovable.||Dibuja el camino con flechas.||**Todo** lo que usas salió de la tierra, del mar o de un ser vivo. ¡No hay nada «de la tienda»!
+:v 🌱 renovable = que vuelve a nacer; 🛢️ petróleo = líquido negro del que se hace la gasolina; ♻️ sustentable = que se usa sin acabárselo; ⛏️ mineral = roca que contiene algo útil
+
+#3h11
+=1 >pastel =De cada 100 mexicanos|Viven en ciudades 79|Viven en el campo 21
++ Hace setenta años era al revés
+Tus bisabuelos vivieron en otro México. La **mayoría** vivía en el campo.
+>antes En 1950: 🌾 57 de cada 100 en el campo|🏙️ 43 en ciudades || En 2020: 🌾 21 de cada 100 en el campo|🏙️ 79 en ciudades
++ Lugares llenos y lugares casi vacíos
+Imagina un cuadrado enorme: de un kilómetro por cada lado. ¿Cuánta gente vive ahí?
+>tabla 👥 Personas en ese cuadrado||Ciudad de México: más de 6,000||Estado de México: unas 760||Promedio de todo el país: unas 64||Baja California Sur: solo 11
+Eso se llama **densidad de población**: qué tan apretados vivimos.
+? ¿Dónde crees que será más fácil encontrar casa barata y silencio? | Donde hay **poca** densidad, como en Baja California Sur o en el campo.
++ ¿Dónde vive más gente?
+>barras =Millones de personas (2020)|EdoMéx 17|CDMX 9|Jalisco 8|Veracruz 8
+Los cuatro juntos suman 42 millones. ¡Una tercera parte de todo México!
+=2
++c La maleta de Rosa
+Rosa tenía ocho años cuando su papá consiguió trabajo en **Monterrey**. Vivían en un pueblo de San Luis Potosí. En su maleta solo cabían cinco cosas.
+>dialogo s.triste[Rosa]: Mamá, ¿y si nadie quiere ser mi amiga?|ma[Mamá]: Al principio da miedo. A mí también me da.|s[Rosa]: Voy a llevar la foto de mi abuelita y mi rosario.|ma[Mamá]: Muy bien. Eso pesa poquito… y vale mucho.
+En la escuela nueva, una niña le guardó un lugar. Eso fue lo que más le ayudó.
++p ¿Por qué se va la gente?
+>causas 💼 Buscan trabajo|🎓 Quieren estudiar|⚠️ Hay peligro donde viven|👨‍👩‍👧 Quieren estar con su familia >> 🧳 Migran >> 🌱 Empiezan de nuevo|😢 Extrañan a los suyos|🌮 Llevan su comida y sus fiestas
++ Una Familia que también migró
+El rey Herodes quería matar al niño **Jesús**. José se levantó de noche, tomó al Niño y a su madre, y se fueron a **Egipto**. Vivieron como extranjeros.
+>escena noche|jo.senala@30=José|vm@52=María|🫏@72,56
+Por eso la Iglesia nos pide recibir al que llega de lejos como recibiríamos a **Jesús**.
++o Cuidado con estas ideas
+! La gente que migra es floja. | Al contrario: se va porque quiere **trabajar**.
+! El que habla distinto es menos. | Todos los acentos valen. Cada uno cuenta de dónde vienes.
++h El árbol de los lugares
+>prueba 📄 una cartulina, 🖍️ colores|Dibuja un árbol y pon tu nombre en el tronco.|Pregunta dónde nacieron tus papás y tus abuelos.|Escribe cada lugar en una rama.|Une con una línea los que se cambiaron de ciudad.|Pregúntales por qué se mudaron.||¿Cuántos lugares distintos hay en tu familia?||Casi todas las familias tienen a alguien que migró. ¡Tu historia también viajó!
+:v 👥 población = todas las personas que viven en un lugar; 🧳 migrar = irse a vivir a otro lugar; 🏙️ densidad = qué tan junta vive la gente; 📋 censo = conteo de todas las personas de un país
+
+#3h4
+=1
++ Dos ventanas
+Abre la ventana en cada lugar. ¿Qué ves, qué oyes, a qué huele?
+>escena campo|ca@30|🐄@56,54|🐔@74,26|🌽@88,46
+>escena ciudad|m@24|pa@42|🚌@68,58
++ La misma hora, dos vidas
+>tabla 🌾 Chuy, en el campo|🏙️ Toño, en la ciudad||A las 6 de la mañana: ayuda a ordeñar|todavía duerme||Para ir a la escuela: camina media hora|va en camión||En la tarde: juega en el río|va al parque||De noche: ve miles de estrellas|ve luces y anuncios
+=2
++ El viaje de un jitomate
+¿Cómo llega un jitomate de Sinaloa hasta tu sopa?
+>flujo 👨‍🌾 Lo cosechan en el campo|📦 Lo empacan en cajas|🚚 Viaja toda la noche|🏬 Llega a la central de abasto|🏪 Lo compra el del mercado|🍲 ¡Llega a tu sopa!
+Cuenta cuántas **personas** trabajaron para ti. ¡Y ninguna te conoce!
+* La **Central de Abasto** de la Ciudad de México es uno de los mercados más grandes del mundo. Es más grande que muchos pueblos.
++c Carta entre primos
+>dialogo t[Toño]: Primo, aquí hay cines y un hospital grande. Pero hay mucho ruido y no conozco a mis vecinos.|m[Chuy]: Acá todos nos saludamos y como fruta del árbol. Pero el doctor queda a una hora.|t[Toño]: ¿Y si vienes en Navidad?|m[Chuy]: ¡Sí! Y tú vienes en la cosecha.
+Ninguno vive «mejor». Viven **distinto**, y cada uno tiene algo que al otro le falta.
++p ¿Qué pasaría si el campo descansara un mes?
+>causas 🌾 El campo deja de trabajar un mes >> 🏪 Los mercados se quedan vacíos >> 🍞 No hay pan ni tortillas|🥛 No hay leche|💸 Lo poco que queda cuesta carísimo
+Y si la ciudad parara, el campo se quedaría sin tractores, medicinas y ropa. **Nos necesitamos**.
++ Los tres trabajos de un país
+>tarjetas 🌾 Sacar de la tierra: sembrar, pescar, criar animales|🏭 Transformar: hacer pan, ropa, coches|🤝 Servir: curar, enseñar, vender, transportar
+? Un panadero, ¿en cuál va? | En **transformar**: convierte la harina en pan.
++h Un día sin el campo
+>prueba 📄 una hoja, ✏️ lápiz|Haz una lista de todo lo que comiste y te pusiste hoy.|Tacha lo que viene del campo. ¡Fíjate en el algodón, la leche y el huevo!|Mira qué quedó sin tachar.||¿Qué te quedaba para desayunar?||Casi todo lo que comes y mucho de lo que te vistes empezó en un surco o en un corral.
+:v 🌾 rural = del campo; 🏙️ urbano = de la ciudad; 🏭 industria = trabajo de transformar materiales en cosas; 🤝 servicio = trabajo que ayuda a otros, como curar o enseñar
+
+#3h12
+=1
++ ¿Dónde pasa cada cosa?
+>mx =Mapa de riesgos|gro,oax,chp,mic,col=Muchos sismos|bcs,sin,roo,ver,tam=Huracanes|+🌋@popo=Popocatépetl|+🌋@-103.62;19.51|+🌀@-86.2;21.6|+🌀@-111.5;22.4|+🌀@-95.6;22.6
+Vivas donde vivas, algo puede pasar. No es para tener **miedo**: es para estar **listos**.
++p ¿Por qué tiembla tanto en México?
+Porque estamos parados sobre un **rompecabezas** gigante. Una pieza del fondo del mar se mete debajo de la nuestra. A veces se atora… y cuando se suelta, ¡tiembla!
++m Mira cómo se mete una placa bajo la otra
+>sim placas hunde
++ La alarma que le gana al temblor
+En la costa hay aparatos que sienten el sismo. Mandan un aviso por **radio**, que viaja mucho más rápido que el temblor.
+>flujo 🌊 Empieza el sismo en la costa|📡 Los aparatos lo sienten|📢 Suena la alerta en la ciudad|🚶 Tienes unos segundos para ponerte a salvo|🏙️ Llega el movimiento
+Ese ratito salva vidas. Por eso, cuando suena, **no** se junta la mochila ni se busca el celular.
+=2 >sino =En un sismo sí/En un sismo no|🚶 Salir caminando si estás cerca de la puerta|🛡️ Si no alcanzas, alejarte de los vidrios y cubrirte la cabeza|🤝 Tomar de la mano a los chiquitos||🏃 Correr o empujar|🛗 Usar el elevador|🪜 Bajar escaleras mientras se mueve
++ La mochila de emergencia
+Se prepara **antes**, con calma, y se deja junto a la puerta.
+>tarjetas 🔦 Linterna|💧 Agua y comida que no se eche a perder|📻 Radio de pilas|🩹 Botiquín|📄 Copias de papeles importantes|🧥 Un suéter|📿 Un rosario
++ ¿Y si es un huracán?
+Un huracán avisa con **días** de anticipación. Los colores dicen qué tan cerca está el peligro.
+>lista 🔵 Azul: está lejos. Nos informamos|🟢 Verde: peligro bajo. Revisamos la mochila|🟡 Amarillo: se acerca. Cubrimos ventanas|🟠 Naranja: ya casi. Vamos al refugio si nos dicen|🔴 Rojo: está aquí. ¡Nadie sale!
++c Frida, la perrita con lentes
+En septiembre de 2017 un sismo muy fuerte tiró edificios. Entre los rescatistas estaba **Frida**, una labradora de la Marina con gafas y botas azules. Olfateaba entre las piedras.
+>escena calle|🐕@34,44=Frida|bo.senala@62"¡Silencio! ¡Encontró a alguien!"
+En su vida ayudó a encontrar a **doce** personas vivas. Y miles de vecinos hicieron filas para pasar cubetas y repartir comida.
++p ¿Dios manda los temblores para castigarnos?
+**No**. La Tierra se mueve porque así funciona por dentro. Dios está con los que sufren… y con cada persona que corre a **ayudar**. Podemos rezarle: «Señor, cuídanos», y también preparar la mochila.
++h Simulacro en casa
+>prueba ⏱️ un reloj, 👨‍👩‍👧 toda la familia|Decidan juntos dos lugares seguros dentro de la casa.|Decidan dónde se verán afuera.|Alguien grita «¡Alerta!» y empieza a contar.|Todos van a su lugar **sin** correr.|Revisen qué estorbaba el paso.||¿Cuántos segundos tardaron? Repítanlo cada mes.||El cuerpo recuerda lo que practica. En un susto de verdad, lo hará solo.
+:v 🌍 sismo = movimiento de la tierra, temblor; 🧯 prevenir = prepararse antes; 🚪 evacuar = salir en orden de un lugar peligroso; 📢 protección civil = personas que nos ayudan en emergencias
+
+#3h18
+=1 >tabla 💃 Se baila|🍲 Se come|🏺 Se hace||Oaxaca: la Guelaguetza|mole negro|barro negro||Jalisco: el jarabe tapatío|birria|cerámica de Tlaquepaque||Yucatán: la jarana|cochinita pibil|hamacas||Michoacán: los viejitos|corundas|guitarras de Paracho||Veracruz: el son jarocho|pescado|arpas y jaranas
++ ¿Qué quiere decir «Guelaguetza»?
+Viene del zapoteco y quiere decir algo como **regalo que se comparte**. Si tu vecino hace una fiesta, tú le llevas huevos. Él lo apunta. Cuando te toque a ti, él te lleva a ti.
+>ciclo =🤝 Guelaguetza|🎉 Mi vecino hace fiesta|🥚 Yo le llevo ayuda|📓 Él lo apunta|🎊 Hago mi fiesta|🐓 Él me ayuda a mí
+Hoy es también una gran fiesta de julio. Llegan danzas de todas las regiones de Oaxaca y al final **regalan** piñas, pan y sombreros al público.
++ Cuatro hombres que vuelan
+En **Papantla**, Veracruz, cuatro voladores se avientan de cabeza desde un palo altísimo, amarrados de la cintura. Un quinto se queda arriba, tocando la flauta.
+>formula 🪶 4 voladores × 🔄 13 vueltas cada uno = 📅 52 años: un «siglo» antiguo
+Es un baile muy, muy viejo. Era su forma de pedir **lluvia**.
++p ¿Por qué se pierden las tradiciones?
+Porque nadie las cuenta. Una tradición vive solo si alguien la **enseña** y alguien la **aprende**.
+>flujo 👵 La bisabuela sabía la receta|👩 La abuela la aprendió mirando|👧 Mamá la hace en Navidad|❓ ¿Y tú?
+=2
++ Fiestas que nacieron de la fe
+>tiempo 6 de enero 👑 Reyes: rosca y regalos|2 de febrero 🕯️ Candelaria: llevamos al Niño Dios a bendecir… y comemos tamales|Marzo o abril ✝️ Semana Santa: procesiones|2 de noviembre 🕯️ Fieles Difuntos: rezamos por nuestros muertos|12 de diciembre 🌹 Virgen de Guadalupe|Del 16 al 24 de diciembre 🏮 Las posadas
+* Casi cada pueblo de México tiene un **santo patrono**. Su día es la fiesta más grande del año.
++ La fiesta tiene un corazón
+En una fiesta patronal hay cohetes, comida y música. Pero lo **primero** es la Misa. Sin ella, sería como un cumpleaños sin el festejado.
+>escena pueblo|ma@20|pa@34|pr@50|l@66|t.arriba@80"¡Viva san Miguel!"
++h Papel picado
+>prueba 📄 papel de China de colores, ✂️ tijeras|Dobla el papel a la mitad tres veces.|Corta triángulos, medias lunas y gotas en los dobleces.|Haz picos en la orilla de abajo.|Ábrelo con mucho cuidado.|Cuélgalo de un hilo.||¡El dibujo se repite solo!||Cada doblez hace un espejo. Con tres dobleces, un corte se vuelve **ocho**.
+:v 💃 danza = baile con historia y sentido; ⛪ santo patrono = santo que cuida a un pueblo; 🏺 artesanía = objeto hecho a mano con arte; 🎁 tradición = lo que se pasa de padres a hijos
+
+#3h14
+=1 >esquema olmeca
++p ¿Cómo movieron una piedra tan pesada?
+Las más grandes pesan como **veinte** coches. La piedra venía de unos volcanes que estaban a más de sesenta kilómetros. ¡Y no tenían ruedas ni caballos!
+>flujo ⛰️ Escogen la piedra en el volcán|🪵 La ponen sobre troncos|👥 Cientos de personas jalan con cuerdas|🛶 La suben a una balsa por el río|🔨 La tallan con piedras más duras
+Es lo que creen los estudiosos. Nadie lo escribió. ¿Se te ocurre **otra** manera?
+* Se han encontrado **diecisiete** cabezas. No hay dos iguales: eran retratos de sus gobernantes.
++ Cuándo y dónde
+>tiempo Hace 3,200 años 🗿 Olmecas: en la costa caliente del Golfo|Hace 2,500 años ⛰️ Zapotecas: fundan Monte Albán|Hace 1,700 años 🔺 Teotihuacan: en su mejor momento|Hace 700 años 🦅 Mexicas: apenas van llegando
+>mx =Sus ciudades|*laventa|*treszapotes|*montealban|*teotihuacan|z:-101,15.5,-91.5,21.5
+=2
++ Camina por Teotihuacan
+Hace 1,700 años vivían aquí más de **cien mil** personas. Era una de las ciudades más grandes del mundo.
+>escena meso|in.senala@22"¡Bienvenido!"|iw@44|t.sorpresa@78
+>tabla ☀️ Pirámide del Sol|🌙 Pirámide de la Luna||Altura: 65 metros|43 metros||Cada lado mide: unos 225 metros|unos 150 metros||¿Dónde está?: a un lado de la calzada|al final de la calzada
+Los que vivían ahí no la llamaban así. El nombre se lo pusieron los mexicas, cuando la encontraron **vacía**: «lugar donde nacen los dioses».
++ La ciudad en la punta del cerro
+Los **zapotecas** querían una ciudad cerca del cielo. Escogieron un cerro… ¡y le aplanaron la punta!
+>antes Antes: ⛰️ Un cerro puntiagudo || Después: 🏛️ Una plaza enorme y plana|🔺 Templos alrededor|⭐ Un edificio para mirar las estrellas
+No había agua arriba. La subían en **cántaros**, todos los días. ¿Te imaginas?
++p ¿Cómo sabemos todo esto si no hay fotos?
+Gracias a los **arqueólogos**. Son detectives que excavan con brochitas.
+>tarjetas 🏺 Una olla: qué comían|🦴 Un hueso: qué edad tenía|🌽 Un granito quemado: qué sembraban|🎨 Un mural: cómo se vestían
++h Mueve una montaña
+>prueba 📚 tres libros pesados, ✏️ seis lápices redondos, 🧵 una cuerda|Amarra los libros y jálalos por la mesa.|Ahora pon los lápices debajo, acostados.|Jala otra vez.|Cuando salga un lápiz por atrás, ponlo adelante.||¡Casi se mueven solos!||Al **rodar** hay menos fricción que al arrastrar. Quizá así movieron las cabezas.
+:v 🗿 colosal = enorme, gigantesco; 🔍 arqueólogo = quien estudia el pasado buscando objetos bajo la tierra; 🛣️ calzada = avenida ancha; 🏛️ gobernante = el que manda en un pueblo
+
+#3h13
+=1
++ Reyes con plumas de quetzal
+Los mayas no tenían un solo rey. Cada ciudad tenía el suyo. En **Palenque** gobernó **Pakal**, que empezó… ¡a los **doce** años!
+>escena meso|my@28=Pakal|iw@52|jb@78
+Gobernó casi setenta años. Su tumba estaba escondida dentro de una pirámide y tardaron **mil trescientos** años en encontrarla.
++ ¿Dónde están sus ciudades?
+>mx =Ciudades mayas|*palenque|*chichen|*tulum|yuc,cam,roo,chp=Tierra maya|z:-94.5,14.3,-86,22.3
+=2
++ Números con puntos, rayas y conchas
+Nosotros contamos de **diez** en diez. Ellos contaban de **veinte** en veinte. ¡Usaban los dedos de las manos y también los de los pies!
+>maya 6|11|15|19
+? ¿Cómo se escribe el 12? | Dos rayas (10) y encima dos puntos (2).
++ El calendario casi perfecto
+>formula 📅 18 meses × 🖐️ 20 días = 🌽 360 días
+Al final agregaban **cinco** días más. Total: **365**, igual que el nuestro. Tenían además otro calendario de 260 días para sus fiestas. Los dos giraban juntos, como engranes.
++ Un castillo que es un calendario
+La pirámide de **Chichén Itzá** tiene cuatro escaleras.
+>formula 4 escaleras × 91 escalones = 364
+Y si sumas la plataforma de arriba… ¡364 + 1 son **365**! Un escalón para cada día del año.
+>esquema piramide
++ Escribían con dibujos
+Cada **glifo** podía ser una palabra o un sonido. Escribían en piedra y en libros de corteza de árbol.
+>tabla 👄 En maya|💬 En español||Bix a beel?|¿Cómo estás?||Dios bo’otik|Gracias («Dios te lo pague»)||Ja’|Agua||Ixi’im|Maíz||Peek’|Perro
++p ¿Por qué quedaron vacías sus ciudades?
+Hace unos 1,100 años la gente dejó muchas ciudades grandes. No fue magia ni extraterrestres.
+>causas ☀️ Sequías muy largas|⚔️ Guerras entre ciudades|🌳 Cortaron demasiados árboles >> 🏚️ Falta la comida >> 🚶 La gente se va a otros lugares
+Pero los mayas **no** desaparecieron. ¡Más de setecientas mil personas hablan hoy maya!
++h Tu edad en maya
+>prueba 🫘 frijoles, 🥢 palitos, 🐚 una conchita o botón|El frijol vale 1. El palito vale 5.|Escribe tu edad.|Escribe la edad de tu hermano o de tu primo.|¿Puedes escribir el 19 con las menos piezas posibles?||El 19 lleva tres palitos y cuatro frijoles.||Es un sistema muy inteligente: con solo **tres** signos se escribe cualquier número.
+:v 🪶 quetzal = ave de plumas verdes larguísimas; ✍️ glifo = dibujo que se lee; ☀️ sequía = mucho tiempo sin lluvia; ⭐ astronomía = estudio del cielo
+
+#3h5
+=1
++ Parientes que se parecían
+Olmecas, mayas, zapotecas y mexicas eran distintos y hablaban distinto. Pero tenían muchas cosas en **común**.
+>mapa =🌽 Mesoamérica|🌽 Vivían del maíz|🔺 Hacían pirámides|📅 Contaban el tiempo|⚽ Jugaban pelota|🏪 Tenían mercados
++ El partido más importante
+No era solo un juego. Creían que la pelota era como el **Sol**, viajando por el cielo.
+>esquema pelota
+* Las primeras pelotas de **hule** del mundo se hicieron aquí. ¡Los europeos nunca habían visto algo que botara!
++ Una planta inventada
+El maíz no existía en la naturaleza. Hace unos **nueve mil** años era un pasto con diez granitos duros. Las familias guardaban las semillas de las mazorcas más grandes… año tras año.
+>antes Teocintle: 🌾 Mazorca del tamaño de tu dedo|🦷 Granos durísimos || Maíz: 🌽 Mazorca grande|😋 Cientos de granos suaves
+Fue un regalo de la **paciencia**. Los que empezaron nunca vieron el resultado.
+=2
++p ¿Por qué se le pone cal al maíz?
+Descubrieron algo genial: si cueces el maíz con agua y **cal**, se pela, se hace masa y alimenta mucho más.
+>flujo 🌽 Maíz seco|🫕 Se cuece con agua y cal|🌙 Descansa toda la noche|🪨 Se muele en el metate|🫓 ¡Tortilla!
+Se llama **nixtamal**. Hoy se hace exactamente igual.
++ Caminos de mercaderes
+Nadie tenía de todo. Caminaban semanas con la carga en la **espalda**.
+>mx =¿Qué se intercambiaba?|yuc=Sal y miel|tab,chp=Cacao y plumas|hgo=Obsidiana, para cuchillos|gro=Conchas y algodón|+🍯@yuc|+🪶@chp|+🐚@gro|+🔪@hgo|z:-103,14.3,-86.4,22.6
++ Lo que nos cuesta trabajo entender
+Tenían muchos dioses y creían que, sin **sacrificios humanos**, el Sol se apagaría. Era un error muy triste. Buscaban a Dios, pero todavía no conocían el Evangelio.
+>sino =Lo que admiramos/Lo que nos duele|🌽 Inventaron el maíz|⭐ Conocían el cielo|🏙️ Ciudades ordenadas||💔 Sacrificios|⛓️ Había esclavos|⚔️ Guerras
+Nosotros sabemos la buena noticia: **Jesús** ya entregó su vida por todos. Dios no pide sangre; pide un corazón que ame.
++h Haz nixtamal con tus ojos
+>prueba 🌽 un puño de maíz seco, 🫓 una tortilla, 🔍 una lupa|Mira el grano seco: ¿ves su cascarita brillante?|Muerde despacio la tortilla y mira si encuentras cascaritas.|Pregunta en una tortillería si te enseñan el nixtamal.||La cascarita ya no está.||La **cal** la aflojó. Sin ese truco no se puede hacer masa.
+:v 🌽 nixtamal = maíz cocido con cal; ⚫ obsidiana = vidrio negro que hacen los volcanes; 🎒 mercader = quien viaja para vender y comprar; 🌾 teocintle = el abuelito del maíz
+
+#3h15
+=1
++ El viaje de Colón
+Colón quería llegar a la **India** dando la vuelta al mundo. Sabía que la Tierra es redonda. Lo que no sabía es que había un continente enorme en medio.
+>mundo =El primer viaje, en 1492|espana=España|>palos,canarias,guanahani=setenta días|z:-90,5,10,48
+El 12 de octubre un marinero gritó: «¡**Tierra**!». Colón murió sin saber que había llegado a un mundo nuevo para los europeos.
++ La cadena de traductores
+Cortés hablaba español. Moctezuma, náhuatl. ¿Cómo platicaban? Con ayuda de una mujer muy inteligente: **Malintzin**.
+>flujo 🗣️ Cortés habla en español|👂 Jerónimo de Aguilar lo pasa al maya|👩 Malintzin lo pasa al náhuatl|👑 Moctezuma lo entiende
+Pronto Malintzin aprendió también español. ¡Ya no hizo falta la cadena!
++ De Veracruz a Tenochtitlan
+>mx =El camino de Cortés|>veracruz,tlaxcala,cholula,tenochtitlan=De la costa a la gran ciudad|*tlaxcala!a|*cholula!b|+🛕@tenochtitlan!a=Tenochtitlan|+⛵@-95.9;19.35!a=Veracruz|z:-100.5,17.8,-95.4,20.8
+>tiempo 1519 ⛵ Cortés desembarca en Veracruz|1519 🤝 Se hace aliado de los tlaxcaltecas|1520 🌧️ Los mexicas los expulsan: la Noche Triste|1521 🏚️ Cae Tenochtitlan, el 13 de agosto
+=2
++p ¿Cómo pudieron tan pocos contra tantos?
+Porque **no** eran pocos. Los españoles eran cientos; sus aliados indígenas, **miles**.
+>causas 🤝 Muchos pueblos estaban cansados de pagar tributo a los mexicas|🦠 La viruela enfermó a medio Tenochtitlan|🐴 Caballos, acero y cañones >> 🏚️ Cae la ciudad >> 😢 Miles de muertos|🌱 Empieza otro México
++ Un fraile que no se quedó callado
+En 1511, en una isla del Caribe, fray **Antonio de Montesinos** vio cómo maltrataban a los indígenas. Subió al púlpito y les dijo a los dueños, de frente:
+>cita ¿Estos no son hombres? | Fray Antonio de Montesinos
+Uno de los que lo escucharon fue **Bartolomé de las Casas**. Se arrepintió, dejó libres a sus indígenas y los defendió toda su vida.
+>dialogo co.duda[Un encomendero]: Ellos trabajan para mí. ¿Qué tiene de malo?|fr[Fray Bartolomé]: Son hijos de Dios, igual que usted.|co.triste[Un encomendero]: Pero… así se ha hecho siempre.|fr[Fray Bartolomé]: Pues siempre ha estado mal.
++ El Papa lo dejó claro
+En 1537 el papa **Pablo III** escribió a todos los cristianos: los indígenas son verdaderas personas, son **libres**, y nadie puede quitarles sus cosas.
+>flujo 😟 Hay abusos|✝️ Los frailes protestan|📜 El Papa escribe una carta|⚖️ El rey cambia las leyes|🤔 Muchos no obedecen… pero la verdad ya estaba dicha
++p ¿Entonces quién era el bueno y quién el malo?
+La historia no es una película de buenos y malos. En los **dos** lados hubo gente cruel y gente noble. Tú naciste de los dos: no te toca odiar a nadie. Te toca contar la **verdad** completa.
++h Teléfono de traductores
+>prueba 👥 cuatro personas, 📄 un papel con un mensaje|El primero lee el mensaje en secreto.|Se lo dice al segundo con **otras** palabras.|El segundo al tercero, y el tercero al cuarto.|El último lo dice en voz alta.||¿Llegó igual?||Traducir es difícil: en cada paso algo puede cambiar. ¡Por eso Malintzin fue tan importante!
+:v 🗣️ intérprete = quien traduce lo que otros hablan; 🤝 aliado = quien lucha de tu lado; 💰 tributo = lo que un pueblo pagaba a otro más fuerte; ⚖️ encomendero = español al que le tocaba cuidar indígenas… y que muchas veces abusó
+
+#3h6
+=1
++ ¿Quién mandaba?
+El rey vivía a **dos meses** de barco. Para gobernar, mandaba a alguien en su lugar: el **virrey**.
+>piramide 👑 El rey: en España|🎩 El virrey: en la Ciudad de México|⚖️ La Audiencia: los jueces|🏛️ Los alcaldes: en cada ciudad|👨‍👩‍👧 La gente: indígenas, criollos, mestizos y africanos
+En trescientos años hubo más de **sesenta** virreyes. Unos fueron muy buenos y otros muy malos.
++ Agua que camina por el aire
+En **Querétaro** el agua estaba sucia y la gente se enfermaba. El Marqués del Águila puso más de la mitad del dinero para traer agua limpia desde un manantial. Hicieron **74 arcos**.
+>esquema acueducto
+Se terminó en 1738. ¡Y sigue de pie!
+=2
++ La primera imprenta de América
+Antes, un libro se copiaba **a mano**. En 1539 llegó a la Ciudad de México la primera imprenta de todo el continente. ¡Cien años antes que en lo que hoy es Estados Unidos!
+>esquema imprenta
+Uno de los primeros libros fue un **catecismo** escrito en náhuatl y en español.
++ La niña que quería saber todo
+**Juana Inés** aprendió a leer a los **tres** años. Siguió a su hermana a la escuela y le dijo a la maestra que su mamá la mandaba. ¡No era cierto!
+>escena biblioteca|sj@34=Sor Juana|📚@60,40|🌍@78,44
+Le gustaba tanto aprender que se cortaba el cabello si no lograba memorizar algo a tiempo. Se hizo **monja**: quería servir a Dios y tener tiempo para estudiar. Escribió poemas, comedias y villancicos. Murió cuidando a sus hermanas enfermas.
++ El barco de los tesoros
+Una vez al año, un barco enorme cruzaba el océano más grande del mundo: de **Filipinas** a **Acapulco**.
+>mundo =La Nao de China|mexico=México|>acapulco,-135;14,-164;12=Rumbo a Filipinas: ¡casi cuatro meses de mar!|@-138,30=Océano Pacífico|z:-166,-6,-82,46
+Traía seda, porcelana, canela y abanicos. En ese barco llegó también una niña de la India, muy devota, a la que la gente de Puebla llamaba «la **china poblana**».
+=3
++p ¿Todos eran iguales?
+Ante Dios, **sí**. En la vida diaria, no: los puestos más importantes eran para los nacidos en España.
+>tabla 👤 ¿Quién era?||Peninsular: nacido en España||Criollo: hijo de españoles, nacido aquí||Mestizo: hijo de español e indígena||Indígena: de los pueblos que ya vivían aquí||Africano: traído a la fuerza como esclavo
+Esa injusticia fue guardando **enojo**. Trescientos años después, encendió la Independencia.
++h Tu propia imprenta
+>prueba 🥔 media papa, 🎨 pintura, 📄 papel|Pide a un adulto que talle en la papa la primera letra de tu nombre.|¡Ojo! La letra debe quedar **al revés**.|Úntala de pintura con una esponja.|Apriétala contra el papel.|Imprime diez copias.||¡Salen todas iguales y rapidísimo!||Por eso la imprenta cambió el mundo: un libro podía llegar a miles de personas.
+:v 👑 virrey = quien gobernaba en nombre del rey; 🎨 barroco = arte con muchísimos adornos; 👶 criollo = hijo de españoles nacido en América; 🖨️ imprenta = máquina para hacer muchas copias
+
+#3h16
+=1
++ De juez a obispo
+Vasco de Quiroga **no** era sacerdote cuando llegó: era abogado, y ya tenía unos sesenta años. Vio tanta injusticia que gastó su sueldo en ayudar. Entonces lo nombraron **obispo**.
+>dialogo in[Un purépecha]: Señor, un soldado nos quitó todo.|ob[Tata Vasco]: Vengan. Vamos a hacer un pueblo donde nadie pase hambre.|in[Un purépecha]: ¿Y quién va a mandar?|ob[Tata Vasco]: Se cuidarán unos a otros. Como los primeros cristianos.
+_Tata_ quiere decir **papá** en purépecha. Así lo llaman todavía.
++ ¿Qué era un pueblo-hospital?
+_Hospital_ venía de **hospitalidad**: recibir bien al que llega.
+>mapa =🏘️ Pueblo-hospital|🏥 Curaban a los enfermos|🌽 Sembraban juntos|🏫 Enseñaban a leer|⛪ Rezaban juntos|🍲 Al que no tenía, se le daba|🔨 Aprendían un oficio
+Trabajaban **seis** horas al día. ¡En esa época, casi todos trabajaban de sol a sol!
++ A cada pueblo, su oficio
+Tuvo una idea brillante: que cada pueblo hiciera algo **distinto**. Así se necesitarían unos a otros y venderían en paz.
+>tabla 🔨 Su oficio||Santa Clara: objetos de **cobre**||Paracho: **guitarras**||Capula: **loza** de barro||Quiroga: cosas de **madera**||Nurio: **sombreros**
+Casi quinientos años después, ¡siguen haciendo lo mismo!
+=2
++ ¿Por dónde anduvieron?
+>mx =Caminos de misioneros|mic=Vasco de Quiroga|qro=Fray Junípero Serra|son=Padre Eusebio Kino|cdmx=Fray Pedro de Gante
++ El fraile cojo que caminó miles de kilómetros
+A fray **Junípero** le picó un insecto en la pierna y nunca sanó bien. Un día le dolía tanto que le pidió ayuda a un arriero.
+>dialogo fr[Fray Junípero]: Hijo, ¿sabes algún remedio para mi pierna?|ca[El arriero]: Padre, yo solo sé curar mulas.|fr[Fray Junípero]: Pues imagina que soy una mula y ponme lo mismo.|ca.sorpresa[El arriero]: ¡Mañana amaneció mejor!
+Su lema era: «Siempre **adelante**, nunca atrás». Es santo desde 2015.
++ El padre que dibujó el mapa
+Muchos creían que Baja California era una **isla**. El padre **Kino** era misionero y también astrónomo. Fue a caballo a comprobarlo, hizo un mapa… y era una **península**.
+>antes Creían: 🏝️ «Es una isla» || Kino comprobó: 🗺️ Es una península, está pegada
+También llevó vacas, trigo y árboles frutales a los pueblos de Sonora.
++p ¿Por qué aprendieron tantas lenguas?
+Porque nadie abre su corazón a quien no lo **escucha**. Pedro de Gante tardó tres años en aprender náhuatl. Enseñaba el catecismo con **dibujos** y con canto.
+? ¿Cómo le hablarías de Jesús a alguien que no habla español? | Con una sonrisa, ayudándolo, con dibujos… y aprendiendo su idioma.
++h Mi oficio de hoy
+>prueba 👵 alguien de tu familia que sepa hacer algo, ⏰ una hora|Pregunta: ¿me enseñas lo que sabes hacer?|Puede ser coser un botón, amasar, lijar o injertar una planta.|Hazlo tú, aunque salga chueco.|Dale las gracias.||¡Ya sabes un oficio nuevo!||Enseñar un oficio es un regalo que **dura toda la vida**. Eso lo sabía Tata Vasco.
+:v ✝️ misionero = quien va lejos a anunciar a Jesús; 🔨 oficio = trabajo que se hace con las manos y con saber; 🐴 arriero = quien lleva cargas en mulas; 🗺️ península = tierra rodeada de mar por casi todos lados
+
+#3h7
+=1
++ Un país que se hizo más chico
+Cuando México empezó, era **enorme**. Texas, California, Arizona y otros estados que hoy son de Estados Unidos eran nuestros.
+>mundo =México en 1824|mexico=México de hoy|@-111,37.5=También era México|>-124;42,-107;42,-107;38,-100;37,-100;33,-94;33,-94;29.6=Hasta aquí llegaba|z:-128,12,-82,48
+En la guerra de **1846 a 1848** perdimos más de la **mitad**.
++ Las cosas cambiaban muy rápido
+>tiempo 1821 🔔 México es independiente|1824 📜 Primera Constitución federal|1836 ⭐ Texas se separa|1847 🏰 Defensa de Chapultepec|1857 📜 Nueva Constitución|1862 ⚔️ Batalla de Puebla|1864 👑 Emperador Maximiliano|1867 🏛️ Vuelve la República
+En los primeros treinta años hubo casi **cincuenta** cambios de gobierno. ¡Nadie terminaba lo que empezaba!
+=2
++p ¿Por qué se peleaban entre mexicanos?
+Había dos maneras de pensar el país. Las dos querían a **México**.
+>sino =Los conservadores querían/Los liberales querían|👑 Un gobierno fuerte|⛪ Que la Iglesia siguiera siendo muy importante|🏛️ Guardar las costumbres||🗳️ Que se votara|⚖️ Separar al gobierno de la Iglesia|🆕 Leyes nuevas para todos
+No supieron platicar. Pelearon una guerra de **tres años**. Murieron miles de hermanos.
++ Lo que pasó con la Iglesia
+Las **Leyes de Reforma** separaron a la Iglesia del Estado. También le quitaron conventos, escuelas y hospitales. Muchos enfermos y huérfanos se quedaron sin quien los atendiera.
+>tabla 📋 ¿Quién lo hacía?|📋 Después||Anotar nacimientos: la parroquia|el Registro Civil||Escuelas y hospitales: casi todos la Iglesia|poco a poco, el gobierno
+Hoy la Iglesia enseña que el gobierno y la Iglesia son **distintos**, cada uno libre en lo suyo, y que deben ayudarse para servir a la gente.
+=3
++ Cinco de mayo: David contra Goliat
+México debía dinero. Francia mandó a su **ejército**, que tenía fama de ser el mejor del mundo.
+>escena campo|co@74=Los franceses|in.arriba@22|ca@38"¡Por México!"
+Con el general **Zaragoza** pelearon campesinos de la sierra de Puebla, muchos con machetes. Llovió, los caballos se resbalaron… ¡y ganaron! Zaragoza escribió: «Las armas nacionales se han cubierto de **gloria**».
+! El 5 de mayo es la Independencia de México. | No. La Independencia es el **16 de septiembre**. El 5 de mayo es la Batalla de Puebla.
++ Un emperador en el castillo
+Francia regresó con más soldados. Trajeron a un príncipe de Austria: **Maximiliano**. Vivió con su esposa Carlota en el Castillo de Chapultepec. Mandó hacer la avenida que hoy se llama Paseo de la **Reforma**.
+Gobernó tres años. Al final lo derrotaron y Juárez volvió a la capital.
+>cita El respeto al derecho ajeno es la paz. | Benito Juárez
++ ¡Llega el tren!
+En 1873 se inauguró el primer ferrocarril grande: de México a **Veracruz**. Antes, el viaje en carreta duraba más de una **semana**. En tren, ¡menos de un día!
+>esquema locomotora
++h ¿Cómo platican dos que piensan distinto?
+>prueba 👥 dos personas, ⏱️ un minuto para cada una|Escojan algo en que no estén de acuerdo.|Uno habla un minuto. El otro **solo** escucha.|El segundo repite lo que entendió.|Cambien.|Busquen una cosa en la que sí estén de acuerdo.||¿Encontraron algo en común?||Si los mexicanos de 1858 hubieran hecho esto, se habrían salvado muchas vidas.
+:v 🏛️ república = país donde se elige a quien gobierna; 📜 reforma = cambio importante en las leyes; ⚔️ intervención = cuando un país se mete en otro por la fuerza; 🚂 ferrocarril = tren
+
+#3h17
+=1
++ ¿Qué estaba pasando?
+Una ley de 1926 puso reglas muy duras. Decía cuántos sacerdotes podía haber. Los padres no podían usar su **sotana** en la calle, y se cerraron conventos y escuelas católicas.
+>tiempo Julio de 1926 📜 Empieza la ley|31 de julio de 1926 🔕 Los obispos suspenden las Misas en los templos|1926 a 1929 ⚔️ La Guerra Cristera|Junio de 1929 🔔 Vuelven a sonar las campanas|2000 👑 San Juan Pablo II declara santos a 25 mártires|2016 👑 José Sánchez del Río es santo
++c Misa en la sala
+Durante tres años, miles de familias tuvieron la Misa **a escondidas**.
+>escena casa|pm@50|🕯️@41,20|🕯️@59,20|ma.reza@20|l.reza@32|pa.reza@69|t.reza@82
+>dialogo t.sorpresa[Toño]: Mamá, tocan la puerta.|ma[Mamá]: Shhh. Son dos golpes y luego uno. Es la señal.|pr[El padre]: ¡Buenas noches! Traigo a Jesús conmigo.|t[Toño]: ¿Y si nos descubren?|ma[Mamá]: Vale la pena, hijo.
+A veces los niños se paraban en la esquina a **vigilar**.
+=2
++ El padre de los mil disfraces
+El padre **Miguel Pro** era muy bromista. Para llevar la Comunión sin que lo descubrieran, se disfrazaba.
+>tarjetas 🔧 De mecánico|🎩 De señor elegante|🚲 De estudiante en bicicleta|👮 ¡Una vez hasta de policía!
+Lo mataron en 1927, sin juicio. Abrió los brazos en **cruz** y dijo: «¡Viva Cristo Rey!». Es beato.
++ José, el niño valiente
+**José Sánchez del Río**, de Sahuayo, Michoacán, tenía catorce años. En una batalla mataron al caballo de su general. José le dio el **suyo** y se quedó a pie. Así lo atraparon.
+>escena campo|nc@30=José|🐎@54,60|ca@78
+Le ofrecieron la libertad si decía «Muera Cristo Rey». Nunca lo dijo. Cuando pidió permiso para irse, le había dicho a su mamá:
+>cita Nunca ha sido tan fácil ganarse el cielo como ahora. | San José Sánchez del Río
++p ¿Qué es un mártir?
+Es quien prefiere **morir** antes que dejar de amar a Jesús. Ojo: un mártir no mata por su fe. **Da** su vida, y perdona.
+>sino =Un mártir/No es un mártir|💛 Ama hasta el final|🙏 Perdona a quien lo lastima|✝️ No niega a Jesús||😡 Odia a sus enemigos|⚔️ Ataca a los que creen distinto|💪 Busca que lo maten
+De los 25 santos que declaró el Papa en el año 2000, casi todos eran **sacerdotes** que nunca tomaron un arma. Solo quisieron quedarse con su gente.
++ La libertad de creer
+Nadie puede **obligarte** a creer. Y nadie puede **prohibirte** creer. Es un derecho de todas las personas, porque Dios quiere que lo amemos libremente.
+>tabla ✅ Hoy en México puedo…||🙏 Rezar en público||⛪ Ir a Misa sin esconderme||📿 Usar una cruz||🗣️ Hablar de Jesús||🤝 Respetar a quien cree otra cosa
+Todavía hay países donde los cristianos rezan a escondidas. ¡Reza hoy por ellos!
++h Valiente en lo chiquito
+>prueba 📄 un papel, ✏️ lápiz|Escribe tres situaciones donde te dé pena ser católico.|Por ejemplo: persignarte frente a otros o invitar a alguien a Misa.|Escoge **una** para esta semana.|Hazla.|En la noche cuéntaselo a Jesús.||¿Fue tan difícil como creías?||San José fue valiente en lo grande porque ya lo era en lo **chiquito**.
+:v ✝️ mártir = quien da la vida por su fe; ⚖️ culto = Misas, sacramentos y rezos en público; 👑 cristero = católico que luchó por la libertad de su fe; 🕊️ libertad religiosa = derecho a creer sin que nadie te obligue ni te lo prohíba
+
+#3h8
+=1
++ ¿Por qué estaban tan enojados?
+Con **Porfirio Díaz** hubo trenes, luz eléctrica y teatros. Pero casi todo era para unos pocos. Mira cómo era una hacienda:
+>esquema hacienda
+>causas 🌾 Pocos tenían casi toda la tierra|💰 Los peones debían dinero que nunca acababan de pagar|🗳️ El mismo presidente por más de treinta años >> 🔥 1910: empieza la Revolución >> 📜 Nueva Constitución|😢 Cerca de un millón de personas murieron o se fueron
++ Cuatro jefes, cuatro sueños
+>escena tren|md@14=Madero|rv@38=Zapata|rv@63=Villa|ad@88=Adelita
+>tabla 💭 ¿Qué quería?||Francisco I. Madero: elecciones limpias||Emiliano Zapata: que la tierra volviera a los campesinos||Francisco Villa: justicia y escuelas para los pobres del norte||Venustiano Carranza: una ley nueva para todo el país
+Al principio lucharon juntos. Luego se **pelearon entre ellos**. Casi todos murieron asesinados.
++ Las adelitas
+Miles de mujeres iban en los **trenes**: cocinaban, curaban heridos, llevaban mensajes y algunas también peleaban.
+>dialogo ad[La adelita]: Yo cargo a mi hijo en la espalda y el maíz en la cabeza.|l[Lucía]: ¿No le da miedo?|ad[La adelita]: Sí. Pero no voy a dejar solos a los míos.
++ La ley que nació de tanto dolor
+La **Constitución de 1917** todavía nos rige. Algunos de sus artículos eran nuevos en el mundo.
+>tabla 📖 ¿Qué dice?||Artículo 3: todos los niños tienen derecho a la escuela||Artículo 27: repartir la tierra||Artículo 123: jornada de 8 horas y un día de descanso
+También traía artículos **injustos** contra la Iglesia. De ahí vino la persecución que siguió.
+=2
++ ¿Cómo se acabó?
+En 1929 el gobierno y los obispos llegaron a un **arreglo**. Se abrieron los templos y la gente lloró al oír otra vez las campanas. Pero las leyes duras siguieron escritas muchos años.
+>tiempo 1929 🔔 Se abren los templos|1979 🕊️ San Juan Pablo II visita México por primera vez|1992 📜 La ley reconoce de nuevo a las Iglesias
+=3
++ Pasos hasta hoy
+>tiempo 1944 📚 Gran campaña para enseñar a leer|1953 🗳️ Las mujeres ya pueden votar en todo el país|1959 📗 Libros de texto gratuitos|1985 🤝 Un gran sismo: los vecinos se vuelven rescatistas|1994 🌎 Tratado de comercio con Estados Unidos y Canadá|2024 🏛️ Una mujer es presidenta por primera vez
++p ¿Valió la pena la Revolución?
+Es una pregunta **difícil**, y los historiadores todavía la discuten. Trajo derechos muy buenos. También muchísima muerte y odio entre hermanos.
+? ¿Se te ocurre otra manera de cambiar una injusticia sin matar a nadie? | Hablar, votar, escribir, organizarse, pedir leyes justas… y perdonar.
++h Entrevista a un testigo
+>prueba 👴 un abuelo o vecino mayor, 📓 libreta|Escoge un hecho: el sismo de 1985, la visita del Papa o cuando llegó la tele a color.|Pregunta: ¿dónde estabas?, ¿qué sentiste?|Escribe lo que te diga con **sus** palabras.|Léeselo para ver si quedó bien.||¡Acabas de hacer historia!||La historia no está solo en los libros: vive en la **memoria** de tu gente.
+:v 🔥 revolución = lucha para cambiar el gobierno; 🧑‍🌾 peón = trabajador de una hacienda; 📜 artículo = cada parte numerada de una ley; 🗳️ sufragio = voto
+
+#3h9
+=1
++ Tres clases de herencia
+>tabla 💎 Ejemplos||🌿 Natural: las islas del golfo de California, las mariposas monarca||🏛️ Cultural, que se toca: pirámides, templos, pinturas||🎶 Cultural, que no se toca: la cocina, el mariachi, el Día de Muertos
+Algunas herencias se pueden **tocar**. Otras se cantan, se bailan o se saborean.
++e Tu familia también tiene patrimonio
+No hace falta ser una pirámide.
+>tarjetas 🍲 La receta de la bisabuela|📿 Un rosario viejito|📷 Una foto de boda|🎸 Una canción que todos se saben|🗣️ Un dicho que siempre repite tu abuelo
+¿Cuál de esas cosas te daría más **tristeza** que se perdiera?
+=2
++ México, campeón de América
+México tiene más de **treinta y cinco** lugares en la lista del Patrimonio Mundial. ¡Más que ningún otro país del continente!
+>mx =Algunos tesoros del mundo|+🔺@teotihuacan!d=Teotihuacan|+🐍@chichen!a=Chichén Itzá|+🏛️@palenque!d=Palenque|+⛪@oaxaca=Oaxaca|+⛏️@guanajuato!a=Guanajuato|+🦋@-100.4;19.6!i=Monarcas|+🐳@-114;27.6!d=Ballenas
++ La cocina que ganó un premio
+En 2010 la **cocina tradicional mexicana** entró en la lista. No premiaron un platillo. Premiaron todo: la milpa, el nixtamal, el metate, y que se cocina **en familia**.
+>escena cocina|ck.saluda@24|ab@44|l.sorpresa@62|🌽@78,34|🌶️@88,28
++ ¿Cómo se cura un edificio?
+Los edificios también se enferman: con la lluvia, el humo y los temblores. Los **restauradores** son sus doctores.
+>flujo 🔍 Estudian qué tiene|📷 Le toman fotos|🧹 Limpian con hisopos y brochas|🧱 Reparan con los mismos materiales|📋 Escriben todo lo que hicieron
+Limpiar una sola pintura puede tardar **meses**.
++p ¿Y si alguien raya una pirámide?
+Lastima algo que tardó mil años en llegar a ti. Y no se puede comprar otra.
+! Escribir mi nombre en una piedra antigua es divertido. | Es un **daño** para siempre. ¡Y también es delito!
+! Me llevo una piedrita de recuerdo. | Si cada visitante se lleva una, en unos años no queda nada. Llévate una **foto**.
++ La herencia más grande
+Alguien te enseñó a persignarte. A esa persona se lo enseñó alguien más… y así hasta los **apóstoles**. La fe es una herencia de casi dos mil años.
+>flujo ✝️ Jesús se la dio a los apóstoles|⛵ Los misioneros la trajeron a México|👵 Tu bisabuela la cuidó|👩 Tu mamá te la dio|👧 ¿A quién se la darás tú?
+Es la única herencia que **no se acaba** cuando la repartes. ¡Crece!
++h Museo en la sala
+>prueba 🏺 cinco objetos viejos de tu familia, 📄 tarjetas, ✏️ lápiz|Pregunta la historia de cada objeto.|Escribe su tarjeta: qué es, de quién fue y qué año.|Acomódalos en una mesa.|Invita a tu familia y sé el **guía**.||¡Que nadie toque sin permiso!||Un objeto sin historia es una cosa vieja. Con su historia, es un **tesoro**.
+:v 💎 patrimonio = herencia que hay que cuidar; 🖌️ restaurar = reparar con cuidado para que quede como era; 🌎 humanidad = todas las personas del mundo; 🎶 inmaterial = que no se puede tocar
