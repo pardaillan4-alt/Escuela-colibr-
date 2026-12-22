@@ -1,0 +1,2 @@
+// node herramientas/fondo/faltan.js [materia…]  → lecciones que todavía no tienen texto a fondo
+const c=require('./cargar.js')({});const S=process.argv.slice(2);let T=0,F=0;for(const s of c.SUBJ){if(S.length&&!S.includes(s.id))continue;const L=s.units.flatMap(u=>u.ls).filter(l=>!l.isReto),f=L.filter(l=>!c.FDX[l.id]);T+=L.length;F+=f.length;if(f.length)console.log(s.id.padEnd(6),f.length+'/'+L.length,S.length||f.length<9?f.map(l=>l.id).join(' '):'')}console.log('hechas',T-F,'de',T);

@@ -23,13 +23,13 @@ let VOZTOK=0,VOZU=[],VOZVIVA=0;
    que terminó una parte, se sigue con la otra cuando ya no está hablando. */
 try{const _c=speechSynthesis.cancel.bind(speechSynthesis);speechSynthesis.cancel=function(){VOZTOK++;return _c()}}catch(e){}
 function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozElegida(pref),ps=vozPartes(t);VOZU=[];if(!ps.length)return;VOZVIVA=tok;let i=0,wd=0;
- const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length){if(VOZVIVA===tok)VOZVIVA=0;return}const f=ps[i++],u=new SpeechSynthesisUtterance(f);VOZU.push(u);
+ const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length){if(VOZVIVA===tok)VOZVIVA=0;if(tok===VOZTOK)try{vozMarca("")}catch(e){}return}const f=ps[i++],u=new SpeechSynthesisUtterance(f);VOZU.push(u);
   if(v){u.voice=v;u.lang=v.lang}else u.lang=pref==="es"?"es-MX":"en-US";u.rate=rate;u.pitch=1;
   let gone=false;const go=()=>{if(gone)return;gone=true;clearInterval(wd);if(tok===VOZTOK)setTimeout(next,40)};
   u.onend=go;u.onerror=e=>{if(e&&(e.error==="interrupted"||e.error==="canceled"))return;go()};
   const t0=Date.now();let quiet=0;
   wd=setInterval(()=>{if(tok!==VOZTOK)return clearInterval(wd);quiet=speechSynthesis.speaking||speechSynthesis.pending?0:quiet+1;if(Date.now()-t0>1500&&quiet>=2)go()},500);
-  speechSynthesis.speak(u)};
+  speechSynthesis.speak(u);try{vozMarca(f)}catch(e){}};
  next()}
 say=function(t,force){if(!force&&!S.voice)return;try{vozCola(clean(t),"es",ES_IOS?1:.92)}catch(e){}};
 if(typeof sayEn==="function")sayEn=function(t){try{vozCola(t,"en",ES_IOS?.9:.8)}catch(e){}};

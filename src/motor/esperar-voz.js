@@ -6,7 +6,7 @@ const VESP={on:false,t0:0,max:0,quiet:0,iv:0};
 function vespHablando(){try{if(typeof VOZVIVA!=="undefined"&&VOZVIVA&&VOZVIVA===VOZTOK)return true;if(speechSynthesis.speaking||speechSynthesis.pending)return true;if(typeof VN!=="undefined"&&VN.playing)return true}catch(e){}return false}
 function vespSet(on){VESP.on=on;document.body.classList.toggle("voz-espera",on);if(!on){clearInterval(VESP.iv);VESP.iv=0}}
 function vespStart(t){if(!S.vozEsp||!S.voice||!LS)return;const n=String(t||"").length;if(!n)return;
- VESP.t0=Date.now();VESP.max=Math.min(90000,4000+n*110);VESP.quiet=0;vespSet(true);clearInterval(VESP.iv);
+ VESP.t0=Date.now();VESP.max=Math.min(300000,4000+n*110);VESP.quiet=0;vespSet(true);clearInterval(VESP.iv);
  VESP.iv=setInterval(()=>{const dt=Date.now()-VESP.t0;VESP.quiet=vespHablando()?0:VESP.quiet+1;
   if(dt>VESP.max||(dt>1500&&VESP.quiet>=3))vespSet(false)},300)}
 {const _say=say;say=function(t,force){VESP.inSay=true;let r;try{r=_say.apply(this,arguments)}finally{VESP.inSay=false}if(force||S.voice)vespStart(t);return r}}

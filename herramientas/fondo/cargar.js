@@ -1,0 +1,7 @@
+// Carga la app en node (sin navegador). cargar({fondo:false}) deja fuera los textos a fondo.
+const fs=require('fs'),vm=require('vm'),path=require('path');const R=path.join(__dirname,'..','..');
+module.exports=function(o={}){const m=/JS=\(([\s\S]*?)\)/.exec(fs.readFileSync(path.join(R,'build.sh'),'utf8'));let F=m[1].trim().split(/\s+/).map(f=>path.join(R,f));
+ if(o.fondo!==false){const d=path.join(R,'src/fondo');F=F.concat(fs.readdirSync(d).filter(f=>f.endsWith('.js')).map(f=>path.join(d,f)))}
+ const el=()=>({style:{},classList:{add(){},remove(){},toggle(){},contains(){return false}},appendChild(){},setAttribute(){},addEventListener(){},dataset:{},querySelector:()=>null,querySelectorAll:()=>[]});
+ const c={console,document:{querySelector:()=>null,querySelectorAll:()=>[],addEventListener(){},getElementById:()=>null,createElement:el,createElementNS:el,head:el(),body:el(),documentElement:el()},localStorage:{getItem:()=>null,setItem(){}},navigator:{userAgent:""},location:{protocol:"file:",hostname:""},setTimeout(){},setInterval(){},clearInterval(){},clearTimeout(){},matchMedia:()=>({matches:false,addEventListener(){}}),speechSynthesis:{cancel(){},speak(){},getVoices(){return[]}},addEventListener(){},Audio:function(){},URL,Blob:function(){},fetch(){return Promise.reject()}};
+ c.window=c;c.globalThis=c;c.self=c;vm.createContext(c);vm.runInContext(F.map(f=>fs.readFileSync(f,'utf8')).join('\n')+";Object.assign(this,{SUBJ,QB,GD,gd,fdParse,fdExpand,FDX,ILU,ilHex,IL_ART,ART,PJ,gdPlain,IL_EM,infoText,visText,LIDX,indexAll,S:S=load()});indexAll();",c);return c}

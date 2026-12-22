@@ -30,16 +30,18 @@ JS=(src/motor/motor.js src/motor/interfaz.js src/motor/modelos.js src/motor/gene
     src/banco/5esp.js src/banco/5geo.js src/banco/5hig.js src/banco/5his.js src/banco/5mat.js src/banco/5rel.js
     src/banco/6cie.js src/banco/6civ.js src/banco/6esp.js src/banco/6geo.js src/banco/6hig.js src/banco/6his.js
     src/banco/6mat.js src/banco/6rel.js src/banco/cie.js src/banco/civ.js src/banco/com.js src/banco/his.js
-    src/banco/rel.js src/banco/sac.js src/motor/sesiones-sin-repetir.js src/motor/interfaz-final.js src/motor/nip-papas.js src/motor/esperar-voz.js)
+    src/banco/rel.js src/banco/sac.js src/motor/sesiones-sin-repetir.js src/motor/interfaz-final.js src/motor/nip-papas.js src/motor/esperar-voz.js
+    src/motor/ilustraciones-planas.js src/motor/mapas-datos.js src/motor/laminas-didacticas.js src/motor/graficos-didacticos.js src/motor/graficos-matematicas.js src/motor/graficos-lengua-y-mapas.js src/motor/lecciones-a-fondo.js)
 {
   echo '<!doctype html>'
   echo '<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
   echo '<style>:root{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}</style>'
   echo '<title>Escuelita Colibrí</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1d8f4e"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Colibrí"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="iconos/apple-touch-icon.png"><link rel="icon" href="iconos/icono.svg" type="image/svg+xml">'
   echo '</head><body>'
-  grep -v 'fonts.googleapis.com\|fonts.gstatic.com' src/head.html | awk '/^<\/style>/ && !d {while((getline l < "src/estilos/fuentes.css")>0)print l; while((getline l < "src/estilos/diseno-v2.css")>0)print l; d=1} {print}'
+  grep -v 'fonts.googleapis.com\|fonts.gstatic.com' src/head.html | awk '/^<\/style>/ && !d {while((getline l < "src/estilos/fuentes.css")>0)print l; while((getline l < "src/estilos/diseno-v2.css")>0)print l; while((getline l < "src/estilos/lecciones-a-fondo.css")>0)print l; d=1} {print}'
   echo '<script>'
   cat "${JS[@]}"
+  cat src/fondo/*.js 2>/dev/null || true
   echo
   echo 'init();'
   echo 'if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){addEventListener("load",()=>{navigator.serviceWorker.register("sw.js").catch(()=>{})})}'
