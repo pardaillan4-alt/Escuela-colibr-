@@ -9,8 +9,8 @@ EQ.chinampa={t:"Una chinampa por dentro",h:250,s:()=>fondo(250,"#dff0fb","#dff0f
  [[112,1],[250,-1]].map(([x,k])=>p(`M${x} 108V44`,"","#7a4b2b",7)+p(`M${x} 84Q${x-12} 60 ${x-6} 24Q${x} 4 ${x+6} 24Q${x+12} 60 ${x} 84Z`,"#5fae5b","#2f7a3a",3)+p(`M${x} 108Q${x-6*k} 140 ${x+8*k} 158M${x} 112Q${x+12*k} 140 ${x+22*k} 150M${x} 112Q${x-2*k} 170 ${x+6*k} 196`,"","#d9b98a",3)).join("")+
  [144,166].map(x=>p(`M${x} 108V52M${x} 92Q${x-14} 84 ${x-16} 68M${x} 86Q${x+14} 78 ${x+15} 62M${x} 70Q${x-10} 62 ${x-11} 50`,"","#4f9d3f",4)+e(x+5,74,4.5,10,"#ffd24a","#a0703c",2,14)).join("")+
  [[190,"#f0567a"],[206,"#f7a93a"],[222,"#f0567a"]].map(([x,k])=>p(`M${x} 108V88`,"","#4f9d3f",3)+L(6,i=>c((x+6*Math.cos(i*1.05)).toFixed(1),(82+6*Math.sin(i*1.05)).toFixed(1),4,k))+c(x,82,4,"#ffe14a")).join("")+
- g("translate(38 128)",p("M-34-8Q0 4 34-8Q28 12 0 12Q-28 12-34-8Z","#a5562f","#5a2f17",3)+p("M-4-4V-34H10V-4Z","#fff","#8a94a3",2.5)+c(3,-44,10,PIEL,PIES,2)+p("M-14-48Q3-62 20-48Z","#e6c98a","#a07a3a",2)+p("M10-28L26 22","","#7a4b2b",3.5))+
- g("translate(312 190)",p("M-24 2Q-14-10 4-8Q20-6 24 4Q14 12-4 10Q-16 12-24 2Z","#f0b8c4","#b36a7a",2.5)+c(14,0,2,"#111")+p("M16-7l5-9M12-8l1-10M8-8l-4-9","","#e5677c",2.5)+p("M-22 2L-38-6V10Z","#f0b8c4","#b36a7a",2)),
+ EQH.mv.mec(38,140,2.6,3,g("translate(38 128)",p("M-34-8Q0 4 34-8Q28 12 0 12Q-28 12-34-8Z","#a5562f","#5a2f17",3)+p("M-4-4V-34H10V-4Z","#fff","#8a94a3",2.5)+c(3,-44,10,PIEL,PIES,2)+p("M-14-48Q3-62 20-48Z","#e6c98a","#a07a3a",2)+p("M10-28L26 22","","#7a4b2b",3.5)))+
+ EQH.mv.flo(3.4,-5,4,g("translate(312 190)",p("M-24 2Q-14-10 4-8Q20-6 24 4Q14 12-4 10Q-16 12-24 2Z","#f0b8c4","#b36a7a",2.5)+c(14,0,2,"#111")+p("M16-7l5-9M12-8l1-10M8-8l-4-9","","#e5677c",2.5)+p("M-22 2L-38-6V10Z","#f0b8c4","#b36a7a",2))),
  p:[[334,142,312,146,"Canal","agua para regar y para moverse"],[300,108,222,154,"Capas","lodo y plantas, una sobre otra"],[34,216,95,200,"Estacas","palos clavados que hacen la cerca"],[296,34,252,44,"Ahuejote","árbol que amarra la orilla con sus raíces"],[176,26,166,58,"Cultivos","maíz, flores, chile y verduras, todo el año"],[24,54,30,96,"Chalupa","canoa para llevar la cosecha al mercado"]]};
 EQ.tenochtitlan={t:"Tenochtitlan vista desde el cielo",h:276,s:()=>r(0,0,360,276,0,"#b9d98c")+
  p("M70 0Q46 40 60 84Q40 120 62 160Q52 206 86 232Q120 262 176 256Q240 268 288 238Q326 200 314 150Q332 96 306 50Q290 14 270 0Z","#6cbce8","#4a9fdc",4)+L(12,i=>p(`M${92+(i*61)%200} ${24+(i*43)%220}q6-5 12 0t12 0`,"","#a9dcf6",2))+
@@ -32,13 +32,13 @@ EQ.piramide={t:"Una pirámide mesoamericana",h:242,s:()=>{const N=[[34,326,196,1
  L(5,i=>g(`translate(${[40,70,262,292,318][i]} ${[222,228,226,220,230][i]})`,c(0,-14,4.5,PIEL)+p("M-5-9H5L7 4H-7Z",["#fff","#e5484d","#3f6fd1","#fff","#3f8f46"][i],"#5b4437",1.5)))},
  p:[[92,26,150,48,"Templo","arriba de todo: ahí hacían sus ceremonias"],[256,214,184,170,"Escalinata","la escalera del centro"],[118,214,142,178,"Alfarda","la rampa a cada lado"],[26,146,58,165,"Tablero","la parte recta, con pinturas"],[26,204,50,186,"Talud","la parte inclinada que la sostiene"],[314,102,230,170,"Otra más vieja","muchas tienen una pirámide anterior escondida adentro"],[330,206,300,212,"Plaza","donde se reunía la gente"]]};
 EQ.carabela={t:"Un barco de los exploradores",h:256,s:()=>fondo(256,"#dff0fb","#cfe9fb")+c(40,36,15,"#fff")+c(58,30,18,"#fff")+c(78,38,14,"#fff")+
- p("M120 172V40M190 176V16M262 168V62","","#7a4b2b",7)+
+ EQH.mv.mec(184,226,3.4,1.7,p("M120 172V40M190 176V16M262 168V62","","#7a4b2b",7)+
  p("M128 52Q158 76 150 118Q122 126 92 118Q104 82 92 54Q110 60 128 52Z","#fff8e8","#a08a5a",3)+p("M200 36Q244 64 232 120Q194 132 152 120Q168 74 152 38Q178 46 200 36Z","#fff8e8","#a08a5a",3)+p("M262 70Q304 102 306 144Q284 136 256 146Q264 108 262 70Z","#fff8e8","#a08a5a",3)+
  p("M193 62V108M172 84H214","","#d9434e",9)+p("M114 74V104M100 88H128","","#d9434e",7)+
- p("M190 16L214 22L190 30Z","#d9434e","#96231f",2)+r(180,28,20,10,3,"#a9693d","#5a3a1f",2.5)+
+ EQH.mv.ond(190,22,.7,.7,p("M190 16L214 22L190 30Z","#d9434e","#96231f",2))+r(180,28,20,10,3,"#a9693d","#5a3a1f",2.5)+
  p("M58 160L92 176H258L270 148H318L306 206Q290 226 250 226H130Q92 224 74 196Z","#a9693d","#5a3a1f",4)+p("M58 160L30 142","","#7a4b2b",6)+p("M80 194Q190 204 308 192M92 208Q190 218 300 206","","#7a4b2b",3)+L(5,i=>c(122+i*32,192,5,"#3a2414","#e0b878",1.5))+
- p("M308 176L326 172V226H308Z","#7a4b2b","#3f2612",3)+
- p("M0 220q18-10 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0V256H0Z","#3f8fc0")+p("M0 236q18-10 36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0t36 0","","#8fd0f0",3),
+ p("M308 176L326 172V226H308Z","#7a4b2b","#3f2612",3))+
+ EQH.mv.des(4.5,-72,p("M0 220"+"q18-10 36 0t36 0".repeat(7)+"V256H0Z","#3f8fc0"))+EQH.mv.des(3.4,-72,p("M0 236"+"q18-10 36 0t36 0".repeat(7),"","#8fd0f0",3)),
  p:[[258,44,222,72,"Velas","el viento las empuja: ¡no había motor!"],[86,24,121,46,"Mástil","el palo que sostiene las velas"],[152,20,182,32,"Cofa","desde aquí un marinero vigilaba"],[24,186,64,168,"Proa","la parte de adelante"],[336,132,310,156,"Popa","la parte de atrás"],[340,204,320,204,"Timón","para dar vuelta"],[176,240,176,214,"Bodega","agua, comida y animales para meses"]]};
 EQ.convento={t:"Un convento del siglo XVI visto desde arriba",h:276,s:()=>r(0,0,360,276,0,"#b9d98c")+
  r(24,92,206,164,2,"#e9d9ac","#8a6a4a",5)+p("M24 172H14M110 256H150","","#e9d9ac",8)+p("M110 258H150","","#e9d9ac",9)+
@@ -52,7 +52,7 @@ EQ.convento={t:"Un convento del siglo XVI visto desde arriba",h:276,s:()=>r(0,0,
  r(240,140,104,116,3,"#a98a5b","#7a5a3e",3)+L(5,i=>L(7,j=>c(252+j*13.5,152+i*23,4.5,["#5fae5b","#7fb84e"][i%2],"#2f7a3a",1.2))),
  p:[[84,190,104,206,"Atrio","patio enorme donde cabía todo el pueblo"],[160,190,136,180,"Cruz atrial","de piedra, con los signos de la Pasión"],[206,196,206,220,"Capilla posa","una en cada esquina, para las procesiones"],[222,142,240,112,"Capilla abierta","la Misa al aire libre"],[128,40,128,62,"Templo","la iglesia"],[326,86,302,80,"Claustro","patio de silencio donde vivían los frailes"],[292,240,292,212,"Huerto","enseñaban a sembrar plantas nuevas"]]};
 EQ.castillo={t:"Un castillo de la Edad Media",h:252,s:()=>{const A=(x,y,n,w)=>L(n,i=>r(x+i*w*2,y,w,11,0,"#c3ccd6","#5f6b7a",2.5));return fondo(252,"#cfe9fb","#eaf4e0")+p("M0 206Q80 176 180 184T360 200V252H0Z","#9ecb7c")+
- r(144,44,72,110,1,"#b1bcc8","#5f6b7a",3.5)+A(142,34,4,11)+r(172,64,16,24,8,"#22324a")+p("M180 34V8","","#5a3a1f",4)+p("M182 8L212 16L182 26Z","#d9434e","#96231f",2)+
+ r(144,44,72,110,1,"#b1bcc8","#5f6b7a",3.5)+A(142,34,4,11)+r(172,64,16,24,8,"#22324a")+p("M180 34V8","","#5a3a1f",4)+EQH.mv.ond(182,17,.8,.72,p("M182 8L212 16L182 26Z","#d9434e","#96231f",2))+
  r(66,112,228,88,0,"#d3dbe3","#5f6b7a",3.5)+A(76,102,11,10)+L(14,i=>p(`M${84+(i%7)*31} ${130+Math.floor(i/7)*30}h14`,"","#a9b4c0",2.5))+
  r(38,84,50,120,2,"#c3ccd6","#5f6b7a",3.5)+r(272,84,50,120,2,"#c3ccd6","#5f6b7a",3.5)+A(36,74,3,11)+A(270,74,3,11)+r(57,108,11,22,5,"#22324a")+r(292,108,11,22,5,"#22324a")+
  p("M154 200V160Q180 132 206 160V200Z","#4a2e1d","#5f6b7a",4)+p("M164 154V200M176 148V200M188 149V200M200 156V200M156 170H204M154 186H206","","#8a94a3",2.5)+
@@ -71,7 +71,7 @@ EQ.catedral={t:"Una catedral gótica",h:290,s:()=>{const V=(x,y,w,h)=>p(`M${x} $
 EQ.altar={t:"El altar listo para la Misa",h:246,s:()=>fondo(246,"#fff8ea","#f6e6c6")+r(0,214,360,32,0,"#d9b98a")+p("M130 0Q180 40 230 0","","#e6cf9f",5)+
  r(40,122,280,96,3,"#c98a5b","#7a4b2b",4)+p("M30 112H330V126H30Z","#fffdf6","#cdbf9f",3)+p("M44 126H316V176Q300 184 282 176T248 176T214 176T180 176T146 176T112 176T78 176T44 176Z","#fffdf6","#cdbf9f",3)+p("M180 134V166M166 145H194","","#d9a51f",6)+
  p("M180 112V32M154 56H206","","#8a5a34",9)+c(180,49,5.500,PIEL)+p("M180 56V84M180 60L160 54M180 60L200 54M180 84L178 102","","#e6b88f",5)+p("M168 112H192L188 104H172Z","#8a5a34","#5a3a1f",2)+
- [62,298].map(x=>r(x-7,66,14,40,2,"#fffdf6","#cdbf9f",2.5)+p(`M${x-12} 112H${x+12}L${x+6} 104H${x-6}Z`,"#d9a51f","#8a6a1c",2.5)+p(`M${x} 62Q${x-8} 52 ${x} 38Q${x+8} 52 ${x} 62Z`,"#ffb02e","#e07a1a",2)).join("")+
+ [62,298].map(x=>r(x-7,66,14,40,2,"#fffdf6","#cdbf9f",2.5)+p(`M${x-12} 112H${x+12}L${x+6} 104H${x-6}Z`,"#d9a51f","#8a6a1c",2.5)+EQH.mv.fla(x,62,p(`M${x} 62Q${x-8} 52 ${x} 38Q${x+8} 52 ${x} 62Z`,"#ffb02e","#e07a1a",2),x/100)).join("")+
  p("M206 112H276L268 104H214Z","#fffdf6","#cdbf9f",2.5)+p("M214 60H238Q238 82 228 84V94Q236 96 238 103H214Q216 96 224 94V84Q214 82 214 60Z","#e6b93a","#8a6a1c",3)+p("M217 66H235","","#9b2440",4)+e(256,101,16,5,"#e6b93a","#8a6a1c",2.5)+e(256,97,11,4,"#fffdf6","#d9c48a",2)+
  p("M88 112L96 82L122 78L148 82L152 112Z","#7a4b2b","#4a2e1d",3)+p("M96 104L101 78Q112 74 122 80Q134 74 144 78L146 104Q134 100 122 106Q110 100 96 104Z","#fffdf6","#a2283f",3)+p("M106 84l12 2M105 91l12 2M127 86l12-2M127 93l12-2","","#a2283f",2),
  p:[[216,22,186,38,"Crucifijo","nos recuerda que la Misa es el sacrificio de Jesús"],[30,34,56,72,"Velas","Cristo es la luz"],[262,46,234,70,"Cáliz","la copa para la Sangre de Cristo"],[326,76,264,98,"Patena","el platito para la Hostia"],[330,152,268,108,"Corporal","mantelito cuadrado, por si cae una partícula"],[106,46,112,80,"Misal","el libro con las oraciones de la Misa"],[24,160,52,150,"Mantel","blanco, como en una mesa de fiesta"]]};
@@ -88,7 +88,7 @@ EQ.tabernaculo={t:"La Tienda del Encuentro, vista desde arriba",h:326,s:()=>r(0,
  g("translate(146 140)",p("M0 12V-8M-12-8Q-12 4 0 4Q12 4 12-8M-6-8Q-6-1 0-1Q6-1 6-8M-7 12H7","","#c99a1c",3.5)+[-12,-6,0,6,12].map(x=>c(x,-11,2.6,"#ff8a2b")).join(""))+
  r(200,130,24,18,1,"#e6b93a","#8a6a1c",3)+L(6,i=>c(206+(i%3)*6,135+Math.floor(i/3)*7,2.6,"#c98a4a","#7a4b1e",1))+
  c(180,206,14,"#c98a4a","#7a4b1e",3)+c(180,206,9,"#6cbce8")+
- r(158,238,44,40,2,"#a9693d","#5a3a1f",4)+r(164,244,32,28,1,"#5a3a1f")+p("M172 266Q168 252 180 242Q180 252 186 252Q192 260 188 268Q180 272 172 266Z","#ff8a2b","#d9531e",2),
+ r(158,238,44,40,2,"#a9693d","#5a3a1f",4)+r(164,244,32,28,1,"#5a3a1f")+EQH.mv.fla(180,269,p("M172 266Q168 252 180 242Q180 252 186 252Q192 260 188 268Q180 272 172 266Z","#ff8a2b","#d9531e",2)),
  p:[[26,282,150,306,"Entrada","la única puerta"],[326,262,202,258,"Altar de los sacrificios","ahí ofrecían los animales"],[26,214,166,206,"Fuente","los sacerdotes se lavaban"],[26,146,136,142,"Candelabro","siete luces siempre prendidas"],[334,146,222,140,"Mesa de los panes","doce panes, uno por cada tribu"],[334,206,188,118,"Altar del incienso","la oración que sube a Dios"],[334,88,236,90,"Velo","solo el sumo sacerdote lo cruzaba, una vez al año"],[26,50,158,58,"Arca de la Alianza","en el Santo de los Santos"]]};
 EQ.arca={t:"El Arca de la Alianza",h:236,s:()=>fondo(236,"#fbeede","#f0d9b4")+e(180,212,140,12,"#c9a878")+
  r(8,158,344,11,5,"#e6b93a","#8a6a1c",3)+
@@ -98,8 +98,8 @@ EQ.arca={t:"El Arca de la Alianza",h:236,s:()=>fondo(236,"#fbeede","#f0d9b4")+e(
  [[1,108],[-1,252]].map(([k,x])=>g(`translate(${x} 104) scale(${k} 1)`,p("M-12 0Q-18-30-2-38Q14-32 16 0Z","#edc24a","#8a6a1c",3)+c(2,-48,10,"#f6d574","#8a6a1c",3)+p("M-4-34Q-6-76 44-88Q40-60 22-46Q44-54 62-62Q50-36 14-26Z","#f9e08c","#8a6a1c",3)+p("M6-40Q14-60 36-74M14-36Q28-44 44-50","","#c9992a",2)+p("M8-22Q18-20 26-24","","#8a6a1c",3))).join("")+
  L(7,i=>p(`M180 80L${(180+34*Math.cos(Math.PI+i*.5236)).toFixed(1)} ${(80+34*Math.sin(Math.PI+i*.5236)).toFixed(1)}`,"","#fff3c4",3)),
  p:[[46,34,96,56,"Querubines","dos ángeles de oro que se miran"],[320,88,272,110,"Propiciatorio","la tapa de oro puro: el trono de Dios"],[30,204,40,164,"Varas","para cargarla sin tocarla"],[320,206,262,200,"Arca","de madera de acacia, cubierta de oro"],[180,222,164,182,"Tablas de la Ley","los Diez Mandamientos, guardados adentro"]]};
-EQ.cirio={t:"El cirio pascual",h:290,s:()=>{const A=String(new Date().getFullYear());return fondo(290,"#1d2750","#3a2f5c")+c(180,40,56,"#ffd24a","",0,'opacity=".16"')+c(180,40,34,"#ffd24a","",0,'opacity=".25"')+
- p("M180 66Q160 48 178 14Q200 42 180 66Z","#ffb02e","#ff7a1a",2.5)+p("M180 62Q172 52 180 36Q188 52 180 62Z","#fff3c4")+p("M180 74V62","","#22324a",3)+
+EQ.cirio={t:"El cirio pascual",h:290,s:()=>{const A=String(new Date().getFullYear());return fondo(290,"#1d2750","#3a2f5c")+EQH.mv.lat(180,40,1.8,1.1,c(180,40,56,"#ffd24a","",0,'opacity=".16"')+c(180,40,34,"#ffd24a","",0,'opacity=".25"'))+
+ EQH.mv.fla(180,66,p("M180 66Q160 48 178 14Q200 42 180 66Z","#ffb02e","#ff7a1a",2.5)+p("M180 62Q172 52 180 36Q188 52 180 62Z","#fff3c4"))+p("M180 74V62","","#22324a",3)+
  r(146,72,68,176,6,"#fff8e4","#cdbf9f",3)+e(180,74,34,8,"#fffdf6","#cdbf9f",2.5)+
  p("M180 108V204M158 146H202","","#c9374a",8)+t(180,101,"Α",21,"#22408a")+t(180,230,"Ω",21,"#22408a")+t(163,137,A[0],16,"#22408a")+t(197,137,A[1],16,"#22408a")+t(163,176,A[2],16,"#22408a")+t(197,176,A[3],16,"#22408a")+
  [[180,114],[180,146],[180,194],[162,146],[198,146]].map(([x,y])=>c(x,y,5,"#7a4b2b","#ffd24a",2)).join("")+
@@ -115,8 +115,8 @@ EQ.nazaret={t:"Una casa de Nazaret en tiempos de Jesús",h:256,s:()=>fondo(256,"
  p("M262 218V198H282V178H302V158H322V138H342V218Z","","")+p("M270 78H284V96H298V114H312V132H326V150H340V168H354V218H270Z","#e3c796","#8a6a4a",3.5)+
  p("M66 64V44H128V64","#cfe0a8","#7a8a4a",2.5)+p("M72 44V26M122 44V26M66 28H128","","#8a5a34",4)+L(3,i=>e(80+i*17,38,6,5,"#c98a4a","#8a5a2c",1.5))+
  r(62,168,76,8,1,"#a9693d","#5a3a1f",2.5)+p("M70 176V216M130 176V216","","#7a4b2b",6)+p("M78 166L112 150L116 158L84 168Z","#cfd6de","#6e7681",2)+p("M112 150L124 144L128 156L116 160Z","#a9693d","#5a3a1f",2)+p("M60 110H100M66 110V134M80 110V128M94 110V136","","#7a4b2b",4)+p("M106 200H142V216H106Z","#c98a4a","#7a4b1e",2.5)+
- p("M170 136h20v8h-20z","#a9693d","#5a3a1f",2)+p("M172 134q8 6 18 0l6-4-4 8q-10 6-20-4z","#d98a4a","#8a4a1e",2)+p("M196 128q-5-6 0-13q5 7 0 13z","#ffb02e","#e07a1a",1.5)+
- p("M206 218V190Q222 172 240 190V218Z","#c4573a","#7a2f1c",3)+p("M214 218V202Q223 192 232 202V218Z","#3a1a10")+p("M218 216Q214 208 223 200Q231 208 228 216Z","#ff8a2b")+
+ p("M170 136h20v8h-20z","#a9693d","#5a3a1f",2)+p("M172 134q8 6 18 0l6-4-4 8q-10 6-20-4z","#d98a4a","#8a4a1e",2)+EQH.mv.fla(196,128,p("M196 128q-5-6 0-13q5 7 0 13z","#ffb02e","#e07a1a",1.5))+
+ p("M206 218V190Q222 172 240 190V218Z","#c4573a","#7a2f1c",3)+p("M214 218V202Q223 192 232 202V218Z","#3a1a10")+EQH.mv.fla(223,216,p("M218 216Q214 208 223 200Q231 208 228 216Z","#ff8a2b"),.4)+
  L(2,i=>r(160,204-i*0,42,9,3,"#8b9a5b","#5f6b3a",2))+r(160,196,42,9,3,"#c9a06a","#8a6a4a",2)+
  e(312,232,24,8,"#8a94a3","#5f6b7a",3)+e(312,232,16,5,"#2f6fa0"),
  p:[[176,32,126,52,"Azotea","para secar fruta, orar y dormir en verano"],[334,112,308,122,"Escalera","por fuera de la casa"],[24,196,74,170,"Taller","San José le enseñó a trabajar"],[146,112,184,134,"Lámpara","de aceite; alumbra toda la casa"],[256,242,224,208,"Horno","la Virgen María hacía el pan"],[166,242,174,206,"Esteras","se dormía en el piso"],[342,204,318,230,"Cisterna","guardaba el agua de lluvia"]]};
@@ -124,7 +124,7 @@ EQ.biblia={t:"La Biblia es una biblioteca de 73 libros",h:300,s:()=>{const F=(y,
  r(12,14,336,276,6,"#a9693d","#5a3a1f",5)+r(22,24,316,80,2,"#5a3a1f")+r(22,112,316,80,2,"#5a3a1f")+r(22,202,316,80,2,"#4a2e3f")+
  F(104,[[5,"#c4573a","#7a2f1c",15],[16,"#3f8fdc","#1f5590",13.8]])+F(192,[[7,"#d9a51f","#8a6a1c",13],[18,"#7c5bd0","#4a3390",11.6]])+F(282,[[4,"#d9434e","#8a1f28",15],[1,"#3fae7a","#1f6b48",15],[21,"#e58a3a","#9a5213",9.6],[1,"#22324a","#0d1626",15]])},
  p:[[40,38,58,70,"Pentateuco: 5","de la creación a Moisés: la Ley"],[270,38,250,70,"Históricos: 16","la historia del pueblo de Dios"],[44,128,66,158,"Sapienciales: 7","oraciones y consejos sabios, como los Salmos"],[262,128,240,158,"Proféticos: 18","los que anunciaron al Salvador"],[38,218,52,250,"Evangelios: 4","la vida de Jesús: Mateo, Marcos, Lucas y Juan"],[104,218,100,250,"Hechos: 1","los primeros cristianos"],[220,218,214,250,"Cartas: 21","de san Pablo y otros apóstoles"],[322,218,326,250,"Apocalipsis: 1","Cristo vencerá para siempre"]]};
-EQ.sepulcro={t:"El sepulcro de Jesús, el domingo",h:240,s:()=>fondo(240,"#ffe3b8","#fff3da")+c(52,58,26,"#ffd24a")+L(8,i=>p(`M${(52+34*Math.cos(i*.785)).toFixed(1)} ${(58+34*Math.sin(i*.785)).toFixed(1)}L${(52+44*Math.cos(i*.785)).toFixed(1)} ${(58+44*Math.sin(i*.785)).toFixed(1)}`,"","#ffb02e",4))+
+EQ.sepulcro={t:"El sepulcro de Jesús, el domingo",h:240,s:()=>fondo(240,"#ffe3b8","#fff3da")+c(52,58,26,"#ffd24a")+EQH.mv.gir(52,58,26,L(8,i=>p(`M${(52+34*Math.cos(i*.785)).toFixed(1)} ${(58+34*Math.sin(i*.785)).toFixed(1)}L${(52+44*Math.cos(i*.785)).toFixed(1)} ${(58+44*Math.sin(i*.785)).toFixed(1)}`,"","#ffb02e",4)))+
  p("M104 240V120Q116 56 190 40Q290 26 360 66V240Z","#c9b08a","#8a7350",4)+p("M196 206V112Q206 84 260 80Q330 82 336 116V206Z","#6b5638","#4a3a24",3.5)+p("M196 206V112Q206 84 260 80Q330 82 336 116V206Z","#ffe9a8","",0,'opacity=".28"')+
  r(236,164,96,42,2,"#e6d6b4","#8a7350",3)+p("M244 164Q262 150 286 160Q306 152 326 164Z","#fffdf6","#cdbf9f",3)+p("M256 160q14-4 26 2M292 160q12-4 24 2","","#cdbf9f",2)+r(212,150,20,12,3,"#fffdf6","#cdbf9f",2.5)+p("M212 156H232","","#cdbf9f",2)+r(206,162,32,44,1,"#e6d6b4","#8a7350",3)+
  p("M150 206V140Q168 116 196 128V206Z","#4a3a24","#8a7350",3)+c(118,170,40,"#b8a582","#6b5638",5)+c(118,170,28,"none","#8f7d5c",3)+c(118,170,6,"#8f7d5c")+

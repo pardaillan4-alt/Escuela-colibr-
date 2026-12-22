@@ -41,7 +41,7 @@ m50 Agregar >barra 9 personas|6 ya estaban|3 llegaron
 m50 Sumarse a lo bueno >escena pueblo|m.carga@20|l.carga@36|t.saluda@54|ma@72|🧺@87,38
 m51 Separar >barra 10 frutas|4 mangos|6 plátanos
 m28 ¿Cuántos menos? >compara Ana 8|Luis 5|3 menos
-m28 Dibuja para entender >compara Arriba 6|Abajo 4|2 de diferencia
+m28 Dibuja para entender >compara Arriba 6|Abajo 4|2 más
 m28 No compararse con envidia >escena parque|m.arriba@30"¡Qué padre bici!"|🚲@52,50|t@74
 m41 Las diez vírgenes >escena noche|mb.carga@16|🪔@25,24|mb.carga@38|🪔@47,24|mb.carga@60|🪔@69,24|je@87
 m43 Pequeñas cosas que suman >formula 😊 Una sonrisa + 🤝 Un favor + 🤗 Un abrazo = 🌟 ¡Algo grande!

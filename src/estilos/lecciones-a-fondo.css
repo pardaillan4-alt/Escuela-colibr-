@@ -461,3 +461,34 @@ button.lh-pg svg{width:16px;height:16px}
 .gn.gdd,.gn.gsi,.gn.gva{display:flex;flex-direction:column;align-items:center;gap:6px;width:auto;flex:1 1 86px;max-width:130px;padding:10px 6px;border-radius:15px;background:var(--chip)}
 .gdd svg{width:62px}.gdd b{font:800 21px/1 var(--display);color:color-mix(in srgb,var(--sc) 86%,var(--ink))}.gsi svg{width:min(100%,104px)}.gva svg{width:66px}.gsi span,.gva span{font:600 15.5px/1.2 var(--display);color:var(--ink);text-align:center}
 .gd-mosaico svg{display:block;margin:0 auto;height:auto;border-radius:8px}
+
+/* ---- Dibujos en movimiento ---- */
+.eqr{animation:eqr 6s linear infinite}@keyframes eqr{to{transform:rotate(360deg)}}
+.eqrp{animation:eqrp 8s ease-in-out infinite}@keyframes eqrp{0%,36%{transform:rotate(0)}100%{transform:rotate(var(--v,360deg))}}
+.eqfp{animation:eqfp 8s ease-in-out infinite}@keyframes eqfp{0%,36%{stroke-dashoffset:112px}100%{stroke-dashoffset:0}}
+.eqm{animation:eqm 2.4s ease-in-out infinite alternate}@keyframes eqm{from{transform:rotate(calc(-1*var(--a)))}to{transform:rotate(var(--a))}}
+.eql8{animation:eql8 2s ease-in-out infinite alternate}@keyframes eql8{to{transform:scale(var(--k8))}}
+.eqc{animation:eqc .8s ease-in-out infinite alternate}@keyframes eqc{to{transform:scaleX(var(--k8))}}
+.eqg8{animation:eqg8 2s ease-in-out infinite alternate}@keyframes eqg8{from{opacity:var(--o1)}to{opacity:var(--o2)}}
+.eqfl{animation:eqfl 3s ease-in-out infinite alternate}@keyframes eqfl{to{transform:translate(var(--x8),var(--y8))}}
+.eqx{animation:eqx 4s linear infinite}@keyframes eqx{to{transform:translateX(var(--x8))}}
+.eqfm{animation:eqfm .9s ease-in-out infinite alternate}@keyframes eqfm{0%{transform:scale(1,1)}35%{transform:scale(.94,1.08) skewX(2deg)}70%{transform:scale(1.05,.95) skewX(-2deg)}100%{transform:scale(.97,1.05)}}
+.eqv{animation:eqv .13s linear infinite alternate}@keyframes eqv{from{transform:translateX(-1.2px)}to{transform:translateX(1.4px)}}
+.eqf{animation:eqf 1.4s linear infinite}@keyframes eqf{from{stroke-dashoffset:var(--d8)}to{stroke-dashoffset:0}}
+/* escenas: se mueven un ratito y luego se quedan quietas para no distraer */
+.esn{animation:esn 9s ease-in-out 6 alternate}@keyframes esn{to{transform:translateX(18px)}}
+.ess{animation:ess 2.6s ease-in-out 16 alternate}@keyframes ess{to{transform:scale(1.16)}}
+.est{animation:est 1.7s ease-in-out 24 alternate}@keyframes est{to{opacity:.2}}
+.esr{animation:esr 1.8s ease-in-out 22 alternate}@keyframes esr{to{transform:scaleY(1.018)}}
+.esb{transform-origin:0 1px;animation:esb 4.2s linear 10}@keyframes esb{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.esw{animation:esw .55s ease-in-out 16 alternate}@keyframes esw{from{transform:rotate(-10deg)}to{transform:rotate(15deg)}}
+.esa{animation:esa .9s ease-in-out 14 alternate}.esa.i{animation-direction:alternate-reverse}@keyframes esa{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+.esj{animation:esj .34s ease-in-out 24 alternate}@keyframes esj{to{transform:translateY(-6px)}}
+.esf{animation:esf 1.6s ease-in-out 24 alternate}@keyframes esf{to{transform:translateY(-6px)}}
+.esm{animation:esm 1.9s ease-in-out 20 alternate}@keyframes esm{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+.esh{animation:esh 2.8s ease-in-out 14 alternate}@keyframes esh{from{transform:translateX(-8px)}to{transform:translateX(8px)}}
+.esg{animation:eqr 26s linear 2}
+.eso{animation:eso 4.6s linear 9}@keyframes eso{to{transform:translateX(-60px)}}
+.esp{animation:esp .42s cubic-bezier(.25,1.35,.5,1) backwards}@keyframes esp{from{transform:scale(.55);opacity:0}}
+.gcd{fill:var(--sc);transform-origin:50px 50px;animation:eqr 11s linear 4}
+.gd-flujo .ga path{animation:gfl .9s ease-in-out 12 alternate}@keyframes gfl{to{transform:translateY(3px)}}

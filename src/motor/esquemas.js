@@ -8,7 +8,7 @@ const EQC=["#2563c9","#c2410c","#15803d","#7c3aed","#b91c5c","#0e7490","#a16207"
 GD.esquema=a=>{const m=a.trim().match(/^(\S+)\s*([\d,\s]*)$/),e=m&&EQ[m[1]];if(!e)throw Error("no existe el esquema «"+a+"»");
  const N=m[2].trim()?m[2].split(",").map(n=>+n-1):e.p.map((x,i)=>i),P=N.map(i=>{if(!e.p[i])throw Error("el esquema «"+m[1]+"» no tiene parte "+(i+1));return e.p[i]});
  const pins=P.map(([bx,by,x,y],i)=>{const d=Math.hypot(x-bx,y-by)||1,ux=(x-bx)/d,uy=(y-by)/d,k=EQC[i%EQC.length];return`<g class="eqp" data-act="eqt" data-v="${i}" style="--k:${k}"><path d="M${(bx+ux*13).toFixed(1)} ${(by+uy*13).toFixed(1)}L${x} ${y}" class="eql0"/><path d="M${(bx+ux*13).toFixed(1)} ${(by+uy*13).toFixed(1)}L${x} ${y}" class="eql"/><circle cx="${x}" cy="${y}" r="4.500" class="eqd"/><circle cx="${bx}" cy="${by}" r="21" fill="transparent"/><circle cx="${bx}" cy="${by}" r="14" class="eqb"/><text x="${bx}" y="${by+5.500}" class="eqn">${i+1}</text></g>`}).join("");
- return{h:gdWrap("esquema",`<div class="eqs"><svg viewBox="0 0 360 ${e.h}" role="img" aria-label="${gdEsc(e.t)}">${e.s()}${pins}</svg></div><p class="eqq" hidden></p><ol class="eqo">${P.map((x,i)=>`<li style="--k:${EQC[i%EQC.length]}">${gb("eqi",`<i>${i+1}</i><span><b>${gdMd(x[4])}</b>${x[5]?`<small>${gdMd(gdCap(x[5]))}</small>`:""}</span>`,gdPlain(x[4])+(x[5]?": "+gdPlain(x[5]):""))}</li>`).join("")}</ol>${P.length>2?`<button type="button" class="eqg" data-act="eqj">${ilu("🎯")}<span>Jugar: ¡encuéntralo!</span></button>`:""}`),s:gdPlain(e.t)+". "+P.map((x,i)=>`${i+1}: ${gdPlain(x[4])}${x[5]?", "+gdPlain(x[5]):""}`).join(". ")+"."}};
+ return{h:gdWrap("esquema",`<div class="eqs"><svg viewBox="0 0 360 ${e.h}" role="img" aria-label="${gdEsc(e.t)}">${e.s()}${typeof EQM!=="undefined"&&EQM[m[1]]&&!simCalm()?EQM[m[1]]():""}${pins}</svg></div><p class="eqq" hidden></p><ol class="eqo">${P.map((x,i)=>`<li style="--k:${EQC[i%EQC.length]}">${gb("eqi",`<i>${i+1}</i><span><b>${gdMd(x[4])}</b>${x[5]?`<small>${gdMd(gdCap(x[5]))}</small>`:""}</span>`,gdPlain(x[4])+(x[5]?": "+gdPlain(x[5]):""))}</li>`).join("")}</ol>${P.length>2?`<button type="button" class="eqg" data-act="eqj">${ilu("🎯")}<span>Jugar: ¡encuéntralo!</span></button>`:""}`),s:gdPlain(e.t)+". "+P.map((x,i)=>`${i+1}: ${gdPlain(x[4])}${x[5]?", "+gdPlain(x[5]):""}`).join(". ")+"."}};
 /* tocar una bolita o un nombre */
 const eqBox=b=>b.closest(".gd-esquema"),eqOn=(w,i)=>{w.querySelectorAll(".eqp").forEach((g,j)=>g.classList.toggle("on",j===i));w.querySelectorAll(".eqo>li").forEach((g,j)=>g.classList.toggle("on",j===i))};
 ACT.eqt=(v,b)=>{const w=eqBox(b),i=+v;if(!w._q){eqOn(w,i);say(w.querySelectorAll(".eqi")[i].dataset.s,true);return}
@@ -31,7 +31,21 @@ const t=(x,y,s,z,f,a)=>`<text x="${x}" y="${y}" font-size="${z||13}" fill="${f||
 const L=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
 const fondo=(h,a,b)=>{const i="eqf"+(++nid);return`<defs><linearGradient id="${i}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a||"#eef7ff"}"/><stop offset="1" stop-color="${b||"#dcecf9"}"/></linearGradient></defs><rect width="360" height="${h}" fill="url(#${i})"/>`};
 const flecha=(x1,y1,x2,y2,k,w)=>{const a=Math.atan2(y2-y1,x2-x1),q=8+(w||3)*1.2,z=(d)=>`${(x2-q*Math.cos(a+d)).toFixed(1)} ${(y2-q*Math.sin(a+d)).toFixed(1)}`;return p(`M${x1} ${y1}L${x2} ${y2}`,"",k,w||3)+p(`M${z(.5)}L${x2} ${y2}L${z(-.5)}`,"",k,w||3)};
-return{p,c,e,r,g,t,L,fondo,flecha,HUE:"#fbf3df",HUS:"#c9b583",PIEL:"#e0a980",PIES:"#b9784d"}})();
+/* piezas que se mueven (el movimiento está en el CSS; con «reducir movimiento» se quedan quietas) */
+const ori=(x,y)=>`transform-origin:${x}px ${y}px`,mg=(k,st,h)=>`<g class="${k}" style="${st}">${h}</g>`,mv={
+ gir:(x,y,s,h,rev)=>mg("eqr",`${ori(x,y)};animation-duration:${s}s${rev?";animation-direction:reverse":""}`,h),            /* da vueltas */
+ pau:(x,y,s,h,v)=>mg("eqrp",`${ori(x,y)};animation-duration:${s}s;--v:${v||360}deg`,h),                                    /* descansa y da la vuelta */
+ mec:(x,y,s,a,h)=>mg("eqm",`${ori(x,y)};animation-duration:${s}s;--a:${a}deg`,h),                                          /* se mece */
+ lat:(x,y,s,k,h)=>mg("eql8",`${ori(x,y)};animation-duration:${s}s;--k8:${k}`,h),                                           /* crece y se achica */
+ ond:(x,y,s,k,h)=>mg("eqc",`${ori(x,y)};animation-duration:${s}s;--k8:${k}`,h),                                            /* ondea a lo ancho: colas, banderas */
+ bri:(s,a,b,h)=>mg("eqg8",`animation-duration:${s}s;--o1:${a};--o2:${b}`,h),                                               /* brilla */
+ flo:(s,x,y,h,d)=>mg("eqfl",`animation-duration:${s}s;--x8:${x}px;--y8:${y}px${d?`;animation-delay:-${d}s`:""}`,h),        /* va y viene */
+ des:(s,x,h)=>mg("eqx",`animation-duration:${s}s;--x8:${x}px`,h),                                                          /* corre sin parar (olas) */
+ fla:(x,y,h,d)=>mg("eqfm",`${ori(x,y)}${d?`;animation-delay:-${d}s`:""}`,h),                                               /* flama */
+ vib:h=>mg("eqv","",h),                                                                                                    /* vibra */
+ flu:(d,k,w,ds,s,o)=>simCalm()?"":`<path d="${d}" fill="none" stroke="${k}" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${ds}" class="eqf" style="--d8:${ds.split(" ").reduce((a,b)=>a+ +b,0)}px;animation-duration:${s}s"${o?` opacity="${o}"`:""}/>`,  /* corriente */
+ va:(d,s,b,h,rot)=>`<g opacity="0">${h}<animateMotion dur="${s}s" begin="${b}s" repeatCount="indefinite" path="${d}"${rot?' rotate="auto"':""}/><animate attributeName="opacity" dur="${s}s" begin="${b}s" repeatCount="indefinite" values="0;1;1;0" keyTimes="0;.12;.86;1"/></g>`}; /* viaja por un camino */
+return{p,c,e,r,g,t,L,fondo,flecha,mv,HUE:"#fbf3df",HUS:"#c9b583",PIEL:"#e0a980",PIES:"#b9784d"}})();
 
 /* ---------- Dibujos ---------- */
 (()=>{const{p,c,e,r,g,t,L,fondo,flecha,HUE,HUS,PIEL,PIES}=EQH;
@@ -44,7 +58,7 @@ EQ.ojo={t:"El ojo por dentro",h:236,s:()=>fondo(236)+
  c(206,120,84,"#fffaf4","#d8b9ad",4)+c(206,120,74,"#e6f2fb")+
  p("M168 56A74 74 0 1 1 168 184","","#ea8f6c",9)+p("M196 50A71 71 0 0 1 277 120","","#c9503f",1.6)+p("M196 190A71 71 0 0 0 277 124","","#c9503f",1.6)+
  p("M140 74Q98 120 140 166Q126 120 140 74Z","#cfe8f7","#6fa8d0",3)+
- p("M146 80Q141 92 143 104","","#7a4b2b",10)+p("M146 160Q141 148 143 136","","#7a4b2b",10)+e(143,120,4.5,13,"#111")+
+ p("M146 80Q141 92 143 104","","#7a4b2b",10)+p("M146 160Q141 148 143 136","","#7a4b2b",10)+EQH.mv.lat(143,120,3.4,1.35,e(143,120,4.5,13,"#111"))+
  e(166,120,13,31,"#bfe3f5","#5e9cc4",3)+p("M162 100q-5 18 0 36","","#fff",3)+
  g("translate(262 122) rotate(180)",p("M0 26V12","","#8a5a34",4)+c(0,4,10,"#4fae5c","#2f7d3f",1.5)),
  p:[[96,44,116,104,"Córnea","ventana transparente que lo protege"],[150,24,145,88,"Iris","la parte de color; abre y cierra la pupila"],[112,206,143,126,"Pupila","el agujerito por donde entra la luz"],[182,212,168,146,"Cristalino","una lente que enfoca, como la de la cámara"],[316,58,274,84,"Retina","la pantalla donde se forma la imagen, ¡de cabeza!"],[330,172,322,126,"Nervio óptico","el cable que lleva el mensaje al cerebro"]]};
@@ -52,7 +66,7 @@ EQ.oido={t:"El oído por dentro",h:236,s:()=>fondo(236,"#fbe6d8","#f3cdb0")+
  r(0,0,74,236,0,"#eef7ff")+p("M74 0Q66 60 78 92V134Q66 170 74 236","","#d9a27c",3)+
  p("M78 92C60 34 20 40 16 90C14 130 32 190 58 190C76 190 74 164 74 150L78 134Z",PIEL,PIES,3.5)+p("M66 74C48 56 32 68 32 98C32 128 44 150 54 160M62 98Q46 96 48 116Q50 130 62 132","",PIES,3)+
  r(66,96,116,34,14,"#fff5ec","#d9a27c",2.5)+r(60,99,22,28,8,"#fff5ec")+
- e(212,112,33,38,"#fff5ec","#d9a27c",2.5)+p("M180 92q9 21 0 42","","#d9534f",6)+
+ e(212,112,33,38,"#fff5ec","#d9a27c",2.5)+EQH.mv.vib(p("M180 92q9 21 0 42","","#d9534f",6))+
  p("M185 113L197 92","",HUS,11)+p("M185 113L197 92","","#fffaf0",7)+p("M197 92Q210 86 212 100L208 114","",HUS,11)+p("M197 92Q210 86 212 100L208 114","","#fffaf0",7)+p("M210 116L232 106M210 116L232 122M233 100V128","",HUS,8)+p("M210 116L232 106M210 116L232 122M233 100V128","","#fffaf0",4.5)+
  p("M250 100C236 46 276 36 270 96M262 100C272 40 312 52 288 100M256 102C216 62 236 52 266 94","","#8b6bd6",10)+p("M250 100C236 46 276 36 270 96M262 100C272 40 312 52 288 100M256 102C216 62 236 52 266 94","","#b9a3ec",6)+
  p("M240 116C238 92 310 78 316 122C320 160 262 168 260 134C259 112 296 110 295 130C294 142 276 142 277 132","","#6d4dc0",18)+p("M240 116C238 92 310 78 316 122C320 160 262 168 260 134C259 112 296 110 295 130C294 142 276 142 277 132","","#a78bea",13)+
@@ -86,7 +100,7 @@ EQ.hueso={t:"Un hueso por dentro",h:206,s:()=>fondo(206)+
  p("M140 80H222Q232 80 232 85T222 90H140Q130 90 130 85T140 80Z","#d9434e","#a82633",2)+p("M150 84h64","","#f7a5ab",2)+
  p("M186 150Q176 122 186 104V90","","#d13b40",6)+p("M200 152Q196 124 198 92","","#3f6fd1",5),
  p:[[176,34,176,70,"Hueso duro","la parte de afuera, fuerte como piedra"],[330,40,284,58,"Hueso esponjoso","con hoyitos: es fuerte, pero ligero"],[122,150,162,86,"Médula","aquí se fabrica la sangre"],[24,150,46,104,"Cartílago","la puntita lisa que no se desgasta"],[238,164,196,132,"Vasos sanguíneos","el hueso está vivo: necesita alimento"]]};
-EQ.sangre={t:"Una gota de sangre en el microscopio",h:214,s:()=>{const G=(x,y,q,z)=>g(`translate(${x} ${y}) rotate(${q}) scale(${z||1})`,e(0,0,23,19,"#dc4046","#a5242c",2.5)+e(0,1,11,8,"#b62f36"));return fondo(214,"#fff3e0","#fbe3bf")+
+EQ.sangre={t:"Una gota de sangre en el microscopio",h:214,s:()=>{const G=(x,y,q,z)=>EQH.mv.flo(3+(x*7+y)%16/10,9,(x+y)%3-1,g(`translate(${x} ${y}) rotate(${q}) scale(${z||1})`,e(0,0,23,19,"#dc4046","#a5242c",2.5)+e(0,1,11,8,"#b62f36")),(x+y)%4);return fondo(214,"#fff3e0","#fbe3bf")+
  r(0,0,360,16,0,"#e98c8f")+r(0,198,360,16,0,"#e98c8f")+p("M0 16H360M0 198H360","","#b94a50",3)+
  G(46,56,-20)+G(104,42,16)+G(74,108,30)+G(38,158,-8)+G(110,168,22)+G(250,46,-30)+G(306,72,12)+G(330,132,-24)+G(268,168,10)+G(316,176,34,.9)+G(150,72,40,.9)+
  c(196,116,37,"#f4f1fb","#8f83c4",3)+L(9,i=>c(196+30*Math.cos(i*.7),116+30*Math.sin(i*.7),2.2,"#b7aedd"))+p("M178 108q0-18 16-14t10 16q14-6 18 6t-12 14q-8 12-20 4t-12-26z","#8a78cf","#5d4bab",2.5)+
@@ -164,18 +178,18 @@ EQ.hongo={t:"El hongo por fuera y por debajo de la tierra",h:246,s:()=>fondo(246
 EQ.pez={t:"Las partes de un pez",h:226,s:()=>fondo(226,"#d9f1fb","#a9dcf2")+
  L(5,i=>c([22,34,20,330,340][i],[90,64,46,40,60][i],[5,4,3,4,6][i],"#fff","#7cc0de",1.5))+
  p("M150 62Q196 14 246 40Q236 62 230 74Z","#f08a35","#b55a12",3)+p("M168 54L176 34M190 56L200 30M212 60L224 34","","#b55a12",2)+
- p("M258 112Q300 60 336 56Q318 112 336 172Q298 164 258 116Z","#f08a35","#b55a12",3)+p("M276 104L322 74M280 114H318M276 124L322 154","","#b55a12",2)+
+ EQH.mv.ond(258,114,.7,.84,p("M258 112Q300 60 336 56Q318 112 336 172Q298 164 258 116Z","#f08a35","#b55a12",3)+p("M276 104L322 74M280 114H318M276 124L322 154","","#b55a12",2))+
  p("M170 164Q176 196 206 204Q214 184 206 162Z","#f08a35","#b55a12",3)+
  p("M48 116Q92 54 176 62Q236 68 272 114Q236 162 170 168Q92 172 48 116Z","#ffb45c","#b55a12",4)+
  L(4,i=>L(5-(i>2?1:0),j=>p(`M${150+j*22+(i%2)*11} ${84+i*17}q10 8 0 16`,"","#e08a34",2.5)))+
  p("M112 74Q136 112 112 156","","#b55a12",4)+p("M120 84Q138 112 120 146","","#d9534f",4)+
  p("M136 118Q180 112 264 114","","#7a4b2b",3,'stroke-dasharray="7 5"')+
- p("M124 124Q152 122 166 142Q144 156 124 138Z","#f08a35","#b55a12",3)+
+ EQH.mv.mec(126,131,.8,11,p("M124 124Q152 122 166 142Q144 156 124 138Z","#f08a35","#b55a12",3))+
  c(82,104,10,"#fff","#7a4b2b",2.5)+c(80,104,5,"#111")+p("M50 118Q62 126 74 122","","#7a4b2b",3),
  p:[[120,24,118,92,"Branquias","sacan el oxígeno del agua"],[268,28,210,42,"Aleta dorsal","no lo deja voltearse"],[322,200,316,146,"Cola","lo empuja hacia adelante"],[88,200,142,138,"Aleta pectoral","sirve para dar vuelta y frenar"],[246,204,198,130,"Escamas","tejas que lo cubren y protegen"],[36,176,170,116,"Línea lateral","siente los movimientos del agua"]]};
 EQ.insecto={t:"Las partes de un insecto: la abeja",h:236,s:()=>fondo(236,"#fdf7e3","#f9ebbd")+
  p("M160 116L120 176L104 206M182 122L172 184L162 212M204 116L226 176L246 206","","#5a3a1a",6)+p("M150 112L104 156L84 182M196 118L208 180L206 214M214 112L254 164L274 186","","#3f2811",6)+
- e(206,64,56,24,"#dff1fb","#7fa9c4",3,-34,'opacity=".92"')+e(160,58,42,18,"#dff1fb","#7fa9c4",3,28,'opacity=".92"')+p("M176 92L232 40M176 92L132 38","","#7fa9c4",2)+
+ EQH.mv.ond(180,92,.16,.93,e(206,64,56,24,"#dff1fb","#7fa9c4",3,-34,'opacity=".92"')+e(160,58,42,18,"#dff1fb","#7fa9c4",3,28,'opacity=".92"')+p("M176 92L232 40M176 92L132 38","","#7fa9c4",2))+
  e(276,120,60,38,"#f7b924","#6b430d",4,10)+p("M250 84Q242 116 252 150M274 84Q268 120 278 160M300 90Q298 122 304 158","","#4a2e0c",12)+p("M334 134l16 6","","#4a2e0c",5)+
  c(182,112,34,"#d99a1c","#6b430d",4)+L(14,i=>p(`M${182+31*Math.cos(i*.45)} ${112+31*Math.sin(i*.45)}l${8*Math.cos(i*.45)} ${8*Math.sin(i*.45)}`,"","#6b430d",2.5))+
  c(112,112,30,"#e8a820","#6b430d",4)+e(98,106,9,13,"#2b1a08")+c(95,101,3,"#fff")+p("M92 130q10 6 20 0","","#4a2e0c",3)+p("M100 86Q86 60 62 58M116 84Q110 56 90 40","","#4a2e0c",4.5)+c(60,58,4.5,"#4a2e0c")+c(88,38,4.5,"#4a2e0c"),
@@ -185,7 +199,7 @@ EQ.ave={t:"Las partes de un ave: el colibrí",h:236,s:()=>fondo(236,"#eef9f1","#
  p("M52 104L118 96","","#4a3a2a",6)+
  p("M226 150Q290 176 336 214Q286 214 244 188Q262 214 268 230Q226 214 204 170Z","#2f8f5b","#1c5b39",3.5)+
  p("M112 92Q118 60 150 58Q184 60 190 92Q226 110 232 154Q204 184 170 166Q136 146 134 120Q114 114 112 92Z","#3fb27a","#1c5b39",4)+p("M124 112Q150 126 162 108Q176 150 206 172Q168 176 146 146Q132 128 134 120Z","#e9f7ee")+p("M120 104Q140 122 164 102Q150 96 130 98Z","#e0355a","#a11f3e",2)+
- p("M176 108Q196 30 292 14Q286 46 262 58Q280 62 268 80Q252 88 248 92Q250 108 226 120Q200 130 176 108Z","#2f8f5b","#1c5b39",4)+p("M196 104Q220 60 270 34M206 110Q236 84 260 70M214 114Q236 104 246 96","","#8fd7b0",3)+
+ EQH.mv.mec(184,112,.3,6,p("M176 108Q196 30 292 14Q286 46 262 58Q280 62 268 80Q252 88 248 92Q250 108 226 120Q200 130 176 108Z","#2f8f5b","#1c5b39",4)+p("M196 104Q220 60 270 34M206 110Q236 84 260 70M214 114Q236 104 246 96","","#8fd7b0",3))+
  c(142,82,7,"#111")+c(140,80,2.4,"#fff")+p("M186 172l-4 18M200 172l2 18M176 192h12M196 192h12","","#4a3a2a",3.5),
  p:[[70,64,80,100,"Pico","largo, para llegar al néctar"],[318,58,264,52,"Alas","las mueve unas 50 veces por segundo"],[126,34,142,68,"Cabeza","ve mejor que nosotros"],[96,176,158,144,"Plumas","abrigan y sirven para volar"],[310,176,292,190,"Cola","su timón y su freno"],[166,220,184,188,"Patas","tan chiquitas que casi no camina"]]};
 EQ.huevo={t:"Un huevo por dentro",h:236,s:()=>fondo(236,"#fff8ea","#fbe9c6")+
