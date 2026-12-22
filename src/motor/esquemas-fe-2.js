@@ -1,0 +1,36 @@
+/* ============ Más dibujos con partes: la vida y la fe ============
+   vientre (el bebé antes de nacer), rosario, monasterio */
+(()=>{const{p,c,e,r,g,t,L,fondo,mv,PIEL,PIES}=EQH,{mec,lat,flo,flu,va,bri}=mv;
+
+EQ.vientre={t:"Un bebé en el vientre de su mamá",h:272,s:()=>fondo(272,"#fff4f0","#fbdcd6")+c(180,136,124,"#f3b3b0","#b75a62",4)+c(180,136,108,"#ffe9e4","#d98a8c",3)+c(180,136,102,"#dff1fb","",0,'opacity=".75"')+
+ p("M84 116Q80 66 128 38Q150 32 154 50Q150 62 130 72Q110 86 108 122Q94 136 84 116Z","#c9505f","#8a2436",3)+p("M96 108Q98 80 122 60M106 116Q108 92 126 76M118 58l12-8","","#e8899a",2.500)+
+ mec(180,136,5,2.6,p("M206 172Q242 158 252 184Q256 212 228 224Q184 238 142 214Q112 190 116 146Q118 112 124 84","","#8a5a8f",11)+p("M206 172Q242 158 252 184Q256 212 228 224Q184 238 142 214Q112 190 116 146Q118 112 124 84","","#e6b8d9",7)+p("M206 172Q242 158 252 184Q256 212 228 224Q184 238 142 214Q112 190 116 146Q118 112 124 84","","#c9505f",1.800,'stroke-dasharray="7 6"')+
+  p("M188 116Q146 132 144 174Q146 210 186 212Q216 212 228 194Q238 174 224 156Q214 142 216 126Z",PIEL,PIES,3.500)+
+  p("M172 196Q204 206 216 178L228 204","",PIES,22)+p("M172 196Q204 206 216 178L228 204","",PIEL,16)+p("M222 208q16-6 20 2q0 8-14 8z",PIEL,PIES,2.500)+
+  c(208,94,40,PIEL,PIES,3.500)+e(182,100,7,9,PIEL,PIES,2.500)+p("M174 72Q190 50 216 54Q206 62 194 64Q182 68 174 82Z","#4a2e1d")+p("M220 94q7 5 14 0","","#33231a",3)+p("M242 98q7 6 0 10","","#b9784d",2.500)+p("M226 116q7 4 12-1","","#a3503f",2.800)+c(222,108,6,"#f08a7a","",0,'opacity=".35"')+
+  p("M194 144Q222 154 236 130","",PIES,18)+p("M194 144Q222 154 236 130","",PIEL,12.500)+c(238,126,8,PIEL,PIES,2.500)+
+  lat(182,160,.5,1.18,p("M182 170C168 160 170 148 178 148Q182 149 182 153Q182 149 186 148C194 148 196 160 182 170Z","#e5344a","#8a1626",2))),
+ p:[[298,42,236,72,"El bebé","se mueve, se chupa el dedo y sueña"],[36,232,144,210,"Cordón","por aquí le llega comida y oxígeno"],[30,60,100,84,"Placenta","le pasa todo lo bueno de la sangre de mamá"],[326,208,268,196,"Agua tibia","un colchón que lo protege de los golpes"],[330,132,296,124,"Útero","su primera casita, que crece con él"],[104,254,180,164,"Corazón","empieza a latir tres semanas después del comienzo"]]};
+
+EQ.rosario={t:"El rosario, cuenta por cuenta",h:344,s:()=>{const P=[],N=54;for(let i=0;i<N;i++){const a=(90+ (i+.5+.35)*360/(N+1.4))*Math.PI/180;P.push([(180+128*Math.cos(a)).toFixed(1),(114+98*Math.sin(a)).toFixed(1),(i+1)%11===0])}
+ const hil="M180 212"+P.map(q=>`L${q[0]} ${q[1]}`).join("")+"L180 212V300";return fondo(344,"#f3f6ff","#dfe6fb")+p(hil,"","#8a94b8",2.500)+P.map(([x,y,b],i)=>b?c(x,y,8.500,"#f0b52a","#8a5a12",2.500):c(x,y,5.600,["#3f74c9","#4f8fdc"][Math.floor(i/11)%2],"#22407a",1.800)).join("")+
+ e(180,214,15,18,"#fff3cf","#b5851a",3)+p("M180 203q-6 3-6 11q1 10 6 13q5-3 6-13q0-8-6-11z","#3f74c9","#22407a",1.500)+c(180,207,3.200,"#e0a980")+
+ c(180,244,8.500,"#f0b52a","#8a5a12",2.500)+[256,267,278].map(y=>c(180,y,5.600,"#3f74c9","#22407a",1.800)).join("")+c(180,290,8.500,"#f0b52a","#8a5a12",2.500)+
+ p("M180 298V338M164 312H196","","#6b431f",9)+p("M180 298V338M164 312H196","","#b9824c",5)+p("M180 309V328M172 313Q180 316 188 313","","#f7e6c8",3)+c(180,308,2.600,"#e0a980")},
+ p:[[250,326,186,322,"La cruz","aquí te persignas y rezas el Credo"],[246,284,188,290,"Cuenta grande","un Padre Nuestro"],[106,266,174,268,"Tres chicas","tres Ave Marías: por la fe, la esperanza y la caridad"],[104,230,165,216,"Medalla","de aquí sales y aquí regresas"],[180,50,184,17,"Diez chicas","diez Ave Marías: un misterio"],[180,122,59,82,"Cinco misterios","cinco vueltas chiquitas hacen un rosario"]]};
+EQM.rosario=()=>va("M180 332V212L170 212Q52 206 52 114Q52 16 180 16T308 114Q308 206 190 212L180 212",14,0,bri(1,.55,1,c(0,0,11,"#ffe14a","",0,'opacity=".5"')));
+
+EQ.monasterio={t:"Un monasterio visto desde arriba",h:286,s:()=>{const te=(x,y,w,h,k,o,v)=>r(x,y,w,h,2,k,o,2.500)+(v?p(`M${x+w/2} ${y}V${y+h}`,"",o,2.500)+L(Math.floor(h/9),i=>p(`M${x+3} ${y+7+i*9}H${x+w/2-3}M${x+w/2+3} ${y+7+i*9}H${x+w-3}`,"",o,1,'opacity=".45"')):p(`M${x} ${y+h/2}H${x+w}`,"",o,2.500)+L(Math.floor(w/9),i=>p(`M${x+7+i*9} ${y+3}V${y+h/2-3}M${x+7+i*9} ${y+h/2+3}V${y+h-3}`,"",o,1,'opacity=".45"')));
+ return r(0,0,360,286,0,"#a9cf8b")+p("M0 250Q90 238 180 250T360 244V286H0Z","#7fb56b")+r(18,14,324,226,8,"#d9cba4","#8a7a55",4)+
+ te(60,30,206,44,"#c9654a","#7a3a28")+r(214,18,32,68,2,"#c9654a","#7a3a28",2.500)+p("M230 18V86","","#7a3a28",2.500)+r(40,26,26,52,2,"#d98a5f","#7a3a28",2.500)+p("M53 44V60M46 50h14","","#fff8e6",3.500)+p("M266 34Q286 38 286 52T266 70Z","#d98a5f","#7a3a28",2.500)+
+ r(106,92,110,96,2,"#f3e6c4","#8a7a55",3)+r(120,106,82,68,2,"#8cc26f","#5f8f4a",2.500)+p("M161 106V174M120 140H202","","#e6d6ac",5)+c(161,140,11,"#cfd6dd","#7a8794",2.500)+c(161,140,6.500,"#4fa9e6")+[[134,120],[188,120],[134,160],[188,160]].map(([x,y])=>c(x,y,7,"#4f9a4a","#2f6b34",2)).join("")+L(8,i=>c(112+i*14,98,2.600,"#a9966a")+c(112+i*14,182,2.600,"#a9966a"))+L(5,i=>c(112,112+i*14,2.600,"#a9966a")+c(210,112+i*14,2.600,"#a9966a"))+
+ te(220,92,38,96,"#b5563f","#6b2f20",1)+te(66,92,36,96,"#b5563f","#6b2f20",1)+te(106,192,110,34,"#b5563f","#6b2f20")+
+ r(272,92,58,56,3,"#a87d48","#7a5a30",2.500)+L(4,i=>p(`M${279+i*15} 97V143`,"","#5f9a4a",7,'stroke-dasharray="2 7"'))+r(272,158,58,34,3,"#c9d99a","#7a8f4a",2.500)+[[282,168,"#d96a8a"],[296,168,"#8a5fc9"],[310,168,"#f0b52a"],[322,168,"#fff"],[282,182,"#fff"],[296,182,"#f0b52a"],[310,182,"#d96a8a"],[322,182,"#8a5fc9"]].map(([x,y,k])=>c(x,y,4.500,k,"#5f7a3a",1.500)).join("")+
+ te(272,202,58,28,"#a87d48","#6b4a28")+p("M170 226V262","","#e6d6ac",12)+
+ [[152,152,"#5a4632"],[176,128,"#5a4632"],[294,118,"#5a4632"]].map(([x,y,k])=>c(x,y,5.500,k,"#33261a",1.500)+c(x,y,2.600,PIEL)).join("")},
+ p:[[160,16,150,46,"Iglesia","rezaban aquí siete veces al día"],[161,118,161,152,"Claustro","jardín callado para caminar y pensar"],[326,26,240,120,"Biblioteca","aquí copiaban libros a mano"],[36,142,84,140,"Dormitorio","se levantaban antes de que saliera el Sol"],[130,262,140,210,"Comedor","comían en silencio mientras uno leía en voz alta"],[346,120,310,120,"Huerta","comían lo que sembraban"],[346,176,316,176,"Botica","plantas para curar a los enfermos"],[300,258,300,216,"Hospedería","para el pobre y el viajero"]]};
+})();
+Object.assign(PJ,{
+cu:{n:"Carlo Acutis",s:"#e0b08a",h:"#241812",hs:"rizos",c:"#c9342f",p:"#37465f",xt:(sw,sy,wy)=>`<path d="M-6 ${sy-1}L0 ${sy+8}L6 ${sy-1}M0 ${sy+8}V${sy+20}" stroke="#8a1c16" stroke-width="2" fill="none"/><path d="M${-sw+3} ${sy}Q${-sw+6} ${sy+24} ${-sw+3} ${wy-6}M${sw-3} ${sy}Q${sw-6} ${sy+24} ${sw-3} ${wy-6}" stroke="#2b3350" stroke-width="5" fill="none" stroke-linecap="round"/>`},
+jv:{n:"el joven",s:"#c98a5e",h:"#33231a",hs:"despeinado",c:"#5f7d8a",p:"#2b3350",xt:(sw,sy,wy)=>`<path d="M-7 ${sy-1}Q0 ${sy+9} 7 ${sy-1}" stroke="#46606b" stroke-width="3" fill="none"/><path d="M-3 ${sy+4}v13M3 ${sy+4}v13" stroke="#e6edf2" stroke-width="1.800" stroke-linecap="round"/><path d="M-11 ${wy-14}h22v11h-22z" fill="none" stroke="#46606b" stroke-width="2"/>`},
+jn:{n:"la joven",s:"#d79c70",h:"#4a2c1a",hs:"largo",c:"#d98a3a",p:"#37465f",xt:(sw,sy)=>`<path d="M-7 ${sy-1}Q0 ${sy+9} 7 ${sy-1}" stroke="#b56a22" stroke-width="3" fill="none"/>`}});
