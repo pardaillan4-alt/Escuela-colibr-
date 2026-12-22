@@ -374,7 +374,7 @@ El huevo crudo es transparente. Ya frito es blanco y duro. ¡Se volvió otra cos
 Siempre en **línea recta**, como una regla. ¡Y es lo más rápido que existe!
 >flujo ☀️ La luz sale del Sol|🚀 Viaja ocho minutos|🌸 Choca con la flor|👁️ Rebota hasta tu ojo
 Ves la flor porque la luz **rebotó** en ella. En un cuarto sin nada de luz no verías ni tu mano.
-=2 >escena parque|☀️@14,40,150|t@52
+=2 >tabla 🌅 Mañana|☀️ Mediodía|🌇 Tarde||Mi sombra es: larga|cortita|larga||Apunta: al oeste|casi a mis pies|al este||El Sol está: bajo|hasta arriba|bajo
 +m Mueve el Sol y mira la sombra
 ¿Cuándo es más larga? ¿Cuándo es más corta?
 >sim sombra
@@ -426,7 +426,7 @@ Sí hay alguien: el **piso**. Al rodar, la pelota se talla contra el suelo, y es
 Sin fricción no podrías caminar: ¡te resbalarías a cada paso!
 + La fuerza que siempre está
 Suelta un lápiz. ¿Quién lo jaló? La **Tierra**. Esa fuerza se llama **gravedad** y te mantiene con los pies en el suelo.
->escena espacio|🌎@50,70|🧒@50,24,92
+>escena espacio|🌎@50,96|m.arriba@50,58,92
 En la Luna es más débil: allá brincarías seis veces más alto.
 =2
 +m Los polos del imán
