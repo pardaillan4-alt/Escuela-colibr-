@@ -33,7 +33,7 @@ const gdEsc=s=>String(s==null?"":s).replace(/&(?!\w+;|#\d+;)/g,"&amp;").replace(
 const nbEq=s=>String(s).replace(/([\d▢?½¼¾)%])(\*{0,2}|<\/?b>)? ([+−×÷=<>]|&[lg]t;) (?=(?:\*\*|<b>)?[$\d▢?½¼¾(])/g,"$1$2\u00a0$3\u00a0");
 function gdMd(s){return ilText(nbEq(gdEsc(s)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[\s(«¿¡])_([^_]+?)_(?=[\s).,;:»?!]|$)/g,"$1<i>$2</i>"))}
 /* cambia los pictogramas del texto (fuera de las etiquetas) por dibujos en línea */
-function ilText(h){return String(h).replace(/(<[^>]*>)|([^<]+)/g,(m,t,x)=>t||x.replace(IL_EM,e=>/^[0-9#*]$|^[©®™↔▪▫◾◽]/.test(e)?e:ilu(e,"in")))}
+function ilText(h){return String(h).replace(/(<[^>]*>)|([^<]+)/g,(m,t,x)=>t||x.replace(IL_EM,e=>/^[0-9#*]$|^[©®™↔▪▫◾◽]/.test(e)?e:ilu(e,"in")).replace(/\[([a-z-]+)\]/g,(q,k)=>typeof ART!=="undefined"&&ART[k]?ilu(q,"in"):q))}
 const gdPlain=s=>String(s==null?"":s).replace(/\*\*/g,"").replace(/(^|\s)_([^_]+)_/g,"$1$2").replace(IL_EM,"").replace(/\[[\w.-]+\]/g,"").replace(/\s+/g," ").trim();
 /* «🍬 Título: detalle» → {i, t, d} */
 function gdItem(s){s=String(s||"").trim();let i=[],m;while((m=s.match(/^(?:\[[\w.-]+\]|(?:\p{Regional_Indicator}{2}|[#*0-9]\uFE0F?\u20E3|\p{Extended_Pictographic}(?:\uFE0F|[\u{1F3FB}-\u{1F3FF}])?(?:\u200D\p{Extended_Pictographic}\uFE0F?(?:[\u{1F3FB}-\u{1F3FF}])?)*))/u))&&m[0]){i.push(m[0]);s=s.slice(m[0].length).trimStart()}
