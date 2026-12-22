@@ -26,7 +26,7 @@ const fdPage=x=>({h:gdMd(x.h),p:"",fd:1,k:x.k,v:{t:"fdo",k:x.k,b:x.b}});
 /* ¿qué páginas son de explicación? las que van antes del pizarrón, el ejemplo, la vida diaria, la infografía o la fe */
 const fdTail=p=>p.fe||p.info||(p.v&&/^(piz|paso|vida|mision)$/.test(p.v.t));
 function fdExpand(l){if(!l||l._fd||!l.learn)return;l._fd=1;try{
- const old=l.learn,raw=FDX[l.id];let k0=old.findIndex(fdTail);if(k0<0)k0=old.length;let ex=old.slice(0,k0),tail=old.slice(k0);
+ l.learn.forEach(p=>{if(p.p&&/\d/.test(p.p))p.p=nbEq(p.p)});const old=l.learn,raw=FDX[l.id];let k0=old.findIndex(fdTail);if(k0<0)k0=old.length;let ex=old.slice(0,k0),tail=old.slice(k0);
  if(raw){const X=fdParse(raw),del=new Set(X.filter(x=>x.del!=null).map(x=>x.del)),ref=new Set(X.filter(x=>x.ref!=null).map(x=>x.ref)),used=new Set(),seq=[],vo=[],eg=[],hz=[];
   const flush=n=>{for(let i=0;i<Math.min(n,ex.length);i++)if(!used.has(i)&&!del.has(i)&&!ref.has(i)){used.add(i);seq.push(ex[i])}};
   if(!ref.size)flush(ex.length);

@@ -50,6 +50,7 @@
 .fd-q .o button:disabled{cursor:default;color:var(--ink)}
 .fd-q .f{padding:11px 15px;border-radius:14px;font-size:17.5px;line-height:1.45;background:var(--okbg)}
 .fd-q .f.t{background:var(--revbg)}
+svg.unit{background:none;border-radius:0;box-shadow:none;padding:0;display:block}
 .vis{margin-inline:-3px;padding-inline:3px;max-width:calc(100% + 6px);box-sizing:border-box}
 .vis>.pg{padding-top:11px}
 /* Índice y marcador */
@@ -107,6 +108,7 @@ button.lh-pg svg{width:16px;height:16px}
 .gc-n{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:3px;width:31%;text-align:center}
 .gc-n.pop{animation:none}.gc-n.pop .gm{animation:gpop .5s}
 .gc-n b{font:800 15px/1.15 var(--display);color:var(--ink)}
+.gc-r.n7{aspect-ratio:1/1.06}.gc-r.n7 .gc-n{width:25%;gap:1px}.gc-r.n7 .gm{width:42px;height:42px}.gc-r.n7 .gm .il{width:26px;height:26px}.gc-r.n7 .gc-n b{font-size:14px}
 .gc-r.n5 .gm,.gc-r.n6 .gm{width:52px;height:52px}.gc-r.n5 .gm .il,.gc-r.n6 .gm .il{width:35px;height:35px}
 .gc-l{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .gc-l li{padding:9px 13px;border-radius:13px;background:var(--ks)}

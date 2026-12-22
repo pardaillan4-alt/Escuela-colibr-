@@ -29,7 +29,9 @@ function iluG(e,x,y,w){let m=String(e).match(/^\[([\w-]+)(?:\.([\w-]+))?\]$/);
 /* ---------- Texto ---------- */
 const gdEsc=s=>String(s==null?"":s).replace(/&(?!\w+;|#\d+;)/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 /* **negritas** y _cursivas_; los pictogramas dentro del texto también se dibujan */
-function gdMd(s){return ilText(gdEsc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[\s(«¿¡])_([^_]+?)_(?=[\s).,;:»?!]|$)/g,"$1<i>$2</i>"))}
+/* las cuentas no se parten al cambiar de renglón: «10 − 6 = 4» */
+const nbEq=s=>String(s).replace(/([\d▢?½¼¾)%])(\*{0,2}|<\/?b>)? ([+−×÷=<>]|&[lg]t;) (?=(?:\*\*|<b>)?[$\d▢?½¼¾(])/g,"$1$2\u00a0$3\u00a0");
+function gdMd(s){return ilText(nbEq(gdEsc(s)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[\s(«¿¡])_([^_]+?)_(?=[\s).,;:»?!]|$)/g,"$1<i>$2</i>"))}
 /* cambia los pictogramas del texto (fuera de las etiquetas) por dibujos en línea */
 function ilText(h){return String(h).replace(/(<[^>]*>)|([^<]+)/g,(m,t,x)=>t||x.replace(IL_EM,e=>/^[0-9#*]$|^[©®™↔▪▫◾◽]/.test(e)?e:ilu(e,"in")))}
 const gdPlain=s=>String(s==null?"":s).replace(/\*\*/g,"").replace(/(^|\s)_([^_]+)_/g,"$1$2").replace(IL_EM,"").replace(/\[[\w.-]+\]/g,"").replace(/\s+/g," ").trim();
@@ -61,7 +63,7 @@ GD.flujo=a=>{const[t,r]=gdHead(a),L=gdItems(r),row=L.length<=4&&L.every(x=>!x.d&
  return{h:gdWrap("flujo"+(row?" row":""),(t?`<p class="gd-t">${gdMd(t)}</p>`:"")+`<ol>${L.map((x,i)=>`<li>${gb("",(x.i.length?gdIc(x):`<span class="gm num">${i+1}</span>`)+gdTx(x),gdSay(x))}${i<L.length-1?GA(row?"r":"d"):""}</li>`).join("")}</ol>`),s:(t?gdPlain(t)+". ":"")+L.map(gdSay).join(" ")}};
 /* Ciclo: vuelve a empezar */
 GD.ciclo=a=>{const[t,r]=gdHead(a),L=gdItems(r),n=L.length,R=33.5,det=L.some(x=>x.d);let arcs="";
- for(let i=0;i<n;i++){const a0=(i/n)*360-90,a1=((i+1)/n)*360-90,pad=n<=3?31:n===4?27:n===5?23:20,p=(d,rr)=>[50+rr*Math.cos(d*Math.PI/180),50+rr*Math.sin(d*Math.PI/180)],[x0,y0]=p(a0+pad,R),[x1,y1]=p(a1-pad,R),e=a1-pad,[q1,w1]=p(e-6,R-3.6),[q2,w2]=p(e-6,R+3.6);arcs+=`<path d="M${x0.toFixed(1)} ${y0.toFixed(1)}A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}M${q1.toFixed(1)} ${w1.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}L${q2.toFixed(1)} ${w2.toFixed(1)}" style="stroke:var(--${GCOL[i%6]})"/>`}
+ for(let i=0;i<n;i++){const a0=(i/n)*360-90,a1=((i+1)/n)*360-90,pad=n<=3?31:n===4?27:n===5?23:n===6?20:17.5,p=(d,rr)=>[50+rr*Math.cos(d*Math.PI/180),50+rr*Math.sin(d*Math.PI/180)],[x0,y0]=p(a0+pad,R),[x1,y1]=p(a1-pad,R),e=a1-pad,[q1,w1]=p(e-6,R-3.6),[q2,w2]=p(e-6,R+3.6);arcs+=`<path d="M${x0.toFixed(1)} ${y0.toFixed(1)}A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}M${q1.toFixed(1)} ${w1.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}L${q2.toFixed(1)} ${w2.toFixed(1)}" style="stroke:var(--${GCOL[i%6]})"/>`}
  return{h:gdWrap("ciclo",`<div class="gc-r n${n}"><svg viewBox="0 0 100 100" aria-hidden="true">${arcs}</svg>${t?`<span class="gc-c">${gdMd(t)}</span>`:""}${L.map((x,i)=>{const an=(i/n)*2*Math.PI-Math.PI/2;return gb("gc-n",`${gdIc(x)}<b>${gdMd(x.t)}</b>`,gdSay(x),`left:${(50+R*Math.cos(an)).toFixed(1)}%;top:${(50+R*Math.sin(an)).toFixed(1)}%;${gk(i%6)}`)}).join("")}</div>${det?`<ol class="gc-l">${L.map((x,i)=>`<li style="${gk(i%6)}"><b>${gdMd(x.t)}</b> ${gdMd(x.d)}</li>`).join("")}</ol>`:""}`),s:(t?gdPlain(t)+". ":"")+L.map(gdSay).join(" ")+" Y vuelve a empezar."}};
 /* Mapa de ideas: un centro con ramas */
 GD.mapa=a=>{const[t,r]=gdHead(a),L=gdItems(r);return{h:gdWrap("mapa"+(L.length%2?" odd":""),`${gb("gmc",gdIc(gdItem(t))+`<b>${gdMd(gdItem(t).t)}</b>`,gdPlain(t))}<div class="gmr">${L.map((x,i)=>gb("gmi",gdIc(x)+gdTx(x),gdSay(x),gk(i))).join("")}</div>`),s:gdPlain(t)+". "+L.map(gdSay).join(" ")}};
@@ -89,7 +91,7 @@ GD.antes=a=>{const[A,B]=a.split("||"),pt=(s,k)=>{const m=s.match(/^\s*([^:|]+):\
 /* Fórmula con dibujos: «☀️ Luz + 💧 Agua = 🍎 Alimento» */
 GD.formula=a=>{const p=a.split(/\s+([+=→−×])\s+/);let h="",s="";p.forEach((x,i)=>{if(i%2){h+=`<span class="gfo">${x==="→"?GA("r"):x}</span>`;s+=x==="+"?" más ":x==="="?" da ":x==="−"?" menos ":x==="×"?" por ":" se convierte en "}else{const it=gdItem(x);h+=gb("gfi",gdIc(it)+(it.t?`<b>${gdMd(it.t)}</b>`:"")+(it.d?`<small>${gdMd(it.d)}</small>`:""),gdSay(it));s+=gdPlain(it.t)}});return{h:gdWrap("formula",h),s:s+"."}};
 /* Escala o termómetro: «frío>caliente|🧊 Hielo: 0 °C|…» (de menos a más) */
-GD.escala=a=>{const[e,...r]=a.split("|"),[x,y]=e.split(">").map(z=>z.trim()),L=gdItems(r.join("|")),n=L.length;return{h:gdWrap("escala",`<div class="ge-b"><span>${gdMd(x)}</span><i></i><span>${gdMd(y)}</span></div><div class="ge-g" style="--n:${n}">${L.map((q,i)=>gb("gei",gdIc(q)+gdTx(q),gdSay(q),`--p:${n>1?i/(n-1):.5}`)).join("")}</div>`),s:`De ${gdPlain(x)} a ${gdPlain(y)}. `+L.map(gdSay).join(" ")}};
+GD.escala=a=>{const[e,...r]=a.split("|");if(!/>/.test(e))throw new Error("la escala empieza con «menos>más|…»");const [x,y]=e.split(">").map(z=>z.trim()),L=gdItems(r.join("|")),n=L.length;return{h:gdWrap("escala",`<div class="ge-b"><span>${gdMd(x)}</span><i></i><span>${gdMd(y)}</span></div><div class="ge-g" style="--n:${n}">${L.map((q,i)=>gb("gei",gdIc(q)+gdTx(q),gdSay(q),`--p:${n>1?i/(n-1):.5}`)).join("")}</div>`),s:`De ${gdPlain(x)} a ${gdPlain(y)}. `+L.map(gdSay).join(" ")}};
 /* Pirámide de niveles (de arriba hacia abajo) */
 GD.piramide=a=>{const[t,r]=gdHead(a),L=gdItems(r),n=L.length;return{h:gdWrap("piram",(t?`<p class="gd-t">${gdMd(t)}</p>`:"")+L.map((x,i)=>gb("gpi",gdIc(x,"s")+gdTx(x),gdSay(x),`--w:${Math.round(52+48*(i/(n-1||1)))}%;${gk(i)}`)).join("")),s:(t?gdPlain(t)+". ":"")+"De arriba hacia abajo. "+L.map(gdSay).join(" ")}};
 /* Capas apiladas (de arriba hacia abajo) */
