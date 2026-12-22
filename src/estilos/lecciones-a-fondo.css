@@ -431,3 +431,9 @@ button.lh-pg svg{width:16px;height:16px}
 .lab-q li{counter-increment:q;display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start}
 .lab-q li::before{content:counter(q);width:30px;height:30px;border-radius:50%;background:var(--sun-d);color:var(--card);display:grid;place-items:center;font:800 16px var(--display)}
 .lab-q li .gn{text-align:left;font:400 17.5px/1.45 var(--body);color:var(--ink);padding:1px 0}
+/* hoja de lectura */
+.gd-leer{gap:0;border-radius:18px;overflow:hidden;background:var(--card);box-shadow:0 0 0 2px color-mix(in srgb,var(--sc) 34%,var(--line))}
+.grt{display:flex;align-items:center;gap:9px;margin:0;padding:11px 16px;background:var(--ss);font:800 18px/1.25 var(--display);color:color-mix(in srgb,var(--sc) 86%,var(--ink))}.grt .il{width:28px;height:28px}
+.gn.grl{display:block;width:100%;padding:11px 18px 11px 40px;border-bottom:1.5px solid var(--grid);font:400 23px/1.52 var(--body);color:var(--ink);position:relative;letter-spacing:.012em;word-spacing:.09em}
+.gn.grl:last-child{border-bottom:0}.gn.grl::before{content:"";position:absolute;left:26px;top:0;bottom:0;width:1.5px;background:var(--margin);opacity:.55}
+.gn.grl b{color:var(--esp)}
