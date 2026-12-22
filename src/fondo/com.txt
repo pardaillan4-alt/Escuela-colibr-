@@ -28,7 +28,7 @@ Las tres Personas hacen todo juntas, porque son un solo Dios.
 =4
 +c San Agustín y el niño de la playa
 Cuentan que san Agustín caminaba por la playa tratando de entender la Trinidad. Vio a un niño que llevaba agua del mar a un hoyito con una concha.
->escena playa|pr@26=San Agustín|m.senala@56"¡Voy a meter todo el mar aquí!"|🐚@80,30
+>escena playa|ob@26=San Agustín|m.senala@56"¡Voy a meter todo el mar aquí!"|🐚@80,30
 —¡Eso es imposible! —le dijo Agustín.
 —Más imposible es que tú metas a Dios **completo** en tu cabeza —contestó el niño.
 + La Trinidad está en mi día
@@ -483,7 +483,7 @@ La **gracia** es la vida de Dios dentro de ti. Imagina tu alma como un foco:
 >sino =En gracia/Sin la gracia|💡 Encendido|🌱 Doy frutos buenos|😊 Tengo paz||🌑 Apagado|🥀 Todo me cuesta más
 Una buena **confesión** vuelve a encender el foco.
 +p ¿Y si vuelvo a caer en lo mismo?
->dialogo s.triste: Siempre me confieso de lo mismo: peleo con mi hermano.|pr: ¿Te bañas una sola vez en la vida?|s: ¡No! Me ensucio cada rato.|pr: Pues el alma igual. Dios no se cansa de perdonar. No te canses tú de **pedir perdón**.
+>dialogo s.triste: Siempre me confieso de lo mismo: peleo con mi hermano.|pc: ¿Te bañas una sola vez en la vida?|s: ¡No! Me ensucio cada rato.|pc: Pues el alma igual. Dios no se cansa de perdonar. No te canses tú de **pedir perdón**.
 :v ✨ gracia = la vida de Dios en mi alma; 💔 pecado mortal = pecado grave que rompe la amistad con Dios; 🩹 pecado venial = pecado leve que la debilita
 #pc35
 =1
@@ -554,7 +554,7 @@ Ser cristiano a veces cuesta: cuando se burlan, cuando todos hacen trampa, cuand
 =1
 +p ¿Por qué se lo digo a un sacerdote y no solo a Dios?
 Porque **así lo quiso Jesús**. El día que resucitó les dijo a los apóstoles: «A quienes les perdonen los pecados, les quedan perdonados».
->dialogo m.duda: Me da pena. ¿Y si mejor se lo digo a Dios en mi cama?|pr: Siempre pídele perdón también ahí. Pero en la confesión **oyes** que Dios te perdona.|m: ¿Usted me perdona?|pr: Yo presto mi voz. El que perdona es Jesús.
+>dialogo m.duda: Me da pena. ¿Y si mejor se lo digo a Dios en mi cama?|pc: Siempre pídele perdón también ahí. Pero en la confesión **oyes** que Dios te perdona.|m: ¿Usted me perdona?|pc: Yo presto mi voz. El que perdona es Jesús.
 =2
 + El doctor del alma
 >pares 🤕 Me duele algo=💔 cometí un pecado|🔎 Le digo al doctor qué me duele=🗣️ digo mis pecados|💊 Me da medicina=🙏 me da la penitencia|😊 ¡Me siento bien!=✨ ¡quedo limpio!
@@ -580,7 +580,7 @@ Cada vez que te confiesas hay **fiesta en el Cielo**.
 Al terminar la confesión **rompes el papel**. ¡Dios ya lo borró!
 =2
 + Practiquemos juntos
->dialogo l: Ave María Purísima.|pr: Sin pecado concebida.|l: Es mi primera confesión. Mis pecados son: le mentí a mi mamá, peleé con mi hermano y no quise ir a Misa.|pr: Gracias por tu sinceridad. Jesús está muy contento de que hayas venido.|pr: De penitencia reza un Padre Nuestro y ayúdale hoy a tu hermano.|l: Jesús, me arrepiento de todo corazón…|pr: Yo te absuelvo de tus pecados, en el nombre del Padre, y del Hijo, y del Espíritu Santo.|l: Amén.
+>dialogo l: Ave María Purísima.|pc: Sin pecado concebida.|l: Es mi primera confesión. Mis pecados son: le mentí a mi mamá, peleé con mi hermano y no quise ir a Misa.|pc: Gracias por tu sinceridad. Jesús está muy contento de que hayas venido.|pc: De penitencia reza un Padre Nuestro y ayúdale hoy a tu hermano.|l: Jesús, me arrepiento de todo corazón…|pc: Yo te absuelvo de tus pecados, en el nombre del Padre, y del Hijo, y del Espíritu Santo.|l: Amén.
 + ¿Dónde y cómo es?
 >partes 🚪 El confesionario|Una rejilla: por si prefieres no verle la cara al padre|Un reclinatorio: para arrodillarte|Una estola morada: el color del perdón|Una lucecita: avisa si está ocupado
 También te puedes confesar sentado de frente. Tú eliges.
@@ -705,7 +705,7 @@ Tu amistad con Jesús está **recién sembrada**. Si nadie la riega, se seca.
 >tabla 🤲 Para el cuerpo|💛 Para el alma||Dar de comer al hambriento|Enseñar al que no sabe||Dar de beber al sediento|Dar un buen consejo||Vestir al que no tiene ropa|Corregir con cariño||Dar posada|Perdonar las ofensas||Visitar a los enfermos|Consolar al triste||Visitar a los presos|Tener paciencia||Enterrar a los muertos|Rezar por vivos y difuntos
 ¿Cuál puedes hacer **hoy**?
 +p ¿Cada cuánto me confieso?
->dialogo s: ¿Ya no me tengo que confesar hasta el otro año?|pr: ¿Cada cuándo limpias tu cuarto?|s: Cada semana… bueno, cada que mamá se enoja.|pr: Lo ideal es **una vez al mes**. Y si cometes un pecado grave, lo antes posible.
+>dialogo s: ¿Ya no me tengo que confesar hasta el otro año?|pc: ¿Cada cuándo limpias tu cuarto?|s: Cada semana… bueno, cada que mamá se enoja.|pc: Lo ideal es **una vez al mes**. Y si cometes un pecado grave, lo antes posible.
 =4
 + Mi pacto con Jesús
 Escribe esto en una hoja, fírmalo y guárdalo junto a la foto de tu Primera Comunión:

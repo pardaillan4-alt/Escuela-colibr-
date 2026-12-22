@@ -71,7 +71,7 @@ El padre lo vio **desde lejos**. Eso quiere decir que todos los días salía a m
 =1
 + Así suena una confesión
 Léela en voz alta con papá o mamá. Uno es el niño y el otro el sacerdote.
->dialogo pr: Ave María Purísima.|m: Sin pecado concebida. Padre, hace un mes que me confesé.|pr: Cuéntame, hijo, sin miedo.|m: Le grité a mi hermano muchas veces. Dije una mentira. Y falté a Misa por ver el futbol.|pr: ¿Te duele haberlo hecho?|m: Sí, padre.|pr: Jesús está contento de que vengas. De penitencia, reza un Padre Nuestro y juega con tu hermano.
+>dialogo pc: Ave María Purísima.|m: Sin pecado concebida. Padre, hace un mes que me confesé.|pc: Cuéntame, hijo, sin miedo.|m: Le grité a mi hermano muchas veces. Dije una mentira. Y falté a Misa por ver el futbol.|pc: ¿Te duele haberlo hecho?|m: Sí, padre.|pc: Jesús está contento de que vengas. De penitencia, reza un Padre Nuestro y juega con tu hermano.
 + Las palabras que perdonan
 Después de tu acto de contrición, el sacerdote extiende la mano sobre ti y dice:
 >cita Yo te absuelvo de tus pecados en el nombre del Padre, y del Hijo, y del Espíritu Santo. | La absolución
@@ -84,7 +84,7 @@ Si te da vergüenza y **escondes** un pecado grave, es como ir al doctor y no de
 >antes Lo escondo: 🤐 Me quedo con el peso|😟 No tengo paz || Lo digo: 🕊️ Descanso|😊 Salgo feliz
 + El secreto mejor guardado
 El sacerdote **nunca** puede contar lo que oyó. Ni a tus papás, ni a la policía, ni a nadie. Cuentan que san Juan Nepomuceno prefirió morir antes que romper ese secreto.
->escena templo|pr@34"Lo que me dices queda entre Dios y tú."|m@66
+>escena templo|pc@34"Lo que me dices queda entre Dios y tú."|m@66
 Ese secreto obliga al sacerdote, **no a ti**. Tú puedes platicarles a tus papás todo lo que quieras.
 +h La hoja arrugada
 ¿Para qué sirve la penitencia, si ya me perdonaron?
@@ -124,7 +124,7 @@ Antes del Evangelio, con el pulgar te haces tres cruces pequeñas. No las hagas 
 >flujo 🧠 En la frente: que yo la entienda|👄 En los labios: que yo la cuente|❤️ En el pecho: que yo la guarde
 +p ¿Por qué me pongo de pie?
 Si llegara a tu casa alguien muy importante, te levantarías. En el Evangelio es **Jesús** quien habla. Por eso nos ponemos de pie y cantamos «¡Aleluya!».
->escena templo|pr@50"Lectura del santo Evangelio…"|📖@62,34,40|m@20|l@34|ab@80
+>escena templo|pm@50"Lectura del santo Evangelio…"|📖@62,34,40|m@20|l@34|ab@80
 + Lo que sigue
 >flujo 🗣️ Homilía: el sacerdote nos explica|🙋 Credo: decimos juntos en qué creemos|🤲 Oración de los fieles: pedimos por todo el mundo
 ¿Oíste una palabra que no entendiste en la homilía? Guárdala y **pregúntala** al salir.
@@ -142,7 +142,7 @@ En la canasta va el pan. ¿Y tú qué llevas? Pon en el altar cosas que nadie ve
 >tarjetas 📚 Mi esfuerzo: la tarea que me costó|😢 Mi dolor: cuando me sentí solo|😊 Mi alegría: lo que me salió bien|🤝 Mi familia: con nombre y todo
 + Con los ángeles
 El **Santo** lo cantan los ángeles en el Cielo. El profeta Isaías los oyó: «¡Santo, Santo, Santo es el Señor!». En ese momento, el Cielo y tu parroquia cantan juntos.
->escena templo|an@14,96,60|an@86,96,60|m@32|pr.arriba@50|l@68
+>escena templo|an@14,96,60|an@86,96,60|m@32|pm.arriba@50|l@68
 =2
 + Mira las manos del sacerdote
 >flujo 👐 Extiende las manos: pide que venga el Espíritu Santo|🍞 «Esto es mi Cuerpo»: ¡ya es Jesús!|🙌 Levanta la Hostia: la adoro|🍷 «Este es el cáliz de mi Sangre»|🔔 Suena la campana: silencio
@@ -153,7 +153,7 @@ No cambió lo que **parece**. Cambió lo que **es**. La Iglesia le puso un nombr
 No. Murió **una sola vez**. En la Misa ese mismo amor se hace presente para que tú también estés ahí.
 >tiempo Jueves Santo 🍞 «Tomen y coman»|Viernes Santo ✝️ Da su vida en la cruz|Domingo 🌅 ¡Resucita!|Hoy ⛪ En cada Misa, tú también estás ahí
 + Lo que contestamos
->dialogo pr: Este es el Misterio de la fe.|m: Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!
+>dialogo pm: Este es el Misterio de la fe.|m: Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!
 En una sola frase caben el **pasado**, el **presente** y el **futuro**: murió, vive y volverá.
 :v 🍞 consagración = cuando el pan y el vino se convierten en Jesús; 🎁 ofertorio = cuando presentamos los dones; 🧎 adorar = reconocer que Él es Dios
 #2pc14
@@ -177,13 +177,13 @@ Acabas de recibir a Jesús. No voltees a ver la ropa de los demás. ¡Está **co
 >flujo 🧎 Lo adoro: «Señor mío y Dios mío»|💛 Le doy gracias: por mi familia, por mi vida|🤲 Le pido: por quien está enfermo o triste|🎁 Le ofrezco: mi semana
 +p ¿Y si todavía no puedo comulgar?
 Tu deseo también le gusta a Jesús. En muchas parroquias los niños pasan con los **brazos cruzados** y el padre los bendice. Y puedes hacer una comunión espiritual: «Jesús, ven a mi corazón».
->escena templo|pr.saluda@36"Dios te bendiga."|l.reza@62
+>escena templo|pm.saluda@36"Dios te bendiga."|l.reza@62
 :v 🕊️ paz de Cristo = el perdón que nos damos antes de comulgar; 🐑 Cordero de Dios = Jesús, que dio su vida por nosotros; 🙏 amén = «así es, lo creo»
 #2pc15
 =1
 + Una cruz dibujada en el aire
 El sacerdote levanta la mano y hace una **cruz** grande. Tú la dibujas sobre ti al persignarte. ¡Es la misma cruz!
->escena templo|pr.saluda@50"La bendición de Dios todopoderoso…"|m.reza@24|l.reza@76
+>escena templo|pm.saluda@50"La bendición de Dios todopoderoso…"|m.reza@24|l.reza@76
 Bendecir es **decir bien** de alguien. Cuando Dios bendice, lo que dice se cumple.
 =2
 + La noticia viaja
@@ -201,15 +201,15 @@ No hace falta un discurso. Se lleva así:
 =1
 +p ¿Por qué tengo que contestar?
 Imagina que en tu cumpleaños todos te hablan y tú no dices nada. La Misa es una **conversación**: si te quedas callado, falta tu voz.
->dialogo pr: El Señor esté con ustedes.|l: Y con tu espíritu.|t.duda: ¿Por qué «tu espíritu»?|mt: Le pedimos al Espíritu Santo que ayude al sacerdote en lo que va a hacer. Es algo muy grande.
+>dialogo pm: El Señor esté con ustedes.|l: Y con tu espíritu.|t.duda: ¿Por qué «tu espíritu»?|mt: Le pedimos al Espíritu Santo que ayude al sacerdote en lo que va a hacer. Es algo muy grande.
 =2
-=3 >dialogo pr: Levantemos el corazón.|m: Lo tenemos levantado hacia el Señor.|pr: Demos gracias al Señor, nuestro Dios.|m: Es justo y necesario.
+=3 >dialogo pm: Levantemos el corazón.|m: Lo tenemos levantado hacia el Señor.|pm: Demos gracias al Señor, nuestro Dios.|m: Es justo y necesario.
 + ¿Cómo se levanta un corazón?
 No es con las manos. Es dejar de pensar en otras cosas y mirar a **Dios**.
 >antes Corazón distraído: 🎮 El videojuego|🍕 ¿Qué vamos a comer?|🥱 ¿Ya mero? || Corazón levantado: ✝️ Jesús está aquí|💛 Gracias por mi vida
 + El gran Amén
 El sacerdote eleva la Hostia y el cáliz, y dice: «Por Cristo, con él y en él…». Entonces toda la iglesia responde el **Amén más importante** de la Misa.
->escena templo|pr.arriba@50|m@18"¡Amén!"|ab@32|l@70|pa@86
+>escena templo|pm.arriba@50|m@18"¡Amén!"|ab@32|l@70|pa@86
 * En los primeros siglos lo decían con tanta fuerza que san Jerónimo lo comparó con un **trueno**.
 =4
 + El soldado que asombró a Jesús
@@ -328,7 +328,7 @@ En el pueblito de Ars, en Francia, un campesino pasaba mucho rato frente al Sagr
 Eso también es **rezar**. Con un buen amigo no siempre hacen falta las palabras.
 + Jesús sale a la calle
 En la fiesta de **Corpus Christi**, Jesús Eucaristía recorre las calles en procesión. En México, ese día se venden **mulitas** hechas con hojas de maíz.
->escena pueblo|pr.carga@44|✨@44,40,96|m.reza@20|l.reza@66|🫏@84,44
+>escena pueblo|pb.carga@44|[host]@44,40,62|m.reza@20|l.reza@66|🫏@84,44
 :v 🕯️ lámpara del Sagrario = avisa que Jesús está ahí; ☀️ custodia = donde se pone la Hostia para adorarla; 🎉 Corpus Christi = «Cuerpo de Cristo»; 🙏 comunión espiritual = decirle a Jesús que quiero recibirlo
 #2pc19
 =1
@@ -338,7 +338,7 @@ Roma, hace unos 1,770 años. Estaba **prohibido** ser cristiano. Tarsicio, un mu
 Le pegaron para que la soltara. No la soltó. Prefirió dar su vida antes que dejar que se burlaran de **Jesús**. Hoy es patrono de los monaguillos.
 + Imelda no quería esperar
 Imelda vivía con unas monjas en Bolonia, Italia. Le decían: «Todavía eres muy chica para comulgar». Un día, mientras rezaba, una Hostia quedó **brillando** sobre ella. El sacerdote entendió y le dio la Comunión.
->escena templo|s.hinca@50|✨@50,36,104|re.reza@22|pr@80
+>escena templo|s.hinca@50|✨@50,36,104|re.reza@22|pb@80
 Es la patrona de los niños que hacen su **Primera Comunión**. ¡Es tu patrona!
 + Carlo y su computadora
 >tiempo 1991 👶 Nace Carlo Acutis|A los 7 años 🍞 Primera Comunión; ya nunca quiere faltar a Misa|A los 11 💻 Empieza a juntar milagros de la Eucaristía para una página de internet|2006 🌟 Muere de leucemia, a los 15|2025 😇 El Papa León XIV lo declara santo
@@ -498,7 +498,7 @@ Pues… vuelves a empezar. Los santos no son los que nunca se caen: son los que 
 =2
 + Un monaguillo en acción
 >tabla 🔎 Qué hace|💡 Cuándo||🕯️ Lleva los cirios|al empezar y en el Evangelio||🏺 Acerca el vino y el agua|en las ofrendas||🔔 Toca la campana|en la Consagración||🪣 Ayuda a lavar las manos del padre|antes de la Plegaria
->escena templo|pr@50|m.carga@30|🕯️@40,40|t.carga@72|🔔@62,26
+>escena templo|pm@50|m.carga@30|🕯️@40,40|t.carga@72|🔔@62,26
 Muchos sacerdotes empezaron así, de niños, ayudando en el **altar**.
 +h Mi tarjeta de compromiso
 >prueba 📇 una tarjeta, 🖍️ colores|Escribe: «Jesús, con tu ayuda, yo voy a…».|Escribe solo **tres** cosas.|Fírmala y pégala junto a tu cama.|Cada primero de mes, revísala con tus papás.||Se cumple mejor lo que se escribe.||Un plan pequeño que cumples vale más que uno enorme que olvidas.

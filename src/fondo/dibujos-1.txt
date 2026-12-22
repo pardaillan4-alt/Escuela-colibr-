@@ -186,9 +186,9 @@ pc33 No mentirás >escena casa|m.triste@30"Mamá, yo lo rompí."|ma@64"Gracias p
 pc34 Mortal y venial >tabla 💔 Mortal|🩹 Venial||¿Qué tan grave?: mucho|menos||La amistad con Dios: se rompe|se enfría||¿Qué hago?: confesarme antes de comulgar|pedir perdón y mejorar
 pc35 La mayor es la caridad >tarjetas ✝️ Fe: creo en Dios|⚓ Esperanza: confío en llegar al Cielo|❤️ Caridad: amo. ¡La más grande!
 pc35 Los actos >leer Lo digo con el corazón|Dios mío, **creo** en ti.|Dios mío, **espero** en ti.|Dios mío, **te amo** sobre todas las cosas.
-pc36 El sello del Espíritu >escena templo|pr.senala@38=El obispo|l.reza@60|🕊️@50,34,124
-pc8 Un secreto sagrado >escena templo|pr@32"Lo que me dices se queda con Dios."|m@68
+pc36 El sello del Espíritu >escena templo|ob.senala@38=El obispo|l.reza@60|🕊️@50,34,124
+pc8 Un secreto sagrado >escena templo|pc@32"Lo que me dices se queda con Dios."|m@68
 pc37 Acto de contrición >escena templo|m.reza@50
-pc38 La Unción de los enfermos >escena consultorio|ma.reza@28|pr.senala@50|ao.sentado@74
+pc38 La Unción de los enfermos >escena consultorio|ma.reza@28|pc.senala@50|ao.sentado@74
 pc11 Un truco para memorizar >flujo 📖 Leo la oración|🙈 La digo sin ver|👨‍👩‍👧 Alguien me la toma|💪 ¡Ya me la sé!
 pc40 El Avemaría >escena casa|an@30"Dios te salve, María…"|vm.reza@68
