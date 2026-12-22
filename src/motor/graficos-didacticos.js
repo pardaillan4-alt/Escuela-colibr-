@@ -30,7 +30,7 @@ function iluG(e,x,y,w){let m=String(e).match(/^\[([\w-]+)(?:\.([\w-]+))?\]$/);
 const gdEsc=s=>String(s==null?"":s).replace(/&(?!\w+;|#\d+;)/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 /* **negritas** y _cursivas_; los pictogramas dentro del texto también se dibujan */
 /* las cuentas no se parten al cambiar de renglón: «10 − 6 = 4» */
-const nbEq=s=>String(s).replace(/([\d▢?½¼¾)%])(\*{0,2}|<\/?b>)? ([+−×÷=<>]|&[lg]t;) (?=(?:\*\*|<b>)?[$\d▢?½¼¾(])/g,"$1$2\u00a0$3\u00a0");
+const nbEq=s=>String(s).replace(/(\d) (?=\d{3}(?!\d))/g,"$1\u00a0").replace(/(\d) (?=(?:k?g|[kcm]?m[²³]?|ml|L|ha)(?![\wáéíóúñ]))/g,"$1\u00a0").replace(/([\d▢?½¼¾)%])(\*{0,2}|<\/?b>)? ([+−×÷=<>]|&[lg]t;) (?=(?:\*\*|<b>)?[$\d▢?½¼¾(])/g,"$1$2\u00a0$3\u00a0");
 function gdMd(s){return ilText(nbEq(gdEsc(s)).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[\s(«¿¡])_([^_]+?)_(?=[\s).,;:»?!]|$)/g,"$1<i>$2</i>"))}
 /* cambia los pictogramas del texto (fuera de las etiquetas) por dibujos en línea */
 function ilText(h){return String(h).replace(/(<[^>]*>)|([^<]+)/g,(m,t,x)=>t||x.replace(IL_EM,e=>/^[0-9#*]$|^[©®™↔▪▫◾◽]/.test(e)?e:ilu(e,"in")).replace(/\[([a-z-]+)\]/g,(q,k)=>typeof ART!=="undefined"&&ART[k]?ilu(q,"in"):q))}

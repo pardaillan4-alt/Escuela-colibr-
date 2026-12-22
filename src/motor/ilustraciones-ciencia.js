@@ -12,4 +12,6 @@ urano:'<ellipse cx="32" cy="32" rx="6" ry="31" fill="none" stroke="#7fa9b8" stro
 neptuno:P("ne","#3a62d4",'<path d="M4 22q14-6 26 0t30-2M6 44q16 6 28 0t26 2" stroke="#6b90f2" stroke-width="4.500" stroke-linecap="round" fill="none"/><ellipse cx="25" cy="33" rx="7" ry="4.500" fill="#22409a"/><path d="M34 30q8-3 16 0M16 40q6 2 12 0" stroke="#fff" stroke-width="2.500" stroke-linecap="round" fill="none" opacity=".85"/>'),
 pluton:P("pl","#d6bd9a",'<path d="M32 50C14 38 18 24 27 25C31 25 32 29 32 30C32 29 34 25 39 25C48 26 50 38 32 50Z" fill="#fff3df"/><path d="M4 34Q14 30 16 40Q12 52 22 60H0Z" fill="#8f6a4a"/><circle cx="46" cy="16" r="4" fill="#b9976e"/>'),
 sol:'<g stroke="#ffb02e" stroke-width="4" stroke-linecap="round"><path d="M32 3v7M32 54v7M3 32h7M54 32h7M11.500 11.500l5 5M47.500 47.500l5 5M52.500 11.500l-5 5M16.500 47.500l-5 5"/></g><circle cx="32" cy="32" r="18" fill="#ffd24a"/><circle cx="32" cy="32" r="18" fill="none" stroke="#ff9d1e" stroke-width="2"/><path d="M22 26q5-6 12-6" stroke="#fff6c8" stroke-width="3.500" stroke-linecap="round" fill="none"/>'
-})})();
+});
+/* rayitas para contar: [rayauno] … [rayacinco] */
+["uno","dos","tres","cuatro","cinco"].forEach((n,i)=>{ART["raya"+n]=Array.from({length:Math.min(i+1,4)},(_,k)=>`<path d="M${14+k*12} 12V52" stroke="#2f5fb0" stroke-width="5" stroke-linecap="round"/>`).join("")+(i===4?'<path d="M4 46L60 18" stroke="#d9434e" stroke-width="5" stroke-linecap="round"/>':"")})})();
