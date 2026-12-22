@@ -1,0 +1,194 @@
+// Dibujos nuevos para páginas de 1.º que solo tenían una fila de emojis: «id Título >gráfico»
+// — Matemáticas
+m63 Muchos y pocos >picto =¿Dónde hay más?|🐑 Borregos 8|🐄 Vacas 2|🫙 En el frasco 0
+m63 Tantos como >escena salon|m@9|🪑@20,40|l@33|🪑@44,40|t@57|🪑@68,40|s@81|🪑@92,40
+m63 Todos tienen su lugar >escena casa|hb@11|hb@24|hb@37|je@51=Jesús|hb@65|hb@78|hb@91
+m1 Contar cosas revueltas >antes Revueltas: 🍎🍐🍎|🍌🍎🍐 || Separadas: 🍎🍎🍎 tres|🍐🍐 dos|🍌 uno
+m38 ¡Míralo de un vistazo! >dados 1|2|3|4|5|6
+m38 Los dedos de la mano >formula 🖐️ 5 + ✌️ 2 = 7
+m38 Dios te conoce >escena campo|je.saluda@28"¡Te conozco por tu nombre!"|m.arriba@60|l@80
+m39 Números en casa >tarjetas ⏰ El reloj|📅 El calendario|🏷️ Los precios|📺 La tele
+m39 Números en la iglesia >tarjetas 📖 Juan 3, 16: capítulo y versículo|✝️ 14 estaciones del Viacrucis|🎵 El número del canto|🕯️ 4 velas de Adviento
+m40 Paso a paso hacia Dios >escena campo|m.corre@20|👣@38,26|👣@52,26|⛪@80,96
+m18 Ordinales en la vida >flujo 🥇 Primero|🥈 Segundo|🥉 Tercero
+m18 ¿Desde dónde se cuenta? >escena calle|⛪@11,96|m@31=1.º|l@46=2.º|t@61=3.º|s@76=4.º|bb@91=5.º
+m18 Los últimos serán los primeros >escena campo|je.senala@24"Los últimos serán los primeros."|m@52|t@68|ao@84
+m69 ¿Dónde los vemos? >tarjetas 🕰️ Relojes antiguos: XII|📖 Capítulos: IV|🏛️ Los siglos: XXI|⛪ Los Papas: León XIV
+m69 Los Papas y sus números >tabla ⛪ Papa|🔢 Quiere decir||Juan Pablo **II**|el segundo Juan Pablo||Benedicto **XVI**|el decimosexto Benedicto||León **XIV**|el decimocuarto León
+m20 Calcular a ojo >picto =¿Cuántos crees que hay?|🍬 Dulces 12
+m20 Estimar en la vida >tarjetas 🫓 ¿Alcanzan las tortillas?|⛪ ¿Cuántos hay en la Misa?|🥄 ¿Cuánta azúcar le pongo?
+m22 ¿Qué es un patrón? >patron 🔴🔵|🔴🔵|🔴🔵
+m22 Patrones de sonidos y movimientos >patron 👏🦶|👏🦶|👏🦶
+m22 Patrones en la creación >tarjetas 🌗 Día y noche|🦓 Las rayas de la cebra|🌻 Los pétalos de la flor|🍂 Las cuatro estaciones
+m22 El día y la noche >patron 🌅🌃|🌅🌃|🌅🌃
+m21 Repartir los dones >formula 🎵 Cantar + 🤝 Ayudar + 📖 Enseñar = ⛪ La Iglesia
+m47 Un triángulo de familia >enlace 8=3+5
+m65 Dios sostiene todo en orden >escena prado|di@50,66,104|🌳@14,80|🐑@32,40|🌻@68,44|m.arriba@86
+m45 Completar lo que falta >escena campo|je.carga@26=Jesús|🍞@41,28|🐟@52,24|m.carga@66|l@82
+m46 Quitar lo que estorba >antes Quito: 😠 el enojo|🛋️ la flojera || Queda lugar para: ❤️ el amor|😊 la alegría
+m53 Doble y mitad en la vida >sino =El doble/La mitad|👨‍👩‍👧 Para 4 personas: 2 panes|👨‍👩‍👧‍👦 Para 8 personas: 4 panes||🥖 Un pan completo|✂️ Entre dos: medio para cada uno
+m64 Grupos con lo mismo >grupos 3x2 🫔
+m64 Los discípulos de dos en dos >escena campo|hb@12|jb@22|hb@44|hb@55|hb@78|jb@88
+m68 ¿Y si sobra? >repartir 7/3 🍬
+m68 La primera comunidad >escena casa|hb.carga@22|mb@38|🍞@51,28|jb@64|mb.carga@80
+m70 Partir el pan >escena casa|hb@20|je.carga@42=Jesús|🍞@55,28|hb@70|hb@86
+m71 Juntos estamos completos >fraccion c 4/4
+m25 Juntar tres grupos >picto =En la canasta|🍞 Panes 3|🥐 Conchas 2|🥖 Bolillos 4
+m26 La balanza justa >balanza 5=5
+m27 Hacer las cosas con inteligencia >escena campo|je.senala@26"Sencillos como palomas."|🕊️@52,28,108|m.piensa@74
+m8 Inventa tu problema >trama Inicio: En la mesa había 5 tamales.|Nudo: Llegaron 3 más.|Desenlace: ¿Cuántos hay ahora?
+m50 Agregar >barra 9 personas|6 ya estaban|3 llegaron
+m50 Sumarse a lo bueno >escena pueblo|m.carga@20|l.carga@36|t.saluda@54|ma@72|🧺@87,38
+m51 Separar >barra 10 frutas|4 mangos|6 plátanos
+m28 ¿Cuántos menos? >compara Ana 8|Luis 5|3 menos
+m28 Dibuja para entender >compara Arriba 6|Abajo 4|2 de diferencia
+m28 No compararse con envidia >escena parque|m.arriba@30"¡Qué padre bici!"|🚲@52,50|t@74
+m41 Las diez vírgenes >escena noche|mb.carga@16|🪔@25,24|mb.carga@38|🪔@47,24|mb.carga@60|🪔@69,24|je@87
+m43 Pequeñas cosas que suman >formula 😊 Una sonrisa + 🤝 Un favor + 🤗 Un abrazo = 🌟 ¡Algo grande!
+m66 Cuentas que rezan >arreglo 5x10 🌹
+m42 Los que vinieron antes que nosotros >escena casa|ao@18=abuelo|pa@40=papá|m@60=yo|bb@80=el que sigue
+m24 La corona de Adviento >flujo 🕯️ Faltan 4|🕯️🕯️ Faltan 3|🕯️🕯️🕯️ Faltan 2|🕯️🕯️🕯️🕯️ Falta 1|👶 ¡Navidad!
+m24 Esperar con alegría >escena belen|vm.reza@30=María|jo@70=José
+m48 Poner cada cosa en su lugar >flujo ⛪ Primero: Dios|👨‍👩‍👧 Segundo: mi familia|📚 Tercero: el estudio|⚽ Cuarto: el juego
+m49 Revisar antes de entregar >escena noche|m.reza@48"¿Qué hice bien hoy?"
+m31 Derecha e izquierda >escena liso|👈@20,40,60=izquierda|m.reza@50|👉@80,40,60=derecha
+m31 Jesús es el Camino >escena campo|je.senala@30"Yo soy el Camino."|m@58|l@74
+m75 Contar las cuadras >barras =Cuadras|🔴 Camino rojo 4|🔵 Camino azul 6
+m75 El camino estrecho >escena campo|m.corre@24|🪨@44,22|je.saluda@66|🚪@84,80
+m32 Líneas rectas y curvas >sino =Rectas/Curvas|📏 La orilla de la regla|🚪 La orilla de la puerta||🌈 El arcoíris|🌊 Las olas
+m32 Formas en la naturaleza >fig hexagono: panal de abejas|circulo: la Luna llena|triangulo: una montaña
+m32 El orden de la creación >tarjetas ❄️ Copo de nieve: seis puntas|🌻 Girasol: semillas en espiral|🐚 Caracol: una espiral perfecta
+m12 Figuras en el templo >fig circulo: el rosetón|rectangulo: la ventana|triangulo: la Santísima Trinidad
+m72 Comparar tamaños >pares 🐘 elefante=grande|🐜 hormiga=pequeña|🪵 tronco=grueso|🌿 ramita=delgada
+m72 Ordenar de pequeño a grande >escala pequeño>grande|🐜 Hormiga|🐭 Ratón|🐱 Gato|🐘 Elefante
+m56 El triángulo de la Trinidad >esquema trinidad
+m57 Huellas de los cuerpos >fig cubo: huella cuadrada|cilindro: huella redonda
+m57 Las piedras vivas >escena pueblo|m.carga@18|🧱@29,24|⛪@54,104|l.carga@78|🧱@89,24
+m58 ¿Qué es la simetría? >simetria 🦋 mariposa|❤️ corazón|⛪ iglesia
+m58 Simetría en tu cuerpo >simetria m Mateo|l Lucía|t Toño
+m73 Mosaicos >mosaico AYAYAYAY/YAYAYAYA/AYAYAYAY/YAYAYAYA
+m13 Largo y corto >escala corto>largo|🖍️ Crayola|✏️ Lápiz|🐍 Serpiente
+m13 Alto y bajo, pesado y ligero >sino =Más/Menos|🦒 Jirafa: más alta|🍉 Sandía: más pesada||🐕 Perro: más bajo|🪶 Pluma: más ligera
+m13 Medir con el cuerpo >tarjetas ✋ Cuartas|👣 Pasos|📎 Clips
+m13 La regla >regla 8 ✏️
+m13 Medir con la regla >regla 6 🖍️
+m54 Medir con lo que tenemos >tarjetas 🖐️ Cuarta: la mano abierta|🦶 Pie|👣 Paso|🤗 Brazada: los brazos abiertos
+m54 Medir con clips o lápices >arreglo 1x9 📎
+m54 ¿Por qué da diferente? >sino =Con la mano de papá/Con mi mano|🖐️🖐️🖐️ La mesa mide 4||✋✋✋✋ La misma mesa mide 6
+m55 Una medida para todos >regla 1 🫘
+m55 Medir con justicia >escena mercado|ca@30"¡Kilo completo!"|⚖️@51,44|ma@72
+m76 Una medida más grande >barras =Centímetros|📏 Mi regla 30|🚶 Un metro 100
+m76 Las medidas del Templo >escena israel|ry.senala@22=Salomón|🏛️@62,112
+m33 ¿Qué pesa más? >sino =Pesadas/Ligeras|🍉 Sandía|🪨 Piedra||🪶 Pluma|🍃 Hoja
+m33 Grande no siempre es pesado >pares 🎈 globo grande=pesa poquito|🪨 piedra chica=pesa mucho
+m33 El kilo >tarjetas 🫓 Tortillas: 1 kilo|🫘 Frijol: 1 kilo|👶 Recién nacido: unos 3 kilos
+m33 Llevar las cargas unos de otros >escena campo|m.carga@38|🧺@50,46|l.carga@62
+m34 Lleno, vacío y a la mitad >vasos 1=lleno|1/2=a la mitad|0=vacío
+m34 ¿Dónde cabe más? >escala cabe menos>cabe más|☕ Taza|🪣 Cubeta|🛁 Tina
+m34 El litro >tarjetas 🥛 Cartón de leche: 1 litro|🫙 Garrafón de agua: 20 litros
+m34 Las tinajas de Caná >escena casa|vm@10|je.senala@25"Llénenlas de agua."|🏺@44,44|🏺@55,44|🏺@66,44|🏺@77,44|🏺@88,44|🏺@96,44
+m74 La superficie >sino =Planas/Curvas|📄 Hoja|🪟 Ventana||⚽ Pelota|🍎 Manzana
+m74 Cubrir con amor >escena casa|ma.carga@42"Te perdono, mi amor."|s.triste@60
+m36 Mañana, tarde y noche >flujo 🌅 Mañana: a la escuela|☀️ Tarde: comer y jugar|🌙 Noche: cenar, rezar y dormir
+m36 Ofrecer el día a Dios >tiempo Al despertar 🌅 Te ofrezco este día|En el día ☀️ Estás conmigo|Al dormir 🌙 Gracias y perdón
+m35 El año tiene 12 meses >tarjetas ❄️ Enero|💛 Febrero|🌱 Marzo|🐣 Abril|💐 Mayo|☀️ Junio|🌧️ Julio|🏖️ Agosto|🔔 Septiembre|🍂 Octubre|🕯️ Noviembre|🎄 Diciembre
+m14 Mañana, tarde y noche >flujo 🌅 Mañana: a la escuela|☀️ Tarde: comer y jugar|🌙 Noche: cenar, rezar y dormir
+m14 ¿Cuánto dura? >escala poquito>mucho|🤧 Un estornudo|🪥 Lavarme los dientes|⛪ La Misa|🚌 Un viaje
+m60 Una hora con Jesús >escena noche|je.reza@26=Jesús|hb.dormido@54|hb.dormido@70|hb.dormido@86
+m52 La ofrenda de la viuda >escena templo|mb@34|🪙@46,22|🪙@53,22|je.senala@74"Ella dio más que todos."
+m37 ¿Qué es clasificar? >picto =Juntos por color|🔴 Rojos 3|🔵 Azules 2|🟡 Amarillos 4
+m37 ¿Cuál no pertenece? >sino =Son frutas/No es fruta|🍎 Manzana|🍌 Plátano|🍇 Uvas||🚗 Coche
+m37 Cada cosa en su lugar >arbol =🌍 La creación|🌊 Agua: 🐟 peces, 🐳 ballenas|☁️ Cielo: 🐦 aves, 🦋 mariposas|🌱 Tierra: 🐄 vacas, 🦁 leones
+m61 Contar a los que faltan >escena campo|je.senala@14|🐑@34,36|🐑@47,36|🐑@60,36|🐑@73,36|🐑@88,36=¡aquí está!
+m62 Más o menos probable >picto =En la bolsa|🔴 Rojas 8|🟢 Verdes 2
+// — Español
+e17 ¿Dónde hay letras? >tarjetas 🪧 Letreros|📖 Libros|🥣 Cajas de cereal|✉️ Cartas y recados
+e18 Mi nombre empieza así >escena campo|je.saluda@30"¡Sofía!"|s.arriba@62
+e19 La fe >escena casa|je@30"Dichosos los que creen sin ver."|hb.sorpresa@70=Tomás
+e23 ¡Ojo! >pares ≠ 🌊 enorme=mar: 3 letras|🐜 chiquita=hormiga: 7 letras
+e9 Palabras que dicen una idea >escena casa|🐈@38,64|🥛@60,36=leche
+e25 Orden y claridad >antes Pegadas: 😵 Jesústeama || Separadas: 😊 Jesús te ama
+e26 Hablar con Dios >escena casa|l.reza@44"Jesús, te quiero."|🕯️@70,34
+e27 De izquierda a derecha >leer Así caminan tus ojos ➡️|El sol sale temprano.|El gallo canta fuerte.|Yo despierto feliz.
+e28 Un descanso >flujo ✍️ Escribo la idea|⚫ Pongo el punto|😌 Descanso|✍️ Sigo
+e31 Verbos de amor >tarjetas ❤️ amar|🤝 perdonar|🤲 ayudar|🍞 compartir|🙏 orar
+e32 Palabras bonitas >escena parque|m@30"¡Qué valiente eres!"|l@66"¡Y tú, qué amable!"
+e33 Hombre y mujer los creó >escena prado|di@50,72,102|m@30|l@70
+e38 El Rosario >arreglo 5x10 🌹
+e42 ¿Qué es una adivinanza? >dialogo l: Blanca por dentro, verde por fuera. Si quieres que te lo diga, **espera**.|m.duda: ¿Una sandía?|l: ¡No! Escúchala otra vez.|m.sorpresa: Es… ¡**pera**!
+e43 Hablar con claridad >escena salon|t@36"Tres tristes tigres…"|mt@70
+e44 La sal de la tierra >palabra =La sal está escondida|[sal]ero|[sal]ado|en[sal]ada
+e45 Los dichos >escena campo|pa.carga@30"Al que madruga, Dios lo ayuda."|m@62
+e46 Cantar y jugar >escena parque|m.arriba@20|l.arriba@36|t.arriba@52|s.arriba@68|bb@84
+e49 Los dibujos cuentan >escena bosque|m.sorpresa@34|🦌@64,64
+e51 La creación en orden >flujo 💡 La luz|☁️ El cielo y el mar|🌳 Las plantas|☀️ El Sol y la Luna|🐟 Peces y aves|👫 Los animales y nosotros
+e52 ¿Qué es una leyenda? >escena noche|ao.sentado@28"Cuentan que hace mucho…"|m.sentado@56|l.sentado@74
+e53 La historieta >esquema historieta
+e54 Muchos libros >escena biblioteca|m@38|l@60|📚@80,42
+e55 Hecho a imagen de Dios >escena casa|🪞@36,76|s@60"¡Gracias, Dios mío!"
+e59 Para avisar >escena parque|🪧@32,92|m.senala@62"¡Cuida el agua!"
+e60 Dónde las encontramos >esquema periodico
+e61 Escuchar >escena casa|ab.sentado@32"Cuando yo era niña…"|l.sentado@64
+// — Ciencias
+c12 Hecho a imagen de Dios >escena casa|🪞@34,76|l@58"¡Gracias, Dios!"
+c13 Cuidar el templo >antes Mi cuerpo: 🧼 limpio|💪 cuidado || Es templo del: 🕊️ Espíritu Santo
+c14 Dios descansó >flujo 🌍 Seis días: Dios crea|7️⃣ El séptimo: descansa y bendice|⛪ Mi domingo: descanso con Él
+c17 El pan de cada día >flujo 🌧️ Dios manda la lluvia|🧑‍🌾 El campesino siembra|👩‍🍳 Alguien cocina|🙏 Yo doy gracias
+c24 Admirar la obra de Dios >escena campo|t.senala@32|🔍@48,34,38|🦋@62,34,60|🌻@78,48
+c20 Dios cuida >escena prado|di@50,66,104|m.carga@24|🌱@36,26|l@76
+c22 Jesús es la luz >escena noche|m@22|je.saluda@48"Yo soy la luz del mundo."|l@76
+// — Historia y Cívica
+h15 Fiestas con Dios >escena pueblo|pa@22|ma@40|m.arriba@58|l.arriba@74|🎉@90,40
+h17 Amar al prójimo >escena calle|m.carga@28|🧺@40,30|ab@54"¡Gracias, hijo!"|t.saluda@78
+v1 Hijo amado de Dios >escena campo|je.saluda@30"Te he llamado por tu nombre."|m@64
+v2 Jesús también sintió >tarjetas 😊 Se alegró con los niños|😢 Lloró por su amigo Lázaro|😠 Se enojó al ver negocio en el Templo
+v11 La verdad nos hace libres >escena casa|t@32"Fui yo. Perdón."|pa@66"Gracias por decirme la verdad."
+v5 Dejen que los niños vengan a mí >escena campo|m.corre@20|l@36|je.saluda@52"Dejen que vengan a mí."|t@70|s@85
+v7 San Miguel y tu ángel >escena casa|an@36=Mi ángel|l.dormido@66
+// — Religión
+r13 La familia que reza >escena casa|pa.reza@16|ma.reza@32|je@50=Jesús|m.reza@68|l.reza@82
+r13 Los diez leprosos >picto =¿Quién regresó a dar gracias?|🚶 Se fueron 9|🙏 Regresó 1
+r15 Dios no se rinde >escena prado|hb.triste@26=Adán|mb.triste@42=Eva|di@74,62,104
+r16 La promesa >escena campo|vb.arriba@28=Noé|🌈@66,96,56
+r17 Padre en la fe >escena noche|vb.arriba@40=Abraham
+r18 Dios saca bien del mal >escena israel|ry.saluda@30=José|hb@58|hb@72|hb@86
+r19 Dios libera >antes El pecado: ⛓️ Me amarra || Jesús: 🕊️ Me hace libre
+r20 El Señor es mi pastor >escena campo|jb@28=David|🐑@50,38|🐑@64,38|🐑@78,38
+r21 Dios da otra oportunidad >flujo 😔 Me equivoco|🙏 Pido perdón|🤗 Dios me perdona|🔁 Vuelvo a empezar
+r22 Rezar siempre >escena casa|hb.reza@36=Daniel|🦁@62,56|🦁@82,56
+r23 La Epifanía >escena belen|ry@14|ry@28|ry@42|vm@72=María
+r24 En la casa de mi Padre >escena templo|vb@24|jb.senala@48=Jesús a los 12|vb@74
+r25 Jesús en mi barca >escena playa|je@26=Jesús|m@44|⛵@74,92
+r26 Jesús busca a todos >escena israel|je.saluda@26"¡Zaqueo, baja!"|🌳@66,112|hb.sorpresa@66,60,72
+r27 Las palmas benditas >escena israel|m.arriba@14|🌿@25,34|🫏@46,56|je@60=Jesús|l.arriba@80|🌿@91,34
+r29 Santificar el tiempo >ciclo =📅 Mi año con Jesús|🎄 Navidad|🌿 Semana Santa|🎉 Pascua|🕊️ Pentecostés|🌹 Guadalupe
+r30 Santa Teresita >escena campo|re@36=Santa Teresita|🌹@58,34|🌹@70,40|🌹@82,34
+// — Primera Comunión
+pc13 ¿Cómo sabemos que Dios existe? >escena prado|di@50,66,104|🌳@14,84|🌸@32,34|🐦@70,26,84|m.arriba@86
+pc14 Ángel de mi guarda >escena casa|an@34=Mi ángel|l.reza@62
+pc2 Adán y Eva >escena bosque|hb@28=Adán|mb@44=Eva|🦌@68,56|🐇@86,30
+pc2 Pecado mortal y venial >sino =Mortal/Venial|💔 Rompe la amistad con Dios|⚠️ Es grave, lo sé y lo quiero||🩹 La lastima, pero no la rompe|📉 Es algo más leve
+pc15 Dios no nos abandonó >flujo 🍎 El pecado|💔 Se rompe la amistad|✨ Dios promete un Salvador|👶 ¡Llega Jesús!
+pc19 El mandamiento nuevo >escena casa|hb@13|hb@28|je@48"Ámense como yo los he amado."|hb@70|hb@85
+pc20 El Viacrucis >escena israel|vm.reza@22=María|✝️@46,118|mb.reza@66|m.reza@84
+pc21 ¡Aleluya! >escena campo|mb.arriba@26=María Magdalena|je.saluda@56=Jesús vive|🌅@86,44,90
+pc22 Ven, Espíritu Santo >escena casa|hb.reza@22|vm.reza@48=María|hb.reza@74|🕊️@36,34,118
+pc24 Todos tenemos misión >tarjetas 👨‍👩‍👧 Papás y mamás|👩‍🏫 Maestros|👩‍⚕️ Doctores|🧒 ¡Los niños también!
+pc24 Rezar por ellos >escena campo|je.senala@26"Pidan trabajadores para la cosecha."|🌾@52,52|🌾@64,52|pr@84
+pc26 Mi santo >escena templo|m.reza@40"San Mateo, ruega por mí."|😇@68,50,64
+pc27 La resurrección de la carne >escena campo|ao.arriba@22|je.saluda@46=Jesús|m@66|ab.arriba@84
+pc29 Amar a mis papás >escena casa|m.carga@24|ma@42|pa@60|l@78
+pc30 No matarás >escena parque|bb@14|m@28|ma@46|ao@64|ab@82
+pc31 Mi cuerpo es un regalo >antes Por fuera: 🧒 Mi cuerpo || Por dentro: 🕊️ Templo del Espíritu Santo
+pc31 Bienaventurados los limpios de corazón >escena campo|je.senala@28"Dichosos los limpios de corazón."|l@62|m@78
+pc32 Respetar lo ajeno >escena salon|t@28"¿Me prestas tu lápiz?"|✏️@49,26,44|s@70"¡Sí, toma!"
+pc33 No mentirás >escena casa|m.triste@30"Mamá, yo lo rompí."|ma@64"Gracias por la verdad."|🏺@88,36
+pc34 Mortal y venial >tabla 💔 Mortal|🩹 Venial||¿Qué tan grave?: mucho|menos||La amistad con Dios: se rompe|se enfría||¿Qué hago?: confesarme antes de comulgar|pedir perdón y mejorar
+pc35 La mayor es la caridad >tarjetas ✝️ Fe: creo en Dios|⚓ Esperanza: confío en llegar al Cielo|❤️ Caridad: amo. ¡La más grande!
+pc35 Los actos >leer Lo digo con el corazón|Dios mío, **creo** en ti.|Dios mío, **espero** en ti.|Dios mío, **te amo** sobre todas las cosas.
+pc36 El sello del Espíritu >escena templo|pr.senala@38=El obispo|l.reza@60|🕊️@50,34,124
+pc8 Un secreto sagrado >escena templo|pr@32"Lo que me dices se queda con Dios."|m@68
+pc37 Acto de contrición >escena templo|m.reza@50
+pc38 La Unción de los enfermos >escena consultorio|ma.reza@28|pr.senala@50|ao.sentado@74
+pc11 Un truco para memorizar >flujo 📖 Leo la oración|🙈 La digo sin ver|👨‍👩‍👧 Alguien me la toma|💪 ¡Ya me la sé!
+pc40 El Avemaría >escena casa|an@30"Dios te salve, María…"|vm.reza@68

@@ -168,7 +168,7 @@ Dios no los abandonó. Ese mismo día prometió que nacería alguien que vencer�
 =1
 + Un barco sin mar
 Imagina a Noé construyendo un barco enorme… ¡lejos del mar y sin una nube en el cielo! Sus vecinos se reían de él. Pero Noé **confiaba** en Dios.
->dialogo ca: ¡Noé! ¿Para qué quieres un barco aquí?|ao: Dios me lo pidió.|ca: ¡Estás loco! Ni siquiera está lloviendo.|ao: Yo le creo a Dios, aunque ustedes se rían.
+>dialogo hb[Un vecino]: ¡Noé! ¿Para qué quieres un barco aquí?|vb[Noé]: Dios me lo pidió.|hb[Un vecino]: ¡Estás loco! Ni siquiera está lloviendo.|vb[Noé]: Yo le creo a Dios, aunque ustedes se rían.
 + ¿Qué tan grande era el arca?
 Era más larga que una cancha de futbol y tenía **tres pisos**.
 >capas 🐦 Tercer piso: ventanas, aves y luz|👨‍👩‍👧 Segundo piso: Noé, su esposa, sus tres hijos y sus nueras|🐘 Primer piso: los animales grandes y la comida
@@ -194,7 +194,7 @@ Caminó más de **1 500 kilómetros**, con camellos, ovejas y toda su familia.
 >dialogo t.duda: ¿Y si se perdía?|pa: Dios iba con él. ¿Te acuerdas cuando aprendiste a nadar?|t: Sí. Me aventé porque tú estabas en el agua.|pa: Eso es la **fe**: aventarte porque confías en quien te espera.
 ~2 Tantos como las estrellas
 Una noche Dios sacó a Abraham de su tienda y le dijo: «Mira el cielo y cuenta las estrellas, si puedes. Así de grande será tu familia». Abraham ya era viejito y **no tenía hijos**. Pero le creyó a Dios.
->escena noche|ao.senala@30"¡No las puedo contar!"
+>escena noche|vb.senala@34"¡No las puedo contar!"
 + La risa de Sara
 Un día de mucho calor, Abraham recibió a tres visitantes. Les lavó los pies y les dio de comer. Uno le dijo: «Dentro de un año, Sara tendrá un hijo». Sara, que ya era abuelita de edad, **se rio** detrás de la cortina.
 >flujo 😂 Sara se ríe: «¿Un bebé a mi edad?»|💬 El visitante contesta: «¿Hay algo imposible para Dios?»|👶 Al año nace Isaac: ¡su nombre quiere decir «risa»!
@@ -230,7 +230,7 @@ El faraón tenía miedo de que los israelitas fueran muchos y mandó matar a los
 Dios cuidó a Moisés porque tenía **una misión** para él.
 + La zarza que no se quemaba
 Ya grande, Moisés cuidaba ovejas en el desierto. Vio un arbusto en llamas que **no se quemaba**. Se acercó y oyó la voz de Dios: «Quítate las sandalias. He visto sufrir a mi pueblo. Ve y libéralo».
->dialogo ca.duda: ¿Yo, Señor? Yo no sé hablar bien.|ao: Dios le contestó: «Yo estaré contigo».
+>dialogo vb[Moisés]: ¿Yo, Señor? Yo no sé hablar bien.|di: Yo estaré contigo.
 Dios no llama a los que ya pueden todo: **ayuda** a los que llama.
 ~2 El mar se abre
 El faraón dijo que no. Dios mandó diez señales muy fuertes, las **plagas**, y por fin los dejó salir. Pero se arrepintió y los persiguió con su ejército hasta la orilla del mar.
@@ -245,7 +245,7 @@ Caminaron **cuarenta años**. Dios nunca los dejó solos:
 =1
 + El más chiquito de ocho
 Dios mandó al profeta Samuel a buscar un nuevo rey en Belén. El papá de David le presentó a sus hijos, todos altos y fuertes. Dios decía: «Ese no».
->dialogo ao: ¿No tienes más hijos?|pa: Falta el más chico, David. Está cuidando las ovejas…|ao: ¡Tráelo! Ese es el que Dios eligió.
+>dialogo vb[Samuel]: ¿No tienes más hijos?|hb[Jesé]: Falta el más chico, David. Está cuidando las ovejas…|vb[Samuel]: ¡Tráelo! Ese es el que Dios eligió.
 Dios dijo: «El hombre mira la apariencia, pero yo miro el **corazón**».
 + David contra Goliat
 >tabla 🧒 David|🗿 Goliat||Tamaño: un muchacho|casi tres metros||Armas: una honda y cinco piedras|espada, lanza y escudo||Ropa: de pastor|armadura de bronce||Confiaba en: Dios|su fuerza
@@ -289,7 +289,7 @@ Otros consejeros le tenían **envidia**. No le encontraban ningún error, así q
 >dialogo s.duda: ¿Por qué no cerró la ventana y ya?|ma: Porque no quería avergonzarse de Dios.|s: ¿Y a mí me puede dar pena?|ma: A veces, por ejemplo al persignarte en un restaurante. Daniel nos enseña que no hay por qué esconderse.
 ~2 En el foso de los leones
 Echaron a Daniel a un hoyo lleno de leones hambrientos y taparon la entrada con una piedra. El rey no pudo dormir. Al amanecer **corrió** a ver qué había pasado.
->dialogo pa: ¡Daniel! ¿Tu Dios pudo salvarte?|ao: ¡Sí, mi rey! Dios mandó a su ángel y les cerró la boca a los leones.
+>dialogo ry: ¡Daniel! ¿Tu Dios pudo salvarte?|hb[Daniel]: ¡Sí, mi rey! Dios mandó a su ángel y les cerró la boca a los leones.
 Lo sacaron y **no tenía ni un rasguño**. El rey ordenó que todos respetaran al Dios de Daniel.
 + Yo también puedo ser valiente
 >sino 🙏 Rezar aunque otros se rían|✋ No reírme de chistes malos|🗣️ Decir la verdad aunque me cueste|⛪ Ir a Misa aunque haya partido||🙈 Esconder mi cruz|🤐 Callarme cuando se burlan de alguien
@@ -307,7 +307,7 @@ Como iba a ser la mamá de Jesús, Dios la cuidó desde el primer momento de su 
 =2
 + María cuida a sus hijos: las bodas de Caná
 En una boda **se acabó el vino**. ¡Qué pena para los novios! María se dio cuenta antes que nadie y se lo dijo a Jesús.
->dialogo ma: Jesús, ya no tienen vino.|pa: …|ma: Hagan lo que Él les diga.
+>dialogo vm[María]: Hijo, ya no tienen vino.|je: Todavía no llega mi hora.|vm[María]: Hagan lo que Él les diga.
 Jesús convirtió el agua en vino: fue su **primer milagro**. María sigue haciendo lo mismo: ve lo que nos falta y se lo cuenta a Jesús.
 =3
 + Entiende el Ave María
@@ -361,7 +361,7 @@ La fiesta se llama **Epifanía**, que quiere decir «se muestra»: Jesús se mue
 #r24
 ~1 Un niño como tú
 Jesús era Dios, y también fue un niño **de verdad**: aprendió a caminar, se raspó las rodillas, jugó con sus amigos y tuvo hambre y sueño.
->escena israel|pa.carga@22=san José|m.carga@42=Jesús|ma@66=María
+>escena israel|jo.carga@22=San José|jb.carga@44=Jesús|vm@70=María
 >tabla ☀️ Mañana|🌤️ Tarde|🌙 Noche||Jesús: ayudaba en el taller|jugaba y aprendía a leer las Escrituras|rezaba los salmos con su familia
 +p ¿Por qué pasó 30 años escondido?
 De todos los años que vivió Jesús, ¡**treinta** los pasó en casa! Solo tres los dedicó a predicar.
@@ -426,11 +426,11 @@ Desde hace dos mil años, la Iglesia es como esa barca. Ha pasado muchas torment
 >sino =Lo que tenía/Lo que le faltaba|💰 Mucho dinero|🏠 Casa grande|👗 Ropa cara||🤝 Amigos|😌 Paz|❤️ La amistad de Dios
 + Un señor trepado en un árbol
 Cuando supo que venía Jesús, corrió. Pero había mucha gente y él era chaparrito. Entonces hizo algo que un señor importante nunca haría: ¡se **trepó** a un árbol como un niño!
->escena israel|🌳@24,96|pa@48|l@64|ab@78
+>escena israel|🌳@20,100|je@46=Jesús|mb@64|vb@78|jb@90
 No le importó que se rieran. Lo que más quería era **ver a Jesús**.
 ~2 «Hoy voy a tu casa»
 Jesús pudo pasar de largo. Pero se detuvo, miró hacia arriba y lo llamó **por su nombre**.
->dialogo pa: ¡Zaqueo, baja pronto! Hoy tengo que quedarme en tu casa.|ca.sorpresa: ¿En **mi** casa? ¡Claro que sí, Señor!|ma: ¿Cómo va a comer con ese ladrón?
+>dialogo je: ¡Zaqueo, baja pronto! Hoy tengo que quedarme en tu casa.|hb.sorpresa[Zaqueo]: ¿En **mi** casa? ¡Claro que sí, Señor!|mb[La gente]: ¿Cómo va a comer con ese ladrón?
 La gente se enojó. Pero Jesús había venido justamente a **buscar al que estaba perdido**.
 + Zaqueo cambia de verdad
 Nadie lo regañó. El cariño de Jesús lo cambió por dentro, y se le notó por fuera:

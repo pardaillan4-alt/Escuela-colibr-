@@ -1,0 +1,3 @@
+/* Lista las páginas de explicación cuyo único dibujo es una fila de emojis. Uso: node herramientas/fondo/soloemojis.js [materia…] */
+const c=require('./cargar.js')();const A=process.argv.slice(2);
+for(const s of c.SUBJ){if(A.length?!A.includes(s.id):0)continue;for(const u of s.units)for(const l of u.ls){if(l.isReto)continue;c.fdExpand(l);(l.learn||[]).forEach((p,i)=>{const v=p.v;if(!v)return;const L=v.t==='combo'?v.x:[v];if(L.length&&L.every(x=>x.t==='emo'||x.t==='big'&&!/[0-9A-Za-zÁ-ú]/.test(String(x.x||x.s||''))))console.log(s.id,l.id+':'+(i+1),'|',p.h||p.t||'','|',JSON.stringify(v).slice(0,90),'|',String(p.p||p.b||'').replace(/<[^>]+>/g,'').slice(0,150))})}}

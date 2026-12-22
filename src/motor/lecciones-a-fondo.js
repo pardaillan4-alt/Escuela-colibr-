@@ -3,6 +3,7 @@
    Al abrir una lección se arman sus páginas. Formato (una línea = un bloque):
      =3            la página 3 que ya existía va aquí           =3 >gráfico   …con un dibujo nuevo
      ~3 Título     se reescribe la página 3 (conserva su dibujo si no se da otro)      -3   se quita la página 3
+     @ Título >gráfico     la página que se llama así lleva un dibujo nuevo (también sirve para la de fe y la de vida)
      + Título      página nueva    +p ¿Por qué?   +c Cuento   +o Errores comunes   +s ¿Sabías que…?   +e Otro ejemplo   +h Haz la prueba   +m Muévelo tú (simulador)
      texto · - lista · * dato curioso · ! mal | bien · ? pregunta | respuesta · >gráfico
      :v 🦠 microbio = ser vivo muy chiquito; higiene = …      (página «Palabras nuevas») */
@@ -13,6 +14,7 @@ function fdParse(txt){const out=[];let pg=null;const add=b=>{if(!pg){pg={k:"f",h
   if((m=ln.match(/^=(\d+)(?:\s+>?([\s\S]+))?$/))){out.push({ref:+m[1]-1,nv:m[2]});pg=null}
   else if((m=ln.match(/^~(\d+)(?:\s+([\s\S]+))?$/))){pg={ref:+m[1]-1,re:1,k:"f",h:m[2]||"",b:[]};out.push(pg)}
   else if((m=ln.match(/^-(\d+)$/)))out.push({del:+m[1]-1});
+  else if((m=ln.match(/^@\s*(.+?)\s+>([\s\S]+)$/))){out.push({tit:m[1],nv:m[2]});pg=null}
   else if((m=ln.match(/^:v\s+([\s\S]+)$/))){out.push({k:"v",h:"Palabras nuevas",b:[{voc:m[1].split(";").map(x=>x.trim()).filter(Boolean).map(x=>{const q=x.match(/^([^=]+)=\s*([\s\S]+)$/),it=gdItem(q?q[1]:x);return[it.i[0]||"",it.t,q?q[2].trim():""]})}]});pg=null}
   else if((m=ln.match(/^\+([pcosehfm])?\s+([\s\S]+)$/))){pg={k:m[1]||"f",h:m[2],b:[]};out.push(pg)}
   else if(ln[0]===">")add({g:ln.slice(1).trim()});
@@ -25,8 +27,12 @@ function fdParse(txt){const out=[];let pg=null;const add=b=>{if(!pg){pg={k:"f",h
 const fdPage=x=>({h:gdMd(x.h),p:"",fd:1,k:x.k,v:{t:"fdo",k:x.k,b:x.b}});
 /* ¿qué páginas son de explicación? las que van antes del pizarrón, el ejemplo, la vida diaria, la infografía o la fe */
 const fdTail=p=>p.fe||p.info||(p.v&&/^(piz|paso|vida|mision)$/.test(p.v.t));
+const fdTit=h=>strip(String(h||"")).replace(/\s+/g," ").trim().toLowerCase();
 function fdExpand(l){if(!l||l._fd||!l.learn)return;l._fd=1;try{
- l.learn.forEach(p=>{if(p.p&&/\d/.test(p.p))p.p=nbEq(p.p)});const old=l.learn,raw=FDX[l.id];let k0=old.findIndex(fdTail);if(k0<0)k0=old.length;let ex=old.slice(0,k0),tail=old.slice(k0);
+ l.learn.forEach(p=>{if(p.p&&/\d/.test(p.p))p.p=nbEq(p.p)});let raw=FDX[l.id];
+ /* dibujos nuevos por título */
+ if(raw&&raw.includes("@")){const T=fdParse(raw).filter(x=>x.tit);if(T.length){l.learn=l.learn.map(p=>{const t=T.find(x=>fdTit(x.tit)===fdTit(p.h));return t?{...p,v:{t:"gd",x:t.nv}}:p});raw=raw.split("\n").filter(x=>!/^@/.test(x)).join("\n")}}
+ const old=l.learn;let k0=old.findIndex(fdTail);if(k0<0)k0=old.length;let ex=old.slice(0,k0),tail=old.slice(k0);
  if(raw){const X=fdParse(raw),del=new Set(X.filter(x=>x.del!=null).map(x=>x.del)),ref=new Set(X.filter(x=>x.ref!=null).map(x=>x.ref)),used=new Set(),seq=[],vo=[],eg=[],hz=[];
   const flush=n=>{for(let i=0;i<Math.min(n,ex.length);i++)if(!used.has(i)&&!del.has(i)&&!ref.has(i)){used.add(i);seq.push(ex[i])}};
   if(!ref.size)flush(ex.length);

@@ -456,3 +456,8 @@ button.lh-pg svg{width:16px;height:16px}
 .gd-termo svg{display:block;width:100%;max-width:440px;margin:0 auto;height:auto}.eqtm{cursor:pointer}
 .gd-maya{display:flex;flex-direction:row;flex-wrap:wrap;gap:9px;justify-content:center}.gn.gmy{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;flex:1 1 84px;width:auto;max-width:120px;padding:12px 8px 9px;border-radius:15px;background:var(--chip)}.gmy svg{width:80px}.gmy b{font:800 20px/1 var(--display);color:color-mix(in srgb,var(--sc) 86%,var(--ink))}.gmy small{font:400 14px/1.25 var(--body);color:var(--ink);text-align:center}
 .gd-ilusion{display:flex;flex-direction:column;gap:11px}.gd-ilusion svg{width:100%;height:auto;border-radius:18px}.gd-ilusion>.eqg .il{width:24px}
+.mpz{fill:#6b5a35;font-family:var(--display);font-weight:700;letter-spacing:.06em;opacity:.62;pointer-events:none}.mpz.ag{fill:#1f5f8f;font-style:italic;letter-spacing:.02em;opacity:.85}
+.gd-dados,.gd-simetria,.gd-vasos{display:flex;flex-direction:row;flex-wrap:wrap;gap:10px;justify-content:center}
+.gn.gdd,.gn.gsi,.gn.gva{display:flex;flex-direction:column;align-items:center;gap:6px;width:auto;flex:1 1 86px;max-width:130px;padding:10px 6px;border-radius:15px;background:var(--chip)}
+.gdd svg{width:62px}.gdd b{font:800 21px/1 var(--display);color:color-mix(in srgb,var(--sc) 86%,var(--ink))}.gsi svg{width:min(100%,104px)}.gva svg{width:66px}.gsi span,.gva span{font:600 15.5px/1.2 var(--display);color:var(--ink);text-align:center}
+.gd-mosaico svg{display:block;margin:0 auto;height:auto;border-radius:8px}

@@ -28,7 +28,7 @@ Las tres Personas hacen todo juntas, porque son un solo Dios.
 =4
 +c San Agustín y el niño de la playa
 Cuentan que san Agustín caminaba por la playa tratando de entender la Trinidad. Vio a un niño que llevaba agua del mar a un hoyito con una concha.
->escena playa|pr@26|m.senala@54"¡Voy a meter todo el mar aquí!"|🐚@76,30
+>escena playa|pr@26=San Agustín|m.senala@56"¡Voy a meter todo el mar aquí!"|🐚@80,30
 —¡Eso es imposible! —le dijo Agustín.
 —Más imposible es que tú metas a Dios **completo** en tu cabeza —contestó el niño.
 + La Trinidad está en mi día
@@ -191,7 +191,7 @@ Casi no podía hablar. Pero dijo palabras que valen oro:
 >pares 💗 «Padre, perdónalos»=perdona a quienes lo clavaron|🚪 «Hoy estarás conmigo en el Paraíso»=al ladrón arrepentido|🌹 «Ahí tienes a tu madre»=nos regala a María|✅ «Todo está cumplido»=terminó su misión
 +p ¿Le dolió, si era Dios?
 Sí, y muchísimo, porque también era **hombre de verdad**. Pudo bajarse de la cruz, pero no quiso: se quedó **por ti**.
->escena israel|✝️@50,120|ma.reza@30=María|t.triste@70=Juan
+>escena israel|✝️@50,120|vm.reza@28=María|jb.triste@72=Juan
 ? ¿Qué hago cuando veo una cruz? | Le puedo decir: «Gracias, Jesús, por quererme tanto». Cada cruz es una carta de amor.
 :v 🌳 Pasión = los sufrimientos de Jesús por nosotros; ⛰️ Calvario = el monte donde murió; 🩸 redimir = rescatar pagando un precio muy alto
 #pc21
@@ -201,7 +201,7 @@ Sí, y muchísimo, porque también era **hombre de verdad**. Pudo bajarse de la 
 Los apóstoles estaban muertos de miedo. Después de verlo, dieron **la vida** por decir que era cierto.
 +c Los dos amigos de Emaús
 Dos discípulos caminaban tristes. Un desconocido se les unió y les explicó la Biblia. Al llegar, lo invitaron a cenar. ¡Cuando **partió el pan** lo reconocieron!
->escena campo|ao@24"¿Quién será?"|pa.triste@38|pr.saluda@54=Jesús|🏠@86,60
+>escena campo|hb.triste@20|hb.triste@36"¿Quién será?"|je.saluda@58=Jesús|🏠@88,64
 Por eso sabemos que a Jesús lo encontramos en el **pan partido**: la Misa.
 =2
 +p ¿Por qué se fue al Cielo?
@@ -570,7 +570,7 @@ Pon tu mano abierta y piensa con cada dedo:
 =6
 + El abrazo de regreso
 Jesús explicó la confesión con un papá que **corre** a abrazar a su hijo. No le preguntó cuánto gastó: mandó hacer una fiesta.
->escena campo|pa.arriba@34"¡Hijo mío!"|t.triste@56"Perdón, papá"|🏠@86,60
+>escena campo|vb.arriba@30"¡Hijo mío!"|jb.triste@56"Perdón, papá."|🏠@88,64
 Cada vez que te confiesas hay **fiesta en el Cielo**.
 :v 💗 contrición = dolor por haber ofendido a Dios; 🔒 sigilo = el secreto de la confesión, que el padre nunca rompe; ✨ absolución = cuando Dios perdona por medio del sacerdote
 #pc37

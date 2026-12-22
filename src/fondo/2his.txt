@@ -261,7 +261,7 @@ Se cuenta la **verdad** completa: lo malo y también lo bueno que vino después.
 =2
 + Doce frailes descalzos
 En 1524 llegaron doce franciscanos. Venían **caminando** desde Veracruz, con ropa vieja y sin zapatos. Los indígenas decían «¡motolinía!», que en náhuatl quiere decir **pobre**. A fray Toribio le gustó tanto que se lo puso de nombre.
->dialogo re: ¿Qué quiere decir «motolinía»?|ca: Quiere decir «el que es pobre».|re: Entonces así me llamaré de hoy en adelante.
+>dialogo fr[Fray Toribio]: ¿Qué quiere decir «motolinía»?|in[Un indígena]: Quiere decir «el que es pobre».|fr[Fray Toribio]: Entonces así me llamaré de hoy en adelante.
 + Amigos que dejaron huella
 >tabla ✝️ Quién|💛 Qué hizo||Fray Pedro de Gante|fundó una escuela con música, pintura y oficios||Vasco de Quiroga, «Tata Vasco»|hospitales y pueblos en Michoacán; enseñó un oficio a cada pueblo||Fray Bernardino de Sahagún|escribió todo lo que los indígenas sabían, para que no se perdiera||Fray Bartolomé de las Casas|los defendió ante el rey
 + Un convento por dentro
@@ -294,7 +294,7 @@ La tilma está hecha de fibra de maguey. Normalmente dura unos **veinte años**.
 * En 1921 pusieron una bomba escondida entre flores frente a la imagen. Se dobló un crucifijo de metal, pero a la Virgen no le pasó **nada**.
 + San Juan Diego
 Fue un indígena sencillo que caminaba kilómetros para ir a Misa. En 2002, san **Juan Pablo II** lo declaró santo, en la Basílica.
->escena campo|ca.reza@32=Juan Diego|🌹@62,34|🌹@70,40|🌹@78,34
+>escena campo|in.reza@32=San Juan Diego|🌹@62,34|🌹@70,40|🌹@78,34
 Dios escogió al más humilde para la tarea más grande.
 +h Mi tilma
 >prueba 👕 una tela o papel de estraza, 🖍️ colores|Recorta una tilma de papel.|Dibuja adentro lo que hoy te da miedo o te preocupa.|Encima pega rosas de papel.|Reza un Ave María y dile: «Tú eres mi mamá».||La puedes poner junto a tu cama.||Ella nos sigue diciendo: «¿No estoy yo aquí?».
@@ -308,6 +308,7 @@ Porque Francia **invadió** España y metió preso al rey. Aquí muchos pensaron
 >causas 👑 Francia encierra al rey|😠 Muchas injusticias|📚 Ideas de libertad >> 🔔 El Grito de Dolores >> 🇲🇽 México libre en 1821
 =2
 + La noche del Grito
+>escena pueblo|jf@14=Josefa|🔔@40,40,96|hg.arriba@42"¡Viva la Virgen de Guadalupe!"|in.arriba@64|iw.arriba@78|ca.arriba@91
 El plan era para octubre, ¡pero los descubrieron! Doña Josefa, encerrada en su cuarto, golpeó el piso con el **tacón** para avisar.
 >flujo 👩 Josefa avisa|🐎 Un mensajero cabalga toda la noche|🔔 Hidalgo toca la campana de su iglesia|🗣️ ¡Viva la Virgen de Guadalupe! ¡Muera el mal gobierno!
 + El camino de Hidalgo
@@ -316,7 +317,7 @@ En **Guadalajara** ordenó que se acabara la **esclavitud**.
 =3
 + El abrazo que terminó la guerra
 Vicente Guerrero (insurgente) e Iturbide (del ejército del rey) eran enemigos. En 1821 se pusieron de acuerdo.
->dialogo pa: Ya hubo demasiada sangre. ¿Y si luchamos juntos?|ca: Si es por la independencia, la patria es primero.
+>dialogo co[Iturbide]: Ya hubo demasiada sangre. ¿Y si luchamos juntos?|mr[Guerrero]: Si es por la independencia, la patria es primero.
 Unieron sus ejércitos y se llamaron **Trigarante**, por tres garantías:
 >tarjetas ⚪ Blanco: la religión católica|🟢 Verde: la independencia|🔴 Rojo: la unión de todos
 ¡Son los colores de nuestra **bandera**!
@@ -337,7 +338,7 @@ De joven fue **arriero**: llevaba mulas cargadas por los caminos. Después se hi
 Pedía que no hubiera esclavos, que el pobre viviera mejor y que se celebrara el **12 de diciembre**.
 + Leona, la joven del correo secreto
 Era una muchacha rica de la Ciudad de México. Mandaba cartas en **clave** y dinero a los insurgentes. La descubrieron, la encerraron… ¡y se escapó!
->dialogo l: Me piden los nombres de mis amigos.|mt: ¿Y los vas a decir?|l: **Nunca**. Un amigo no traiciona.
+>dialogo jf[Leona]: Me piden los nombres de mis amigos.|iw[Una amiga]: ¿Y los vas a decir?|jf[Leona]: **Nunca**. Un amigo no traiciona.
 + Un niño también ayudó
 **Narciso Mendoza** tenía unos doce años. En Cuautla, cuando el enemigo iba a entrar, disparó un cañón y lo detuvo. Le dicen el «Niño Artillero».
 +p ¿Los héroes no se equivocaban?
@@ -356,7 +357,7 @@ La que tenemos hoy se firmó en **1917**.
 + David contra Goliat
 El ejército francés era el más famoso del mundo. Los mexicanos eran menos y con armas viejas. ¡Y ganaron!
 >barras =Miles de soldados en Puebla|🇫🇷 Franceses 6|🇲🇽 Mexicanos 4
->dialogo pa: General Zaragoza, son más que nosotros.|ca: Ellos son los primeros soldados del mundo. Pero nosotros somos los primeros **hijos de México**.
+>dialogo in[Un soldado]: General Zaragoza, son más que nosotros.|bj[Zaragoza]: Ellos son los primeros soldados del mundo. Pero nosotros somos los primeros **hijos de México**.
 En 1867, por fin, los franceses se fueron.
 =3 >flujo ⛰️ Castillo de Chapultepec: era un colegio militar|⚔️ 1847: llega el ejército de Estados Unidos|🛡️ Los cadetes no huyen|🇲🇽 Seis jóvenes dan la vida
 + Más fechas para la bandera
