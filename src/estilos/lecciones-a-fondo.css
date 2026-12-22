@@ -218,10 +218,10 @@ button.lh-pg svg{width:16px;height:16px}
 .gv-h{display:flex;justify-content:space-between;padding:0 8px;font:800 17px var(--display)}
 .gv-h b:first-child{color:var(--mat)}.gv-h b:last-child{color:var(--esp)}
 .gd-venn{gap:4px}
-.gv{position:relative;display:grid;grid-template-columns:35% 30% 35%;align-items:center;min-height:216px}
+.gv{position:relative;display:grid;grid-template-columns:33.500% 33% 33.500%;align-items:center;min-height:216px}
 .gv>svg{position:absolute;inset:0;width:100%;height:100%}
 .gd .va{fill:color-mix(in srgb,var(--mat) 20%,transparent);stroke:var(--mat);stroke-width:2.500}.gd .vb{fill:color-mix(in srgb,var(--esp) 18%,transparent);stroke:var(--esp);stroke-width:2.500}
-.gv-c{position:relative;padding:14px 7px 14px 15px;font-size:15px;line-height:1.28}.gv-c:last-child{padding:14px 15px 14px 7px}.gv-c.m{padding:8px 3px}
+.gv-c{position:relative;padding:14px 4px 14px 13px;font-size:15px;line-height:1.25}.gv-c:last-child{padding:14px 13px 14px 4px}.gv-c.m{padding:8px 5px}
 .gv-c ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;text-align:center}
 .gv-c em{display:block;text-align:center;font:800 14px var(--display);font-style:normal;margin-bottom:7px;color:var(--civ)}
 /* árbol */
