@@ -155,7 +155,7 @@ button.lh-pg svg{width:16px;height:16px}
 .gth b{font:800 17px/1.2 var(--display);color:color-mix(in srgb,var(--k) 88%,var(--ink))}
 .gth .gm{background:color-mix(in srgb,var(--card) 78%,transparent)}
 .gtl{padding:7px 12px 0;text-align:center;font:700 14.500px var(--body);color:var(--soft);border-top:1.500px solid var(--line)}
-.gtc{padding:7px 9px 11px;text-align:center;font-size:16.500px;line-height:1.36;display:flex;flex-direction:column;align-items:center;gap:4px}
+.gtc{padding:7px 9px 11px;text-align:center;font-size:16.500px;line-height:1.36;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
 .gtc+.gtc{border-left:1.500px solid var(--line)}
 .gtr:not(.hd)+.gtr:not(.hd){border-top:1.500px solid var(--line)}
 .gtr:not(.hd)+.gtr .gtc,.gtr.hd+.gtr .gtc{padding-top:11px}
