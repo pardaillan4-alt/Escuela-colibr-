@@ -123,7 +123,7 @@ Casi la **mitad** vive en América. ¡Y en África cada año son muchos más!
 =3
 + ¿Y si el pie dijera «no me importa el ojo»?
 San Pablo se divierte imaginando un cuerpo peleado consigo mismo.
->dialogo t[El ojo]: Yo soy el importante. No necesito a la mano.|l[La mano]: ¿Ah, sí? ¿Y quién te va a sacar la basurita?|m[El pie]: Yo cargo a todos y ni me voltean a ver.|je[La cabeza]: Todos son míos. Si uno sufre, sufrimos **todos**.
+>dialogo 👁️[El ojo]: Yo soy el importante. No necesito a la mano.|✋[La mano]: ¿Ah, sí? ¿Y quién te va a sacar la basurita?|🦶[El pie]: Yo cargo a todos y ni me voltean a ver.|je[La cabeza]: Todos son míos. Si uno sufre, sufrimos **todos**.
 Por eso, si un niño católico tiene hambre en Haití, nos duele **a nosotros**.
 +p ¿Y las iglesias que no son católicas?
 Hay cristianos que se **separaron** hace siglos: ortodoxos y protestantes. Aman a Jesús y muchos están bautizados. Son nuestros hermanos. Jesús pidió que fuéramos **uno**, y por eso rezamos cada enero por la unidad.
