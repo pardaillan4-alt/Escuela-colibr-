@@ -1615,3 +1615,327 @@ Si alguien te hace **daño**, perdonar no quiere decir aguantar. Díselo a un ad
 +h Un renglón que cuesta
 >prueba papel, lápiz, cinco minutos de silencio|Escribe en grande: [[as we forgive]].|Piensa en **alguien**. No escribas su nombre: Dios ya sabe.|Reza un Padrenuestro por esa persona. Uno solo.||Tal vez no sientas nada especial. Está bien: perdonar se decide antes de sentirse.||Mañana, otro. Así se afloja un nudo.
 :v 🍞 [[daily]] = de cada día; 🚧 [[to trespass]] = ofender, meterse; 🧲 [[temptation]] = tentación; 🛡️ [[to deliver]] = librar; 😈 [[evil]] = mal
+
+#en25
++c El espía de la barda
+Jack decidió ser espía. Tiene una libreta, una lupa y un sombrero de su papá que le tapa los ojos. Su primera misión: vigilar a **Lucía**.
+>escena barda|jk.piensa@18,84="[[She walks… she stops…]]"|l.feliz@60|🥐@74,28,56
+«Informe secreto —escribe—: [[She goes to the bakery. She buys bread. She eats one on the way home!]]». En eso, una sombra cae sobre la libreta. Es Lucía. Y está leyendo.
+=1
+=2
+=3
++m Lo que hace cada quien
+>sim tres moves
++ Una sola letra
+Con [[I, you, we, they]] el verbo va solito. Con [[he, she, it]] se le pega una **s**, como una sombra.
+>tabla =¿Con s o sin s?|Quién|Qué hace||[[I]]|[[work]]||[[you, we, they]]|[[work]]||[[he, she, it]]|[[work**s**]]
+>vagones She=ella:q|plays=toca:v|the guitar=la guitarra:c|on Fridays=los viernes:t
++ La máquina de las s
+>fabrica =¿Cómo sale?|play>plays=juega=vocal antes de la y: solo s=no:plaies,playes|study>studies=estudia=la y se vuelve i=no:studys,studyes|go>goes=va=termina en o: lleva es=no:gos,goies|watch>watches=ve=termina en ch: lleva es=no:watchs,watchies|have>has=tiene=¡cambia toda!=no:haves,haveses
++ Tres sonidos
+La s del final no siempre suena igual. Pon la mano en tu garganta: si **vibra**, es zzz.
+>clasifica =[[sss]]/[[zzz]]/[[iz]]|🍽️ [[eats]]=1|⚽ [[plays]]=2|📺 [[watches]]=3|😴 [[sleeps]]=1|🏃🏽 [[runs]]=2|🧼 [[washes]]=3
++m El informe secreto
+>charla barda||l@28|jk@74||l.duda: What are you writing, Jack?=¿Qué escribes, Jack?||jk.sorpresa: Nothing! It's a secret.=¡Nada! Es un secreto.||l.feliz: Read it to me, please.=Léemelo, por favor.||jk: Lucía sings in the shower. She laughs a lot.=Lucía canta en la regadera. Se ríe mucho.||l.sorpresa: And what else?=¿Y qué más?||jk.feliz: She waits for my sister every day. She never says no.=Espera a mi hermana todos los días. Nunca dice que no.
++ Detective de lectura
+>pista en: Does Mr. Ruiz have a dog?|Mr. Ruiz lives in a small house.|He wakes up early and drinks coffee.|+He buys dog food every Saturday.|He works in the garden.||He buys dog food every Saturday. He has a dog!
++o ¡Ojo!
+! [[My dad work here.]] | [[My dad work**s** here.]]
+! [[She haves two cats.]] | [[She **has** two cats.]]
+! [[He can swims.]] | [[He can swim.]] Con [[can]], la s se queda en casa.
++e Marta y María
+>cuento =Two sisters||hogar|mb.saluda@24|rt@44|je.feliz@74::Jesus visits two sisters, Martha and Mary.=Jesús visita a dos hermanas, Marta y María.||hogar|mb.corre@40|🍲@60,34|🧹@80,54::Martha cooks. She cleans. She runs everywhere!=Marta cocina. Limpia. ¡Corre por todos lados!||hogar|rt.sentado@34|je.sentado.feliz@66::Mary sits near Jesus and listens.=María se sienta cerca de Jesús y escucha.||hogar|mb.duda@24|je.saluda@54|rt.feliz@80::Jesus says: Martha, you worry about many things. Mary chooses the best part.=Jesús dice: Marta, te preocupas por muchas cosas. María escogió la mejor parte.
++s El tiempo de lo que siempre es verdad
+Este presente no es solo para hoy. Sirve para lo que pasa **siempre**: [[The sun rises.]] [[Water boils.]] Y para la frase más importante que vas a leer en inglés:
+>vagones God=Dios:q|loves=ama:v|you=a ti:c
+No dice «te amó» ni «te va a amar si te portas bien». [[Loves]]. Con s. **Siempre**.
++h Espía de lo bueno
+>prueba una libreta, un día completo|Escoge a alguien de tu casa, sin decirle nada.|Apunta cinco cosas **buenas** que hace: [[My mom wakes up first. She makes breakfast. She sings.]]|En la noche, léele el informe.||Va a poner una cara que no se te va a olvidar.||Hay gente haciendo cosas buenas todo el día. Falta quien las **vea**.
+:v 🕵🏽 [[spy]] = espía; 📋 [[report]] = informe; 🏠 [[neighbor]] = vecino; 🚶🏽 [[on the way]] = en el camino; 😂 [[to laugh]] = reír
+
+#en26
++c Un papelito en la frente
+Van en la camioneta a Puebla. Dos horas de camino. Mr. Kelly reparte papelitos: cada quien se pega uno en la frente **sin verlo**. Dice qué animal eres. Solo puedes preguntar, y los demás solo contestan [[yes]] o [[no]].
+>escena carretera|ek.duda@20="[[Do I fly?]]"|m.feliz@44="[[No, you don't.]]"|jk.arriba.feliz@74,84="[[Do I eat people?]]"
+Jack pregunta siete veces si come gente. Es una **gallina**.
+=1
+=2
+=3
++ El ayudante se roba la s
+Para preguntar, llega un ayudante: [[do]]. Con [[he, she, it]] es [[does]]. Y fíjate qué hace: se queda con la **s** del verbo.
+>cruza She likes milk. / Does she like milk? / 1-2 2-1 2-3 3-4
+Una s por frase. Si [[does]] ya la trae, el verbo va limpio.
++ Contestar corto
+>tabla =Sin repetir todo|Pregunta|Sí|No||[[Do you like mole?]]|[[Yes, I do.]]|[[No, I don't.]]||[[Does he swim?]]|[[Yes, he does.]]|[[No, he doesn't.]]||[[Do they live here?]]|[[Yes, they do.]]|[[No, they don't.]]
++m ¿De dónde viene?
+>sim tres comesfrom
++ ¿Do o does?
+>clasifica =[[Do…?]]/[[Does…?]]|🧒🏽 [[you]]=1|👩🏽 [[your mom]]=2|👥 [[they]]=1|🐶 [[the dog]]=2|👨‍👩‍👧 [[your parents]]=1|🚌 [[the bus]]=2
++m ¿Cómo es Irlanda?
+>charla carretera||m@26|ek@72||m: Does it snow in Ireland?=¿Nieva en Irlanda?||ek: Sometimes, in January.=A veces, en enero.||m.duda: Do people speak Irish or English?=¿La gente habla irlandés o inglés?||ek: They speak English. Some people speak Irish, too.=Hablan inglés. Algunos también hablan irlandés.||m.sorpresa: Do you have tacos there?=¿Hay tacos allá?||ek.triste: No, we don't. It's very sad.=No. Es muy triste.
++m ¿Quién soy?
+>sim quien
++ Arma la pregunta
+>arma Do you have a brother?=¿Tienes un hermano?|Does your cat sleep in your bed?=¿Tu gato duerme en tu cama?|Where does she live?=¿Dónde vive ella?|I don't understand.=No entiendo.
++ ¿Cómo suena?
+>boca z|does=hace|doesn't=no|is=es
+[[Does]] suena «daz», cortito. Nada de «does» como en español.
++ Detective de lectura
+>pista en: What animal is it?|It doesn't have legs.|It doesn't make any noise.|It lives in the sea or in rivers.|+It has scales and it breathes under water.||It has scales and breathes under water. It is a fish!
++o ¡Ojo!
+! [[Does she likes milk?]] | [[Does she **like** milk?]] Una sola s por frase.
+! [[You like pizza?]] | [[**Do** you like pizza?]]
+! [[He don't know.]] | [[He **doesn't** know.]]
++e La pregunta más importante
+>cuento =Who am I?||israel|je@30|hb@56|jb@80::Jesus walks with his friends. He asks them a question.=Jesús camina con sus amigos. Les hace una pregunta.||israel|je.senala@30|hb.duda@58|vb.duda@82::Who do people say that I am? Some say: a prophet.=¿Quién dice la gente que soy yo? Algunos dicen: un profeta.||israel|je.feliz@34|vb.piensa@68::And you? Who do YOU say that I am?=¿Y ustedes? ¿Quién dicen USTEDES que soy yo?||israel|je.feliz@34|vb.arriba.feliz@66::Peter answers: You are the Son of God!=Pedro contesta: ¡Tú eres el Hijo de Dios!
+Esa pregunta te la hace también a **ti**. Y no se contesta con la respuesta de otro.
++s El que preguntaba
+En los Evangelios, Jesús hace más de **cien** preguntas. «¿Qué buscas?». «¿Por qué tienes miedo?». «¿Quieres curarte?». Ya sabía las respuestas. Preguntaba para que el otro se escuchara a sí mismo. Un buen amigo pregunta más de lo que contesta.
++h Veinte preguntas
+>prueba papelitos, cinta, dos o más jugadores|Escriban un animal o un oficio en cada papel y péguenselo en la frente a otro.|Pregunten en inglés: [[Do I fly? Do I live in the sea?]]|Los demás contestan: [[Yes, you do.]] [[No, you don't.]]||Los mejores empiezan con preguntas **grandes**: «¿Estoy vivo?».||Preguntar bien ahorra camino.
+:v ❔ [[to ask]] = preguntar; 💬 [[to answer]] = contestar; 🐟 [[scales]] = escamas; 🛣️ [[road trip]] = viaje en carretera; 🤷🏽 [[I don't know]] = no sé
+
+#en27
++c El cepillo seco
+—[[Did you brush your teeth?]] —pregunta la señora Kelly.
+—[[I always brush my teeth!]] —contesta Jack, ofendidísimo.
+>escena recamara|yk.duda@20|🪥@36,32,56|jk.sorpresa@52,84="[[I ALWAYS do!]]"
+Ella toca el cepillo con un dedo. **Seco**. Como desierto. Jack lo mira, mira a su mamá, y corrige en voz bajita: [[I… sometimes brush my teeth.]]
+=1
+=2
+=3
++m Los siete faroles
+>sim tres often
++ Del cien al cero
+>barras =Days in a month|[[always]] 30|[[usually]] 25|[[often]] 18|[[sometimes]] 9|[[rarely]] 2
+Y [[never]], por supuesto: **cero**.
++ Un lugar para cada uno
+Antes del verbo. Pero si el verbo es [[am, is, are]], **después**.
+>vagones I=yo:q|always=siempre:t|pray=rezo:v|at night=en la noche:t
+>vagones She=ella:q|is=es:v|never=nunca:t|late=impuntual:d
++ ¿Cuántas veces?
+>tabla =Once, twice…|En inglés|En español||[[once a day]]|una vez al día||[[twice a week]]|dos veces a la semana||[[three times a month]]|tres veces al mes||[[every Sunday]]|todos los domingos
+Fíjate: una vez es [[once]], dos son [[twice]]. De tres en adelante ya es fácil: [[three times]], [[four times]]…
++ Arma la frase
+>arma We usually have dinner together.=Casi siempre cenamos juntos.|He is never late for Mass.=Nunca llega tarde a Misa.|I visit my grandparents twice a month.=Visito a mis abuelos dos veces al mes.
++m Con la dentista
+>charla consultorio||dr@24|jk@72||dr.feliz: Hello, Jack. How often do you brush your teeth?=Hola, Jack. ¿Cada cuánto te cepillas los dientes?||jk.piensa: Sometimes… in the morning.=A veces… en la mañana.||dr: And how often do you eat candy?=¿Y cada cuánto comes dulces?||jk.duda: Often. Very often.=Seguido. Muy seguido.||dr.senala: From today: always twice a day. OK?=Desde hoy: siempre dos veces al día. ¿Va?||jk.feliz: Always. For real this time!=Siempre. ¡Esta vez de verdad!
++ ¿Cómo suena?
+>oido always=♾️ siempre/ways=🛣️ maneras|never=🚫 nunca/neighbor=🏠 vecino
+En [[often]], casi todos se comen la **t**: «ófen».
++ Detective de lectura
+>pista en: Does Emma eat a lot of vegetables?|Emma has lunch at school.|She sits with Lucía every day.|+She rarely leaves broccoli on her plate.|She drinks water.||She rarely leaves broccoli: she usually eats it all!
++o ¡Ojo!
+! [[I brush always my teeth.]] | [[I **always** brush my teeth.]]
+! [[I don't never lie.]] | [[I **never** lie.]] En inglés, con un «no» basta.
+! [[one time a week]] | [[**once** a week]]
++e La viuda que no se rendía
+>cuento =She never gives up||palacio|ry.serio@50::There is a bad judge. He never listens to poor people.=Hay un juez malo. Nunca escucha a los pobres.||palacio|mb.senala@30|ry.enojo@70::A poor woman visits him every day. Help me, please!=Una mujer pobre lo visita todos los días. ¡Ayúdeme, por favor!||palacio|mb.senala@24|ry.duda@66::Monday, Tuesday, Wednesday… She never gives up!=Lunes, martes, miércoles… ¡Nunca se rinde!||palacio|mb.arriba.feliz@34|ry@70::Finally, he helps her. And God is good: He always listens!=Al final, la ayuda. Y Dios es bueno: ¡Él siempre escucha!
+Jesús la contó para enseñarnos que hay que rezar **siempre**, sin cansarse.
++s Rezar sin parar, ¿se puede?
+San Pablo escribió: [[Pray always.]] ¿Y la tarea, y el futbol? No se trata de estar de rodillas todo el día. Se parece a cuando tu mamá está en la cocina y tú en la sala. No le hablas a cada segundo, pero **sabes** que ahí está. De vez en cuando le gritas algo. Así.
++h Siete palomitas
+>prueba una hoja con siete cuadros, un lápiz|Escoge un hábito: [[I read before bed]].|Cada noche que lo cumplas, pon una palomita.|El domingo, cuenta y ponle su palabra: ¿[[always]], [[often]] o [[rarely]]?||Casi todos creemos hacer las cosas más seguido de lo que las hacemos.||El que se mide con **verdad** ya empezó a mejorar.
+:v 🔁 [[habit]] = hábito; 🏳️ [[to give up]] = rendirse; 🍬 [[candy]] = dulces; 🤥 [[to lie]] = mentir; 🦷 [[dentist]] = dentista
+
+#en28
++c El que no tenía ninguno
+Cada viernes, el club de la barda enseña algo. Toño toca la marimba de su tío. Sofía pinta. Emma teje bufandas chuecas. Jack trae su colección de **piedras**, con nombre y todo. Le toca a Mateo.
+>escena parque|t.feliz@14|s@31|m.triste@50="[[I don't have a hobby…]]"|ek@69|jk@88,84
+—[[I'm not good at anything]] —dice Mateo, viendo al piso.
+—¿Cómo de que no? —contesta Jack—. ¡Cuéntanos otra vez la del perro que se subió al **camión**!
+Y Mateo la cuenta. Con voces, con ladridos, con todo. Nadie parpadea. Ese era su talento, y era el único que no lo sabía.
+=1
+=2
+=3
++m ¿Qué está haciendo?
+>sim tres accion ing guitar,bike,draw,cook,dance,read,swim,sing
++ Me gusta + -ing
+Después de [[like]] y [[love]], el verbo lleva su colita.
+>fabrica =Ponle la colita|paint>painting=pintar=no:painthing,paintin|ride>riding=andar en bici=se cae la e=no:rideing,ridding|swim>swimming=nadar=se dobla la m=no:swiming,swimeing|collect>collecting=coleccionar=no:collectting,collecing|take>taking=tomar fotos=se cae la e=no:takeing,takking
++m La máquina de gustos
+>frases I love=Me encanta;I like=Me gusta;I don't like=No me gusta / reading comics.=leer cómics.;cooking.=cocinar.;playing chess.=jugar ajedrez.;telling stories.=contar historias.;washing dishes.=lavar trastes.
++ Del amor al «ni loco»
+>escala me encanta>ni loco|😍 [[I love it]]|🙂 [[I like it]]|😐 [[It's OK]]|🙁 [[I don't like it]]|🙅🏽 [[I can't stand it]]
++ Te llena o te vacía
+Después de una hora, ¿cómo te sientes? Esa es la prueba.
+>sino =[[It fills me up]]/[[It empties me]]|🎨 hice algo que no existía|🤝 estuve con alguien|😌 se me pasó volando y estoy contento||📱 no me acuerdo de qué vi|😑 quiero otro, y otro, y otro|😠 me enojo si me lo quitan
+Una pantalla puede estar en cualquiera de los dos lados. Depende de quién **manda**: tú o ella.
++m El público de Mateo
+>charla parque||jk@24|m@72||jk.feliz: Tell me the bus story again!=¡Cuéntame otra vez la del camión!||m.duda: Do you really like listening to me?=¿De veras te gusta oírme?||jk: I love it! You do funny voices.=¡Me encanta! Haces voces chistosas.||m.piensa: I like telling stories. I never think about it.=Me gusta contar historias. Nunca lo pienso.||jk.senala: Then that's your hobby!=¡Entonces ese es tu pasatiempo!||m.feliz: OK. Once upon a time, there was a dog…=Va. Había una vez un perro…
++ ¿Cómo suena?
+>boca ng|painting=pintar|cooking=cocinar|singing=cantar
++ Detective de lectura
+>pista en: What does Sofía like doing?|Sofía has long brown hair.|She goes to school with Lucía.|+There is blue and yellow paint on her fingers.|She has a cat.||There is paint on her fingers. She likes painting!
++o ¡Ojo!
+! [[I like paint.]] | [[I like paint**ing**.]] La otra quiere decir: «me gusta la pintura del bote».
+! [[I like very much reading.]] | [[I like reading **very much**.]]
+! [[I play guitar in the Saturday.]] | [[I play **the** guitar **on** Saturdays.]]
++e Las tres bolsas de oro
+>cuento =Use your gift||palacio|ry.feliz@24|hb@50|jb@68|vb@86::A man goes on a long trip. He gives gold to three workers.=Un hombre se va de viaje. Les da oro a tres trabajadores.||mercado|hb.corre@34|jb.feliz@68::Two of them work hard. Now they have more gold!=Dos trabajan mucho. ¡Ahora tienen más oro!||campo|vb.duda@50|🪙@66,34::The third man is afraid. He hides his gold in the ground.=El tercero tiene miedo. Esconde su oro en la tierra.||palacio|ry.feliz@30|hb.arriba.feliz@58|jb.arriba.feliz@80::The man comes back. Well done, my good friends!=El hombre regresa. ¡Bien hecho, mis buenos amigos!
+Dios no te pregunta si tienes el talento de otro. Te pregunta qué hiciste con el **tuyo**.
++s Santos con pasatiempo
+San Juan Pablo II remaba en kayak y esquiaba. San Pier Giorgio Frassati escalaba montañas con sus amigos, con el rosario en la bolsa. San **Carlo Acutis** hacía páginas de internet… y se ponía un límite: una hora de videojuegos por **semana**.
++h La hora del club
+>prueba tu familia, un viernes, cero pantallas|Cada quien enseña algo que le gusta hacer, aunque le salga chueco.|Preséntalo en inglés: [[I love making paper boats.]]|Los demás solo pueden decir algo **bueno**.||Alguien va a descubrir un talento que nadie le había dicho.||Los dones se ven mejor desde afuera.
+:v 🧶 [[to knit]] = tejer; ♟️ [[chess]] = ajedrez; 🪨 [[collection]] = colección; ⏳ [[free time]] = tiempo libre; 🎁 [[gift]] = regalo, don
+
+#en29
++c [[Turn left!]] No, la otra
+Al señor Kelly se le acabó la pila del teléfono en plena Ciudad de México. Adiós, mapa. Van a la **Basílica** y nadie sabe por dónde. Lucía se pasa al asiento de adelante.
+>escena ciudad|🚗@34,74|pk.duda@58="[[Left or right?]]"|l.senala@82="[[Left! The other left!]]"
+—[[Go straight. Turn left. The other left!]] ¡Uy! [[Turn around!]]
+Dieron tres vueltas a la misma **glorieta**. A la cuarta, el señor de los periódicos ya los saludaba.
+=1
+=2
+=3
++m Sigue las instrucciones
+>sim tres camino
++ El truco de la mano
+¿Se te confunden [[left]] y [[right]]? Extiende las dos manos frente a ti, con el dorso hacia tu cara, y abre los pulgares. La mano que dibuja una **L** bien hecha es la [[**L**eft]].
+Y otro: [[right]] también quiere decir «correcto». La mano con la que haces la señal de la cruz: [[your right hand]].
++ Palabras de la calle
+>memoria 🚦 traffic light=semáforo|🚸 crosswalk=paso peatonal|🌉 bridge=puente|🚇 subway=metro|🅿️ parking lot=estacionamiento|⛲ fountain=fuente
++ Arma la ruta
+>flujo 🧭 [[Go straight for two blocks]]: sigue derecho dos cuadras|🚦 [[Turn right at the light]]: a la derecha en el semáforo|🌉 [[Go past the bridge]]: pasa el puente|⛪ [[It's on your left]]: queda a tu izquierda
++m Rumbo a la Basílica
+>charla ciudad||tz@24|l@74||tz: Excuse me. How do I get to the Basilica?=Disculpe. ¿Cómo llego a la Basílica?||l: Take the subway to La Villa.=Tome el metro a La Villa.||tz.duda: And then?=¿Y luego?||l.senala: Go straight and follow the people with flowers!=¡Siga derecho y vaya detrás de la gente con flores!||tz.feliz: Is it far from the station?=¿Queda lejos de la estación?||l.feliz: No, it's a short walk. Our Lady is waiting for you.=No, es una caminata corta. La Virgen lo está esperando.
++ Ayuda desde tu lugar
+Ayudar a un desconocido está muy bien, con una regla: das las instrucciones **desde donde estás**, junto a tu adulto.
+>decide 🚙 Un coche se para. El señor te dice: «No entiendo bien. ¿Te subes y me enseñas?»|+Das tres pasos atrás, dices [[No!]] y vas con tu adulto = Un adulto que necesita ayuda se la pide a otro **adulto**.|-Te subes un ratito, es aquí cerca = Nunca. Ni aunque sepa tu nombre, ni aunque traiga un perrito.|-Te acercas a la ventana para explicarle mejor = Tampoco. De lejitos, y ya.
++ ¿Cómo suena?
+>oido right=➡️ derecha/light=🚦 luz, semáforo|left=⬅️ izquierda/leaf=🍃 hoja
++ Detective de lectura
+>pista en: Where is the bookstore?|I am at the church door.|I go straight and I see a park.|+I turn right at the park. The bookstore is next to the bank.|There is a flower shop, too.||It is next to the bank, on the right of the park.
++o ¡Ojo!
+! [[Go right]] para «sigue derecho» | [[Go **straight**]]. [[Right]] es a la derech**a**.
+! [[It's in the left.]] | [[It's **on** the left.]]
+! [[How I get to the park?]] | [[How **do** I get to the park?]]
++e La calle Derecha
+>cuento =Straight Street||judea|hb.sorpresa@50|✨@50,60,150::Paul is on the road to Damascus. Suddenly, a great light! He can't see.=Pablo va por el camino de Damasco. De pronto, ¡una gran luz! No puede ver.||noche|je@30|vb.duda@70::Jesus says to Ananias: Go to Straight Street. Ask for Paul.=Jesús le dice a Ananías: Ve a la calle Derecha. Pregunta por Pablo.||hogar|vb.duda@30|hb.sentado.triste@70::Ananias is afraid of Paul. But he goes.=Ananías le tiene miedo a Pablo. Pero va.||hogar|vb.saluda.feliz@34|hb.arriba.feliz@66::Brother Paul, open your eyes! And Paul can see.=Hermano Pablo, ¡abre los ojos! Y Pablo puede ver.
++s Una calle de dos mil años
+Esa calle **existe**. Está en Damasco, en Siria, y todavía hoy se camina por ella. La Biblia da la dirección completa: «la calle llamada Derecha, en casa de Judas». Dios no solo te dice «ve». A veces te dice hasta la **esquina**. Y por si te pierdes, Jesús lo dijo más fácil: [[I am the Way.]]
++h El tesoro del pasillo
+>prueba un tesoro, cinco papelitos|Esconde algo en tu casa y escribe las instrucciones en inglés: [[Go straight. Turn left at the table.]]|Dáselas a alguien, una por una.|Luego, que te esconda uno a ti.||Si la instrucción es confusa, tu tesoro no lo encuentra nadie.||Orientar es pensar desde los **zapatos** del otro.
+:v 🧭 [[lost]] = perdido; 🔄 [[roundabout]] = glorieta; 🚏 [[bus stop]] = parada; 👣 [[to follow]] = seguir; 🗺️ [[map]] = mapa
+
+#en30
++c Veinte pesos de más
+Jack compra un trompo en el mercado. Cuesta treinta y paga con cincuenta. El vendedor, que atiende a cinco a la vez, le da **cuarenta** de cambio. Jack cuenta. Vuelve a contar. ¡Le sobran veinte!
+>escena mercado|vd.feliz@18|💵@38,30,64|jk.corre@58,84="[[Wait! This isn't mine!]]"|m@84
+Con eso alcanza para un mango con chile. Nadie lo vio. Jack aprieta el billete… se da la vuelta, y corre: [[Wait! This isn't mine!]] El señor se quedó tan sorprendido que le regaló **el mango**.
+=1
+=2
+=3
++m ¿Cuánto cuesta?
+>sim tres stand prices
++ Cerca y lejos
+Una mano basta para saber cuál usar. ¿Lo puedes **tocar**? [[This]]. ¿Lo tienes que señalar? [[That]].
+>tabla =Cuatro palabras para señalar|Cuántos|👋🏽 Cerca|👉🏽 Lejos||uno|[[this hat]]|[[that hat]]||varios|[[these shoes]]|[[those shoes]]
+>vagones How much=¿cuánto?:p|are=cuestan:v|these=estos:e|shoes?=zapatos:c
++ ¿Lo necesito o lo quiero?
+Antes de pagar, párate y pregúntate. Las dos valen, pero no son iguales.
+>clasifica =[[I need it]]/[[I want it]]|🥛 [[milk]]=1|🎮 [[a video game]]=2|👟 [[shoes, mine are broken]]=1|🧸 [[one more teddy bear]]=2|💊 [[medicine]]=1|🍭 [[candy]]=2
++ El cambio
+Compraste dos cosas: una de 85 y otra de 50. Pagas con un billete de 200.
+>formula 200 − 135 = 65
+En inglés, «cambio» se dice [[change]]. Y se dice así: [[Here's your change: sixty-five pesos.]] Cuéntalo **siempre**. No por desconfiado: porque todos nos equivocamos.
++m El sombrero
+>charla mercado||vd@24|ek@72||ek: Excuse me. How much is this hat?=Disculpe. ¿Cuánto cuesta este sombrero?||vd: It's two hundred pesos.=Cuesta doscientos pesos.||ek.duda: That's too expensive for me.=Es demasiado caro para mí.||vd.senala: And that one? It's a hundred and twenty.=¿Y aquel? Cuesta ciento veinte.||ek.feliz: Perfect! I'll take it.=¡Perfecto! Me lo llevo.||vd.feliz: Here's your change. Thank you!=Aquí está su cambio. ¡Gracias!
++ ¿Cómo suena?
+>oido this=👆🏽 este/these=✌🏽 estos|price=🏷️ precio/prize=🏆 premio
+[[This]] es cortita. [[These]] se alarga y zumba: «thiiiz».
++ Detective de lectura
+>pista en: Can Sofía buy the book?|Sofía sees a book about cats.|It costs ninety pesos.|+She has a fifty-peso bill and two twenties in her pocket.|The book has beautiful pictures.||Fifty plus twenty plus twenty is ninety. Yes, she can!
++o ¡Ojo!
+! [[How much cost this?]] | [[How much **is** this?]]
+! [[This shoes]] | [[**These** shoes]]
+! [[It's very cheap]] a un artesano | Mejor [[It's beautiful!]] Detrás hay días de **trabajo**.
++e Dos moneditas
+>cuento =Two small coins||palacio|ry@24|vb@50|🪙@66,40::Rich people give a lot of money at the Temple.=Los ricos dan mucho dinero en el Templo.||palacio|mb.reza@50|🪙@66,20::A poor woman comes. She has only two small coins.=Llega una mujer pobre. Solo tiene dos moneditas.||palacio|mb.feliz@40|🪙@58,18|🪙@64,18::She gives them both. It is all she has.=Da las dos. Es todo lo que tiene.||palacio|je.senala@30|hb@58|jb@80::Jesus says: She gives more than everybody!=Jesús dice: ¡Ella da más que todos!
+Los demás dieron lo que les **sobraba**. Dios no cuenta cuánto das: cuenta cuánto te quedas.
++s El signo que nació de los pesos
+¿Crees que **$** es de los dólares? Es al revés. La explicación más aceptada es que nació de escribir muy rápido la abreviatura «ps», de **pesos**, una letra encima de la otra. Las monedas de plata de la Nueva España se usaban en medio mundo, ¡hasta en China! Los dólares llegaron después… y se quedaron con el signo.
++h La tiendita bilingüe
+>prueba diez cosas de tu casa, papelitos de precio, monedas o frijoles|Pon precios y abre tu tienda: [[Good morning! Can I help you?]]|Tu cliente pregunta: [[How much is this? How much are these?]]|Al final, cuenten la caja. ¿Cuadra?||Si no cuadra, busquen dónde se perdió el cambio.||Ser **honrado** en lo poquito entrena para lo grande.
+:v 🏷️ [[on sale]] = en oferta; 👛 [[wallet]] = cartera; 🧾 [[receipt]] = recibo; 💸 [[to spend]] = gastar; 🐷 [[to save]] = ahorrar
+
+#en31
++c La enfermedad del lunes
+Lunes, siete de la mañana. Hay examen de tablas. Jack se agarra la panza y rueda por la cama: [[I have a stomachache… and a headache… and a… foot-ache.]]
+>escena recamara|yk.duda@24="[[Really?]]"|jk.triste@52,84="[[I have a stomachache…]]"
+La señora Kelly le pone la mano en la frente. Muy seria, saca su libreta: [[You should stay in bed. No TV. No soccer. And no birthday party this afternoon.]]
+¿Fiesta? Jack se sienta de golpe: [[It's a miracle! I feel better!]]
+=1
+=2
+=3
++m ¿Qué te duele?
+>sim tres aches
++ Dos maneras de decirlo
+>tabla =I have… / My… hurts|Con ache|Con hurts||[[I have a headache.]]|[[My head hurts.]]||[[I have a stomachache.]]|[[My stomach hurts.]]||[[I have a toothache.]]|[[My tooth hurts.]]
+[[Ache]] se pega a cinco partes: [[head]], [[stomach]], [[tooth]], [[ear]] y [[back]]. Para lo demás: [[My knee hurts.]]
++ Consejos con should
+>vagones You=tú:q|should=deberías:a|rest=descansar:v
+>clasifica =[[You should]]/[[You shouldn't]]|🤒 [[stay in bed]]=1|🍬 [[eat a lot of candy]]=2|💧 [[drink water]]=1|🏊🏽 [[go swimming with a fever]]=2|🧼 [[wash your hands]]=1|🤧 [[cough on your friends]]=2
++m Con la doctora
+>charla consultorio||dr@24|m@72||dr.feliz: Good morning. What's the matter?=Buenos días. ¿Qué tienes?||m.triste: I have a sore throat and a cough.=Me duele la garganta y tengo tos.||dr: Open your mouth and say «ah».=Abre la boca y di «ah».||m: Aaah.=Aaah.||dr: It's red. You should rest and drink warm tea with honey.=Está roja. Deberías descansar y tomar té tibio con miel.||m.feliz: Honey? That's my favorite medicine!=¿Miel? ¡Es mi medicina favorita!
++ Reglas que cuidan
+>lista 💊 La medicina **solo** te la da un adulto, y es la que dijo el doctor|🗣️ Si te duele, dilo. Aguantarse no es de valientes|🚨 Si te cuesta respirar, te desmayas o el dolor no te deja mover: un adulto, **ya**|🙅🏽 Nunca tomes la medicina de otra persona
+Apréndete esta por si algún día estás lejos de casa: [[I'm sick. I need a doctor, please.]]
++ ¿Cómo suena?
+En [[ache]], la ch suena **k**: «eik». Y en [[cough]], la gh suena **f**: «cof». El inglés también se enferma de ortografía.
+>boca f|cough=tos|fever=fiebre|feel=sentir
++ Detective de lectura
+>pista en: Is Lucky sick?|Lucky is under the table.|He doesn't want to play.|+His food bowl is full, and he always eats everything.|It is a rainy day.||He always eats everything, but today his bowl is full. He is probably sick.
++o ¡Ojo!
+! [[I have pain of head.]] | [[I have a headache.]]
+! [[You should to rest.]] | [[You should rest.]] Sin [[to]].
+! [[I'm constipated]] por «estoy constipado» | [[I have a **cold**.]] La otra quiere decir… que no puedes ir al baño.
++e Uno de diez
+>cuento =Only one said thank you||judea|je@24|hb.triste@50|vb.triste@68|jb.triste@86::Ten sick men shout: Jesus, help us!=Diez enfermos gritan: ¡Jesús, ayúdanos!||judea|je.saluda@24|hb@54|vb@74::Jesus says: Go! On the way, they are healed.=Jesús dice: ¡Vayan! En el camino, quedan sanos.||judea|hb.corre.feliz@60::Nine men don't stop. One comes back.=Nueve no se detienen. Uno regresa.||judea|je.feliz@34|hb.hinca.feliz@66::Thank you, Jesus! And Jesus asks: Where are the other nine?=¡Gracias, Jesús! Y Jesús pregunta: ¿Dónde están los otros nueve?
++s La cruz roja de san Camilo
+San Camilo de Lelis era enorme, y tenía una llaga en la pierna que nunca se le curó. Sabía lo que es doler. Fundó una orden para cuidar enfermos «como una **madre** cuida a su único hijo enfermo». En 1586, el Papa les permitió llevar una **cruz roja** de tela en el pecho. Casi trescientos años después, otra cruz roja, la de las ambulancias, empezó a salvar vidas también.
++h [[Get well soon]]
+>prueba una hoja, colores, alguien enfermo|Haz una tarjeta: [[Get well soon! I'm praying for you.]] «¡Que te mejores!».|Agrégale un consejo chistoso: [[You should eat a lot of ice cream.]]|Llévasela, o mándale la foto con ayuda de un adulto.||A veces eso alivia más que el jarabe.||Visitar a los enfermos es una obra de **misericordia**.
+:v 🌡️ [[temperature]] = temperatura; 🩹 [[band-aid]] = curita; 🍯 [[honey]] = miel; 🤧 [[to sneeze]] = estornudar; 💪🏽 [[healthy]] = sano
+
+#en32
++c No te detengas en cada piedra
+La maestra dejó leer una página entera **en inglés**. Mateo se topa con la primera palabra que no sabe y se para. Busca. Sigue. Otra. Se para. A la media hora va en el segundo renglón y ya odia a san Francisco.
+>escena biblioteca|m.triste@30|📖@48,34,50|ek.senala.feliz@68="[[Keep walking!]]"
+—Así no se cruza un río —le dice Emma—. No te paras en cada piedra a preguntarle cómo se llama. Pisas las **firmes** y sigues.
+=1
+=2
+=3
++ Cuatro pasos para leer sin traducir
+>flujo 🖼️ [[Look]]: ve el título y los dibujos. ¿De qué tratará?|🪨 [[Find]]: encuentra las palabras que **ya** sabes|💡 [[Guess]]: adivina las demás por lo que tienen alrededor|🔁 [[Read again]]: la segunda vez entiendes el doble
++ Piedras firmes
+Hay cientos de palabras **gemelas**. Ya las sabes y no te habías dado cuenta.
+>parejas [[animal]]=animal|[[creature]]=criatura|[[poor]]=pobre|[[convert]]=convertir|[[nature]]=naturaleza|[[music]]=música
++m Lee: la vida de Francisco
+>cuento =The rich boy of Assisi||medieval|jb.feliz@30|🎵@50,34,120|hb.feliz@70::Francis was born in Assisi, Italy. His father was rich. Francis loved music and parties.=Francisco nació en Asís, Italia. Su padre era rico. A Francisco le encantaban la música y las fiestas.||templo|jb.reza@50::One day, he prayed in an old, broken church. Jesus said: Francis, repair my house.=Un día rezó en una iglesia vieja y rota. Jesús le dijo: Francisco, repara mi casa.||medieval|fr.feliz@34|hb.triste@66::He gave everything to the poor: his money, his horse and even his clothes.=Dio todo a los pobres: su dinero, su caballo y hasta su ropa.||bosque|fr.arriba.feliz@50|🐦@26,34,110|🐦@74,34,130|🐇@80,34::He was happy. He sang in the woods and talked to the birds.=Era feliz. Cantaba en el bosque y platicaba con los pájaros.
++ ¿Verdad o mentira?
+>clasifica =[[True]]/[[False]]|🇮🇹 [[Francis was from Italy.]]=1|💰 [[His father was poor.]]=2|⛪ [[He prayed in a new church.]]=2=era vieja y estaba rota|🎁 [[He gave everything to the poor.]]=1|🐦 [[He talked to the birds.]]=1
++m El lobo de Gubbio
+Esta la cuenta un libro viejísimo, _Las florecillas_.
+>sim tres wolf
++ La familia más grande del mundo
+Casi ciego y enfermo, Francisco escribió una canción. En ella llama **hermano** a todo lo que Dios hizo.
+>memoria ☀️ Brother Sun=hermano Sol|🌙 Sister Moon=hermana Luna|🌬️ Brother Wind=hermano Viento|💧 Sister Water=hermana Agua|🔥 Brother Fire=hermano Fuego|🌍 Mother Earth=madre Tierra
++ El cántico
+>karaoke en: 40,60|Praised be You, my Lord, / with all your creatures, / especially Brother Sun. / He is beautiful and bright, / and he brings us the day. / Praised be You, my Lord, / through Sister Moon and the stars. / You made them clear and precious and beautiful.
++m ¿Y si el lobo viniera a la escuela?
+>charla parque||jk@26|l@72||jk.sorpresa: Weren't the people afraid of the wolf?=¿La gente no le tenía miedo al lobo?||l: At first, yes. Very afraid.=Al principio, sí. Mucho miedo.||jk.duda: Why was the wolf bad?=¿Por qué era malo el lobo?||l.piensa: He wasn't bad. He was hungry and alone.=No era malo. Tenía hambre y estaba solo.||jk.piensa: Like Diego at school. He fights, but he eats alone.=Como Diego, en la escuela. Pelea, pero come solo.||l.feliz: Then… let's sit with Diego tomorrow.=Entonces… mañana nos sentamos con Diego.
++ ¿Cómo suena?
+>boca er|brother=hermano|birds=pájaros|earth=tierra
++ Detective de lectura
+>pista en: Did Francis have a comfortable life after that?|Francis had many friends.|They sang when they walked.|+They slept on the floor and they wore old brown clothes.|People called them the little brothers.||They slept on the floor. It wasn't comfortable, but they were happy.
++o ¡Ojo!
+! Buscar **cada** palabra en el diccionario | Busca tres por página. Las que más se repitan.
+! [[Library]] = librería | Es **biblioteca**. Las gemelas falsas también existen.
+! Leer una sola vez | La segunda vuelta es la buena.
++s El primer nacimiento
+En la Navidad de **1223**, en un pueblito llamado Greccio, Francisco quiso ver con sus ojos lo que pasó en Belén. Pidió paja, un pesebre, un buey y un burro **de verdad**, y ahí se celebró la Misa. De ese día viene la costumbre del nacimiento que pones en tu casa.
++h Tu propio cántico
+>prueba una hoja, colores, salir al patio|Mira a tu alrededor un minuto completo, callado.|Escoge tres cosas que Dios hizo y escribe: [[Praised be You, my Lord, through **Sister Rain**…]]|Dibújalas alrededor y léelo en voz alta esta noche.||Vas a oírte agradecer cosas que nunca habías visto.||El que llama **hermano** al agua, no la desperdicia.
+:v 🐺 [[wolf]] = lobo; 🌳 [[woods]] = bosque; 🔧 [[to repair]] = reparar; 🙌🏽 [[to praise]] = alabar; 👕 [[to wear]] = traer puesto
