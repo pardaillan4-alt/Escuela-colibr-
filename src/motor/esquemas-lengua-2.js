@@ -1,0 +1,41 @@
+/* ============ Dibujos con partes: leer y escribir (6.º) ============
+   Mismo formato que esquemas.js: EQ.nombre={t,h,s,p}. Aquí: trama, reportaje, cartaop, anuario */
+(()=>{const{p,c,e,r,g,t,L,fondo}=EQH,K="#22324a";
+const ren=(x,y,w,n,k,h)=>L(n,i=>r(x,y+i*(h||9),i===n-1?w*.6:w,3.4,1.7,k||"#b6c0cd")),T=(x,y,s,z,f,a)=>t(x,y,s,z,f,a||"start");
+/* La montaña de la historia: de qué está hecha una trama */
+EQ.trama={t:"La montaña de una historia",h:300,s:()=>fondo(300,"#bfe4fb","#f8ead0")+c(304,44,20,"#ffd45a","#f0b429",2)+
+ p("M0 300V236Q40 226 78 232L168 86Q180 66 194 84L262 206Q300 214 360 208V300Z","#8f7b9b")+p("M168 86Q180 66 194 84L214 120Q204 112 196 122T180 116T160 122L150 116Z","#fff")+
+ p("M0 300V240Q50 226 96 240T200 246T290 226T360 232V300Z","#7fb765")+p("M0 300V262Q80 246 170 262T360 254V300Z","#5f9e4f")+
+ p("M20 246Q56 236 84 222L104 190L96 176L128 146L122 134L160 100L180 78L206 108L200 124L232 156L228 172L258 204Q292 218 336 226","","#fff",5,'stroke-dasharray="2 9"')+p("M20 246Q56 236 84 222L104 190L96 176L128 146L122 134L160 100L180 78L206 108L200 124L232 156L228 172L258 204Q292 218 336 226","","#d2383f",2.4,'stroke-dasharray="7 6"')+
+ /* casa al salir */g("translate(34 214)",r(-16,-2,32,24,2,"#f6d98f",K,2)+p("M-21 0L0-18L21 0Z","#c4573a",K,2)+r(-5,8,10,14,1,"#7a4b2b"))+iluG("[l]",52,196,34)+
+ /* problema */g("translate(98 180)",p("M-13 0Q-17-14 0-16Q16-14 13 0Z","#6e7681",K,2)+p("M-6-16l4 7-4 6","",K,1.6))+iluG("[l.duda]",100,140,34)+
+ /* tormenta en la subida */g("translate(118 92)",p("M-24 8q-10-2-8-11 2-8 11-7 2-11 14-10 8 0 11 7 10-5 15 3 10-1 10 9 0 8-9 9Z","#5d6b80")+p("M-4 10l-7 13h7l-4 11 13-16h-7l5-8Z","#ffd84a","#c98a1e",1.5))+
+ /* cima */p("M180 78V40","",K,3)+p("M181 40Q196 34 208 42Q196 48 181 56Z","#d2383f",K,2)+iluG("[l.sorpresa]",146,40,34)+
+ /* bajada */iluG("[l.feliz]",222,150,34)+iluG("🪶",258,176,20)+
+ /* regreso distinto */g("translate(320 206)",r(-17,-2,34,24,2,"#f6d98f",K,2)+p("M-22 0L0-19L22 0Z","#2f8f5b",K,2)+r(-5,8,10,14,1,"#7a4b2b")+p("M9-13V-24","",K,3))+iluG("🎉",296,184,20)+T(8,292,"el camino que hace el personaje →",10.5,"#fff"),
+ p:[[18,186,34,206,"Inicio","quién es, dónde vive, qué quiere"],[70,150,94,170,"El problema","algo rompe su vida de siempre"],[88,62,114,82,"Nudo","cada intento sale **peor**"],[228,28,196,42,"Clímax","el momento más alto: ahora o nunca"],[284,140,256,172,"Lo que encuentra","descubre algo que **no** buscaba"],[340,170,326,196,"Desenlace","vuelve a casa, pero ya es **otra**"]]};
+/* Doble página de un reportaje */
+EQ.reportaje={t:"Un reportaje a doble página",h:330,s:()=>fondo(330,"#e4ecf5","#cfdcea")+g("",p("M18 26Q98 14 180 28V312Q98 298 18 310Z","#fffdf6","#8a94a3",2.4)+p("M342 26Q262 14 180 28V312Q262 298 342 310Z","#fffdf6","#8a94a3",2.4)+p("M180 28V312","","#c3ccd8",3))+
+ T(30,52,"REPORTAJE",8,"#d2383f")+T(30,72,"El río que",19,K)+T(30,91,"se volvió calle",19,K)+T(30,106,"Debajo de la avenida todavía corre",7.6,"#4b5a70")+T(30,116,"agua. Fuimos a buscarla.",7.6,"#4b5a70")+
+ r(30,124,138,84,3,"#9fd3ea","#5a94b4",1.6)+p("M30 176Q60 150 96 170T168 160V208H30Z","#8fc48a")+p("M30 192Q70 178 104 192T168 188V208H30Z","#4f9fd8")+g("translate(74 172)",r(-20,-16,40,20,2,"#d8b98a",K,1.6)+p("M-24-16L0-30L24-16Z","#c4573a",K,1.6))+iluG("🚣🏽",112,170,28)+T(30,218,"El río en 1920. Foto: archivo de la familia Soto.",5.8,"#4b5a70")+
+ ren(30,228,64,8)+ren(104,228,64,3)+r(102,258,68,42,5,"#fff3c9","#e0b050",1.6)+T(108,270,"—Yo aprendí a",6.4,"#5b4a1a")+T(108,279,"nadar aquí, —dice",6.4,"#5b4a1a")+T(108,288,"don Rafa, 91 años.",6.4,"#5b4a1a")+
+ ren(192,44,64,9)+ren(266,44,64,4)+r(192,132,138,76,5,"#eaf3ff","#9dbbe0",1.6)+T(200,146,"¿Cuánta agua corre?",8.5,"#2463c8")+[[1920,46],[1950,30],[1980,14],[2026,8]].map(([a,h],i)=>r(208+i*30,196-h,18,h,2,["#2463c8","#3f86d9","#6fa8e4","#d2383f"][i])+t(217+i*30,205,a,6.5,"#4b5a70")).join("")+
+ iluG("[mt]",194,214,40)+T(238,226,"«No está muerto.",7.6,K)+T(238,236,"Está tapado».",7.6,K)+T(238,246,"Ing. Luz Prado, hidróloga",5.8,"#4b5a70")+ren(192,262,138,3)+p("M192 290H330","","#8a94a3",1.4)+T(192,299,"Fuentes: archivo municipal, tres vecinos,",5.8,"#4b5a70")+T(192,307,"universidad, visita al lugar el 4 de marzo.",5.8,"#4b5a70"),
+ p:[[96,20,96,58,"Título","dan ganas de leer: hay un **misterio**"],[16,112,28,112,"Entrada","una probadita de lo que viene"],[16,166,32,166,"Foto y pie","prueba, y dice de quién es"],[62,300,62,284,"Cuerpo","la historia, con calma y en orden"],[150,314,142,299,"Testimonio","alguien que lo **vivió**, con sus palabras"],[344,150,316,150,"Datos","números en una gráfica"],[344,232,318,232,"Experto","alguien que lo **estudia**"],[344,308,333,304,"Fuentes","de dónde salió todo"]]};
+/* Una carta de opinión, por dentro */
+EQ.cartaop={t:"Una carta de opinión",h:350,s:()=>fondo(350,"#dcd2bf","#cbbd9f")+g("rotate(-1 180 175)",r(44,12,276,326,3,"#fffef8","#a99a76",2)+L(14,i=>p(`M58 ${54+i*20}H306`,"","#e6e0cf",1))+
+ T(306,42,"Coyoacán, 12 de marzo de 2027",9,K,"end")+T(60,66,"Señora directora del periódico",9.5,K)+T(60,78,"El Colibrí:",9.5,K)+
+ T(60,104,"En mi calle quitaron los tres árboles",9.5,K)+T(60,116,"para poner más coches.",9.5,K)+
+ r(56,126,250,32,5,"#ffe9b0")+T(62,140,"Yo opino que una calle sin árboles es",9.8,"#6b3a00")+T(62,152,"una calle para nadie.",9.8,"#6b3a00")+
+ r(56,166,250,44,5,"#dff3e6")+T(62,180,"En primer lugar, medí la temperatura:",9.5,"#14502f")+T(62,192,"en la sombra, 27 grados; en el pavimento,",9.5,"#14502f")+T(62,204,"41. Además, los abuelos ya no salen.",9.5,"#14502f")+
+ r(56,218,250,32,5,"#e9e2fb")+T(62,232,"Es verdad que faltan lugares para",9.5,"#3f2a86")+T(62,244,"estacionarse. Pero caben a la vuelta.",9.5,"#3f2a86")+
+ T(60,270,"Por lo tanto, le pido al municipio que",9.5,K)+T(60,282,"plante tres. Yo los riego.",9.5,K)+T(60,304,"Atentamente,",9.5,K)+p("M196 314q7-14 11-3t10-5 9 5 10-6 8 6 18-1","","#2463c8",2.2)+T(186,332,"Mateo Hernández, 11 años",8.5,K))+iluG("🖊️",120,304,40),
+ p:[[342,28,311,38,"Lugar y fecha","sitúan la carta"],[18,70,54,72,"Destinatario","a quién le habla"],[18,110,54,110,"El hecho","lo que **pasó**, sin adornos"],[342,142,308,142,"Opinión","lo que pienso, en una línea"],[342,188,308,188,"Argumentos","datos que se pueden **medir**"],[18,234,52,234,"El otro lado","reconoce lo que el otro tiene de razón"],[18,276,54,276,"Lo que pide","concreto: qué, a quién, cuánto"],[342,318,306,322,"Firma","da la cara"]]};
+/* Doble página del anuario */
+EQ.anuario={t:"Una página del anuario",h:310,s:()=>fondo(310,"#f3e6fa","#e0d0f0")+p("M16 26Q98 12 180 28V292Q98 278 16 290Z","#fffdf8","#9c8ab0",2.4)+p("M344 26Q262 12 180 28V292Q262 278 344 290Z","#fffdf8","#9c8ab0",2.4)+p("M180 28V292","","#d6cbe2",3)+
+ T(28,54,"Sexto en casa",18,"#6f45c0")+T(28,68,"Ciclo 2026–2027",8.5,"#7a6a90")+r(28,76,140,96,4,"#cfe9f7","#7fa9c4",2)+p("M28 150Q70 138 110 150T168 146V172H28Z","#9ccb87")+iluG("[m.feliz]",34,100,46)+iluG("[l.feliz]",66,92,48)+iluG("[ma.feliz]",100,96,46)+iluG("🐶",138,132,28)+T(28,183,"El día que Canela se comió el volcán de vinagre.",6.2,"#5b4a70")+
+ r(28,192,66,84,4,"#fff3c9","#e0b050",1.6)+T(33,205,"Lo que aprendí",7.6,"#6b4a00")+ren(33,212,54,6,"#d8bd7a",9)+r(102,192,66,84,4,"#e6f4ff","#8fbbe0",1.6)+T(107,205,"Anécdota",7.6,"#2463c8")+ren(107,212,54,6,"#a9c8e8",9)+
+ T(194,54,"Nuestros récords",13,"#c95f0e")+[["📚","libros",38],["🥇","tablas sin error",9],["🌋","experimentos",24]].map(([a,b,n],i)=>g(`translate(194 ${66+i*30})`,r(0,0,138,25,8,["#ffe9d6","#e3f5e9","#ffe3e6"][i])+iluG(a,4,2,20)+T(30,16,b,8.8,K)+T(118,17,n,13,"#c95f0e","end"))).join("")+
+ T(194,172,"Para el Mateo de 2040",10.5,"#1d8c5c")+r(194,178,138,54,4,"#f1fbf4","#8cc9a4",1.6)+ren(200,186,124,4,"#a9d3b8",10)+T(194,250,"Firmas",10,"#6f45c0")+p("M196 268q8-16 13-4t11-5 11 5M250 272q4-20 12-6t9-2 14 2M296 266q6-12 12 0t18-6","","#2463c8",2.2)+r(260,240,0,0,0,"none"),
+ p:[[150,20,120,42,"Título","de qué trata la página"],[16,120,32,120,"Foto","una **viva**, no de fila"],[16,186,28,182,"Pie de foto","cuenta lo que no se ve"],[60,288,60,270,"Texto corto","uno por persona"],[344,104,330,104,"Datos","lo que se puede contar"],[344,206,326,206,"Carta al futuro","léanla en **diez** años"],[344,276,322,270,"Firmas","todos los que estuvieron"]]};
+})();

@@ -17,6 +17,7 @@ GD.trama=a=>{const L=gdItems(a),n=L.length;return{h:gdWrap("trama",`<svg viewBox
 GD.doc=a=>{const[t,...r]=a.split("|").map(x=>x.trim()),L=r.map(x=>{const m=x.match(/^([^:]+):\s*([\s\S]*)$/);return[m[1],m[2]]});return{h:gdWrap("doc",`<p class="gdh">${gdMd(t)}</p>${L.map(([k,v],i)=>gb("gdr",`<span class="gdk">${gdMd(k)}</span><span class="gdv">${gdMd(v).replace(/ \/ /g,"<br>")}</span>`,gdPlain(k)+": "+gdPlain(v),gk(i))).join("")}`),s:gdPlain(t)+". "+L.map(([k,v])=>`${gdPlain(k)}: ${gdPlain(v).replace(/ \/ /g,". ")}`).join(". ")}};
 
 /* Hoja de lectura: «Título|oración|oración…» con letra grande; se toca cada renglón para oírlo. «/» parte un renglón en versos */
+GD.texto=a=>{const[t,...L]=a.split("|").map(x=>x.trim()),m=t.match(/^(\S+)\s+(.*)$/)||["","",t];return{h:gdWrap("texto",`<div class="gtx"><p class="gtt">${ilu(m[1])}<b>${gdMd(m[2])}</b></p>${L.map(x=>`<p>${gdMd(x)}</p>`).join("")}</div>`),s:gdPlain(m[2])+". "+L.map(gdPlain).join(" ")}};
 GD.leer=a=>{const[t,...L]=a.split("|").map(x=>x.trim());return{h:gdWrap("leer",`<p class="grt">${ilu("📖")}<span>${gdMd(t)}</span></p>${L.map(x=>gb("grl",`<span>${gdMd(x).replace(/ \/ /g,"<br>")}</span>`,gdPlain(x).replace(/ \/ /g,". "))).join("")}`),s:gdPlain(t)+". "+L.map(x=>gdPlain(x).replace(/ \/ /g,". ")).join(" ")}};
 
 /* ---------- Mapas ---------- */
