@@ -1,0 +1,688 @@
+// ===== 6.º · Ciencias naturales a fondo =====
+// Cuerpo y salud
+#6c1
+~1 Dos maneras de mandar un recado
+Tienes unos treinta **billones** de células. ¿Cómo se ponen de acuerdo? Con dos correos: uno rapidísimo y otro que dura.
+>tabla El correo|⚡ Nervios|💌 Hormonas||El recado es|electricidad|una sustancia||Viaja por|cables|la sangre||Tarda|milésimas|segundos u horas||Dura|un instante|días o años||Sirve para|quitar la mano|crecer
+~2 Un edificio de cinco pisos
+>flujo 🔬 **Célula**: una neurona|🧵 **Tejido**: millones de neuronas juntas|🧠 **Órgano**: el cerebro|🕸️ **Sistema**: cerebro, médula y nervios|🧒🏽 **Organismo**: ¡tú!
+Cada piso hace algo que el de abajo no puede. Una célula no sabe sumar. Tú sí.
++ La central de mando
+Gírala y toca cada parte. ¿Cuál estás usando para leer esto?
+>sim tres cerebro
++m ¿Qué tan rápido eres?
+>sim reflejos
++p ¿Por qué quito la mano antes de que me duela?
+Porque la orden no salió del cerebro. El aviso llegó a la **médula**, dentro de tu espalda, y ella contestó sin pedir permiso. Al cerebro le avisó después.
+>flujo 🔥 Tocas el comal|⚡ El aviso corre por el brazo|🦴 La **médula** contesta sola|✋ Sueltas, en menos de una décima de segundo|🧠 Apenas llega la noticia: «¡**Ay**!»
++ Las que mandan cartas
+Una glándula fabrica **hormonas**. La sangre las reparte por todo el cuerpo, pero solo las leen las células que tienen la cerradura correcta.
+>esquema glandulas
++e Un susto, paso a paso
+Un perro te ladra por detrás de una reja. Los dos correos trabajan juntos.
+>flujo 🐕 ¡GUAU!|⚡ Los nervios avisan a las suprarrenales|💛 Sueltan **adrenalina**|❤️ Corazón a galope, ojos abiertos, músculos listos|😮‍💨 El perro se calla… y tú sigues temblando
+? ¿Por qué sigues temblando si ya pasó? | Porque la electricidad se apagó, pero la adrenalina sigue **en la sangre**. Las cartas tardan en gastarse.
++c La idea que se le olvidó
+Hacia 1921, la noche antes de la Pascua, el doctor **Otto Loewi** despertó con una idea buenísima. La apuntó en un papelito y se volvió a dormir. En la mañana no entendió su propia letra. Pasó un domingo horrible.
+A las tres de la noche siguiente, la idea **regresó**. Esta vez no la apuntó: corrió al laboratorio. Tenía dos corazones de rana latiendo en agua con sal. Frenó el primero con su nervio. Luego le echó esa **agua** al segundo… y también se frenó.
+? ¿Qué demostró? | Que el nervio no solo manda electricidad: suelta un **mensaje químico**. Así platican tus neuronas ahorita mismo.
++c El niño que se sentó en la cama
+Enero de 1922, Toronto. **Leonard Thompson**, de catorce años, se apaga: tiene diabetes. Su páncreas no hace **insulina**, y nadie se salva de eso. Dos médicos casi desconocidos, Banting y Best, le ponen algo que sacaron de un páncreas. La primera vez casi no sirve. Doce días después, la segunda… y Leonard recupera el color, la fuerza y las ganas de platicar.
+>antes Antes: 🍬 El azúcar se queda en la sangre|🔒 Las células siguen cerradas con llave|🛏️ Nadie mejoraba || Con insulina: 🔑 La hormona abre la puerta|⚡ La célula recibe energía|⚽ Millones de niños juegan y crecen
+Le vendieron el invento a la universidad por **un dólar** cada uno. No querían que nadie se quedara sin él.
++o Dos cuentos sobre el cerebro
+! Solo usamos el diez por ciento | Lo usas **todo**, hasta dormido. Los aparatos que lo miran trabajar no encuentran ni un rincón apagado.
+! El que no nació listo, ya ni modo | Cada vez que practicas, tus neuronas hacen conexiones **nuevas**. Por eso la tabla del 8 primero cuesta y luego sale sola.
++ ¿Mi cerebro soy yo?
+El violín no es el violinista. Tu cerebro es una maravilla, pero quien ama, reza, pide perdón y decide eres **tú**: cuerpo y alma, una sola persona.
+Cuando te enojas, la química empuja. Tú decides si la sigues.
++ ¿Quién lo mandó?
+>clasifica =⚡ Nervios/💌 Hormonas|Parpadear=1|Dar el estirón=2|Escribir tu nombre=1|Que salga la barba=2|Esquivar un balón=1|Tener sueño en la noche=2|Rascarte la nariz=1|El corazón acelerado diez minutos después del susto=2
++ Cuida los dos correos
+>lista 🚲 **Casco** en bici y en patines: el cerebro no se enyesa|😴 Dormir: ahí se guarda lo que aprendiste|📵 Pantallas fuera del cuarto en la noche: esa luz le dice a tu cuerpo «todavía es de día»|🚫 Alcohol y drogas: descomponen un cerebro que apenas se está **armando**
++h La regla que cae
+>prueba 📏 una regla de 30 cm, 🧑🏽 un amigo, 📝 papel|Tu amigo sostiene la regla desde arriba. Tú pones los dedos abiertos junto al **cero**, sin tocarla.|La suelta sin avisar. ¡Atrápala!|Anota en qué número quedaron tus dedos. Repite **diez** veces.|Ahora hazlo mientras alguien te platica.||Mientras más chico el número, más **rápido** fuiste. ¿Qué pasó cuando te platicaban?||La regla cae siempre igual. Por eso los centímetros se pueden cambiar por **tiempo**. Mira la tabla de la siguiente página.
++ De centímetros a milésimas
+>tabla La atrapaste en|Tardaste||5 cm|101 milésimas||10 cm|143 milésimas||15 cm|175 milésimas||20 cm|202 milésimas||25 cm|226 milésimas||30 cm|247 milésimas
+? Un coche va a 50 km por hora. ¿Cuánto avanza mientras el chofer apenas reacciona? | Unos **catorce metros** por cada segundo. Y si va viendo el celular, no reacciona: ni se entera.
+:v ⚡ neurona = célula que manda señales eléctricas; 💌 hormona = mensaje químico que viaja en la sangre; 🏭 glándula = órgano que fabrica hormonas; 🦴 médula espinal = cable grueso que baja por dentro de la espalda; ✋ acto reflejo = respuesta que no espera al cerebro
+
+#6c12
+~1 «No te necesito»
+San Pablo lo usó de ejemplo: el ojo no le puede decir eso a la mano. Mira quién trabaja para quién.
+>mapa =❤️ La sangre|🍽️ Digestivo: pone los nutrientes|🫁 Respiratorio: pone el oxígeno|💧 Excretor: saca la basura|💪🏽 Locomotor: gasta y mueve|⚡ Nervioso: manda rápido|💌 Endocrino: manda despacio
+~2 ¿A dónde se va la sangre?
+Tienes unos litros y muchos clientes. ¿A quién atiendes primero?
+>sim equipo
++ La bomba
+>sim tres corazon
++ Un minuto de tu vida
+Mientras lees esta página, sin que tú le digas nada, pasa todo esto.
+>tarjetas ❤️ **80 latidos**: Uno tras otro, sin descanso, desde antes de que nacieras|🫁 **18 respiros**: Siete botellas de litro, llenas de aire|🩸 **Una vuelta**: Toda tu sangre va y vuelve|👁️ **15 parpadeos**: Ni cuenta te diste|🧬 **100 millones**: De glóbulos rojos nuevecitos|💧 **Medio vaso**: De líquido que filtran tus riñones
++p ¿Por qué me pongo rojo y sudo?
+Tu cuerpo quiere estar siempre cerca de los **37 °C**. Lo vigila una parte del cerebro del tamaño de una almendra.
+>sino =Hace calor/Hace frío|💦 Sudo: al secarse, el sudor se lleva el calor|🔴 La sangre sale a la piel y me pongo rojo|😌 Me da flojera moverme||🥶 Tiemblo: los músculos hacen calor|⚪ La sangre se esconde y se enfrían las manos|🪿 Piel de gallina
+A mantener todo parejito se le llama **homeostasis**.
++ El filtro que nunca se cambia
+>esquema rinones
+? Filtran unos 180 litros al día. ¿Por qué no vas al baño cien veces? | Porque **regresan** casi todo. De cada cien vasos, noventa y nueve vuelven a la sangre. Solo uno sale como orina.
++ Tus huesos fabrican
+Un hueso no es un palo seco. Adentro, en la médula **roja**, nacen los glóbulos de tu sangre.
+>sim tres esqueleto
+! La médula es una sola | Hay **dos**. La _espinal_ es un cable de nervios. La _ósea_ vive dentro de los huesos y hace sangre.
++c El corredor que quería ser doctor
+6 de mayo de 1954, Oxford. Los expertos decían: correr una milla en menos de cuatro minutos es **imposible**; el cuerpo no da. Roger Bannister estudiaba medicina. Se medía a sí mismo en una caminadora: cuánto oxígeno, cuántos latidos. Esa mañana trabajó en el hospital. En la tarde, corrió. **3 minutos, 59 segundos y 4 décimas.**
+? ¿Qué pasó después? | En tres años, más de una docena de corredores lo lograron. El muro estaba en la **cabeza**. Bannister dejó las carreras y fue neurólogo. Decía que estaba más orgulloso de eso.
++c Un regalo de Navidad
+23 de diciembre de 1954, Boston. Los riñones de **Richard Herrick** ya no limpian. Se muere. Su gemelo, **Ronald**, le ofrece uno de los suyos. Nunca había salido bien. ¿Se vale lastimar a un sano para salvar a un enfermo? Los médicos preguntaron a sacerdotes, pastores y abogados.
+El cirujano, **Joseph Murray**, era católico: cada mañana le ofrecía a Dios su trabajo. Cuando conectaron el riñón, se puso rosa y empezó a trabajar ahí mismo, en la mesa. Richard se casó con la enfermera que lo cuidó y tuvieron dos hijos.
+? ¿Qué dice la Iglesia de donar un órgano? | Que puede ser un gran acto de **amor**, si se da con libertad y no se vende.
++e Una gripa y todo el equipo
+>flujo 👃🏽 Entra un virus por la nariz|🛡️ Las **defensas** dan la alarma|🧠 El **cerebro** sube la temperatura|🍽️ La **panza** pierde el hambre: ahorra energía|💪🏽 Los **músculos** duelen: «quédate en cama»|😴 Duermes, y todos trabajan mejor
+No estás flojo. Estás en junta.
++ ¿De qué sistema es?
+>parejas =Une la pieza con su sistema|🫘 Riñón=Excretor|🫁 Pulmón=Respiratorio|🦴 Fémur=Locomotor|⚡ Nervio=Nervioso|💛 Páncreas=Endocrino|❤️ Arteria=Circulatorio
++h Tu prueba de esfuerzo
+>prueba ⌚ reloj con segundero, 📝 papel, 🪢 una cuerda para brincar|Siéntate cinco minutos. Cuenta tus pulsos durante 15 segundos y multiplica por 4.|Brinca **un minuto**. Cuenta otra vez.|Descansa y mide cada minuto, hasta volver al número del principio.|Haz la gráfica.||¿En cuántos minutos volviste?||El corazón de quien hace ejercicio sube menos y baja más **pronto**. Repítelo cada semana durante un mes. ¡Vas a ver cómo cambia la gráfica!
+:v 🎯 homeostasis = mantener el cuerpo parejo por dentro; 💧 sistema excretor = el que saca los desechos: riñones, piel, pulmones; 🏃🏽 sistema locomotor = huesos y músculos; 🎁 trasplante = pasar un órgano de una persona a otra
+
+#6c10
+~1 Un castillo con tres murallas
+Ahorita mismo hay millones de microbios queriendo entrar. Toca los números.
+>esquema defensas
+~2 Un libro escrito entre dos
+Cada célula tuya guarda un libro de instrucciones: el **ADN**. La mitad te la dio tu mamá; la otra mitad, tu papá. Por eso te pareces a los dos y no eres igual a **nadie**.
+>sim tres adn
++m Un simulacro llamado vacuna
+>sim vacuna
++c La vaca que nos salvó
+La viruela mataba a uno de cada tres enfermos. En 1796, el médico inglés **Edward Jenner** oyó decir que las ordeñadoras no se enfermaban: les daba una viruelita de las **vacas**, y ya. Lo probó con James Phipps, de ocho años, el hijo de su jardinero. Y la viruela no pudo con él.
+? ¿De dónde viene la palabra _vacuna_? | De **vaca**. Aquella se llamaba Blossom, «Florecita». Su piel todavía se guarda en una escuela de medicina de Londres.
++c Veintidós niños y un barco
+¿Cómo traer la vacuna a México si se echaba a perder en unos días y no había refrigeradores? Llevándola **viva**. En 1803 salieron de La Coruña veintidós huerfanitos. Cada nueve o diez días, los dos vacunados se la pasaban a otros dos, de brazo a brazo. **Isabel Zendal**, la directora del orfanato, fue mamá y enfermera de todos.
+>mundo z:-125,2,8,50|*-8.4;43.4!a=La Coruña|*-66;18.4!d=Puerto Rico|*-66.9;10.5!b=Caracas|*-82.4;23.1!a=La Habana|*cdmx!i=México|>-8.4;43.4,-16.3;28.5,-66;18.4,-66.9;10.5,-82.4;23.1,-96.1;19.2,cdmx=1803 y 1804|>cdmx,-99.9;16.8,-122;14=a Filipinas
+? ¿Y después? | De Acapulco salieron otros **26 niños mexicanos**, rumbo a Filipinas. En 1980 el mundo entero lo anunció: la viruela ya **no existe**.
++p ¿Por qué me da fiebre?
+No te la pone el microbio: es tu cuerpo **subiéndole al horno**. Con calor, muchos microbios se multiplican más lento y tus guardias corren más rápido.
+>lista 💧 Tomar agua, mucha|🛏️ Descansar: pelear cansa|👩🏽‍⚕️ Ir al doctor si pasa de 39 °C, si dura varios días, o si hay manchas, cuello duro o cuesta respirar|💊 La medicina que diga el **doctor**. Nunca la que sobró de otra vez
++o Cuando la alarma se equivoca
+En una **alergia**, tus defensas confunden el polen, un cacahuate o el pelo de gato con un enemigo.
+! Tener alergia es ser delicado | Es una alarma descompuesta, no un capricho. Un cacahuate puede poner a alguien en **peligro** de verdad. Si tu amigo es alérgico, cuídalo.
++ Los chícharos del monje
+Gregorio **Mendel**, monje agustino, sembró unas 28 000 plantas de chícharo en su convento. Contó y contó. Nadie le hizo caso hasta treinta y cinco años después.
+>sim herencia
++p ¿Por qué tengo los ojos de mi abuelita y no los de mi mamá?
+Porque tu mamá los traía **escondidos**, como la «a» chiquita del chícharo verde. De ella te tocó una copia y de tu papá otra igual. Por fin se juntaron.
+En las personas casi todo es más enredado que en los chícharos: tu estatura la deciden **miles** de renglones a la vez.
++ ¿Gemelos o cuates?
+>sino =Gemelos/Cuates|🥚 Un solo principio que se partió en dos|📖 El **mismo** libro|👬 Dos niños, o dos niñas||🥚 Dos principios distintos|📖 Libros parecidos, como cualquier hermano|👫 Pueden ser niño y niña
+? ¿Los gemelos tienen las mismas huellas en los dedos? | **No**. Ni ellos. Tus huellas se dibujaron en el vientre de tu mamá, con los rozones y los movimientos de cada quien.
++ ¿Se nace o se hace?
+>clasifica =🧬 Se hereda/📚 Se aprende/🤝 Las dos cosas|El color de los ojos=1|Hablar español=2|La estatura=3=Los genes ponen hasta dónde; comer y dormir bien ayudan a llegar|El tipo de sangre=1|Hacer tamales=2|Tener buena voz para cantar=3=Se nace con la voz y se educa cantando|Rezar el Padrenuestro=2
++c El doctor que los conocía por su nombre
+En París, el doctor **Jérôme Lejeune** atendía a niños con síndrome de Down. La gente murmuraba que era culpa de la mamá. En 1958, con su equipo, contó las hojas del libro, los **cromosomas**: donde todos tenemos dos copias, ellos tenían **tres**. No era culpa de nadie.
+Hubo quien quiso usar su descubrimiento para que esos niños no nacieran. Él los defendió toda la vida, aunque le costó premios y amigos. La Iglesia lo declaró **venerable** en 2021.
+? ¿Vale menos alguien con un cromosoma de más? | Vale **exactamente** lo mismo que tú. El valor de una persona no está escrito en el ADN.
++h Saca el ADN de una fresa
+>prueba 🍓 tres fresas, 🧂 sal, 🧴 jabón líquido, 🧊 alcohol muy frío, ☕ un filtro de café, 👩🏽 un adulto|Aplasta las fresas dentro de una bolsa.|Mezcla medio vaso de agua con una cucharadita de jabón y una pizca de sal. Échaselo y aplasta con calma, sin hacer espuma.|Cuélalo en un vaso delgado.|Inclina el vaso y deja resbalar el **alcohol frío** por la orilla, despacito. Espera cinco minutos.||Aparecen unos hilitos blancos, como moco. ¡Es **ADN**!||El jabón rompe las células y la sal junta los hilos, que no se disuelven en alcohol. La fresa trae **ocho** copias de su libro. Por eso sale tanto.
+:v 🛡️ anticuerpo = pieza hecha a la medida de un microbio; 💉 vacuna = entrenamiento para las defensas; 🧬 gen = un renglón del libro del ADN; 👨‍👩‍👧 herencia = lo que pasa de papás a hijos; 🙈 recesivo = rasgo que se esconde si hay otro que lo tapa
+
+#6c2
+~1 Llegó una carta
+Un día, la hipófisis manda un recado a todo el cuerpo: «**Ya es hora**». A unos les llega a los nueve; a otros, a los catorce. Mueve los años.
+>sim estiron
+~2 Muy bueno
+Dios no hizo «personas en general». Las hizo **hombre y mujer**, las bendijo y vio que era muy bueno. Tu cuerpo de niña o de niño no es una casualidad: es parte de **quién eres**.
+>tarjetas 🎁 **Un don**: Ser hombre o mujer es un regalo para amar y para dar vida|💍 **Un lugar**: La entrega total es para el matrimonio|👶🏽 **Un fruto**: Ahí recibe Dios a cada hijo|🤍 **Un cuidado**: La castidad enseña a esperar y a respetar
++ Lo que cambia… y lo que no
+>sino =Cambia/No cambia|📏 Tu estatura y tu voz|💧 El sudor y la piel|🎢 El humor, a veces en una hora|🤔 Las preguntas||👑 Cuánto vales|❤️ Quién te ama|🙏🏽 Que eres hijo de Dios|🏠 Que puedes contar con tus papás
++ ¿Qué les pasa a ellas? ¿Y a ellos?
+>tarjetas 👧🏽 **Niñas**: Se ensancha la cadera, crece el busto y un día llega la **menstruación**. Es señal de que su cuerpo se prepara para poder ser mamá|👦🏽 **Niños**: La voz se hace grave, se ensanchan los hombros, sale el bigote. Su cuerpo se prepara para poder ser papá|👫 **Los dos**: El estirón, los granitos, el sudor con olor y vello en axilas y otras partes
+No es sucio, no es chiste y no da vergüenza. Es el taller donde Dios te está **terminando**.
++m El río y sus orillas
+¿Para qué sirve la **castidad**? No lo adivines: mueve las orillas.
+>sim orillas
++p ¿Por qué me enojo por todo?
+Tu cerebro se arma de atrás para adelante. La parte de las **emociones** ya trae motor de carreras. La de los **frenos** queda lista hasta los veintitantos.
+>flujo 🎢 Emoción a todo volumen|🛑 Frenos a medio instalar|💥 Portazo por una tontería|🌬️ Diez respiros y un vaso de agua|🤝 «Perdón. No era contigo»
+Mientras los terminas, pide prestados los frenos de tus papás.
++c La revista rota
+Turín, hacia 1856. En el recreo, un muchacho de fuera enseña una **revista** con dibujos indecentes. Se hace bola. Se oyen risitas. **Domingo Savio**, de catorce años, se acerca a ver, se la quita y la hace pedazos.
+«¡Dios nos dio los ojos para mirar las cosas hermosas que Él hizo!», les dice. Uno contesta: «Era para reírnos». Y Domingo: «¿Y les va a dar risa si eso los aleja de Dios?».
+? ¿Le dejaron de hablar? | Nadie dijo nada. Todos sabían que tenía **razón**. San Juan Bosco lo contó en el libro que escribió sobre él.
++m La misma historia, con celular
+>decide 📱 En el recreo, un compañero te pone enfrente un video de personas sin ropa. Todos se ríen.|-😶 Me quedo mirando, para que no digan = Las imágenes se quedan pegadas. Te sentiste **mal** toda la tarde.|+🚶🏽 Volteo, digo «no, gracias», me voy y les cuento a mis papás = Te abrazaron. No te regañaron: te **cuidaron**.|-📤 Que me lo mande y lo veo solo = Eso lastima la mirada y el corazón. Y pasarlo puede ser un **delito**.
++ El guardián de tu cuerpo eres tú
+>lista 🙅🏽 Nadie debe tocar ni pedirte ver tus partes íntimas, ni enseñarte las suyas|📵 Nadie debe pedirte fotos. No contestes y **no las borres**: enséñaselas a tus papás|🤫 Un secreto que te hace sentir mal **no se guarda**|🗣️ Cuéntalo a mamá, a papá o a otro adulto de confianza. Si no te cree, cuéntaselo a otro|💛 Nunca, **nunca** es tu culpa
+En una revisión, a veces el doctor necesita ver. Siempre con tu mamá o tu papá presentes.
++e La plática incómoda
+>dialogo m.duda[Mateo]: Papá… ¿te puedo preguntar algo raro?|pa.feliz[Papá]: Las raras son las que más me gustan.|m.serio[Mateo]: En la escuela dijeron unas cosas. Y se reían.|pa[Papá]: Qué bueno que viniste. A mí también me daba pena preguntar. Vamos por unos elotes y me cuentas qué oíste.
+? ¿Y si me da muchísima vergüenza? | Escríbelo en un **papelito** y déjalo en la almohada de tu mamá o de tu papá. También cuenta.
++e ¿Y si me gusta alguien?
+Es normal. El corazón también está dando el **estirón**.
+>lista 🙂 Conócelo como amigo: qué le da risa, cómo trata a su mamá|👥 En grupo y con la familia, jugando|🐢 Sin prisa. A los doce no se busca esposo|🗣️ Cuéntaselo a tus papás. ¡Ellos también se enamoraron!|🙏🏽 Reza por esa persona, y por la **vocación** que Dios te está preparando
++ El pudor es una cortina
+En muchas iglesias, el sagrario lleva una **cortina**. No esconde algo malo: avisa que adentro hay algo muy valioso. El pudor hace lo mismo con tu cuerpo.
+? ¿Entonces mi cuerpo es malo? | Al contrario. San Pablo lo llama **templo** del Espíritu Santo.
++h Entrevista a los que ya cruzaron
+>prueba 🎤 una cuchara como micrófono, 📷 fotos viejas, 📓 libreta|Pregúntales a tu mamá y a tu papá: ¿cuándo diste el estirón?, ¿qué te daba pena?, ¿qué te hubiera gustado que alguien te dijera?|Pídeles una foto de cuando tenían doce.|Ponla junto a una tuya.||¿En qué se parecen?||Todos los adultos que conoces pasaron por este puente. **Todos** llegaron del otro lado.
+:v 🌱 pubertad = etapa en que el cuerpo de niño empieza a ser de adulto; 🤍 castidad = virtud que ordena el amor para que sea entero y libre; 🪟 pudor = cuidado de lo íntimo porque es valioso; 🧭 vocación = el camino de amor al que Dios te llama
+
+#6c13
+~1 Una casa en obra
+Estos años eres una construcción a toda prisa. Y una obra necesita **material** todos los días.
+>tabla Material|Sirve para|Está en||🧱 Proteína|músculo y piel|huevo, frijol, pollo||🦴 Calcio|huesos|leche, tortilla, charales||🩸 Hierro|llevar oxígeno|lentejas, carne, acelga||💧 Agua|todo lo demás|¡la jarra!
+~2 ¿Para qué es el cuerpo?
+>sino =No es para…/Es para…|🖼️ Lucirlo como aparador|📏 Compararlo|📸 Que otros le pongan calificación||🤗 Abrazar|🏃🏽 Correr, cantar, trepar|👶🏽 Cargar a tu hermanito|🙏🏽 Arrodillarte
+Se come para **vivir** y para estar juntos. No para parecerse a una foto.
++ La alcancía de los huesos
+Tu esqueleto es una alcancía. Hasta los veintitantos años, se guarda. Después, toda la vida, se saca de ahí.
+>esquema hueso
+? ¿Qué se deposita? | Calcio, un ratito de sol… y **brincos**. El hueso se hace fuerte cuando lo usas.
++s Los huesos se aburren en el espacio
+Flotando no cargan nada, y el cuerpo piensa: «¿para qué los quiero?». Un astronauta pierde más o menos **uno de cada cien** pedacitos de hueso al mes.
+? ¿Cómo lo evitan? | Hacen ejercicio **dos horas** diarias, amarrados con ligas a la caminadora para no salir flotando.
++p ¿Por qué me canso tan pronto?
+Puede faltar sueño… o puede faltar **hierro**. Sin hierro, los glóbulos rojos salen a repartir oxígeno con la canasta vacía. Se llama anemia, y la descubre un análisis de sangre.
+>antes Sin hierro: ⚪ Glóbulos pálidos|🥱 Me canso en el tercer escalón|😵‍💫 Me distraigo || Con hierro: 🔴 Glóbulos llenos|🏃🏽 Subo la escalera corriendo|🙂 Pongo atención
+? ¿Por qué mi abuela le pone limón a los frijoles? | Porque sabe rico… y porque la vitamina C le **abre la puerta** al hierro.
++c Los niños que no veían el sol
+Hace poco más de cien años, algunas ciudades de Europa tenían tanto **humo** que casi no entraba el sol. Miles de niños caminaban con las piernas torcidas: raquitismo. Comían, pero algo faltaba. En 1919, en Berlín, un médico llamado **Huldschinsky** puso a cuatro niños enfermos bajo una lámpara que imita la luz del sol. En unos meses, sus huesos se estaban curando.
+? ¿Qué hacía la luz? | Con ella, tu piel fabrica **vitamina D**, la que mete el calcio al hueso. Bastan unos minutos; si vas a estar más rato, sombrero y bloqueador.
++o Energía prestada
+! Las bebidas energéticas dan energía | La **prestan**, y cobran intereses. Traen muchísima cafeína y azúcar. Los pediatras dicen: niños y adolescentes, **ninguna**.
+>flujo 🥤 Me la tomo|⚡ Me siento invencible|💓 El corazón se acelera y tiemblan las manos|🌙 No puedo dormir|🥱 Mañana estoy peor… y quiero **otra**
++p ¿Por qué tengo hambre a todas horas?
+Porque estás **creciendo**. El hambre no es un enemigo: es un recado. Contesta con comida de verdad: fruta, frijoles, huevo, tortilla, queso.
+Come a tus horas, en la mesa y con los tuyos. Sabe mejor y cae mejor.
++m El espejo que miente
+En las revistas y en las redes, casi todas las fotos están arregladas. Descubre los trucos.
+>sim retoque
+? ¿Quién se ve así en la vida real? | Nadie. **Ni ellos**.
++m De los cuerpos no se opina
+>decide 🍽️ En la comida familiar, un primo grande hace un chiste sobre el cuerpo de tu hermana. Ella baja la mirada.|-😂 Me río, para no quedar mal = Ella dejó de platicar. Un chiste de tres segundos puede doler **años**.|+🗣️ «Oye, eso no. ¿Me pasas las tortillas?» Y luego me siento junto a ella = Se acabó el chiste. Tu hermana no lo dijo, pero te apartó el pedazo **grande** de pastel.|-🤐 Hago como que no oí = Ella sí se dio cuenta de que oíste.
++ Si la comida se vuelve un problema
+A veces alguien empieza a tener miedo de comer, a esconderse para comer o a pensar todo el día en su cuerpo. No es vanidad ni capricho: es una **enfermedad**, y se cura. Pero no sola, ni a regaños.
+>flujo 💛 Me doy cuenta: en mí, o en un amigo|🗣️ Se lo digo **hoy** a mamá, a papá o a un adulto de confianza|👩🏽‍⚕️ Vamos con el doctor|🤝 Acompaño con cariño, sin vigilar
++ ¿Y el ayuno de Cuaresma?
+La Iglesia es mamá y sabe que estás creciendo. **No** les pide ayuno a los niños ni a los adolescentes: solo a los adultos sanos, desde los 18 años.
+? ¿Entonces qué ofrezco yo? | El celular de la tarde, el mejor lugar del sillón, el último chisme. A Dios no le interesa tu plato vacío, sino tu **corazón** lleno.
++ ¿Qué material trae?
+>clasifica =🦴 Calcio/🩸 Hierro/🧱 Proteína|Leche=1|Tortilla de maíz=1=Por la cal con que se cuece el maíz|Charales=1=Se comen con todo y huesitos|Lentejas=2|Hígado=2|Espinacas=2|Huevo=3|Atún=3|Pollo=3
++h Hay hierro en tu cereal
+>prueba 🥣 cereal que diga «con hierro», 🧲 un imán fuerte, 🛍️ una bolsa con cierre, 💧 agua tibia|Haz polvo una taza de cereal dentro de la bolsa.|Agrega agua y espera media hora.|Pega el imán por fuera y llévalo despacio, siempre al mismo lado, varios minutos.|Mira pegadito al imán.||¿Qué son esos pelitos **grises**?||¡Hierro de verdad! El mismo metal de los clavos, molido finito. Es el que tu sangre usa para cargar oxígeno.
+:v 🦴 calcio = mineral que hace duros los huesos; 🩸 anemia = falta de glóbulos rojos sanos, muchas veces por falta de hierro; ☀️ vitamina D = ayuda a que el calcio entre al hueso; ⚡ cafeína = sustancia que acelera el corazón y quita el sueño
+
+#6c3
+~1 Un coche con cuatro llantas
+Tres llantas nuevas y una ponchada: no llegas ni a la esquina. La salud **integral** revisa las cuatro.
+>tarjetas 🏃🏽 **Cuerpo**: Comer, moverse, dormir, bañarse|🧠 **Mente**: Aprender, jugar, poner nombre a lo que sientes|👨‍👩‍👧 **Los demás**: Familia, amigos, alguien con quien contar|🙏🏽 **Alma**: Rezar, confesarse, saber para qué vives
+? ¿Cuál de las tuyas está más **bajita** esta semana? | No me lo digas a mí. Dísela a alguien de tu casa y arréglenla juntos.
+~2 El casco no quita el camino
+Un **riesgo** no se quita teniendo miedo. Se le pone enfrente una **protección**.
+>parejas =¿Qué protege de qué?|🚗 Un choque=Cinturón|☀️ Sol de mediodía=Sombrero y sombra|🦠 Gripa=Lavarse las manos|😔 Tristeza callada=Un amigo que escucha|🍺 Que te ofrezcan alcohol=Un «no» ya ensayado|💔 Un pecado que pesa=Confesión
++m Una noche por dentro
+>sim sueno
++p ¿Por qué me mandan a dormir tan temprano?
+De los seis a los doce años se necesitan entre **nueve y doce** horas. No es castigo: es turno de trabajo.
+>lista 📈 Se suelta la hormona del **crecimiento**|🧠 Se acomoda lo que estudiaste y se borra lo que no sirve|🛡️ Las defensas se arman|🙂 Se baja el volumen de los enojos
++c El pueblo que no se enfermaba del corazón
+Años cincuenta, Pensilvania. Un médico le cuenta a otro algo rarísimo: en **Roseto**, pueblo de inmigrantes italianos, casi ningún hombre menor de 65 se enfermaba del corazón. ¿Comían sano? No: freían con manteca. ¿Hacían ejercicio? Trabajaban en canteras de pizarra, entre el polvo. ¿Eran los genes? Sus primos de otros pueblos sí se enfermaban.
+El doctor **Stewart Wolf** se instaló ahí con sus alumnos para averiguarlo. Encontró casas con tres generaciones en la misma mesa. Vecinos que cocinaban unos para otros. Todos juntos en Misa. Nadie presumía y nadie estaba **solo**.
+? ¿Y luego? | Los nietos se mudaron a casas grandes y separadas. Comían de prisa. En pocos años se enfermaban **igual** que los demás. La medicina era estar juntos.
++c El invento que regalaron
+En 1959, **Nils Bohlin** trabajaba en una fábrica de coches. Antes diseñaba asientos que salen volando de los aviones. Ahora quería lo contrario: que nadie saliera volando. Inventó el cinturón de **tres puntos**: se pone en un segundo, con una sola mano.
+La empresa tenía la patente. Podía hacerse riquísima cobrándola. Decidió dejar que **todos** los fabricantes lo usaran, sin pagar. Ha salvado a más de un millón de personas.
+? ¿También atrás, y en viajes cortos? | **Siempre**. En un choque a 50 km por hora, un niño sin cinturón sale disparado como si cayera de un tercer piso.
++ Peligros escondidos en casa
+¿Dónde está cada uno?
+>clasifica =🍳 Cocina/🚿 Baño/🛠️ Patio|El mango de la olla hacia afuera=1|Cloro mezclado con otro limpiador=2=Hace un gas venenoso|La tapa abierta del tinaco o la cisterna=3|El piso mojado sin tapete=2|Trapo junto a la flama=1|Una escalera mal apoyada=3|Medicinas al alcance del bebé=2|Cubeta llena de agua con un bebé cerca=3
++ Primeros auxilios sin mitos
+>tabla Pasó|Sí|No||🔥 Quemada leve|agua de la llave, 20 minutos|hielo ni pasta de dientes||👃🏽 Sangra la nariz|cabeza adelante, apretar 10 minutos|cabeza para atrás||🩹 Raspón|agua, jabón y gasa|soplarle||🤕 Golpe fuerte en la cabeza|avisar y ver al doctor|«ya se le pasará»
++e ¿Cómo se llama al 911?
+>dialogo l.serio[Lucía]: Necesito una ambulancia. Mi abuelo se cayó y no despierta.|po[911]: ¿Dónde estás?|l[Lucía]: Calle Hidalgo 24, colonia Centro. Es la casa azul, enfrente de la **farmacia**.|po[911]: ¿Está respirando?|l.serio[Lucía]: Sí. Despacito.|po[911]: Muy bien. No lo muevas y **no cuelgues**.
+? ¿Te sabes tu dirección completa, con dos calles que crucen? | Apréndetela **hoy**. Es más útil que cualquier botiquín.
++ Medicina para el alma
+>cita Un corazón alegre es buena medicina. | Proverbios 17, 22
+>lista 🙏🏽 Un ratito de silencio con Dios|📝 Tres cosas buenas de hoy, antes de dormir|🧹 Hacer algo por otro cuando estás triste|🕊️ Confesarte: se camina más ligero|🗣️ Decir «me siento mal» **antes** de explotar
+Si la tristeza dura más de dos semanas, ya no es tristeza de las que se aguantan: se platica con tus papás y se busca ayuda.
++m El reto de moda
+>decide 📲 Hay un reto peligroso en internet. Tus amigos ya lo hicieron. «No seas gallina».|-🐔 Lo hago rápido y ya = Ninguno te enseñó los videos de los que acabaron en el **hospital**.|+😎 «Yo reto a que nadie se la crea a un desconocido con celular» = Se rieron. Y otros dos, que tampoco querían, respiraron **aliviados**.|-🤥 Digo que ya lo hice = Mañana te piden que lo hagas enfrente de ellos.
++h Una semana, cuatro llantas
+>prueba 📅 una hoja con siete días, 🖍️ cuatro colores, 👨‍👩‍👧 tu familia|Cada noche, pinta un cuadrito por cada llanta que cuidaste: cuerpo, mente, los demás, alma.|Que cada quien en tu casa lleve su hoja.|El domingo, júntenlas todas en la mesa.||¿Qué color casi no aparece en toda la **familia**?||Casi siempre falta el mismo en todos. Ese es el que se arregla **juntos**.
+:v 🛞 salud integral = la del cuerpo, la mente, el alma y la convivencia; ⚠️ factor de riesgo = lo que hace más fácil un daño; 🛡️ factor de protección = lo que lo hace más difícil; 🚑 primeros auxilios = lo primero que se hace mientras llega ayuda
+
+// Vida y ambiente
+#6c4
+~1 Setenta y dos millones de años en seis pasos
+Mueve la barra. Al final, alguien encuentra una cola.
+>sim tres fosil
+~2 Un año entero para la Tierra
+Si toda la historia de la Tierra cupiera en un año, ¿qué día aparecerían los dinosaurios? ¿Y tú?
+>sim anotierra
++ No todos los fósiles son huesos
+>tarjetas 👣 **Huella**: Una pisada en el lodo que se hizo piedra|🐚 **Molde**: La concha se deshizo y quedó su hueco|🦴 **Hueso de piedra**: El mineral ocupó su lugar|🟠 **Ámbar**: Resina con un mosquito adentro. En Simojovel, Chiapas, hay muchísimo|🧊 **Congelado**: Mamuts con todo y pelo|💩 **Coprolito**: Sí, es eso. Popó de dinosaurio. Cuenta qué comió
++p ¿Por qué abajo está lo más viejo?
+Piensa en el montón de ropa de tu silla. Lo de abajo es de lunes; lo de arriba, de hoy. Las capas de roca se llaman **estratos** y funcionan igual.
+>capas 🌱 Suelo de hoy|🦣 Mamuts: hace miles de años|🌸 Primeras flores: 130 millones|🦕 Dinosaurios: 230 millones|🐚 Trilobites: 500 millones
+? ¿Y si encuentro lo viejo arriba? | Alguien volteó el montón. Cuando la Tierra **dobla** las capas para hacer montañas, pasa.
++c La niña que cazaba monstruos
+Lyme Regis, Inglaterra, 1811. **Mary Anning** tiene doce años. Su papá murió y dejó deudas. Ella y su hermano Joseph buscan «curiosidades» en los acantilados, después de las tormentas, para venderlas a los turistas. Joseph halla una **cabeza** enorme, llena de dientes. Mary tarda meses en encontrar el resto: cinco metros de animal. Era un ictiosaurio, un reptil del mar.
+? ¿Se hizo famosa? | Los sabios le compraban y le preguntaban, pero no la dejaban entrar a su **sociedad**: era mujer y era pobre. Ella leía todos los libros que podía y los corregía. Hoy sus fósiles están en los museos, con su nombre.
++m El día del asteroide
+>sim tres impacto
++c Buscaban petróleo
+1978. **Antonio Camargo**, geofísico mexicano, y Glen Penfield revisan mapas del Golfo de México para Pemex. Buscan petróleo. En lugar de eso ven un círculo **perfecto**, de 180 kilómetros, enterrado debajo de Yucatán. Lo cuentan en un congreso. Casi nadie les hace caso.
+En Italia, otros científicos habían hallado una rayita de arcilla con **iridio**, un metal rarísimo en la Tierra y común en los asteroides. La rayita estaba en todo el mundo, justo donde se acababan los dinosaurios. ¿Pero dónde estaba el hoyo? Tardaron diez años en juntar las dos piezas.
+? ¿Cuánto mide la pista? | En muchos lugares, **un centímetro**. Abajo hay dinosaurios. Arriba, no.
++c El pez que regresó de los muertos
+22 de diciembre de 1938, Sudáfrica. **Marjorie Courtenay-Latimer** trabaja en un museo chiquito. Va al muelle a desearles feliz Navidad a los pescadores. Entre los tiburones ve una aleta **azul** rarísima. Mide metro y medio, tiene aletas como patitas. Nadie sabe qué es. El taxista no quería subirlo: olía horrible.
+Era un **celacanto**. Se creía desaparecido desde los dinosaurios: sesenta y seis millones de años. Ahí seguía, en lo hondo, sin avisar.
++ ¿Se acabaron todos los dinosaurios?
+Ve a la ventana. ¿Hay una paloma? Ese es uno. Las **aves** vienen de unos dinosaurios chiquitos con plumas.
+>parejas =¿A quién se parece?|🐔 La pata de una gallina=Pata de tiranosaurio|🥚 El huevo del avestruz=Huevo de dinosaurio|🪶 Una pluma=Marcas en la piedra de China|🦴 El hueso de los deseos del pollo=Horquilla del velociraptor
++o ¿Fósiles o Biblia?
+! O crees en Dios o crees en los dinosaurios | Son dos preguntas distintas. La ciencia busca **cómo y cuándo**. La fe responde **quién y para qué**. Dios es el autor de todo: también de los días sin gente.
+El Catecismo dice que estos estudios nos invitan a admirar más la **grandeza** del Creador. Y enseña algo que ninguna piedra puede contar: el alma de cada persona la crea Dios, una por una.
++ Extinción: la de antes y la de hoy
+>sino =Antes/Hoy|☄️ Asteroides, volcanes, hielo|🐌 Casi siempre, muy despacio|🦕 Nadie tuvo la culpa||🏗️ Selvas cortadas, pesca de más, basura|🐆 Muchísimo más rápido|🙋🏽 Nosotros sí podemos **evitarlo**
++ Paleontólogo por un día
+¿Qué pasó aquí? Las huellas de la roca cuentan un cuento.
+? Muchas huellas chicas y grandes, todas hacia el mismo lado | Una **manada**, con sus crías, caminando junta.
+? Un diente clavado en un hueso que después **sanó** | Lo mordieron… ¡y se escapó! El hueso siguió creciendo.
+? Un nido con huevos y un adulto encima, con los brazos abiertos | Los estaba **cuidando** cuando llegó la tormenta de arena.
++h Tu fósil para dentro de una hora
+>prueba 🏺 plastilina o masa de sal, 🐚 una concha u hoja con venas, 🥣 yeso, 💧 agua, 🛢️ un poco de aceite|Aplana la plastilina y ponle aceite a la concha.|Apriétala fuerte y retírala con cuidado. Quedó el **molde**.|Mezcla el yeso con agua, como atole espeso, y llénalo.|Espera una hora. Despega.||¿Qué se conservó de la concha? ¿Qué se perdió?||Se guarda la **forma**, no el color ni lo blandito. Lo mismo les pasa a los paleontólogos: tienen que imaginar lo que falta.
+:v 🦴 fósil = resto o huella de un ser vivo muy antiguo; 🥞 estrato = capa de roca; 🔎 paleontólogo = quien estudia los fósiles; 💨 extinción = cuando se acaba una especie para siempre; 🟠 ámbar = resina de árbol hecha piedra
+
+#6c14
+~1 Todos agarrados de la misma red
+Las flechas van de la comida **hacia** quien se la come. Toca a uno para sacarlo del bosque… y pide perdón después.
+>sim red
+~2 El que se come al que se come al que come pasto
+>piramide 🦅 **3.º**: águila, jaguar|🐍 **Secundario**: víbora, zorra|🐇 **Primario**: conejo, venado, chapulín|🌾 **Productor**: plantas y algas
+Los tres de arriba son **consumidores**: primarios, secundarios y terciarios. Afuera, y trabajando para todos, están los **descomponedores**: hongos, bacterias y lombrices.
++p ¿Por qué hay miles de chapulines y un solo jaguar?
+Porque en cada escalón casi todo se **gasta**: correr, calentarse, respirar. Solo una décima parte se vuelve cuerpo.
+>picto =De mil granitos de energía…|🌾 Pasto (vale 100) 10|🐇 Conejo (vale 100) 1
+>flujo 🌾 1000 en el pasto|🐇 100 en los conejos|🐍 10 en las víboras|🦅 **1** en el águila
+? ¿Por qué no hay un animal que coma puras águilas? | Porque se moriría de **hambre** buscándolas. No alcanza.
++c Las estrellas al agua
+1963, costa del Pacífico. El profesor **Robert Paine** escoge un pedazo de playa con rocas y hace algo raro durante años: arranca todas las **estrellas de mar** y las avienta lejos. El pedazo de al lado lo deja en paz.
+>antes Con estrellas: ⭐ Una estrella que come mejillones|🐚 Lapas, anémonas, algas, caracoles|🔢 **Quince** especies || Sin estrellas: 🦪 Los mejillones se amontonan|🚪 No le dejan lugar a nadie|🔢 **Ocho**… y al final, casi una
+La estrella ni siquiera era de los más numerosos. A una especie así Paine le puso nombre: **especie clave**, como la piedra que sostiene un arco.
++c Un país tapado de caca
+Australia, hace sesenta años. Hay millones de **vacas**, que un día llegaron en barco. Cada una suelta como diez plastas diarias. Y no se deshacen: se quedan **años**, duras como plato, tapando el pasto y criando moscas. ¿Qué faltaba?
+? Piénsalo antes de tocar | El **escarabajo pelotero**. Los de Australia estaban acostumbrados a la popó seca de canguro. George Bornemissza trajo de África y Europa a los que saben con vacas. En unos meses, plasta puesta, plasta enterrada.
+>flujo 🐄 Plasta fresca|🪲 Llega el escarabajo en minutos|⚽ Hace una bola y la entierra|🥚 Ahí pone un huevo|🌱 La tierra queda abonada y con aire
++s Un bosque sin sol
+En 1977, unos geólogos bajaron en un submarino a 2500 metros, cerca de las Galápagos. Buscaban agua caliente. Encontraron gusanos rojos de **dos metros**, cangrejos blancos y almejas gigantes, en la oscuridad total. ¡No llevaban ni un biólogo!
+? ¿Quién es el productor si no hay luz? | Unas **bacterias** que cocinan con los minerales del agua caliente. Es casi el único banquete de la Tierra que no empieza con el Sol.
++ ¿Qué puesto tiene?
+>clasifica =🌱 Productor/🐇 Consumidor/🍄 Descompo­nedor|Nopal=1|Alga=1|Ajolote=2|Lombriz=3|Moho del pan=3|Chapulín=2|Maíz=1|Bacteria del suelo=3|Tú, comiéndote una quesadilla=2
++ Amigos, inquilinos y gorrones
+No todo es comerse. Dos especies pueden vivir juntas de tres maneras.
+>tarjetas 🤝 **Los dos ganan**: La abeja come y la flor hace semillas|🏠 **Uno gana, al otro le da igual**: La orquídea vive en la rama|😤 **Uno gana y otro pierde**: La garrapata y el perro
++e Las cuentas del bosque
+? Un venado come montañas de hojas para crecer un poquito. ¿A dónde se fueron las demás? | Se volvieron calor, brincos y **popó**. Que se comen los descomponedores. Nada se tira.
+? Hay plaga de ratones en el maíz. ¿Veneno o lechuza? | Una familia de **lechuzas** se come miles al año. El veneno mata al ratón… y a la lechuza que se lo come.
++ «Todo está conectado»
+Lo escribió el papa Francisco en _Laudato si’_: ninguna criatura se basta a sí misma. Dios nos puso a unas junto a las otras para que nos **sirviéramos**.
+? ¿Y nosotros, qué puesto tenemos? | Comemos de todo, así que somos consumidores. Pero somos los únicos que podemos ver la red completa. Por eso Dios nos pidió **cuidarla**.
++h Un mundo en un frasco
+>prueba 🫙 frasco grande con tapa, 🪨 piedritas, 🌱 tierra con musgo y plantitas, 💧 agua, ⏳ paciencia|Pon dos dedos de piedritas y encima cuatro de tierra.|Planta el musgo y una plantita chica. Agrega unas hojas secas.|Riega poquito y **ciérralo**.|Déjalo con luz, pero sin sol directo.||Se empaña y «llueve». Las hojas viejas desaparecen. No hay que regarlo.||El agua sube y baja; los descomponedores alimentan a la planta; ella hace oxígeno. Un inglés, David Latimer, regó el suyo por última vez en **1972**. Cuarenta años después seguía verde.
+:v 🌱 productor = hace su propio alimento; 🐇 consumidor = come a otros; 🍄 descomponedor = deshace restos y los vuelve abono; 🕸️ red trófica = todas las cadenas de comida conectadas; 🔑 especie clave = la que sostiene a las demás
+
+#6c15
+~1 ¿Por dónde entra?
+>tabla Se ensucia|Con|Llega a||💧 El agua|drenaje, fertilizante, aceite|ríos y peces||💨 El aire|humo de coches y quemas|pulmones||🌱 El suelo|plaguicida, pilas, plástico|la comida
+Los tres están conectados. Lo que cae en uno, mañana está en los otros.
+~2 El veneno que se junta
+¿Por qué un poquito de mercurio en el mar puede ser muchísimo en tu plato?
+>sim acumula
++c Los gatos que bailaban
+Japón, años cincuenta. En **Minamata**, un pueblo de pescadores, los gatos empiezan a caminar raro, como si bailaran. Luego se enferman las personas: les tiemblan las manos, no pueden hablar. El doctor Hajime **Hosokawa** trabaja en la fábrica de al lado. Investiga y descubre que la culpable es la propia fábrica: tira **mercurio** a la bahía.
+Le ordenan callarse. Años después, ya enfermo en el hospital, **declaró** la verdad ante los jueces.
+? ¿Se pudo limpiar? | Tardaron más de treinta años. En 1997 los pescadores volvieron a echar sus redes. Hoy hay un acuerdo mundial para acabar con el mercurio. Se llama **Convenio de Minamata**.
++c El hombre que medía la edad de la Tierra
+**Clair Patterson** quería saber cuántos años tiene la Tierra midiendo el plomo de un meteorito. No le salía: siempre había plomo de más. En la mesa, en el agua, en su pelo. Lavó su laboratorio durante **años**. En 1956 lo logró: 4550 millones.
+Pero se quedó pensando: ¿de dónde salía tanto plomo? De la **gasolina**. Todos los coches del mundo lo iban regando, y dañaba el cerebro de los niños. Las empresas le quitaron el dinero y lo sacaron de los comités. Él siguió veinte años más, hasta que lo prohibieron.
+>antes Con plomo: 🚗 Cada coche echaba plomo|🧒🏽 Todos los niños lo traían en la sangre || Sin plomo: ⛽ En México se quitó en 1997|📉 En la sangre de los niños bajó **muchísimo**
++m Tortuguitas y luces
+¿La luz puede ensuciar? Pregúntales a ellas.
+>sim tortugas
++ También ensucia lo que no se ve
+>tarjetas 💡 **Luz**: Tapa las estrellas y confunde a aves, tortugas y luciérnagas|📢 **Ruido**: Cansa, quita el sueño y desorienta a las ballenas|🔥 **Calor**: Una fábrica que regresa el agua hirviendo al río|🧴 **Microplásticos**: Pedacitos más chicos que un grano de sal
++c El río que se incendió
+¿Puede arder un **río**? El Cuyahoga, en Estados Unidos, llevaba tanto aceite que se prendió varias veces. En 1969 salió en las noticias y la gente dijo: hasta aquí. Hubo leyes, plantas de tratamiento y muchos años de trabajo.
+? ¿Qué hay hoy en ese río? | Más de **setenta** clases de peces, castores y águilas. Un río no guarda rencor: si dejas de ensuciarlo, se cura.
++ Cómo se lava el agua
+>flujo 🚽 Sale de tu casa|🕸️ **Rejas**: atoran trapos y botellas|🏖️ **Reposo**: lo pesado se va al fondo|🦠 **Bacterias buenas** se comen lo sucio|☀️ Cloro o luz para acabar con los microbios|🌳 Riega parques o vuelve al río
+? ¿Qué NO pueden comerse las bacterias? | Aceite, pintura, medicinas, toallitas. Por eso **no se tiran** por el drenaje.
++ El semáforo del aire
+>tabla Color|El aire está|Qué hago||🟢 Verde|bien|¡a jugar!||🟡 Amarillo|aceptable|juego; si tengo asma, con cuidado||🟠 Naranja|malo|ejercicio adentro||🔴 Rojo|muy malo|me quedo en casa y cierro ventanas
+? ¿A qué hora está peor el ozono? | Después de **mediodía**: se cocina con el sol. Si vas a correr, que sea temprano.
++ Un litro de aceite
+>picto =Un litro de aceite en el fregadero ensucia mil de agua|🛢️ Un litro de aceite 1|💧 Garrafones 50
+Se guarda en una botella vieja y se lleva a donde lo reciclan. Con él se hace jabón… y hasta combustible.
++m La fogata de hojas
+>decide 🍂 Tu vecino junta hojas, bolsas y botellas y les prende fuego. «Así acabamos rápido».|-😷 Cierro mi ventana y ya = El humo del plástico es **veneno**, y le tocó al bebé de la otra casa.|+🧤 Voy con mi papá a ofrecerle ayuda: hojas a la composta, lo demás al camión = Refunfuñó. Pero ya no lo hace. Y ahora te pide **composta** para sus rosales.|-😡 Le grito desde la azotea = Se enojó y quemó también las **llantas**.
++h Atrapa el aire que respiras
+>prueba 🃏 cuatro tarjetas blancas, 🧴 vaselina, 🩹 cinta, 🔍 lupa, 🖊️ pluma|Unta cada tarjeta con una capa delgadita de vaselina.|Pega una en la calle, una en el patio, una en la cocina y una en tu cuarto. Ponles nombre.|Déjalas **tres días**.|Compáralas con la lupa y cuenta los puntitos en un cuadro de un centímetro.||¿Dónde hay más?||Son polvo, polen y hollín. Los más peligrosos ni con la lupa se ven: caben unos **treinta** en lo ancho de un cabello.
+:v 🏭 contaminante = lo que daña el agua, el aire o el suelo; 🐟 bioacumulación = cuando un veneno se junta en el cuerpo; 🚰 agua tratada = agua usada que se limpió; 🧴 microplástico = pedacito de plástico de menos de cinco milímetros
+
+#6c11
+~1 Una cobija que engorda
+La Tierra necesita su cobija de gases. Sin ella estaríamos a **18 grados bajo cero**. El problema es cuando la hacemos más gruesa.
+>sim invernadero
+~2 ¿De dónde sale tanto CO₂?
+>arbol =Quemamos y cortamos|⚡ Luz: carbón, gas|🚗 Viajes: gasolina, diésel|🏭 Fábricas: cemento, acero|🌲 Bosques: tala, incendios|🐄 Campo: vacas, abonos
+Las plantas de hace millones de años guardaron carbono bajo la tierra. Nosotros lo estamos soltando en **doscientos** años.
++c La señora que lo descubrió primero
+1856, Nueva York. **Eunice Foote** pone dos frascos de vidrio al sol, con un termómetro cada uno. En uno, aire normal. En el otro, dióxido de carbono. El segundo se calienta más y tarda mucho más en **enfriarse**. Ella escribe: «Una atmósfera de ese gas daría a nuestra Tierra una temperatura alta».
+En la reunión de científicos, su trabajo lo leyó un hombre: las mujeres casi nunca hablaban ahí. Después se olvidó durante **ciento cincuenta** años. Un geólogo jubilado se topó con él en un libro viejo.
++ La curva de Mauna Loa
+En 1958, Charles **Keeling** empezó a medir el aire en la punta de un volcán de Hawái, lejos de todo. Desde entonces se sigue midiendo, casi sin parar.
+>lineas =CO₂: partes por millón de aire|1965 320|1985 346|2005 380|2025 427
+? En 800 000 años, según las burbujitas atrapadas en el hielo de la Antártida, ¿cuánto fue lo más alto? | **300**. Ya lo pasamos hace más de un siglo.
++m ¿Cuál hielo hace subir el mar?
+>sim hielos
++p ¿Y a mí qué, si solo es un grado?
+Tú estás bien a 37. A 38 ya tienes **fiebre**. El planeta es igual: un gradito en el promedio mueve todo lo demás.
+>flujo 🌡️ El mar se entibia|🌀 Los huracanes toman más fuerza|🌧️ Llueve de golpe en un lado…|🏜️ …y no llueve en otro|🌽 La milpa ya no sabe cuándo sembrarse
++o Dos hoyos que no son lo mismo
+! El calentamiento es por el hoyo de ozono | Son **dos** problemas. El ozono es un paraguas contra los rayos ultravioleta, y se está curando. El calentamiento es la cobija de CO₂.
+! Hizo frío ayer: el planeta no se calienta | **Ayer** es el tiempo. El clima es el promedio de treinta años. Un día frío no cambia el promedio, como un diez no te sube toda la boleta.
++ ¿Siempre ha cambiado el clima?
+Sí. Hubo épocas de hielo, y los científicos saben por qué: la órbita de la Tierra se bambolea. Pero esos cambios tardaron **miles** de años. Los animales y los bosques tuvieron tiempo de mudarse.
+>barras =Años que tardó en subir un grado|🧊 Al acabar la edad de hielo 1000|🏭 En nuestro tiempo 100
++ Desarrollo sustentable
+Suena difícil. Es una mesa de tres patas.
+>venn 💰 Trabajo: empleos; comida||Los dos: que alcance para hoy **y** para tus nietos||🌳 Creación: agua limpia; bosques
+La tercera pata es la **justicia**: que no lo paguen los más pobres, que son los que menos ensuciaron.
++ Frenar y prepararse
+Hay dos trabajos que se hacen al mismo tiempo.
+>clasifica =🛑 Frenar/☂️ Prepararse|Paneles solares=1|Sembrar manglares contra las olas=2|Ir en bici o en metro=1|Alerta de huracanes=2|No tirar comida=1|Semillas que aguantan sequía=2|Focos LED=1|Guardar agua de lluvia=2
++ ¿Y si me da miedo?
+Es normal. A muchos niños les preocupa. Pero no te toca cargar el mundo tú solo: ya tiene quien lo sostenga.
+>lista 🙏🏽 Reza: el mundo está en manos de Dios, y Él no lo suelta|🌱 Haz lo **tuyo**, chiquito y de verdad|👥 Hazlo con otros: juntos pesa menos|📰 Busca también las buenas noticias. ¡El hoyo de ozono se está cerrando!
++m Tu parte
+>decide 🛒 Tu familia va a comprar un refrigerador. El más barato gasta el doble de luz.|-💸 El barato, y ya = En cinco años gastaron **más** en recibos que lo que se ahorraron.|+🧮 «Papá, ¿hacemos la cuenta con el recibo?» = Salió igual en tres años, y luego puro ahorro. Papá te chocó la mano.|-🛋️ No opino, son cosas de grandes = Nadie se fijó en la **etiqueta** amarilla.
++h Dos frascos al sol
+>prueba 🫙 dos frascos iguales, 🌡️ dos termómetros, 🧂 vinagre y bicarbonato, ☀️ sol, 📝 libreta|Mete un termómetro en cada frasco.|En una botella aparte junta vinagre con bicarbonato. «Sirve» el **gas** (no el líquido) en uno de los frascos y tápalos los dos.|Ponlos juntos al sol y anota la temperatura cada cinco minutos.|Llévalos a la sombra y sigue anotando.||¿Cuál se calentó más? ¿Cuál tardó más en enfriarse?||El gas invisible que «serviste» es **CO₂**. Pesa más que el aire, por eso se deja servir. La diferencia es chiquita: hazlo varias veces, como Eunice.
+:v 🛏️ efecto invernadero = gases que guardan el calor de la Tierra; 🏭 CO₂ = gas que sale al quemar y al respirar; 🌡️ calentamiento global = aumento de la temperatura promedio; ⚖️ sustentable = que sirve hoy sin quitarle a los de mañana
+
+// Materia, energía y Universo
+#6c5
+~1 ¿Sigue siendo lo mismo?
+Quema el gas. Cuenta los átomos antes y después. ¿Sobró alguno? ¿Faltó?
+>sim tres quimica
+~2 El triángulo del fuego
+Un fuego vive de tres cosas. Quítale una.
+>sim fuego
++ Cambiar de ropa o cambiar de persona
+>antes Cambio físico: 🧊 Hielo que se derrite|📄 Papel que se rompe|🧂 Sal que se disuelve|↩️ Sigue siendo **lo mismo** || Cambio químico: 🔥 Papel que se quema|🍳 Huevo que se fríe|🔩 Clavo que se oxida|🆕 Es **otra cosa**
++m Míralo por dentro
+Al derretirse el hielo, las moléculas se sueltan de las manos… pero ninguna se rompe.
+>sim tres quimica fisico
++ Cinco pistas de un cambio químico
+>lista 🫧 Salen **burbujas** sin que hierva|🎨 Cambia de **color** sin que lo pintes|👃🏽 Cambia el **olor**|🌡️ Se calienta, se enfría o da **luz**|☁️ Aparece un **polvito** en un líquido que era claro
+Con una sola pista no basta: el agua también burbujea al hervir, y sigue siendo agua.
++c La vela de Navidad
+Londres, diciembre de 1860. Sala llena de niños. **Michael Faraday**, el científico más famoso de Inglaterra, no trae ninguna máquina: trae una **vela**. «No hay mejor puerta para entrar a la ciencia», les dice. Y durante seis tardes les cuenta la historia de una vela.
+¿Qué se quema: el pabilo? ¿La cera? Apaga la vela. Sale un hilito de humo blanco. Acerca un cerillo **al humo**, no al pabilo… y la flama baja saltando por el humo y la prende.
+? ¿Entonces qué se quema? | El **vapor de cera**. La cera se derrite (cambio físico), sube por el pabilo, se hace vapor (cambio físico) y se quema (cambio **químico**). Hay de todo en una vela.
++ Nada se pierde
+>dialogo hb.duda[El vecino]: Quemé un leño. Quedó un puñito de ceniza. ¡La materia desapareció!|ci.feliz[Lavoisier]: ¿Pesó usted también el **humo**?|hb.sorpresa[El vecino]: …¿Cómo voy a pesar el humo?|ci.idea[Lavoisier]: Quemándolo dentro de un frasco cerrado.
+Antoine **Lavoisier** cerró, quemó y pesó. Antes y después: **igual**. Su esposa, Marie-Anne, traducía, anotaba y dibujaba cada experimento.
++ La señora que se puso verde
+La Estatua de la Libertad llegó a Nueva York en 1886 de color **café brillante**, como una moneda nueva. Es de cobre.
+>antes 1886: 🟤 Cobre brillante|✨ Se veía desde el mar || Treinta años después: 🟢 Verde|🛡️ Una capita que la **protege**
+? ¿Por qué no la limpian? | Porque ese verde es un escudo. El óxido del **hierro**, en cambio, se cae en hojuelas y deja que siga el daño. Por eso la Torre Eiffel se pinta cada siete años, más o menos.
++ El detective de la cocina
+>clasifica =🧊 Físico/🔥 Químico|Picar cebolla=1|Dorar cebolla=2|Hervir agua=1|Hacer pan=2|Congelar una paleta=1|Se agria la leche=2|Moler chile=1|Se pone café la manzana=2|Derretir mantequilla=1|Quemar la mantequilla=2
++o El gas que no huele
+Cuando el fuego no tiene **bastante aire**, en vez de CO₂ fabrica monóxido de carbono. No se ve ni se huele. Es peligrosísimo.
+>lista 🚪 Nunca un anafre, carbón o parrilla **adentro** de la casa, ni para calentarse|🔥 El boiler, afuera o con ventila|🟡 Si la flama de la estufa es amarilla y no azul, hay que revisarla|🤢 ¿A todos les duele la cabeza y tienen náuseas? ¡**Salgan**! Y llamen al 911 desde afuera
++s Un cambio que no está en la lista
+En la Misa, el pan se convierte en el Cuerpo de Cristo. ¿Es físico? ¿Es químico? Ninguno. Si lo ves al microscopio, sigue pareciendo pan: mismo color, mismo sabor. Cambió lo más hondo, **lo que es**, y no lo que se ve. La Iglesia le puso un nombre largo: **transubstanciación**.
+? ¿Por qué ningún aparato lo mide? | Porque los aparatos miden lo que **se ve y se toca**. Esto se sabe porque Jesús lo dijo, y Él no miente.
++h El globo que se infla solo
+>prueba 🎈 un globo, 🍾 una botella chica, 🧂 dos cucharaditas de bicarbonato, 🥛 medio vaso de vinagre, ⚖️ una báscula de cocina|Echa el vinagre en la botella y el bicarbonato dentro del globo.|Pon el globo en la boca de la botella, sin que caiga el polvo. **Pesa todo**.|Levanta el globo para que caiga.|Cuando acabe, vuelve a pesar.||El globo se infla solo. ¿Cuánto pesa ahora?||Se formó **CO₂**, un gas nuevo: cambio químico. Y pesa casi igual que antes, porque no se escapó nada. Si lo haces sin globo, «pierde» peso. ¡Lavoisier tenía razón!
+:v 🧊 cambio físico = cambia la forma, no la sustancia; 🔥 cambio químico = nace una sustancia nueva; 💨 combustión = quemarse con oxígeno; 🔩 oxidación = unirse con oxígeno, rápido o despacio; ⚖️ conservación de la masa = nada se crea ni se pierde
+
+#6c6
+~1 Prende el pueblo
+Son dieciséis casas. ¿Puedes prenderlas todas, de día y de noche, sin carbón?
+>sim tres energias
+~2 Se acaban o no se acaban
+>sino =No renovables/Renovables|🛢️ Petróleo|🔥 Gas natural|⚫ Carbón|⏳ Tardaron millones de años en formarse||☀️ Sol|🌬️ Viento|💧 Agua que baja|🌋 Calor de la Tierra|🌾 Restos de plantas
++ La energía cambia de disfraz
+No se crea ni se destruye. Solo se **cambia de ropa**.
+>flujo ☀️ **Luz** del sol|🌽 **Química**: el maíz la guarda|🫓 Te comes la tortilla|💪🏽 **Movimiento**: pateas el balón|🔊 **Sonido** y un poquito de **calor**
+? ¿Y al final dónde quedó? | Regada por todas partes, como calor tan flojito que ya no sirve. Por eso hay que seguir **comiendo**.
++m El gran rally
+>sim energia
++p ¿Por qué el petróleo es sol enlatado?
+Hace millones de años, en el mar vivían montones de seres chiquititos que comían luz. Murieron, cayeron al fondo, los tapó el lodo. Con calor y mucha **presión**, se hicieron petróleo.
+>capas 🌊 Mar|🏖️ Lodo y arena|🪨 Roca que tapa, como corcho|🔥 Gas atrapado|🛢️ Petróleo en los poros de la roca|♨️ Calor de abajo
+Tardó millones de años en guardarse. Lo usamos en una tarde de tráfico.
++c El muchacho que hizo viento de la basura
+Malaui, África, 2002. Hay sequía y hambre. **William Kamkwamba**, de catorce años, deja la escuela porque sus papás no pueden pagarla. Se mete a la biblioteca. Casi no sabe inglés, pero en un libro ve la foto de un **molino de viento**. «Si alguien lo hizo, yo puedo».
+Busca en el deshuesadero: el ventilador de un tractor, una bici rota, tubos de plástico derretidos y aplanados para las aspas, troncos para la torre. La gente dice que está loco. Sube, suelta el freno, sopla el viento… y en su mano se prende un **foco**.
+? ¿Y luego? | Hizo otro para sacar **agua** del pozo. Su familia pudo sembrar dos veces al año. Fue a la universidad… y sigue trabajando por su pueblo.
++ ¿A dónde se va la luz de un foco?
+De cada cien pedacitos de energía que entran, ¿cuántos salen como **luz**?
+>barras =Pedacitos que se vuelven luz, de cada 100|💡 Foco viejo de alambrito 5|🔆 LED 45
+Los demás se van en calor. El foco viejo es una estufita que, de paso, alumbra.
++c El color que faltaba
+Los LED rojos y verdes existían desde los años sesenta. Faltaba el **azul**. Sin azul no hay luz blanca. Treinta años lo intentaron las empresas más grandes del mundo, y se rindieron. En una fábrica chica de Japón, **Shuji Nakamura** seguía, aunque su jefe le mandó una nota: «Pare ya». No paró. En 1993 brilló. A él y a otros dos japoneses, Akasaki y Amano, les dieron el Nobel.
+? ¿Por qué rojo, verde y azul juntos dan blanco? | Así funciona la luz. Échale una **gotita** de agua a la pantalla de un celular: hace de lupa y vas a ver los tres colores.
++ México tiene de todas
+>mx =La energía de México|bcn=Vapor de la tierra|son=Sol|oax=Viento|chp=Agua|cam=Petróleo|+🌋@bcn|+☀️@son|+🌬️@oax|+💧@chp|+🛢️@cam
+En el istmo de Tehuantepec sopla tan fuerte que tumba tráileres. Y en Mexicali, el calor de la Tierra prende miles de casas desde 1973.
++ Lee tu recibo
+>esquema recibo
++ Vampiros en tu casa
+Hay aparatos que chupan luz aunque estén «apagados». Tienen un foquito prendido o están tibios.
+>lista 📺 La tele en espera|🔌 El cargador sin celular|🖨️ La impresora|☕ La cafetera con reloj|🎮 La consola
+Uno solo gasta poquito. Todos juntos, todo el año, pueden ser **un mes** de recibo.
++m ¿Quién gasta más?
+>ordena =Del que gasta menos al que gasta más en una hora|💡 Foco LED|📺 Televisión|🧺 Lavadora|👕 Plancha|🚿 Regadera eléctrica
+? Plancho una camisa cada mañana. ¿Está bien? | Mejor **todas juntas** el sábado. Calentar la plancha es lo que cuesta.
++h El horno de caja
+>prueba 📦 una caja de pizza, 🥫 papel aluminio, 🖤 cartulina negra, 🎞️ plástico transparente, 🍫 galletas con chocolate y bombón, ☀️ sol de mediodía|Corta una ventana en la tapa, sin despegar un lado: que quede como puerta. Fórrala de **aluminio** por dentro.|Tapa el hueco con plástico, bien pegado.|Pon la cartulina negra en el fondo y encima las galletas.|Cierra. Acomoda la puerta para que **rebote** el sol hacia adentro. Espera una hora.||¡Se derrite el chocolate sin lumbre!||El aluminio **refleja**, el negro **absorbe** y el plástico no deja salir el calor. Es el mismo truco de los calentadores de azotea.
+:v ♻️ renovable = que no se acaba al usarse; 🛢️ combustible fósil = petróleo, gas o carbón; 🔄 transformación = cuando la energía cambia de forma; 🌋 geotermia = calor del interior de la Tierra
+
+#6c16
+~1 Los dos lados de un imán
+Acerca, voltea y mira las líneas. ¿Qué lados se quieren?
+>sim iman
+~2 El motor por dentro
+Aquí se juntan las dos: electricidad **y** magnetismo. Cambia la fuerza. Haz que gire al revés.
+>sim tres motor
++c La aguja que se movió sola
+Copenhague, 1820. El profesor **Oersted** da clase. Conecta una pila a un alambre. Junto hay una brújula, de casualidad. Y la aguja… se **mueve**. No hay ningún imán cerca. Los alumnos ni se fijan. A él ya no se le sale de la cabeza.
+>flujo 🔋 Pasa corriente por el cable|🧲 El cable se vuelve **imán**|🧭 La aguja voltea|🔌 Se corta la corriente|😴 Deja de ser imán
+Un imán que se prende y se apaga. ¡Nadie había tenido uno!
++c El muchacho que pegaba libros
+**Michael Faraday** era pobre y dejó la escuela a los trece. Trabajaba pegando libros… y los **leía** antes de entregarlos. Fue a unas conferencias de ciencia, las copió con dibujos, las encuadernó y se las regaló al sabio que las daba. Lo contrataron para lavar frascos.
+Años después se preguntó: si la electricidad hace imanes, ¿los imanes hacen electricidad? Tardó diez años. Metió y sacó un imán de una bobina, y la aguja **brincó**.
+? ¿Qué cambió con eso? | Toda la luz de tu casa. Casi todas las plantas eléctricas del mundo son **imanes y bobinas** dando vueltas.
++m El mismo aparato, al revés
+Ahora no le das electricidad: le das vueltas.
+>sim tres motor generador
++ La Tierra es un imán
+En su centro hay hierro derretido que se mueve. Eso hace un campo enorme, como un paraguas contra las tormentas del Sol.
+>sim polos
+! La punta norte de la brújula señala un polo norte magnético | Si norte con norte se rechazan, ¿cómo va a señalarlo? En el norte de la Tierra hay, por dentro, un polo **sur** magnético. ¡Y se pasea unos 50 kilómetros al año!
++s Cortinas de luz
+Cuando el Sol avienta partículas, el imán de la Tierra las lleva hacia los polos. Al chocar con el aire, lo hacen brillar: son las **auroras**. En mayo de 2024 la tormenta fue tan grande que se vieron desde el **norte de México**.
++ En serie o en paralelo
+>antes En serie: ⛓️ Un solo camino|💡 Se funde uno y se apagan **todos**|🎄 Las series viejas de Navidad || En paralelo: 🛤️ Cada foco con su camino|💡 Se funde uno y los demás siguen|🏠 Los de tu casa
+>sim circuito
++ ¿Dónde hay un imán escondido?
+>lista 🔊 En las bocinas: el imán empuja un cono y hace el sonido|🚪 En la puerta del refri|💳 En la banda negra de las tarjetas|🏥 En el aparato de resonancia: uno tan fuerte que jala una silla|🚄 Debajo de un tren que **flota** y va a 600 km por hora
++c Lo que Dios ha hecho
+1825. **Samuel Morse** pinta un retrato en Washington. Le llega una carta: su esposa murió de pronto. Viaja a toda prisa. Cuando llega a casa, ya la habían enterrado. «¿Por qué las noticias viajan tan despacio?», se preguntó siete años después, cuando oyó hablar de los electroimanes.
+Prendido, apagado. Largo, corto. En 1844 mandó el primer mensaje entre dos ciudades. Era de la Biblia: «**¡Lo que ha hecho Dios!**» (Números 23, 23).
+>sim alfabeto morse
++h Un imán con interruptor
+>prueba 🔩 un clavo grande de hierro, 🟠 un metro de alambre delgado con barniz o forro, 🔋 una pila tipo D, 📎 clips, 🩹 cinta, 🧑🏽 un adulto|Enrolla el alambre en el clavo: treinta vueltas juntitas. Deja libres las puntas.|Pide ayuda para pelar las puntas.|Pégalas a los dos polos de la pila y acerca el clavo a los **clips**.|Suelta una punta. Prueba con sesenta vueltas.||¿Cuántos clips levantó con treinta? ¿Y con sesenta?||Cada vuelta **suma** su fuercita. Conéctalo solo unos segundos: se calienta. Con pila sí; **jamás** con el contacto de la pared.
+:v 🧲 polo = cada extremo de un imán; 🌀 bobina = alambre enrollado; 🔌 electroimán = imán que solo funciona con corriente; ⚙️ generador = máquina que convierte movimiento en electricidad; 🌌 aurora = luz en el cielo por partículas del Sol
+
+#6c7
+~1 Fuerza o velocidad: escoge una
+>sim engranes
+Ninguna máquina regala. Lo que ganas en fuerza lo pagas en **camino**.
+~2 La luz dobla la esquina
+>sim luz
++ Seis máquinas en tu casa
+>parejas =¿Qué máquina se esconde?|✂️ Tijeras=Dos palancas|🪣 Cubeta del pozo=Polea|♿ Rampa=Plano inclinado|🔩 Tornillo=Una rampa enrollada|🪓 Hacha=Cuña|🚪 Perilla=Rueda y eje
++m Pesos y poleas
+Con una polea cambias el **lado** al que jalas. Con dos, cargas la mitad.
+>sim poleas
++m El punto de apoyo
+>sim palanca
+? ¿Dónde está la palanca de tu brazo? | El codo es el **apoyo**, el bíceps hace la fuerza y la mano lleva el peso. Es una palanca que gana velocidad, no fuerza: por eso avientas tan lejos una pelota.
++c Las cabezas que caminaron
+Hace tres mil años, los **olmecas** movieron piedras de diez, veinte y hasta cuarenta toneladas. Las sacaron de la sierra de los Tuxtlas y las llevaron a más de cien kilómetros, entre pantanos. Sin ruedas, sin caballos, sin metal.
+? ¿Cómo? | No dejaron escrito el secreto. Se cree que con **rampas**, palancas, troncos, cuerdas, balsas en tiempo de lluvias… y muchísima gente jalando al mismo tiempo. Coordinarse también es una máquina.
++ ¿Por qué se ve quebrado el lápiz?
+Imagina un carrito que va del pavimento a la arena, en diagonal. Primero se atora una rueda, y el carrito **voltea**. A la luz le pasa igual: en el agua va más despacio.
+>flujo 🏃🏽 En el aire va rapidísimo|💧 Entra al agua y **frena**|↘️ Cambia de rumbo|👁️ Tu ojo cree que viene derecho|✏️ Ves el lápiz donde no está
+? ¿Y por eso las albercas engañan? | Sí. Se ven más **bajitas** de lo que son. Nunca te avientes por lo que ves.
++m Un ojo borroso
+>sim anteojos
++c El fraile que no se guardó el secreto
+Pisa, hacia 1286. Alguien talla dos vidrios, los une con un clavito y, por primera vez, un anciano puede volver a **leer**. El inventor no quiso contar cómo los hizo. Un fraile dominico, **Alessandro della Spina**, los vio, los hizo él solo y se los enseñó a todos «con corazón alegre».
+Lo sabemos porque otro fraile lo contó en un sermón: «No hace todavía veinte años que se encontró el arte de los anteojos, una de las más útiles del mundo».
+? ¿Cuánta gente usa lentes hoy? | Miles de **millones**. ¿Y tú, qué sabes hacer que podrías enseñar con corazón alegre?
++m Luz atrapada en un hilo
+¿Cómo llega un video desde el otro lado del mar?
+>sim fibra
++p ¿Por qué el cielo es azul y el atardecer rojo?
+La luz del Sol trae **todos** los colores. El aire hace rebotar sobre todo al azul: por eso te llega de todas partes. En la tarde la luz cruza muchísimo más aire. El azul se queda en el camino… y solo llega el rojo.
+>antes A mediodía: ☀️ Cruza poquito aire|🔵 El azul rebota por todo el cielo || Al atardecer: 🌇 Cruza cuarenta veces más aire|🔴 Solo el rojo aguanta el viaje
++e Problemas de fuerza
+? Quieres subir un refri a una camioneta. ¿Rampa corta o larga? | **Larga**: caminas más, pero empujas menos.
+? La perilla está floja y no abre. ¿Por qué con las dos manos en la orilla sí? | Mientras más **lejos** del centro empujas, más ayuda la rueda.
+? Dos niños en el subibaja: uno pesa el doble | El pesado se sienta **a la mitad** de distancia del centro.
++h Un cuarto que ve de cabeza
+>prueba 📦 una caja de zapatos, 📄 papel encerado o de china, 📍 un alfiler, ✂️ tijeras, 🖤 una cobija oscura|Corta una ventana en un lado chico de la caja y tápala con el papel.|En el lado contrario haz un hoyito con el alfiler.|Apunta el hoyito a algo muy iluminado: una ventana, un árbol con sol.|Tápate con la caja debajo de la cobija y mira el papel.||¡Ahí está el árbol, en colores… y **de cabeza**!||La luz viaja derechita. La de la copa del árbol pasa por el hoyito y sigue hacia abajo; la del tronco, hacia arriba. Tu ojo hace exactamente lo mismo.
+:v ⚖️ punto de apoyo = donde gira la palanca; 🪞 reflexión = cuando la luz rebota; 💧 refracción = cuando la luz cambia de rumbo al pasar a otro material; 🔍 lente = vidrio curvo que junta o separa los rayos
+
+#6c8
+~1 Tu dirección completa
+País, planeta, sistema solar… ¿y luego? Gira la galaxia y encuéntrate.
+>sim tres galaxia
+~2 Mirar lejos es mirar atrás
+La luz es lo más rápido que hay: siete vueltas y media a la Tierra en **un segundo**. Y aun así tarda.
+>tabla La luz de|Salió hace||🌙 la Luna|poco más de un segundo||☀️ el Sol|8 minutos||🪐 Neptuno|4 horas||⭐ la estrella más cercana|4 años||🌌 Andrómeda|2.5 millones de años
+Un **año luz** no es tiempo: es la distancia que recorre la luz en un año.
++m Los Reyes Magos
+¿Las estrellas de Orión están juntas? Mueve la barra y viaja de lado.
+>sim tres orion
++ La estrella que nació contigo
+Busca a cuántos años luz está cada una. Si coincide con tu edad, la luz que ves esta noche salió **cuando tú naciste**.
+>tabla Estrella|Años luz||⭐ Sirio|casi 9||⭐ Proción|11 y medio||⭐ Tau Ceti|12||⭐ Altair|17||⭐ Vega|25||🟠 Arturo|37||⭐ Cástor|51||🔴 Aldebarán|65
+? ¿Quién de tu casa tiene la edad de Vega? ¿Y la de Aldebarán? | Búscales su estrella con un mapa del cielo y **regálasela**. No cuesta nada y dura millones de años.
+? ¿Y si se apagara hoy? | No nos enteraríamos hasta dentro de **esos** años.
++ La vida de una estrella
+>flujo ☁️ Una **nube** fría de gas se junta|🔥 Se aprieta tanto que se prende: ¡**estrella**!|☀️ Brilla miles de millones de años|🔴 Se hincha: **gigante roja**|💥 Las muy grandes explotan; las chicas se apagan despacito|☁️ Lo que suelta forma nubes nuevas
+El Sol va a la **mitad** de su vida. Le quedan unos 5000 millones de años. Puedes dormir tranquilo.
++s Polvo de estrellas
+El hierro de tu sangre se cocinó dentro de una estrella que ya no existe. El Miércoles de Ceniza te dicen: «Polvo eres». La ciencia contesta: sí, y de **dónde** viene ese polvo. Y la fe agrega: ese polvo es amado.
++c Los hombrecitos verdes
+Inglaterra, 1967. **Jocelyn Bell**, estudiante de 24 años, revisa a mano _kilómetros_ de papel de un radiotelescopio que ella misma ayudó a clavar. Encuentra una rayita que no debería estar. Pulsa cada segundo y un tercio, exacta como reloj. ¿Quién manda eso? De broma la llaman LGM: _hombrecitos verdes_.
+? ¿Qué era? | Un **púlsar**: el corazón de una estrella muerta, del tamaño de una ciudad, que gira y echa luz como un faro. El premio Nobel se lo dieron a su profesor. Cincuenta años después, ella ganó otro premio enorme… y lo regaló todo para **becas**.
++c El telescopio que necesitaba lentes
+1990. El **Hubble** llega al espacio. Costó una fortuna. Primera foto: **borrosa**. El espejo se pulió mal, por menos de lo que mide de grueso un cabello partido en cincuenta. No se puede bajar.
+>flujo 😱 Fotos borrosas|📐 Calculan el error exacto|👓 Le fabrican unos **lentes** del tamaño de un refrigerador|🚀 Diciembre de 1993: siete astronautas suben a ponérselos|🤩 Las fotos más hermosas de la historia
+? ¿Qué enseñó? | Que un error medido con honestidad se puede **arreglar**. Hasta a más de 500 kilómetros de altura.
++ México también mira
+En la punta del volcán **Sierra Negra**, en Puebla, a 4600 metros, está el Gran Telescopio Milimétrico. Hace falta oxígeno para trabajar ahí. En 2019, junto con otros siete repartidos por el mundo, tomó la primera «foto» de un **agujero negro**.
+? ¿Cómo se fotografía algo negro? | Se retrata su **sombra**: el gas que brilla a su alrededor mientras cae.
++ El vecindario
+>sim tres planetas
++ ¿Estamos solos?
+Hasta hoy no se ha encontrado vida en ningún otro lugar. ¿Podría haber? No lo sabemos. La Iglesia tiene un **observatorio** propio, con sacerdotes astrónomos, y dicen: si la hubiera, también sería obra de Dios. El universo no nos hace chiquitos. Nos hace **asombrados**.
+>cita Cuando veo el cielo, obra de tus manos, ¿qué es el hombre, para que te acuerdes de él? | Salmo 8
++h El universo en un globo
+>prueba 🎈 un globo claro, 🖊️ un plumón, 📏 cinta de medir, 📝 papel|Infla el globo tantito y píntale diez puntitos: son galaxias. Escoge una: es la tuya.|Mide la distancia de la tuya a otras tres.|Ínflalo al doble y vuelve a medir.||¡**Todas** se alejan de la tuya! Y las que estaban más lejos se alejan más.||No es que tú estés en el centro: desde cualquier puntito se ve igual. Es el **espacio** el que crece. Lo entendió primero un sacerdote belga, Georges Lemaître.
+:v 🌌 galaxia = ciudad de miles de millones de estrellas; 📏 año luz = distancia que recorre la luz en un año; ☁️ nebulosa = nube de gas y polvo; 💫 púlsar = estrella muerta que gira como faro; ⚫ agujero negro = lugar del que ni la luz puede salir
+
+#6c17
+~1 Ver por dentro sin abrir
+>sim rayosx
+~2 Tres preguntas antes del botón
+Que algo **se pueda** hacer no quiere decir que **se deba** hacer.
+>flujo 🤔 ¿Se puede hacer?|❤️ ¿Es bueno? ¿Respeta la vida y la dignidad de cada persona?|🌎 ¿Le sirve a todos, o solo al que cobra?|✅ Ahora sí: el botón
++c La mano de Bertha
+22 de diciembre de 1895. **Wilhelm Röntgen** lleva semanas encerrado en su laboratorio. Come ahí, duerme ahí. Descubrió unos rayos que atraviesan el papel, la madera… y no sabe ni cómo llamarlos: les pone «X». Le pide a su esposa que ponga la mano. Quince minutos. Sale la foto: **sus huesos y su anillo**.
+? ¿Se hizo rico? | Se negó a patentarlo. Dijo que era para **todos**. Al año, en los hospitales ya encontraban balas y huesos rotos. El dinero del premio Nobel se lo dio a su universidad.
++c Marie y los cochecitos
+Primera Guerra Mundial. Los heridos se mueren porque nadie sabe dónde tienen la bala. **Marie Curie** ya ganó dos premios Nobel. Aprende a manejar y a cambiar llantas, y monta aparatos de rayos X en **veinte camionetas**. Su hija Irène, de diecisiete, va con ella al frente. Los soldados las llamaban «las pequeñas Curie».
+? ¿Cuántos heridos revisaron? | Más de **un millón**.
++c El científico que pensó en sus hijas
+Muchos laboratorios querían células que pudieran convertirse en cualquier cosa: hueso, corazón, piel. Las sacaban de **embriones**, y el embrión moría. El doctor **Shinya Yamanaka**, de Kioto, miró uno por el microscopio en la clínica de un amigo. «Hay tan poca diferencia entre él y **mis hijas**…», pensó. «Tiene que haber otro camino».
+Lo buscó durante años. En 2006 tomó células de **piel**, les encendió cuatro genes y volvieron a ser como nuevas. Sin lastimar a nadie. Le dieron el Nobel.
+? ¿Qué enseña su historia? | Que la conciencia no **estorba** a la ciencia. A veces es la que encuentra el mejor camino.
++ Siempre alguien
+La vida humana empieza en la **concepción** y se respeta hasta la muerte natural. Ni el que todavía no se ve, ni el que ya no puede hablar, ni el que no «sirve» para nada, dejan de ser **alguien**.
+>flujo 👶🏽 En el vientre: **alguien**|🧒🏽 De niño: **alguien**|🧑🏽‍🦽 Si no puedo caminar: **alguien**|👵🏽 Cuando olvide mi nombre: **alguien**|🕊️ En mi último día: **alguien**, de la mano de otro
++m Enséñale a una máquina
+¿Una inteligencia artificial sabe? Dale ejemplos y averígualo.
+>sim aprende
++ ¿Qué puede y qué no?
+>clasifica =🤖 Lo hace una máquina/🧑🏽 Solo una persona|Sumar un millón de números=1|Pedir perdón=2|Traducir un letrero=1|Querer a tu hermana=2|Reconocer una cara=1|Rezar=2|Escribir un resumen=1|Hacerse responsable=2|Dar la vida por un amigo=2
++m La tarea perfecta
+>decide 🤖 Tienes que escribir sobre tu abuelo. La inteligencia artificial te lo hace en tres segundos. Quedó precioso.|-📋 Lo copio y lo entrego = «¿De qué se reía tu abuelo?», preguntó la maestra. No supiste. La máquina **tampoco**.|+✍🏽 Lo escribo yo, chueco, y luego le pregunto si tengo faltas = Tu abuelo lo tiene pegado en el refri. Dice que se oye tu **voz**.|-🚫 Nunca más vuelvo a usar una computadora = Un martillo no tiene la culpa del dedo. Se aprende a **usarlo**.
++ Un mismo invento, dos caras
+>tabla Invento|Puede|O puede||🛸 Dron|llevar medicinas|espiar||📱 Celular|llamar a la abuela|robarte la tarde||⚛️ Átomo|curar el cáncer|borrar una ciudad||🎭 Video falso|enseñar historia|arruinar a alguien
+La herramienta no decide. Decides **tú**. En 2025, la Iglesia escribió un documento entero sobre la inteligencia artificial, para que sirva a las personas y no al revés.
++ ¿Quién vigila?
+>lista 🔬 Los comités de **ética** revisan cada experimento con personas|📝 Nadie participa sin saber y sin decir que sí|⚖️ Las leyes: por ejemplo, está prohibido vender órganos|🙋🏽 Tú, cuando preguntas «¿y esto a quién le hace **daño**?»
++h El detector de inventos
+>prueba 🏠 tu casa, 📓 libreta, ✏️ lápiz|Escoge cinco aparatos: la licuadora, el celular, la olla exprés…|De cada uno contesta: ¿qué problema resolvió?, ¿a quién ayuda?, ¿qué daño puede hacer?, ¿qué se dejó de hacer por su culpa?|Pregúntale a tu abuela cómo se hacía **antes**.|Decide: ¿cuál te haría más falta?||¿Hubo alguno que estorba más de lo que ayuda?||Pensar así se llama **discernir**. Lo hacen los buenos científicos… y los santos.
+:v ⚖️ ética = estudio de lo que está bien y mal; 👑 dignidad = lo que vale una persona solo por serlo; 🤖 inteligencia artificial = programa que aprende de ejemplos; 🪞 sesgo = error que viene de una muestra chueca; 🧭 discernir = pensar y rezar antes de decidir
+
+#6c9
+~1 El camino de una pregunta
+>flujo 👀 **Observo**: la planta de la ventana se ladea|❓ **Pregunto**: ¿busca la luz?|💭 **Hipótesis**: «sí, y si la volteo se va a enderezar»|🧪 **Pruebo**: una volteada y otra no|📊 **Anoto y grafico**|📣 **Cuento** lo que salió… aunque no salió lo que yo creía
+~2 ¿Qué problema te duele?
+Un proyecto para la comunidad no empieza con una idea genial. Empieza con una **molestia**.
+>parejas =Del problema a la idea|💧 No hay agua en marzo=Juntar lluvia|🗑️ Basura en la esquina=Separar y composta|🥀 Un patio de puro cemento=Huerto en cubetas|🤧 Todos con gripa=Campaña de manos limpias|🐕 Perros sin dueño=Platos y esterilización
++m ¿Es una prueba justa?
+Si cambias dos cosas a la vez, no aprendes nada. Prepara las dos macetas.
+>sim justa
++ Tres nombres para lo que cambia
+>tarjetas 🔧 **Lo que yo cambio**: Solo **una** cosa: la luz|📏 **Lo que mido**: Los centímetros que creció|🔒 **Lo que dejo igual**: Agua, tierra, maceta, semilla
+Los científicos las llaman _variables_. La que se deja sin tocar, para comparar, es el **control**.
++c La señora que sabía de té
+Inglaterra, años veinte. La doctora **Muriel Bristol** rechaza una taza: «No, gracias. Le pusieron primero el té y luego la leche. Sabe distinto». Los científicos se ríen. «¡Es lo mismo!». «No lo es». Uno de ellos, **Ronald Fisher**, no se burla. Dice: «Hagamos la prueba».
+Prepara **ocho** tazas, cuatro de cada una, revueltas y sin decirle. Ella prueba una por una. Cuentan que acertó **las ocho**.
+? ¿Pudo ser suerte? | Hay setenta maneras de escoger cuatro tazas de ocho. Atinarle por suerte pasa **una vez de cada setenta**. Con una sola taza, habría sido un volado. Por eso se repite.
++ La lluvia de tu techo
+¿Vale la pena juntarla? No lo discutas: **calcúlalo**.
+>sim techo
++e Un proyecto de principio a fin
+>doc 🌧️ Proyecto: Que no falte agua en marzo|Problema: En marzo y abril no llega el agua a la calle Encino.|Pregunta: ¿Cuánta lluvia se puede juntar del techo de la capilla?|Hipótesis: Creemos que alcanza para las macetas y los baños.|Cuenta: 80 metros de techo por 700 litros de lluvia, menos lo que se pierde: como 45 000 litros.|Qué necesitamos: Canaleta, un filtro de arena, dos tambos con tapa.|Quién hace qué: Sofía mide, Toño anota, don Beto pone la canaleta.|Cómo sabremos si sirvió: Contaremos las cubetas que **ya no** compramos.
++o Cuando no sale
+! Si mi hipótesis estaba mal, el proyecto falló | Falló si **mentiste**. Una hipótesis equivocada también enseña: ya sabes por dónde no es.
+? Todos los datos salieron bonitos menos uno. ¿Lo borro? | **Nunca**. Lo anotas y preguntas qué pasó ese día. Muchos descubrimientos empezaron con el dato raro.
++m Haz tu gráfica
+Un número suelto no convence a nadie. Una gráfica sí.
+>sim grafica
++ Que se entienda sin ti
+Tu cartel va a estar solo en la pared. Tiene que hablar por ti.
+>esquema cartel
++ Los que te ayudan a mirar
+>dialogo t.feliz[Toño]: ¡Quedó perfecto!|l.duda[Lucía]: ¿Y si un día no llueve y el tambo se llena de mosquitos?|t.sorpresa[Toño]: …No había pensado en eso.|s.idea[Sofía]: Le ponemos una **malla**. Y tapa.
+Pedir que te busquen errores antes de terminar no da pena. Es lo que hacen los mejores.
++ La nota que nadie pone
+>lista 📌 ¿Contesté mi pregunta?|🤝 ¿Todos hicimos algo de verdad?|💛 ¿A quién le **sirvió**?|🔁 ¿Qué haría distinto?|🙏🏽 ¿A quién le doy las gracias?
+Si le sirvió a una sola persona que no eres tú, sacaste **diez**.
++h Tu primer proyecto justo
+>prueba 🫘 seis frijoles, 🧻 algodón, 🥤 seis vasitos, 📏 regla, 📝 libreta|Escoge **una** pregunta: ¿crecen mejor con agua de la llave o con agua de lluvia?|Tres vasitos de un modo y tres del otro. Todo lo demás, igualito.|Mide a la misma hora durante **diez días**.|Saca el promedio de cada grupo y haz la gráfica.||¿Hubo diferencia? ¿Más grande que la que hay entre los tres vasitos **iguales**?||Por eso son tres y no uno: un frijol flojo no puede engañarte. Preséntalo en la comida del domingo.
+:v 💭 hipótesis = respuesta posible que se va a poner a prueba; 🔧 variable = algo que puede cambiar; 🔒 control = el grupo que se deja igual para comparar; 📣 conclusión = lo que aprendiste, dicho con honestidad
