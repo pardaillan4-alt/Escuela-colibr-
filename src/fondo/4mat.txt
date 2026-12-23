@@ -18,6 +18,9 @@ Junta **diez** cuentas en una columna y mira qué pasa. Luego pide un número y 
 ? Cincuenta y dos mil setenta | **52 070**.
 ? Dieciocho mil novecientos | **18 900**.
 ? Noventa mil noventa | **90 090**.
++m Unidades de millar
+Diez placas de cien hacen un cubo de **mil**.
+>sim tres bloques 3406 c4
 +o El cero que se perdió
 ! Treinta mil cuatro = 304 | Después de «mil» **siempre** van tres cifras: 30 **004**.
 ! Treinta mil cuatro = 300004 | Escribiste «30 000» y le pegaste un 4. El 4 vive **adentro**, en las unidades.
@@ -146,6 +149,9 @@ Cuesta 4 500 pesos. Diego ha juntado 2 835. ¿Cuánto le falta?
 ? ¿Es suma o resta? | Conozco el **todo** y una parte: **resta**.
 ? 4 500 − 2 835 | **1 665** pesos.
 ? Si ahorra 185 pesos cada semana, ¿en cuántas la compra? | 1 665 ÷ 185 = **9** semanas.
++m Sumar acomodando
+¿Se juntaron diez? **Cámbialos** por la pieza que sigue.
+>sim tres bloques suma 167 158
 +o La letra bailarina
 ! 4 520 + 38 = 8 320 | Puso el 3 debajo del 5. Las **unidades** van debajo de las **unidades**: 4 558.
 ! 25 300 − 4 780 = 21 480 | Restó «al revés» donde no le alcanzaba: 7 − 3. Se **pide prestado**: 20 520.
@@ -205,6 +211,9 @@ La sala tiene 26 filas de 18 butacas. Cada boleto cuesta 65 pesos.
 ? ¿Cuántas personas caben? | 26 × 18 = **468**.
 ? Si se llena, ¿cuánto dinero juntan? | 468 × 65 = **30 420** pesos.
 ? El lunes llegaron la mitad. ¿Cuánto juntaron? | 30 420 ÷ 2 = **15 210** pesos.
++m Partir la charola
+7×8 cuesta. 5×8 y 2×8 son **fáciles**. ¡Súmalos!
+>sim tres charola 7x8 parte
 +o El renglón chueco
 ! 243 × 32 = 1 215 | Se le olvidó el cero: puso 729 debajo de 486. Es 243 × **30** = 7 29**0**. Total: 7 776.
 Truco: antes de empezar el segundo renglón, escribe el **cero** en las unidades. Primero el cero, luego piensas.
@@ -258,6 +267,9 @@ Truco: ×2 y ×5 son fáciles. ×4 es el doble de ×2; ×6 es ×5 más otro 23.
 +e Con la tablita al lado
 >col 782/23
 ? ¿Cómo compruebo? | 34 × 23 = **782**. ¡Exacto!
++m ¿Sobra algo?
+Reparte por **igual**. Lo que sobra es el residuo.
+>sim tres reparte 23 5
 +o Demasiado o muy poquito
 >sino =Me quedé corto/Me pasé|🔎 Sobró **más** que el divisor|💬 «Sobran 31» entre 23|⬆️ Súbele uno al cociente||🔎 No se puede **restar**|💬 78 − 92|⬇️ Bájale uno al cociente
 + ¿Cuántas cifras va a tener?
@@ -329,6 +341,9 @@ Para 4 personas: 2 tazas de arroz y 3 jitomates. ¡Pero van a venir **doce**!
 >prop Personas 4|8|12//Arroz 2|4|6//Jitomates 3|6|9
 Doce es el **triple** de cuatro. Entonces todo va al triple.
 ? ¿Y si solo vienen dos? | Es la **mitad**: una taza de arroz y un jitomate y medio.
++m ¿Cuánto cuesta uno?
+Si sabes cuánto cuesta **uno**, sabes cuánto cuestan mil.
+>sim tres tiendita monedas
 +o No todo crece parejo
 ! Un niño mide 120 cm a los 8 años; a los 16 medirá 240 | ¡Sería un gigante! La **estatura** no es proporcional.
 ! Una camisa tarda 2 horas en secarse; tres camisas, 6 horas | Se secan al **mismo tiempo**. Siguen siendo 2 horas.

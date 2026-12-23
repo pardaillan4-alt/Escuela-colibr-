@@ -18,6 +18,9 @@ Un relato histórico no solo dice **qué** pasó. Explica **por qué**.
 +c El soldado que lo escribió todo
 **Bernal Díaz del Castillo** llegó con Cortés. Ya viejito, en Guatemala, leyó un libro sobre la conquista escrito por alguien que nunca estuvo ahí. ¡Se enojó tanto que escribió **el suyo**! Lo tituló _Historia verdadera_. Recordaba hasta el color de los caballos.
 ? ¿Y dice toda la verdad? | Dice **su** verdad. Por eso los historiadores leen también lo que contaron los indígenas.
++m Ayer, hoy, mañana
+Un relato histórico vive en **pasado**. Cambia los verbos y óyelos.
+>sim tres verbos tiempos run,jump,eat
 +h La noticia de 1821
 >prueba 📖 tu libro de Historia, 📄 una hoja, 🖍️ colores, 📏 regla|Escoge un hecho: el Grito, el sitio de Cuautla o la entrada del Trigarante.|Escribe **cinco** oraciones: una por cada momento.|Únelas con cinco conectores **distintos**. ¡Prohibido repetir «y luego»!|Léelo en voz alta. ¿Fluye?||¿Cuántos «y luego» quitaste?||Casi todos hablamos con «y luego… y luego…». Al escribir, cada conector le dice al lector **cómo** se unen las cosas. Es la diferencia entre un montón de vagones y un tren.
 :v 🔗 conector = palabra que une ideas; ⬅️ antecedente = lo que pasó antes y es la causa; ➡️ consecuente = lo que pasa por eso; 📜 fuente = de donde sale la información

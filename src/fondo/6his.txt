@@ -19,6 +19,10 @@ En una cueva de Kenia encontraron a un niñito de tres años. Alguien lo acostó
 ? ¿Qué nos dice esa almohada? | Que lo **querían**. Y que quizá esperaban volver a verlo.
 +p ¿Y Adán y Eva?
 La ciencia pregunta **cuándo** y **cómo**. La Biblia contesta **quién** y **para qué**. El Génesis no es un libro de huesos: con un relato lleno de imágenes enseña cosas que son verdad. Que Dios nos quiso. Que nos hizo a su imagen. Que algo se rompió al principio, y que Él no nos dejó solos. El cuerpo pudo formarse poco a poco; el **alma** la crea Dios directamente, en cada uno. También la tuya.
++m A oscuras, con una antorcha
+Se metían cientos de metros bajo tierra solo para **pintar**. Nadie más que el ser humano hace eso.
+>sim tres cueva
+¿Para quién pintaban? No lo sabemos. Pero algo querían decir.
 +h Un mensaje para dentro de diez mil años
 >prueba 📄 cartulina, 🖍️ carbón o crayones, 👥 dos equipos, ⏱️ reloj|Un equipo dibuja un mensaje **sin letras ni números**: qué comemos, de qué hay que cuidarse, a quién queremos.|Cinco dibujos, nada más.|El otro equipo es del futuro: no sabe **nada** de nosotros.|Que diga qué entiende.||¿Qué entendieron al revés?||Una cara feliz se entiende; un semáforo, no. Así de confundidos estamos ante las cuevas: vemos el toro clarísimo… y no sabemos **por qué** lo pintaron.
 :v 🪨 paleolítico = edad de la piedra tallada; 🌾 neolítico = cuando empezó la siembra; 🏕️ nómada = que no vive en un lugar fijo; 📜 prehistoria = lo que pasó antes de la escritura
@@ -45,6 +49,12 @@ Con el pulgar, toca cada huesito de los otros cuatro dedos de esa mano: son **do
 ? ¿Dónde sigue vivo el 60 de Babilonia? | En tu reloj: 60 segundos, 60 minutos. Y en el círculo: 6 × 60 = **360** grados.
 +p ¿Para qué se inventó la escritura?
 No fue para escribir poemas. Las primeras tablillas dicen cosas como: «29 086 medidas de cebada, 37 meses. **Kushim**». Ese contador es la primera persona de la historia cuyo nombre conocemos. No un rey: alguien que hacía bien su **tarea**.
++m El zigurat de Ur
+En la tierra de donde salió **Abraham** había torres así.
+>sim tres zigurat
++m Las pirámides de Guiza
+Dos millones de bloques, sin grúas. Busca la **cámara** del rey.
+>sim tres egipto
 +h Una carta de barro
 >prueba 🧱 barro o plastilina, 🥢 un palito de paleta, 📄 un código inventado, ☀️ sol|Haz una tablilla del tamaño de tu mano.|No dibujes rayas: **clava** la punta del palito. Deja una cuñita.|Inventa seis signos: cuántas cabras, cuántos panes, de quién.|Escribe una cuenta y que otro la lea.||¿Por qué cuñas y no letras redondas?||Porque en el barro es difícil dibujar curvas: se levanta y se embarra. Clavar es rápido y limpio. La herramienta decidió la **forma** de la letra. (Igual que hoy el teclado decide cómo escribes.)
 :v ✍️ cuneiforme = escritura con forma de cuñas; 🏛️ civilización = pueblo con ciudades, leyes y escritura; 🔺 jeroglífico = dibujo que se lee; 📜 código = conjunto de leyes
@@ -71,6 +81,9 @@ Un **profeta** no adivina el futuro: dice la verdad de parte de Dios, aunque el 
 +p ¿Qué les debemos?
 >tarjetas 📅 Un día de **descanso** cada semana|🪞 Todos somos imagen de Dios|⚖️ La ley vale también para el rey|➡️ La historia va hacia una **meta**
 Jesús, María y los apóstoles eran judíos. Rezaban los mismos **salmos** que cantamos en Misa. San Juan Pablo II los llamó «nuestros hermanos **mayores**».
++m La casa del Arca
+Salomón la construyó casi mil años **antes** de Jesús. Quítale el techo.
+>sim tres templo
 +h Copia como un escriba
 >prueba 📖 Biblia, 📄 hoja, 🖊️ pluma, ⏱️ reloj|Copien los dos el primer versículo del salmo 23. Sin borrar.|Cuenta **cada letra** y anota el total al margen.|Cambien de hoja y revisen la del otro.|Si no cuadra, empieza de nuevo.||¿A cuántas letras te equivocaste?||Casi todos fallan antes de cien. Isaías tiene **sesenta y seis mil** letras. El número al margen es un truco genial: tu celular usa el mismo para saber si un archivo llegó completo.
 :v ☝️ monoteísmo = creer en un solo Dios; 🤝 alianza = pacto entre Dios y su pueblo; 📣 profeta = quien habla en nombre de Dios; 🏚️ destierro = vivir lejos de tu tierra a la fuerza
@@ -104,6 +117,9 @@ Cuentan que un sabio de la **India** le regaló al rey el juego del ajedrez. «P
 +p ¿Cómo hay que tratar a los demás?
 >antes Confucio: 🛑 No le hagas a otro|🙅🏽 lo que no quieres para ti || Jesús: ❤️ **Hazle** al otro|🤲 lo que quieres para ti
 La primera se cumple no molestando. La segunda te obliga a **levantarte** del sillón.
++m Señales de humo
+La muralla no solo tapaba el paso: también **mandaba** mensajes.
+>sim tres muralla
 +h El correo del pasillo
 >prueba 🥚 una papa o pelota, 👨‍👩‍👧 tres o más personas, ⏱️ reloj, 📏 un patio|Una sola persona lleva la papa ida y vuelta **seis** veces. Tomen el tiempo.|Ahora por relevos: cada quien un tramo.|Comparen.|Prueben con más postas.||¿Cuánto ganaron?||Casi la mitad del tiempo. El que corre solo se cansa y va cada vez más lento. En el relevo **siempre** corre alguien descansado. Así viajan también los mensajes de internet: de antena en antena.
 :v 🐎 posta = lugar para cambiar de caballo; 0️⃣ cero = el número que guarda un lugar vacío; 🧱 dinastía = familia de reyes; 🤴 ungido = escogido por Dios
@@ -221,6 +237,9 @@ El príncipe **Vladimir**, de Kiev, buscaba una religión para su pueblo. Mandó
 + Ventanas al cielo
 >esquema icono
 Un icono no se «pinta»: se **escribe**, rezando y ayunando.
++m La cúpula que flota
+Los embajadores que entraron dijeron que no sabían si estaban en el **cielo** o en la tierra.
+>sim tres santasofia
 +h Un mosaico que brilla
 >prueba 🥚 cáscaras de huevo limpias, 🎨 pinturas, 🧴 pegamento, 📄 cartón negro|Pinta las cáscaras de cuatro colores. Una, **dorada**.|Dibuja algo sencillo: un pez, una cruz, un sol.|Pega pedacitos dejando rayitas entre uno y otro.|Inclina unos cuantos a propósito.||¿Dónde brilla más?||En los **chuecos**. Los artistas de Constantinopla lo sabían: ponían cada cubito dorado con una inclinación distinta para que, al moverse la vela, la pared pareciera **viva**.
 :v ☦️ ortodoxo = cristiano de las Iglesias de Oriente; 🖼️ icono = imagen sagrada para rezar; 💔 cisma = separación dentro de la Iglesia; 🧩 mosaico = dibujo de piedritas de color
@@ -249,6 +268,10 @@ Se conservan cartas de estudiantes de hace ochocientos años. Una dice más o me
 ? ¿Qué ha cambiado? | Los espacios entre las palabras. Nada más.
 +p ¿La fe le tiene miedo a la razón?
 Santo Tomás de Aquino dijo que no: las dos vienen de Dios, y Dios no se contradice. San Juan Pablo II lo explicó con un pájaro: la fe y la razón son **dos alas**. Con una sola, no vuelas: das vueltas en el suelo.
++m Un día en el monasterio
+Toca la campana y mira a qué hora se levantaban.
+>sim tres monasterio
+Donde había un monasterio, solía nacer una escuela. Y de las escuelas de las catedrales nacieron las universidades.
 +h Defiende lo que no crees
 >prueba 👥 dos personas y un juez, ❓ una pregunta, ⏱️ reloj, 🪙 una moneda|Pregunta: ¿es mejor un perro o un gato? ¿Se debe hacer tarea en vacaciones?|La **moneda** decide quién defiende qué.|Dos minutos cada uno. Antes de contestar, repite bien lo que dijo el otro.|Cambien de lado y otra vez.||¿Cambió algo en ti?||Casi siempre descubres **una** razón buena del otro lado. No cambiaste de idea, pero ya no crees que el otro es tonto. Así se hizo Europa: discutiendo sin romperse la cara (casi siempre).
 :v 🎓 universidad = casa de todos los saberes; ⚔️ disputa = debate con reglas; 🔡 minúscula = letra chica; 📜 bula = carta solemne del Papa
@@ -309,6 +332,12 @@ Los incas no usaban dinero. Tu vecino te ayudaba a techar tu casa, y tú a cosec
 +c El último puente
 Cada junio, cuatro pueblos del Perú se juntan sobre el río Apurímac. Cada familia trae una **cuerda** de pasto que tejió en su casa. En tres días arman un puente colgante de 28 metros, igual que hace quinientos años. El viejo lo dejan caer al agua. Al terminar, bailan.
 ? Hay un puente de fierro a un lado. ¿Para qué lo hacen? | Pregúntales. Dirían: porque mientras lo tejemos, seguimos siendo **nosotros**.
++m La ciudad entre nubes
+Los incas domaron la montaña con **escalones**.
+>sim tres machupicchu
++m Una ciudad sobre el agua
+Mientras tanto, en México, los mexicas vivían en una **isla**.
+>sim tres tenochtitlan
 +h La cuerda de servilleta
 >prueba 🧻 servilletas de papel, 📚 un libro pesado, 🧵 cinta, 👥 dos personas|Corta tiras. Tuerce **una** hasta que quede como hilo. Jala: ¿aguanta?|Tuerce otras cinco igual.|Trénzalas todas juntas.|Cuelga el libro.||¿Cuántas tiras hicieron falta?||Una se rompe con un dedo; seis trenzadas cargan un **libro**. Torcerlas hace que se aprieten unas a otras. Así cargaba caballos un puente de **pasto**.
 :v 🧶 quipu = cuerdas con nudos para anotar; 🏔️ andén = terraza para sembrar en el cerro; 🏃🏽 chasqui = mensajero de los incas; 🤝 ayni = ayuda que se devuelve
@@ -368,6 +397,9 @@ Católicos mataron protestantes. Protestantes mataron católicos. **Tomás Moro*
 >flujo 💔 1517: nos separamos|📜 1999: católicos y luteranos firman que **Dios nos salva por gracia**|🙏🏽 2016: el papa Francisco y los luteranos rezan juntos en Suecia|⛪ ¿?: una sola mesa
 +m Mi primo dice que adoramos estatuas
 >decide 🗿 Tu primo es cristiano evangélico. Te dice: «Ustedes adoran estatuas».|-😡 «¡Y ustedes están mal en todo!» = Ganaste el pleito y perdiste al **primo**.|+📷 «¿Tú besas la foto de tu mamá? ¿Adoras el papel?» = Así de fácil. La imagen **recuerda** a quien amamos.|😶 Cambio de tema = A veces está bien. Pero estudia, para la próxima.
++m La máquina que lo cambió todo
+Sin imprenta, las ideas de Lutero quizá se habrían quedado en un **pueblo**.
+>sim tres imprenta
 +h Reforma tu propia casa
 >prueba 🕯️ una vela, 📝 una libreta, ⏱️ tres minutos, 🌙 silencio|Es de **san Ignacio**. Cada noche: da gracias por tres cosas de hoy.|Repasa el día como película. ¿Dónde te sentiste cerca de Dios? ¿Dónde lejos?|Pide perdón por **una** cosa, con nombre.|Decide un cambio chiquito para mañana.||¿Qué pasó a la semana?||Las goteras se ven desde adentro. Trento no lo ganaron los libros: lo ganó gente que cada noche preguntaba «¿en qué **fallé** yo?», y no «¿en qué fallan ellos?».
 :v 🔨 Reforma = separación que empezó Lutero; 🎁 indulgencia = perdón de la pena de los pecados ya perdonados; ⛪ concilio = reunión de todos los obispos con el Papa; 📖 Tradición = lo que los apóstoles enseñaron de viva voz
@@ -397,6 +429,10 @@ Entre 1751 y 1772, en París, juntaron **todo** lo que se sabía en veintiocho t
 >flujo 🇫🇷 París: se imprime un libro prohibido|⛵ Barco: llega a Veracruz entre la mercancía|⛪ Un cura de pueblo lo lee de noche|🔔 1810: ese cura toca una **campana**
 +c La ciencia también habla náhuatl
 En México, el padre **José Antonio Alzate** publicaba una revista. Medía la temperatura, dibujaba plantas, subió a los volcanes y visitó las ruinas de Xochicalco cuando nadie les hacía caso. Un europeo escribió que en América todo era más débil: las plantas, los animales y la gente. Alzate le contestó con datos… y con preguntas a los **indígenas**, que sabían más de plantas que los sabios de París.
++m Lo que vio Galileo
+Cuatro lunitas alrededor de Júpiter. Con eso **tembló** la idea de que todo giraba alrededor de nosotros.
+>sim tres galileo
+Galileo era católico. Una de sus hijas, sor María Celeste, fue monja, y se escribían cartas preciosas.
 +h El secreto de la lámpara
 >prueba 🧵 hilo de un metro, 🔩 una tuerca, ⏱️ reloj, 📝 papel|Cuelga la tuerca. Suéltala desde **poquito** y mide diez vaivenes.|Ahora desde **mucho**. ¿Tardará más?|Cambia la tuerca por dos.|Por último, **acorta** el hilo a la mitad.||¿Qué cambió el tiempo?||Solo el **largo** del hilo. Ni el peso ni el tamaño del vaivén. Cuentan que Galileo lo descubrió en Misa, viendo mecerse una lámpara y contando con su **pulso**. De ahí salieron los relojes de péndulo.
 :v ☀️ heliocentrismo = el Sol está en medio; 🧪 método científico = pasos para comprobar una idea; 💡 Ilustración = época que confió en la razón; 📚 enciclopedia = libro que quiere tenerlo todo
@@ -429,6 +465,9 @@ Berlín, una ciudad partida en dos por un muro durante veintiocho años. En 1979
 >flujo ⛪ «¡No tengan miedo!»|🛠️ Los obreros polacos forman _Solidaridad_, sin armas|🕯️ En Alemania, la gente sale a las calles con velas|🧱 9 de noviembre de 1989: el muro **cae** sin un disparo
 +p ¿Quién hace la historia?
 Cuenta: una enfermera, un marinero, dieciséis monjas, unos soldados que cantaron. Casi ninguno era presidente. La historia la hace la gente que, un martes cualquiera, escoge **bien**.
++m A todo vapor
+Échale carbón. Esa fuerza sacó a la gente del **campo** y la metió a las fábricas.
+>sim tres locomotora
 +h El periódico de los abuelos
 >prueba 👵 un abuelo o vecino mayor, 🎤 grabadora, 📝 cinco preguntas, 📰 cartulina|Pregunta: ¿dónde estabas en el temblor de 1985? ¿Cuándo vino el Papa la primera vez? ¿Cómo fue tu primer teléfono?|¿Qué inventó tu época que nosotros no valoramos?|¿Qué perdimos que ustedes sí tenían?|Haz la **primera plana** de un día de su vida.||¿Qué no viene en los libros?||Que tenía miedo, o que ese día comió sopa. Los historiadores darían lo que fuera por una **entrevista** así con un romano. Tú tienes un testigo en la sala. Grábalo: un día será un tesoro.
 :v 🏭 revolución industrial = cuando las máquinas reemplazaron las manos; 📜 encíclica = carta del Papa al mundo; ❄️ guerra fría = enemigos que se amenazan sin pelear; 🕊️ ONU = reunión de casi todos los países

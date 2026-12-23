@@ -22,6 +22,9 @@ Los **sistemas de información geográfica** ponen un mapa encima de otro.
 ? ¿Dónde pondrías un albergue? | Donde haya calle, cerca de los ancianos… y donde **no** se inunde. Una sola hoja no te lo dice; las cuatro juntas, sí.
 +c «Cosas de muchachas»
 En 1952 a **Marie Tharp** no la dejaban subir a los barcos de investigación por ser mujer. Se quedó en la oficina, con miles de números de profundidad, y los fue **dibujando**. Apareció algo rarísimo: una cordillera a la mitad del Atlántico… partida por un valle. «Ahí se está rompiendo el mundo», dijo. Su jefe contestó: «Cosas de muchachas». Tenía **razón** ella: por ahí se separan los continentes.
++m La Tierra en tus manos
+Ningún mapa plano es perfecto: algo se **estira**. El globo, no.
+>sim tres globo
 +h Tu propio sistema de capas
 >prueba 📄 un plano de tu colonia, 🧾 tres hojas de papel albanene o plástico, 🖍️ plumones, 📎 clips|En la primera hoja transparente marca **escuelas y hospitales**.|En la segunda, lugares **oscuros** o peligrosos.|En la tercera, tu recorrido de cada semana.|Pon las tres encima del plano.||¿Qué viste que no sabías?||Quizá pasas a diario por el lugar más oscuro… habiendo otra calle. Eso hacen los que planean ciudades: no buscan datos nuevos, los ponen **encima**.
 :v 🗺️ proyección = manera de pasar el globo a un papel; 🔢 escala = cuántas veces se redujo; 🛰️ SIG = mapas por capas en una computadora; 🧭 croquis = dibujo rápido, sin escala
@@ -101,6 +104,9 @@ El agua que bebiste hoy ya la bebió un **dinosaurio**. No se acaba: se ensucia,
 + ¿Cuánto cambia la altura?
 >formula ⛰️ Subir 1 000 metros = 🌡️ **6** grados menos
 ? Acapulco está a 30 °C, al nivel del mar. ¿Qué temperatura habrá a 2 000 metros? | 30 − 12 = **18** °C. Por eso en la capital usas suéter y a cuatro horas nadas.
++m El viaje de una gota
+La misma agua lleva millones de años dando **vueltas**.
+>sim tres agua
 +h Un mar en un vaso
 >prueba 🫙 un recipiente grande y transparente, 💧 agua al tiempo, 🧊 un hielo pintado de azul, ☕ un frasquito con agua caliente roja|Llena el recipiente con agua al tiempo y espera a que se **calme**.|Pon el hielo azul en un extremo.|Mete despacio el frasquito rojo, destapado, en el otro.|No muevas la mesa. Mira de lado.||¿Quién se fue al fondo?||El agua **fría** pesa más y baja; la caliente sube. En el planeta, el agua helada de Groenlandia se hunde y jala al resto. Una sola gota puede tardar **mil años** en dar la vuelta completa.
 :v 💧 hidrosfera = toda el agua del planeta; 🌊 corriente marina = río dentro del mar; 📅 clima = el tiempo que casi siempre hace; 🧊 glaciar = río de hielo
@@ -128,6 +134,9 @@ Un país pobre lo logró. No fue con máquinas: fue con **gente** organizada.
 >sim alerta
 + Por dentro de un gigante
 >esquema huracan
++m El edificio que baila
+Un sismo no se puede evitar. Que el edificio aguante, **sí**.
+>sim tres sismo
 +h El mapa de riesgos de tu casa
 >prueba 📄 un plano de tu casa, 🔴 plumón rojo, 🟢 plumón verde, 👨‍👩‍👧 familia|Marca en **rojo**: vidrios, libreros sin fijar, tanque de gas, escaleras.|En **verde**: columnas, salidas, extintor, botiquín, llaves de gas y de agua.|Escojan dos puntos de reunión.|Arreglen **un** rojo esta semana.||¿Cuántos rojos había en tu cuarto?||Casi siempre el más peligroso es un mueble alto junto a la **cama**. Cuesta dos tornillos arreglarlo. La mayoría de las heridas en un temblor no las causa el edificio: las causan las cosas que caen.
 :v ⚠️ riesgo = probabilidad de sufrir un daño; 🛡️ vulnerabilidad = qué tan fácil es que te dañe; 🌊 tsunami = olas enormes por un movimiento del fondo del mar; 🧱 resiliencia = capacidad de levantarse
@@ -150,6 +159,9 @@ El doctor **Hans Rosling** contaba esto. Suecia, años cincuenta. Su familia com
 ? ¿Qué salía de la máquina, además de ropa limpia? | **Tiempo**. Y del tiempo, libros. Todavía hoy, miles de millones lavan a mano.
 +p ¿Son muchos o son pocos?
 Durante años se dijo: «Nacen demasiados». Hoy, en más de la mitad de los países, nacen **menos** niños de los que hacen falta: escuelas vacías, abuelos solos. Una sociedad que ve a los niños como un **problema** acaba quedándose sin futuro. La Iglesia lo ha dicho siempre: cada hijo es un **don**, y el papá y la mamá lo reciben con generosidad y responsabilidad.
++m El pueblo que se volvió ciudad
+En 1900, la mayoría vivía en el campo. Hoy, más de la mitad del mundo vive en **ciudades**.
+>sim tres paisaje
 +h La pirámide de mi cuadra
 >prueba 📝 una hoja con renglones por edades, 🖍️ dos colores, 🚪 diez casas de conocidos, 👩🏽 mamá o papá|Pregunta cuántas personas viven y qué edad tienen: de 0 a 9, de 10 a 19…|Dibuja barras: niños a un lado, niñas al otro.|Compárala con la de México.|¿Es pirámide, columna o copa?||¿Tu cuadra es joven o vieja?||De la forma sale el futuro: si es copa, hará falta un **centro de día** para abuelos; si es pirámide, un parque y una primaria. Los gobiernos leen así las ciudades. Tú acabas de leer la tuya.
 :v 👥 población = la gente de un lugar; 🏙️ urbano = de la ciudad; 🌾 rural = del campo; ⏳ esperanza de vida = cuántos años se vive en promedio
@@ -254,6 +266,9 @@ Eres quien decide. La ciudad gasta poco en la madrugada y muchísimo a las ocho 
 India, 1979. **Jadav Payeng**, de dieciséis años, encontró serpientes muertas de calor en un banco de arena sin un solo árbol. Se sentó a llorar. Luego plantó veinte bambúes. Al otro día, más. Lleva más de **cuarenta años** plantando uno por uno. Hoy es un bosque del tamaño de **setecientas** canchas de futbol, con ciervos, tigres y elefantes.
 +p ¿De quién es la riqueza de la Tierra?
 La Iglesia tiene un principio con nombre largo: el **destino universal de los bienes**. Dios hizo la Tierra para todos. Puedes tener cosas tuyas: es un derecho. Pero nunca son **tan** tuyas que otro se pueda morir de hambre junto a ellas.
++m ¿De dónde sale la luz?
+Compara cada fuente: ¿cuál se **acaba**?, ¿cuál ensucia?
+>sim tres energias
 +h Un día sin enchufes
 >prueba 🔌 tu casa, 📝 una lista, 🧾 el recibo de luz, 🕯️ una tarde|Cuenta **todo** lo que está enchufado. ¿Treinta cosas?|Marca las que gastan aunque estén apagadas (tienen un foquito).|Desconéctalas una semana.|Compara el siguiente recibo.||¿Cuánto bajó?||Entre cinco y diez de cada cien pesos: se los estabas pagando a los **foquitos**. La energía más limpia es la que no hizo falta producir.
 :v ♻️ renovable = que se vuelve a formar; 🛢️ combustible fósil = petróleo, gas y carbón, de seres antiguos; ⛏️ mineral = lo que se saca de las minas; 🔋 almacenar = guardar energía para después
@@ -276,6 +291,9 @@ No falta pan. Falta **mesa**.
 Hay quien trabaja para vivir y quien vive para trabajar. Dios trabajó seis días y al séptimo **descansó**: no porque estuviera cansado, sino para enseñarnos. El domingo le recuerda al patrón, al obrero y al celular que nadie es una máquina.
 + ¿Qué exporta cada quien?
 >parejas =Une el país y lo que vende|🇯🇵 Japón=Autos y videojuegos|🇨🇱 Chile=Cobre y uvas|🇪🇹 Etiopía=Café, donde nació|🇧🇩 Bangladés=La ropa que traes puesta|🇲🇽 México=Coches, pantallas y aguacates
++m Tres sectores en una barra
+Sembrar es sector primario; fabricar, secundario; transportar y vender, **terciario**. Síguele la pista.
+>sim tres chocolate
 +h ¿Cuánto cuesta una sopa?
 >prueba 🍲 una sopa de verduras, 🧾 precios, ⏱️ reloj, 🧮 calculadora|Anota el precio de cada ingrediente.|Mide el tiempo de comprar, picar, cocinar y lavar.|Multiplica las horas por el sueldo que tú pondrías.|Suma todo.||¿Cuánto debería cobrar quien te la hace?||Más de lo que creías. El trabajo de la casa **no sale** en las cuentas del país, porque nadie lo paga. Si se pagara, sería una de las industrias más grandes de México.
 :v 🌾 sector primario = saca cosas de la naturaleza; 🏭 secundario = las transforma; 🛎️ terciario = da servicios; 💻 cuaternario = trabaja con información e ideas
@@ -303,6 +321,9 @@ En una estación de bomberos de California hay un foco encendido desde **1901**.
 Así la llamó el papa **Francisco**. Empieza con vasos y acaba con personas: se descarta lo viejo, lo lento, lo que no luce. Al abuelo que ya no oye. Al bebé que viene enfermo. La cura es la misma para las cosas y para la gente: **cuidar** en vez de tirar.
 +m Últimas piezas
 >decide 🛒 «¡Solo hoy! ¡Quedan 3! ¡14 personas lo están viendo!».|-⚡ ¡Rápido, cómpralo! = Ese letrero dice lo mismo **todos** los días.|+⏳ Lo dejo 48 horas en el carrito = A la mitad de las cosas ya ni las quieres.|🤔 Pregunto: ¿dónde lo voy a guardar? = Si no tiene lugar, no te hace falta.
++m ¿Quién se queda con el dinero?
+Una barra da la vuelta al mundo. Llega hasta la **última** escena y saca tus conclusiones.
+>sim tres chocolate
 +h Siete días sin comprar
 >prueba 📅 una semana, 📝 una hoja en el refri, 🧰 herramientas, 👨‍👩‍👧 toda la familia|Compren comida para siete días. Después, **nada**.|Cada vez que alguien diga «necesito», escríbanlo en la hoja.|Busquen cómo resolverlo: reparar, pedir prestado, inventar.|Al séptimo día, revisen la lista.||¿Cuántos «necesito» seguían vivos?||Dos o tres de veinte. Los demás eran **ganas** disfrazadas. Y seguramente inventaron algo que no habrían inventado con dinero en la mano.
 :v 🌐 globalización = todo el mundo conectado; 🛍️ consumismo = comprar por comprar; ⏳ obsolescencia = que algo deje de servir; 📦 cadena de suministro = el camino de un producto hasta ti
@@ -351,6 +372,9 @@ No es la suma de lo que a cada uno le conviene. Es lo que hace falta para que **
 >parejas =Cada quien pone algo|👨‍👩‍👧 Familia=Cariño y buenas costumbres|🏛️ Gobierno=Leyes justas, hospitales, calles|⛪ Iglesia=Fe, consuelo, comedores, escuelas|🏢 Empresas=Trabajo y salarios dignos|🙋🏽 Tú=Lo que te **toca** hoy
 + El rey que contó sonrisas
 En **Bután**, un país chiquito del Himalaya, un rey de diecisiete años dijo: «Nos importa más la Felicidad Nacional Bruta que el Producto Nacional Bruto». Desde entonces hacen encuestas: ¿cuánto duermes?, ¿rezas o meditas?, ¿confías en tus vecinos? Son pobres en dinero. Pero se hacen buenas **preguntas**.
++m Lo que casi no se nota
+Agua, luz, drenaje, basura. Quítalos uno por uno y verás lo que **vale** la calidad de vida.
+>sim tres servicios
 +h El índice de mi cuadra
 >prueba 📝 una tabla, 🖍️ tres colores, 🚶🏽 una caminata, 👩🏽 mamá o papá|Inventa **seis** indicadores: sombra, basura, ruido, vecinos que saludan, banquetas, dónde jugar.|Califica cada uno: verde, amarillo o rojo.|Escoge un rojo y piensa quién lo puede cambiar.|Haz **una** cosa esta semana.||¿Cuál fue el más fácil de poner en verde?||«Vecinos que saludan». Cuesta cero pesos y depende de quien empieza. La calidad de vida de una calle a veces sube con un simple **buenos días**.
 :v 🌡️ calidad de vida = qué tan bien se puede vivir; 📏 indicador = dato que mide algo; 🔥 bien común = lo que nos hace bien a todos; ⚖️ desigualdad = cuando unos tienen mucho y otros casi nada

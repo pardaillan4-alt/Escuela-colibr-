@@ -189,6 +189,9 @@ Puede faltar sueño… o puede faltar **hierro**. Sin hierro, los glóbulos rojo
 +c Los niños que no veían el sol
 Hace poco más de cien años, algunas ciudades de Europa tenían tanto **humo** que casi no entraba el sol. Miles de niños caminaban con las piernas torcidas: raquitismo. Comían, pero algo faltaba. En 1919, en Berlín, un médico llamado **Huldschinsky** puso a cuatro niños enfermos bajo una lámpara que imita la luz del sol. En unos meses, sus huesos se estaban curando.
 ? ¿Qué hacía la luz? | Con ella, tu piel fabrica **vitamina D**, la que mete el calcio al hueso. Bastan unos minutos; si vas a estar más rato, sombrero y bloqueador.
++m Tu plato de hoy
+Nadie crece bien con puro pan dulce ni con pura lechuga. Tu cuerpo necesita de **todo**.
+>sim tres platobien cinco
 +o Energía prestada
 ! Las bebidas energéticas dan energía | La **prestan**, y cobran intereses. Traen muchísima cafeína y azúcar. Los pediatras dicen: niños y adolescentes, **ninguna**.
 >flujo 🥤 Me la tomo|⚡ Me siento invencible|💓 El corazón se acelera y tiemblan las manos|🌙 No puedo dormir|🥱 Mañana estoy peor… y quiero **otra**
@@ -329,6 +332,9 @@ No todo es comerse. Dos especies pueden vivir juntas de tres maneras.
 + «Todo está conectado»
 Lo escribió el papa Francisco en _Laudato si’_: ninguna criatura se basta a sí misma. Dios nos puso a unas junto a las otras para que nos **sirviéramos**.
 ? ¿Y nosotros, qué puesto tenemos? | Comemos de todo, así que somos consumidores. Pero somos los únicos que podemos ver la red completa. Por eso Dios nos pidió **cuidarla**.
++m Quita uno solo
+La red parece fuerte… hasta que quitas una **pieza**.
+>sim tres cadena
 +h Un mundo en un frasco
 >prueba 🫙 frasco grande con tapa, 🪨 piedritas, 🌱 tierra con musgo y plantitas, 💧 agua, ⏳ paciencia|Pon dos dedos de piedritas y encima cuatro de tierra.|Planta el musgo y una plantita chica. Agrega unas hojas secas.|Riega poquito y **ciérralo**.|Déjalo con luz, pero sin sol directo.||Se empaña y «llueve». Las hojas viejas desaparecen. No hay que regarlo.||El agua sube y baja; los descomponedores alimentan a la planta; ella hace oxígeno. Un inglés, David Latimer, regó el suyo por última vez en **1972**. Cuarenta años después seguía verde.
 :v 🌱 productor = hace su propio alimento; 🐇 consumidor = come a otros; 🍄 descomponedor = deshace restos y los vuelve abono; 🕸️ red trófica = todas las cadenas de comida conectadas; 🔑 especie clave = la que sostiene a las demás
@@ -367,6 +373,9 @@ Pero se quedó pensando: ¿de dónde salía tanto plomo? De la **gasolina**. Tod
 Se guarda en una botella vieja y se lleva a donde lo reciclan. Con él se hace jabón… y hasta combustible.
 +m La fogata de hojas
 >decide 🍂 Tu vecino junta hojas, bolsas y botellas y les prende fuego. «Así acabamos rápido».|-😷 Cierro mi ventana y ya = El humo del plástico es **veneno**, y le tocó al bebé de la otra casa.|+🧤 Voy con mi papá a ofrecerle ayuda: hojas a la composta, lo demás al camión = Refunfuñó. Pero ya no lo hace. Y ahora te pide **composta** para sus rosales.|-😡 Le grito desde la azotea = Se enojó y quemó también las **llantas**.
++m ¿Cuánto tarda en limpiarse el agua?
+El suelo es un filtro **gigante**. Mira qué se queda en cada capa.
+>sim tres suelo
 +h Atrapa el aire que respiras
 >prueba 🃏 cuatro tarjetas blancas, 🧴 vaselina, 🩹 cinta, 🔍 lupa, 🖊️ pluma|Unta cada tarjeta con una capa delgadita de vaselina.|Pega una en la calle, una en el patio, una en la cocina y una en tu cuarto. Ponles nombre.|Déjalas **tres días**.|Compáralas con la lupa y cuenta los puntitos en un cuadro de un centímetro.||¿Dónde hay más?||Son polvo, polen y hollín. Los más peligrosos ni con la lupa se ven: caben unos **treinta** en lo ancho de un cabello.
 :v 🏭 contaminante = lo que daña el agua, el aire o el suelo; 🐟 bioacumulación = cuando un veneno se junta en el cuerpo; 🚰 agua tratada = agua usada que se limpió; 🧴 microplástico = pedacito de plástico de menos de cinco milímetros
@@ -390,6 +399,9 @@ En 1958, Charles **Keeling** empezó a medir el aire en la punta de un volcán d
 +p ¿Y a mí qué, si solo es un grado?
 Tú estás bien a 37. A 38 ya tienes **fiebre**. El planeta es igual: un gradito en el promedio mueve todo lo demás.
 >flujo 🌡️ El mar se entibia|🌀 Los huracanes toman más fuerza|🌧️ Llueve de golpe en un lado…|🏜️ …y no llueve en otro|🌽 La milpa ya no sabe cuándo sembrarse
++m La cobija de la Tierra
+Sin ella nos congelamos. Demasiado gorda, nos **cocemos**. Mueve la barra.
+>sim tres atmosfera
 +o Dos hoyos que no son lo mismo
 ! El calentamiento es por el hoyo de ozono | Son **dos** problemas. El ozono es un paraguas contra los rayos ultravioleta, y se está curando. El calentamiento es la cobija de CO₂.
 ! Hizo frío ayer: el planeta no se calienta | **Ayer** es el tiempo. El clima es el promedio de treinta años. Un día frío no cambia el promedio, como un diez no te sube toda la boleta.
@@ -568,6 +580,9 @@ La luz del Sol trae **todos** los colores. El aire hace rebotar sobre todo al az
 ? Quieres subir un refri a una camioneta. ¿Rampa corta o larga? | **Larga**: caminas más, pero empujas menos.
 ? La perilla está floja y no abre. ¿Por qué con las dos manos en la orilla sí? | Mientras más **lejos** del centro empujas, más ayuda la rueda.
 ? Dos niños en el subibaja: uno pesa el doble | El pesado se sienta **a la mitad** de distancia del centro.
++m Seis máquinas sin motor
+Con estas seis se construyó casi **todo** antes de la electricidad.
+>sim tres maquinas
 +h Un cuarto que ve de cabeza
 >prueba 📦 una caja de zapatos, 📄 papel encerado o de china, 📍 un alfiler, ✂️ tijeras, 🖤 una cobija oscura|Corta una ventana en un lado chico de la caja y tápala con el papel.|En el lado contrario haz un hoyito con el alfiler.|Apunta el hoyito a algo muy iluminado: una ventana, un árbol con sol.|Tápate con la caja debajo de la cobija y mira el papel.||¡Ahí está el árbol, en colores… y **de cabeza**!||La luz viaja derechita. La de la copa del árbol pasa por el hoyito y sigue hacia abajo; la del tronco, hacia arriba. Tu ojo hace exactamente lo mismo.
 :v ⚖️ punto de apoyo = donde gira la palanca; 🪞 reflexión = cuando la luz rebota; 💧 refracción = cuando la luz cambia de rumbo al pasar a otro material; 🔍 lente = vidrio curvo que junta o separa los rayos

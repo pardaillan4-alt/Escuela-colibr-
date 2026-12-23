@@ -97,6 +97,10 @@ const LABS=[
  ["tres robot", "🤖", "El robot del parque", ["Llévalo con cuatro órdenes.", "¿Cuál es el camino más corto?"]],
  ["tres tiendita cambio", "🏪", "La tiendita", ["¿Cuánto cambio te dan?", "Paga con menos monedas."]],
  ["tres collar 1", "📿", "El collar de los patrones", ["¿Qué sigue?", "Inventa un patrón."]],
+ ["tres nivel","🌊","Arriba y abajo del mar",["Acierta cinco retos.","¿Cuál es el opuesto de −4?"]],
+ ["tres cien 25","💯","De cada cien",["Levanta el 50 %. ¿Cuánto es de 1 000?","¿Qué fracción es el 75 %?"]],
+ ["tres crece","🏠","Si crece al doble…",["¿Cuántos cubitos lleva al triple?","¿Y de pintura?"]],
+ ["tres ruedapi","🛞","La rueda y pi",["Prueba los tres tamaños.","¿Cuántos diámetros caben?"]],
  ["tres papelpicado", "✂️", "Papel picado y simetría", ["¿Dónde está el eje?", "Haz uno con cuatro ejes."]]]],
 ["🔤 Palabras en 3D","esp",[
  ["tres palabras silabas", "👏", "Sílabas", ["¿Cuál tiene más sílabas?", "Busca una de cuatro."]],
@@ -141,6 +145,17 @@ const LABS=[
  ["tres urna", "🗳️", "Vota en secreto", ["¿Quién ganó?", "¿Por qué es secreto?"]],
  ["tres fuga", "💧", "Busca la fuga", ["Cierra las cinco.", "¿Cuánta agua se perdió?"]],
  ["tres sismo", "🏢", "El edificio y el sismo", ["¿Cuál aguanta más?", "¿Qué haces si tiembla?"]]]],
+["🌍 El mundo y sus secretos en 3D","his",[
+ ["tres cueva", "🔥", "La cueva pintada", ["Encuentra al caballo.", "Deja tu mano en la pared."]],
+ ["tres zigurat", "🧱", "El zigurat de Ur", ["¿Quién salió de esta ciudad?", "¿De qué está hecho?"]],
+ ["tres muralla", "🐉", "La Gran Muralla china", ["Manda una señal de humo.", "¿Se ve desde la Luna?"]],
+ ["tres santasofia", "🕌", "Santa Sofía", ["Entra y cuenta las ventanas.", "¿Qué son las pechinas?"]],
+ ["tres monasterio", "🔔", "El monasterio", ["¿A qué hora se levantaban?", "¿Dónde copiaban los libros?"]],
+ ["tres machupicchu", "🦙", "Machu Picchu", ["¿Para qué son los escalones?", "¿Cuántas llamas hay?"]],
+ ["tres galileo", "🔭", "El telescopio de Galileo", ["Mueve las noches y sigue a las lunas.", "¿Qué le pasa a Venus?"]],
+ ["tres chocolate", "🍫", "Del cacao al chocolate", ["¿Quién gana menos?", "¿Qué parte es sector secundario?"]],
+ ["tres atmosfera", "🌡️", "La cobija de la Tierra", ["¿Qué pasa sin gases?", "¿Y con demasiados?"]],
+ ["tres maquinas", "⚙️", "Las seis máquinas simples", ["Acierta seis seguidas.", "¿Cuántas hay en tu cocina?"]]]],
 ["🎨 Taller de arte","art",[
  ["tres alebrije","[alebrije]","Arma tu alebrije",["Haz uno que vuele y nade. ¿Cómo se llama?","¿Qué cuatro animales juntaste?"]],
  ["picado","[picado]","Papel picado",["¿Cuántos hoyitos salen con seis cortes?","Haz una flor en el centro."]],

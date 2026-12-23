@@ -266,6 +266,9 @@ La doctrina social es como una mesa. Si le quitas una pata, se cae.
 >clasifica =⚖️ Justo/🚫 Injusto|Pagarle a la persona lo que acordaron, completo y a tiempo=1|Descontarle dos días porque se enfermó su hijo=2|Tener una tienda y ganar con ella=1=El negocio honrado también es un servicio|Darle a un niño trabajo de grande en vez de escuela=2|Que los trabajadores se junten para pedir mejoras=1|Trabajar mal porque «el patrón ni se fija»=2=También el obrero tiene **deberes**
 +m Doña Mary faltó dos días
 >decide 🧹 Doña Mary ayuda en tu casa. Se enfermó. Oyes a tu tío: «Pues que se los descuenten».|-🤐 Es cosa de grandes = Y sí. Pero algo te **picó** adentro, ¿no?|+💬 «Tío, ¿a ti te descuentan cuando te enfermas?» = Se quedó pensando. «No», dijo. Le pagaron **completo**.|+🍲 Le hago una carta y mamá le manda caldo = Doña Mary la tiene pegada en su refri.
++m De la oficina a la plaza
+Los santos sociales no escribieron teorías: se **arremangaron**.
+>sim tres obras
 +h ¿Cuántas manos trae tu camisa?
 >prueba 👕 cinco prendas tuyas, 🔎 lupa, 🗺️ un mapamundi, ✏️ papel|Busca la etiqueta: ¿dónde la hicieron?|Marca cada país en el mapa.|Haz la lista de quienes trabajaron: el que sembró el algodón, el que hizo el hilo, la que cosió, el del barco, el de la tienda…|Reza un momento por **uno** de ellos.||¿Cuántas manos contaste?||Por lo menos **diez** personas, y de tres o cuatro países. Alguien que no conoces puso el botón que te abrochas. Eso es solidaridad al revés: ellos te sirvieron primero.
 :v 📜 encíclica = carta del Papa a toda la Iglesia; 👷🏽 dignidad del trabajo = vale por la persona que lo hace; 🤝 sindicato = trabajadores que se unen para defender lo justo; 🪜 subsidiariedad = que lo haga el más cercano que pueda
@@ -302,6 +305,9 @@ Hoy vas a Misa y nadie te detiene. Costó **mucho**. En otros países, ahorita m
 Nadie te pide que des la vida de un tiro. Se da de **a poquito**.
 +m Dos minutos de valor
 >decide 📱 En el grupo se burlan de los que creen. Ponen un meme de la Virgen. Todos mandan risas.|-😂 Mando la risa también = Costó un segundo. Te duró toda la **noche**.|-🤬 Les digo de todo = Ahora tienen dos memes.|+💬 «Eso para mí es sagrado. No me gustó» = Uno lo borró. Otro te escribió aparte: «Perdón, a mi abuelita también le **dolería**».
++m El cerro del Rey
+Dinamitado en 1928; terminado otra vez en **1950**.
+>sim tres cubilete
 +h El archivo de tu familia
 >prueba 👵🏽 la persona más grande de tu familia, 📱 grabadora, ✏️ cinco preguntas, 📷 fotos viejas|Pregunta: ¿Qué te contaron tus papás o tus abuelos de la **persecución**?|¿Dónde se casaron? ¿Dónde los bautizaron?|¿Quién te enseñó a rezar?|Graba y guarda el audio con fecha y nombre.||¿Qué encontraste?||Quizá una estampa escondida, una medalla o una historia que **nadie** más sabía. Los historiadores le llaman «fuente oral». Si no se graba, se pierde.
 :v 🔔 culto público = Misa y sacramentos abiertos a todos; ⚔️ Cristiada = guerra de 1926 a 1929; 🖤 boicot = dejar de comprar para protestar sin violencia; ✝️ mártir = da la vida, no la quita
@@ -361,6 +367,9 @@ Un árbol que no echa hojas está muerto. Uno que se cambia el tronco ya no es e
 Antes muchos pensaban: «eso es para los padres y las monjas». El concilio lo dijo fuerte: **todos**.
 >tarjetas 🚌 El chofer que no deja a nadie en la parada|👩🏽‍🍳 La cocinera que prueba la sopa como si fuera para Jesús|🧑🏽‍🎓 El que estudia cuando nadie lo ve|👨🏽‍🦽 El que ofrece su dolor|👶🏽 La mamá a las tres de la mañana
 ? ¿Cuál se parece a alguien que conoces? | Ya conoces a un **santo** en camino.
++m Más de dos mil obispos
+Imagínate esta basílica llena de obispos de **todos** los continentes. Eso fue el Concilio.
+>sim tres sanpedro
 +o Dos maneras de equivocarse
 >tabla 🗣️ Lo que dicen|🤔 ¿Y entonces?||«La Iglesia **verdadera** se acabó con el concilio»|El concilio lo convocó el Papa y lo firmó el Papa, con los obispos del mundo||«Desde el concilio **todo** se vale»|¿Lo leyeron? No quitó ni un mandamiento
 +h El Padrenuestro en la lengua de antes
@@ -454,6 +463,9 @@ Un hospital está lleno de enfermos. ¿Es un mal hospital? No: para eso **es**.
 Quien busque una Iglesia sin pecadores no la va a encontrar. Y, si la encuentra, cuando **entre** dejará de serlo.
 +m Dos mil años en una fila
 >ordena =¿Qué fue primero?|🔥 Pentecostés|🏛️ Nicea|🏔️ San Benito funda Montecassino|🐺 San Francisco|📜 Las 95 tesis|🌹 La Virgen de Guadalupe|🏭 Rerum novarum|🌙 Vaticano II
++m ¿Dónde va mi piedra?
+Dos mil años de historia, y el edificio **sigue** en obra.
+>sim tres piedras
 +h Veinte pasos, dos mil años
 >prueba 👟 un patio o un pasillo, 🪨 diez objetos, 🏷️ papelitos, 👨‍👩‍👧 tu familia|Cada paso son **cien** años. Marca el paso 1: ahí está Jesús.|En el paso 4, pon un libro: Nicea. En el 13, una capucha: san Francisco.|En el 16, una estrella: Guadalupe. En el 20, una foto de tus **bisabuelos**.|En el paso 21, apenas empezado, párate **tú**.||¿Cuánto ocupa tu vida?||Doce años son **un dedo gordo** del pie. Chiquito, ¿verdad? Pero sin ese dedo la fila se queda ahí parada. El paso 22 no lo va a dar nadie si no lo empujas **tú**.
 +c El libro sin final

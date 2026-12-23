@@ -146,6 +146,9 @@ Roma, 1905. **Luigi Beltrame** y **María Corsini** se casaron y tuvieron cuatro
 Es el único mandamiento con una **promesa**. Honrar no es solo obedecer de niño: es también darle la mano a tu papá cuando él sea el que camine despacito.
 +m Cuando discuten
 >decide 🌩️ Tus papás están discutiendo en la cocina.|-😭 Pienso que es por mi culpa = **No lo es**. Los pleitos de los adultos son de los adultos.|-📣 Me meto a gritar yo también = Tres gritando se oyen menos que dos.|+🤍 Me voy a otro cuarto, rezo por ellos y después les digo cómo me sentí = Los ayudas más de lo que crees. Si hay **golpes**, llama a otro adulto o al 911.
++m Taller, cocina y oración
+La familia se aprende en lo de **diario**.
+>sim tres nazaret
 +h El árbol de las gracias
 >prueba 🌿 una rama seca en un florero, 🟩 papel verde, ✂️ tijeras, 📅 dos semanas|Recorta cuarenta hojitas.|Cada noche, cada quien escribe **una** gracias a alguien de la casa. Con detalle: «gracias por calentar mis tortillas».|Cuélguenla en la rama.|Al final, léanlas todas juntas.||¿Alguien lloró?||Suele pasar. En toda familia hay cientos de cosas buenas que nadie **dice**. La rama ya tenía hojas desde antes: ustedes nada más las hicieron visibles.
 :v 🏠 iglesia doméstica = la familia que reza y se quiere; 🤝 diálogo = hablar y escuchar por turnos; 👵 generación = los que nacieron en la misma época; 💍 fidelidad = cumplir la promesa de querer
@@ -199,6 +202,9 @@ Doña Lupe borda una servilleta en **18 horas**. La vende a 180 pesos.
 La justicia da lo que **debo**. La caridad da lo que **amo**. Van en ese orden: no puedes «regalar» lo que ya debías. Si le pagas mal a alguien todo el año y en Navidad le das una despensa, no fuiste generoso: le devolviste un pedacito.
 +m Cambio de más
 >decide 🪙 La señora de la tienda te dio cincuenta pesos de más. Ya vas a media cuadra.|-🤑 ¡Qué suerte! = En la noche ella hará cuentas y los pondrá de su **bolsa**.|+🏃🏽 Regreso = Dos minutos de caminar. Y ella no se va a olvidar de tu cara.|🤔 Se los doy a un pobre = Suena bonito, pero regalaste lo que **no era tuyo**. Primero devuelve.
++m ¿Cuánto vale una barra?
+Llega al último paso y piensa: ¿a **quién** le pagas cuando compras?
+>sim tres chocolate
 +h El detective de etiquetas
 >prueba 👕 diez cosas de tu casa, 🗺️ un mapamundi, 📍 cinta o chinches, 🔎 lupa|Busca «Hecho en…» en tu ropa, tus juguetes, tus tenis.|Marca cada país en el mapa.|Escoge una cosa e imagina a quien la hizo: ¿cómo se llama?, ¿qué hora es allá?|Reza por esa persona. En serio.||¿Cuántos países hay en tu cajón?||Seis, ocho, diez. Te visten desconocidos. Quizá uno tiene **tu edad**. Consumir con justicia empieza por acordarse de que detrás de cada cosa hay unas manos.
 :v ⚖️ justicia = dar a cada quien lo suyo; 🔁 restituir = devolver lo que quitaste; 🛍️ consumo ético = comprar pensando en a quién afecta; 🧺 productor = quien siembra o fabrica
@@ -252,6 +258,9 @@ O sea que sí lo **conoces**. Nada más venía disfrazado.
 Cuando ayudas, tu cerebro enciende las mismas luces que cuando comes algo rico. Dios nos hizo de tal modo que dar nos **alegra**. Prueba: ¿quién se ríe más en Navidad, el que abre el regalo o el que lo envolvió?
 +m Doña Chelo
 >decide 👵 Tu vecina vive sola. Hace tres días que no abre la cortina.|-🤷🏽 Ha de estar durmiendo = O se cayó. Alguien tiene que **tocar**.|+🚪 Le digo a mamá y tocamos juntos, con un pan = Quizá solo estaba triste. Quizá le salvaste la vida.|📱 Subo un aviso al grupo de vecinos = Bien, pero todos pensarán que ya fue **otro**.
++m Siete en la plaza
+Un voluntario empieza por **ver**.
+>sim tres obras
 +h Operación invisible
 >prueba 📝 una lista, 🤫 silencio total, 📅 una semana|Haz **cinco** favores sin que nadie sepa que fuiste tú.|Ideas: tender una cama ajena, barrer la banqueta del vecino, dejar una nota de ánimo.|Si te cachan, no cuenta.|El último día, escribe cómo te sentiste. No lo publiques.||¿Te dieron ganas de contarlo?||¡Muchísimas! Jesús lo sabía: «Que tu mano **izquierda** no sepa lo que hace la derecha». Cuando nadie aplaude, descubres si ayudabas por el otro o por el aplauso.
 :v ❤️ solidaridad = hacer mío el problema del otro; 🙋🏽 voluntario = quien ayuda sin cobrar; 🏚️ damnificado = quien perdió sus cosas en un desastre; 🤝 prójimo = el que está cerca y me necesita
@@ -290,6 +299,9 @@ Nadie te **dio** el derecho a vivir: ni el juez ni el presidente. Ya lo traías.
 +c El doctor que no se fue
 **Janusz Korczak** era médico y escritor en Varsovia. Dirigía un orfanato donde los niños tenían su propio **periódico** y su propio **tribunal**: hasta a él lo juzgaron una vez, por injusto. En 1942 los nazis vinieron por los niños. A Korczak le ofrecieron escapar. Dijo que no: «No se deja solo a un niño en la noche». Salieron todos juntos, con su mejor ropa y una bandera, y él iba adelante con uno de cada **mano**.
 De sus ideas nació la **Convención sobre los Derechos del Niño** que hoy firman casi todos los países.
++m Una rampa es un derecho
+La Constitución dice que todos somos iguales. Una **escalera** a veces dice otra cosa.
+>sim tres rampa
 +o Los que todavía esperan
 En México más de **tres millones** de niños y niñas trabajan en vez de solo estudiar. Algunos cruzan fronteras solos. Otros no tienen acta: para la ley, no existen. Un derecho en el papel no cura una fiebre. Alguien tiene que **cumplirlo**.
 + La Constitución por dentro
@@ -323,6 +335,9 @@ Ha pasado. Hubo leyes que permitían la esclavitud, y leyes que prohibían la Mi
 Alabama, 1955. La ley decía que las personas negras debían darles su asiento a las blancas. **Rosa Parks**, costurera, venía cansada. No se levantó. La arrestaron. El lunes siguiente nadie de su comunidad subió al camión. Ni el martes, ni el miércoles: caminaron **un año** entero. La ley cambió. Nadie lanzó una piedra.
 +m El lugar guardado
 >decide 🎟️ En la fila de los juegos un niño te dice: «Dame diez pesos y te paso adelante».|-💵 Va = Ya hay **dos** clases de niños: los que pagan y los que esperan. Así empieza la corrupción.|+🙅🏽 «No, gracias. Me espero» = Tardaste cinco minutos más. Pero el lugar sí es **tuyo**.|📣 Le grito tramposo = Tienes razón en el fondo. Se lo puedes decir bajito.
++m Una boleta, un voto
+Vale lo mismo el voto del presidente que el de la señora de las **tortillas**.
+>sim tres urna
 +h El juego imposible
 >prueba 🎲 un juego de mesa, 👥 tres personas, ⏱️ quince minutos|Jueguen, pero cada quien puede **inventar** una regla cuando quiera.|Diez minutos. ¿Quién se enojó primero?|Ahora escriban **cinco** reglas entre todos y no se cambian.|Jueguen otra vez.||¿Cuál fue más divertido?||El segundo. Con reglas cambiantes gana el más **fuerte** o el que grita más. Con reglas fijas puede ganar hasta el más chico. Para eso son las leyes: para que el chico tenga oportunidad.
 :v ⚖️ Estado de derecho = cuando todos obedecen la ley, también los que mandan; 💵 corrupción = usar un cargo para provecho propio; 💭 conciencia = la voz que distingue el bien del mal; 📰 promulgar = publicar una ley

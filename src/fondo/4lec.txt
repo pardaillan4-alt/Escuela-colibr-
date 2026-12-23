@@ -48,6 +48,9 @@ José mandaba en todo Egipto. Y la Biblia cuenta que lloró **siete** veces: al 
 >karaoke 85,100,115|Cuando llegó el hambre, los hermanos de José viajaron a Egipto a comprar trigo. / No lo reconocieron, pero él sí a ellos. / Entonces, llorando, les dijo: Yo soy José, su hermano. No se aflijan. / Dios me envió delante de ustedes para salvar muchas vidas.
 +m Ya no le hablo
 >decide 🎮 Tu primo borró tu partida guardada. Lleva tres días pidiéndote perdón.|+🗣️ Le digo cuánto me dolió, y jugamos = Le dijiste la **verdad** y lo perdonaste. Las dos cosas, como José.|-🧊 No le hablo hasta Navidad = ¿Quién está en el pozo ahora? Tú también.|-😈 Borro la suya = Quedan **dos** partidas borradas y cero amigos.
++m Toda la historia
+Del pozo al palacio, y del palacio al **abrazo**.
+>sim tres jose
 +h La carta de Judá
 >prueba 📄 papel, ✏️ lápiz, 🕯️ un rato en silencio|Imagina que eres Judá, de regreso a casa.|Escríbele a tu papá: «**Papá, te mentí**…».|Cuenta qué pasó de verdad, y cómo está José.|Léela en voz alta.||¿Qué renglón te costó más?||Seguro el primero. Los hermanos cargaron esa mentira **veintidós** años. Decir la verdad pesa menos que esconderla.
 :v 😔 afligirse = ponerse triste y preocupado; 🐪 mercader = quien viaja para comprar y vender; 📋 administrador = quien organiza y cuida los bienes; 🏚️ granero = lugar donde se guarda el grano
@@ -272,6 +275,9 @@ Muchos años después, en una carretera de **México**, Diego iba en el coche co
 ~4 Se orilló con cuidado
 Su papá se **orilló** con cuidado, encendió las luces de emergencia y le ofreció agua al señor. Llamaron a una **grúa** y esperaron con él.
 >flujo 🚗 Se orilla lejos del tráfico|⚠️ Prende las intermitentes|📞 Llama: Ángeles Verdes, **078**|💧 Ofrece agua|⏳ Espera con él
++m El de antes y el de ahora
+El samaritano de Jesús iba en **burro**. El de esta historia, en coche. Compáralos.
+>sim tres samaritano
 +o Ayudar con cabeza
 Diego no se bajó corriendo. **Avisó**, y su papá decidió cómo.
 >sino =Un niño sí/Solo un adulto|👀 Darse cuenta|🗣️ Decirlo|🙏🏽 Rezar por él||🚗 Decidir si se paran|📞 Llamar a la grúa|🤝 Hablar con un desconocido

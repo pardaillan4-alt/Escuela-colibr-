@@ -96,6 +96,9 @@ Con los mismos ladrillos construyes cuatro casas. La **voz** es el arquitecto.
 Los niños chiquitos dicen «yo **sabo**» y «se **rompió**… ¡no, **rompido**!». No es que hablen mal. ¡Es que descubrieron la **regla** solitos! Nadie les dijo «sabo»: lo dedujeron de «como» y «corro». Luego aprenden que hay rebeldes.
 +m «¡Haiga paz!»
 >decide 👨🏽‍🌾 Tu tío, que trabaja desde los nueve años, dice «haiga» y «trajistes» en plena comida. Tu primo se ríe.|-😂 Me río también = Tu tío ya no volvió a **hablar** en toda la comida.|-👆🏽 Lo corrijo frente a todos = Tenías razón. Y quedaste **peor** que él.|+🤐 No digo nada, y yo digo «haya» bien claro = Hace cuatrocientos años, «haiga» lo decían hasta los poetas. Tu tío habla **antiguo**, no tonto.
++m El corazón de la oración
+Encuentra el núcleo del sujeto y el del predicado. Lo demás son **adornos** útiles.
+>sim tres oracion nucleos
 +h La lotería de los rebeldes
 >prueba 🃏 dieciséis tarjetas, 🖊️ plumón, 🫘 frijoles, 👨‍👩‍👧 tres jugadores|En cada tarjeta escribe un irregular: tener, hacer, poner, decir, caber, traer, conducir, ir…|Cada quien hace una tabla de nueve casillas con «yo, **ayer**»: tuve, hice, puse…|El gritón saca una tarjeta y dice solo el **infinitivo**.|Quien tenga la forma correcta pone frijol. ¡Lotería!||¿Cuál fue la más difícil?||Casi siempre **caber** (cupe) y **conducir** (conduje). Son las que menos usamos en pasado: la boca no las tiene ensayadas.
 :v ✅ verbo regular = no cambia su raíz; 🔀 verbo irregular = cambia su raíz al conjugarse; 📣 oración imperativa = pide o manda; 🧩 frase nominal = varias palabras que trabajan como un sustantivo
@@ -172,6 +175,9 @@ Hacia 1250, cada escribano de Castilla escribía a su modo. El rey **Alfonso X**
 «Vamos a **asar** a la abuela» o «Vamos **a hacer** a la abuela un pastel». La ortografía es un acuerdo: tú escribes, y alguien que no te conoce, dentro de cien años, **entiende**. Además, dice algo de ti antes de que llegues.
 +m El mensaje del trabajo
 >decide 💼 Tu hermana mayor va a pedir trabajo. Te enseña su mensaje: «Ola, boy a mandar mis papeles aber si ay bacantes».|-🤣 Qué burra = Ella estudió menos años que tú **para** que tú estudiaras.|+✏️ «¿Lo checamos juntos?» = «Hola: voy a mandar mis papeles, a ver si hay vacantes». Le hablaron al otro **día**.|-🤐 No le digo nada = No la llamaron. Nunca supo por qué. **Tú** sí.
++m ¿Dónde pega más fuerte?
+Si oyes la sílaba tónica, ya tienes **media** regla del acento.
+>sim tres palabras tonica
 +h La cacería de letreros
 >prueba 📷 un celular, 🏘️ tu colonia, 📓 cuaderno, 👨‍👩‍👧 un adulto|Salgan a caminar media hora. Busquen letreros con faltas: «Se bende yelo».|Tomen foto. En casa, escriban la palabra bien y **qué regla** la arregla.|Voten por el letrero más simpático.|Regla de oro: nunca se burlen frente al dueño.||¿Cuál falta ganó?||Casi siempre **b/v**, **h** y **s/c/z**: las letras que en México suenan igual. El que escribió el letrero **oye** bien. Solo le faltó leer más.
 :v 💔 hiato = dos vocales juntas en sílabas distintas; 🤝 diptongo = dos vocales en la misma sílaba; 👨‍👩‍👧 familia de palabras = las que nacen de la misma raíz; 📏 regla ortográfica = acuerdo para escribir igual
@@ -336,6 +342,9 @@ Una carta personal tiene **algo que contar, algo que sentir y algo que preguntar
 Porque en el papel no puedes esconderte detrás de un chiste. San Pablo escribió, desde la cárcel: «Los llevo en el **corazón**». Es una frase corta. Hay papás que nunca la han dicho.
 +m Lo que no me atrevo a decir
 >decide 😔 Te peleaste con tu mejor amigo. Fue tu culpa. En persona se te traba la lengua.|-📱 Le mando un meme, a ver si se le pasa = Contestó con un pulgar. Siguen **raros**.|+✉️ Le escribo media hoja: qué hice, que me duele, qué quiero = La leyó tres veces. Al otro día te apartó **lugar**.|-⏳ Que él hable primero = Él estaba pensando exactamente **lo mismo**.
++m Una carta con todas sus partes
+Lugar, fecha, saludo, cuerpo, despedida y firma. Toca cada una y fíjate en qué cambia si es **formal**.
+>sim tres carta formal
 +h Un recado para dentro de un año
 >prueba 📄 hoja, ✉️ sobre, 📅 calendario, 🖊️ pluma|Escríbete una carta a **ti**, para abrirla en un año.|Prohibido usar deícticos sueltos: nada de «hoy», «aquí», «ahorita». Pon fecha, lugar y nombres.|Incluye una pregunta que hoy no sepas contestar.|Ciérrala, ponle la fecha de abrir y dásela a alguien **serio** para que la guarde.||¿Qué sentiste al escribir sin «hoy»?||Que tenías que explicar todo. ¡Claro! El que la va a leer ya no estará **aquí** ni será **ahora**. Será casi otra persona… que se llama igual que tú.
 :v 👉 deíctico = palabra que depende de quién, dónde y cuándo se dice; 💌 carta personal = para alguien a quien quieres; 📍 contexto = todo lo que rodea a un mensaje; ✍️ remitente = quien escribe
@@ -362,6 +371,9 @@ En 1999, después de nueve meses de viaje, la nave **Mars Climate Orbiter** lleg
 El que escribe ya **sabe**. Ese es el problema: se salta pasos sin darse cuenta. Un buen instructivo se escribe pensando en alguien que nunca lo ha hecho, está solo y tiene prisa. Eso también es **caridad**: ponerte en sus zapatos.
 +m La abuela y la videollamada
 >decide 📱 Tu abuela quiere aprender a hacer videollamadas sola. Se lo has explicado cuatro veces.|-😮‍💨 «¡Ay, abue, ya, dámelo, yo te lo hago!» = Llamó. Pero cuando te fuiste, volvió a estar **sola**.|+📝 Le hago un instructivo con seis pasos, dibujitos y letra **grande** = Lo pegó en la pared. El martes a las cinco sonó tu teléfono. Era ella.
++m El orden sí importa
+Sigue el instructivo. Luego, **sáltate** un paso y mira el desastre.
+>sim tres pasos torta
 +h Prueba de fuego
 >prueba 📄 dos hojas, ✏️ lápiz, 👤 alguien que no sepa qué es|Haz un avión de papel (o un barco) muy sencillo.|Escribe el instructivo **sin** dibujos.|Dáselo a otra persona. Tú no puedes hablar ni hacer caras.|Mira dónde se atora. Ahí, corrige.||¿Voló?||La primera versión casi **nunca** funciona. Cada lugar donde se atoró es una palabra que **tú** pensaste y no escribiste. Así prueban los manuales los que saben: con alguien que no sabe.
 :v 📋 instructivo = texto que dice cómo hacer algo, paso a paso; 👉 imperativo = modo del verbo que manda o pide; ⚠️ advertencia = aviso de un peligro; 🎯 precisión = que nadie tenga que adivinar
@@ -387,6 +399,9 @@ Un folleto no cuenta todo. Contesta **una** pregunta: «¿cómo evito el dengue?
 Se te van a olvidar **casi todos** los días de este año. Es normal. Pero si guardas veinte, vuelven los demás detrás, agarrados de la mano. En la Biblia, Dios lo repite a cada rato: «**Acuérdate**».
 +m La fecha se viene encima
 >decide 🗓️ Faltan tres días para imprimir. Tu parte no está. Nadie se ha dado cuenta.|-🤥 Digo que se borró el archivo = Te creyeron. Dormiste **mal** tres noches.|+🙋🏽 «No la he hecho. ¿Alguien me ayuda hoy?» = Hubo un regaño de dos minutos. Luego se sentaron **los tres** y la acabaron.
++m Antes de armar el tuyo
+Portada, índice, créditos. Un folleto y un anuario también las **llevan**.
+>sim tres libro
 +h Tu caja para la torre
 >prueba 📦 una caja de metal o plástico con tapa, 📄 papel, 🖊️ pluma, 📷 una foto impresa, 🗓️ una fecha|Cada quien mete **una** cosa que diga cómo fue su año. Nada de valor.|Escriban la lista de lo que hay, con nombres, edades y fecha. ¡Sin decir «hoy»!|Agreguen una pregunta para quien la abra.|Ciérrenla con cinta y escondan la caja. Anoten la fecha de abrirla: dentro de **diez** años.||¿Qué escogiste?||Fíjate: casi nadie mete lo más caro. Mete lo que **duele** o lo que da risa. Los arqueólogos dicen lo mismo de las cajas antiguas.
 :v 📒 anuario = libro que guarda un ciclo escolar; 📄 folleto = hojita doblada que informa rápido; 📐 diseño = acomodar para que se lea con gusto; 🗓️ plan editorial = quién hace qué y para cuándo
@@ -420,6 +435,9 @@ El final perfecto es **sorprendente y justo**. Si el culpable sale de la nada, e
 Porque es miedo **con cinturón de seguridad**. El corazón corre, pero tú sabes que puedes cerrar el libro. Es como ensayar: cuando llegue un miedo de verdad, ya habrás practicado respirar y seguir. Y si un cuento te quita el sueño varias noches, no eres cobarde: ese **no** es para ti todavía.
 +m La historia que se pasó de la raya
 >decide 🔦 En la pijamada, un primo empieza una historia con sangre y cosas feas. El más chico, de seis, ya está temblando.|-😈 ¡Que aguante! = Vomitó a las dos de la mañana. Tardó **un mes** en dormir solo.|+🐔 Meto a una gallina en la historia = «…y del ropero salió… ¡una gallina con **pantuflas**!». Se carcajeó hasta el primo. Misterio, sí. Crueldad, no.
++m Luz, telón y misterio
+Un buen misterio necesita **escenario**: sombras, un ruido, alguien que no debería estar ahí.
+>sim tres teatro cueva
 +h Cuento de cinco pistas
 >prueba 📄 seis papelitos, 🔦 una lámpara, 🏠 una casa a oscuras, 👨‍👩‍👧 tu familia|Decide **primero** el final: quién se llevó la cuchara y por qué.|Escribe cinco pistas en papelitos. Una debe ser **falsa**.|Escóndelas por la casa con un rastro de sentido.|Apaguen la luz y que las busquen. ¿Quién resuelve?||¿Cuál pista les gustó más?||Casi siempre la que vieron desde el principio y **no entendieron**. Escribir misterio es empezar por el final y caminar de espaldas.
 :v 😨 suspenso = querer saber qué va a pasar; 💬 discurso directo = las palabras exactas del personaje; 📖 discurso indirecto = lo que el narrador cuenta que dijo; ➖ raya = signo largo que abre un diálogo
@@ -449,6 +467,9 @@ _El principito_ está en más de **quinientas** lenguas, también en náhuatl, e
 Tienes derecho a cerrarlo. Dale **cincuenta páginas**: a veces la montaña empieza con pura subida. Si a la cincuenta no te atrapó, busca otro sin culpa. No todos los libros llegan a su hora: hay algunos que te están esperando a los **veinte** años.
 +m Pantalla o papel
 >decide 📖 Vas en la página 90 de una novela. Sale la película. Todos la van a ver el sábado.|-🎬 Veo la peli y ya no lo acabo = El dragón de la película es de **ellos**. El tuyo, el que imaginaste, se borró.|+📖 Leo hasta el viernes y el sábado voy = Saliste diciendo: «¡No era **así**!». Esa es la mejor plática de salida del cine.
++m El libro por dentro
+Antes de leer una novela, **explórala**: título, autor, contraportada, capítulos.
+>sim tres libro cuento
 +h Un capítulo cada noche
 >prueba 📕 una novela para todos, 🛋️ un lugar cómodo, 🕗 la misma hora, 👨‍👩‍👧 la familia|Lean en voz alta **un** capítulo diario. Se turnan.|Al terminar, cada quien apuesta qué va a pasar.|Anoten las apuestas.|Prohibido adelantarse. ¡Ni tantito!||¿Quién adivinó más?||No importa. Lo que queda es otra cosa: dentro de treinta años alguien va a decir «¿se acuerdan cuando leíamos en la **sala**?».
 :v 📖 novela = relato largo, en capítulos, con varias tramas; 🧶 trama = el hilo de lo que va pasando; ⛰️ clímax = el momento más alto; 📝 comentario literario = texto que presenta y valora un libro

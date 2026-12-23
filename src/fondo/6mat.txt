@@ -99,6 +99,9 @@ Río de Janeiro, 2016. Final de 100 metros mariposa. El primero toca la pared. D
 +c El contador que odiaba las fracciones
 1585, Países Bajos. **Simon Stevin** lleva cuentas de barcos, impuestos y ejércitos, llenas de fracciones horribles. Escribe un librito de treinta y tantas páginas: _El décimo_. «Enseña a hacer todas las cuentas que los hombres necesitan sin fracciones». Así empezaron a usarse los decimales en Europa.
 El mismo señor le puso **vela** a un carro y paseó por la playa a casi treinta personas, más rápido que los caballos.
++m Un decimal que se puede tocar
+El cubo grande vale **1**. Cada placa es un décimo; cada barra, un centésimo; cada cubito, un milésimo. ¿Cuántos cubitos caben en 1?
+>sim tres bloques decimal 1.246
 +o Dos trampas de siempre
 ! 0.45 es mayor que 0.5 porque 45 es mayor que 5 | Completa con cero: 0.45 contra 0.**50**. Gana 0.5.
 ! 1/8 es mayor que 1/5 porque 8 es mayor que 5 | Si repartes entre más, te toca **menos**. 0.125 contra 0.2.
@@ -128,6 +131,10 @@ De dos a tres **millones**, de cien mil en cien mil. ¿Dónde pondrías 2 480 00
 El que está más a la **derecha**. Siempre.
 >recta -6..6/1|*-5|*-2|*3
 ? ¿Prefieres tener −2 pesos o −5? | **−2**: debes menos. Por eso −2 es mayor que −5.
++m Arriba y abajo del mar
+Un buzo en −3 y una gaviota en +3 están a la **misma** distancia del agua. Eso es ser opuestos.
+>sim tres nivel
+Pide retos hasta que aciertes cinco seguidos sin contar con los dedos.
 +o El que parece más grande
 ! −8 es mayor que −3, porque 8 es mayor que 3 | Del otro lado del espejo todo se **voltea**. A −8 °C hace más frío que a −3.
 ! El cero es positivo | El cero es la **frontera**. No es de ningún lado.
@@ -305,6 +312,9 @@ Cuentan que en la tumba de **Diofanto**, un matemático griego, no pusieron su e
 >parejas =¿Cómo se escribe?|El doble de un número=2x|Un número más cinco=x + 5|La mitad de un número=x ÷ 2|Tres menos que un número=x − 3|Un número por sí mismo=x²|El doble, más uno=2x + 1
 +p ¿Por qué justo la x?
 **Descartes** escogió las últimas letras, x, y, z, para lo que no se sabe. Se cuenta que al impresor se le acababan las otras, y le sobraban muchísimas x, porque en francés casi no se usan.
++m La balanza no miente
+Si haces algo de un lado, hazlo del **otro**. Así se resuelve cualquier ecuación.
+>sim tres balanza falta 2
 +o La x no es misteriosa
 ! 4x es «cuarenta y algo» | Es **4 por x**. Si x vale 7, es 28, no 47.
 ! «Paso el 15 al otro lado» | El 15 no brinca. Lo que haces es **restar 15 de los dos lados**. Si lo piensas así, nunca te equivocas de signo.
@@ -350,6 +360,9 @@ Los egipcios medían el grano con las piezas de un ojo sagrado. Cada una es la *
 + Con números mixtos
 Primero, todo a fracción **impropia**. Luego lo de siempre.
 >flujo 📦 1 1/2 ÷ 3/4|🔄 3/2 ÷ 3/4|🙃 3/2 × 4/3|✖️ 12/6|✅ **2**
++m ¿Dos tercios o tres cuartos?
+Antes de sumar o restar, conviene **ver** cuál es más grande.
+>sim tres pastel compara 2/3 3/4
 +o Errores que se huelen
 ! 1/2 + 1/3 = 2/5 | ¡2/5 es **menos** que 1/2! ¿Le sumaste algo y te quedó menos? Algo anda mal.
 ! Dividir siempre hace más chico | 6 ÷ 1/2 = **12**. Doce medias manzanas salen de seis manzanas.
@@ -388,6 +401,9 @@ Alguien revisó la computadora. Cada vez que calculaba, tres mil veces al día, 
 + Antes de calcular, estima
 19.9 × 4.8 ¿es como 9, como 95 o como 950? Veinte por cinco son **cien**. Ya sabes dónde va el punto.
 >clasifica =🔟 Como 10/💯 Como 100/🏔️ Como 1 000|4.9 × 2.1=1|9.8 × 10.2=2|51 × 19.7=3|0.52 × 19=1|24.6 × 4.1=2|99.5 × 10.3=3|30.3 ÷ 2.9=1|198 ÷ 1.99=2
++m En la tiendita
+Los decimales sirven todos los días: $18.50, $7.25… Haz la cuenta **antes** que la caja.
+>sim tres tiendita cambio
 +o Un cero vale oro
 ! 0.3 × 0.2 = 0.6 | Tres décimos de dos décimos: **0.06**. Dos cifras decimales en total.
 ! 0.5 + 0.12 = 0.17 | Ponlos en fila: 0.**50** + 0.12 = **0.62**.
@@ -456,6 +472,9 @@ Con cuatro cuatros y los signos que quieras, haz todos los números. Intenta ant
 Con el **10 %** y el **1 %** armas todos los demás. ¿El 23 % de 400? Dos veces 40 y tres veces 4: **92**.
 +m El precio que sube y baja
 >sim precio
++m De cada cien
+Levanta el **35 %**. Cambia el total a 500 y mira cuánto vale ahora cada cubito.
+>sim tres cien 35
 +o Sube 50, baja 50
 ! Si sube 50 % y luego baja 50 %, queda igual | 100 sube a 150. La mitad de 150 es **75**. ¡Perdiste la cuarta parte!
 >formula $100 → $150 → $75
@@ -514,6 +533,10 @@ Agranda una hormiga **diez** veces. Su cuerpo pesa mil veces más (10 × 10 × 1
 ? Mientras más grande el número, ¿más o menos detalle? | **Menos**. Es lo que ves cuando te alejas.
 +m Mide en el mapa
 >sim escala 5
++m Si creces al doble…
+Una maqueta al doble **no** lleva el doble de pintura. Ni cabe el doble de arena. Compruébalo.
+>sim tres crece
+Lado ×2, área ×4, volumen ×8. Por eso un elefante necesita patas tan gordas: pesa muchísimo más de lo que creció.
 +o La foto estirada
 ! Hago la foto más ancha y ya | Si creces el ancho y no el alto, tu abuelita sale **chaparra**. Los dos lados se multiplican por lo mismo: 4 × 6 → 8 × 12, no 8 × 6.
 + Cuando una sube y la otra baja
@@ -584,6 +607,9 @@ Cambia los números y el dibujo obedece. Así funcionan los videojuegos.
 1824. El club de ajedrez de **Edimburgo** reta al de **Londres**. Están a 600 kilómetros y no hay ni telégrafo. ¿Cómo se juega? Cada quien tiene su tablero en casa y se mandan las jugadas por carta, en diligencia. Hoy se escribe así: «Caballo a **f3**». Una letra y un número. ¡Coordenadas!
 >tabla Ajedrez|Plano||columna a, b, c…|x||fila 1, 2, 3…|y||e4|(5, 4)
 ? ¿Quién ganó? | Edimburgo. Cuatro años, una carta por jugada, y ni una sola pieza mal puesta: las coordenadas no se **confunden**.
++m Órdenes con coordenadas
+Primero la **x**, luego la y. Si las volteas, el robot llega a otra casa.
+>sim tres robot coord
 +o Se voltean facilísimo
 ! (3, 5) y (5, 3) son el mismo punto | Primero **x**, luego **y**. Como en los edificios: primero caminas hasta el elevador, después subes.
 ! El punto (0, 4) está sobre el eje x | No caminaste nada y subiste cuatro: está sobre el eje **y**.
@@ -688,6 +714,9 @@ En una hoja cuadriculada, cuenta los puntos de **adentro** y los de la **orilla*
 + El hexágono
 Lo partes en seis triángulos iguales. La altura de cada uno se llama **apotema**.
 >flujo ⬡ Lado 6, apotema 5.2|🔺 Un triángulo: 6 × 5.2 ÷ 2 = 15.6|6️⃣ Por seis: **93.6**|✅ Lo mismo que 36 × 5.2 ÷ 2
++m Cercas y pasto
+Dos corrales pueden llevar la misma cerca y tener **distinta** área. ¿Cuál le conviene al borrego?
+>sim tres corral 7x5
 +o El doble no es el doble
 ! Si duplico los lados, se duplica el área | Se hace **cuatro** veces más grande. Dibuja un cuadrado de 1 y uno de 2: adentro caben cuatro.
 ! La altura es el lado inclinado | La altura va **derechita**. En un triángulo de lado 5, la altura puede medir 3.
@@ -727,6 +756,9 @@ En 1944, otro profesor encontró que se había equivocado en la número **528**.
 Una fuente de 5 metros de radio tiene en medio una isla de 3. ¿Cuánta agua se ve?
 >formula 3.14 × (25 − 9) = 50.24 m²
 Al círculo grande le **quitas** el chico.
++m ¿Cuánto avanza una rueda?
+Cambia el tamaño. Haz que ruede. Siempre caben **tres** diámetros y un pedacito.
+>sim tres ruedapi
 +o El cuadradito de arriba
 ! r² es el radio por dos | Es el radio por **sí mismo**. Con r = 5 son 25, no 10.
 ! Pi es 3.14 | Es **3.14159265…** y nunca acaba ni se repite. El 3.14 es su apodo.
@@ -800,6 +832,9 @@ Un número sin su unidad no es un dato: es una **trampa**.
 >tabla Busco|Ejemplo||La **velocidad**, distancia ÷ tiempo|240 ÷ 3 = 80 km/h||La **distancia**, velocidad × tiempo|90 × 2.5 = 225 km||El **tiempo**, distancia ÷ velocidad|300 ÷ 75 = 4 horas
 + ¿Quién gana?
 >barras =Kilómetros por hora, a tope|🧍 Tú caminando 5|🏃🏽 Usain Bolt 44|🐎 Caballo 70|🐆 Guepardo 110|🦅 Halcón en picada 320
++m ¿Cuántos vasos salen?
+Un litro son 1 000 mililitros. Sírvelos y **cuenta**.
+>sim tres jarra
 +o El reloj no es decimal
 ! 1.5 horas es una hora con cincuenta minutos | Es una hora y **media**: 90 minutos. El reloj va de 60 en 60, no de 100 en 100.
 ! 2 h 45 min son 2.45 horas | 45 minutos son tres cuartos: **2.75** horas.
@@ -880,6 +915,9 @@ Arrastra las pesas. Luego pon un cero y mira quién se mueve.
 ? ¿Mediana? | Formados, el 12.º y el 13.º tienen uno. **1**.
 + Cada pregunta con su gráfica
 >parejas =¿Cuál conviene?|¿Qué fruta gusta más?=Barras|¿Cómo cambió mi estatura?=Líneas|¿En qué se va mi día?=Circular|¿Los altos calzan más grande?=Puntitos
++m Emparejar las torres
+La media es esto: repartir los cubos hasta que todas las torres queden **iguales**.
+>sim tres torres
 +o Dos cosas juntas no son causa
 ! Cuando se venden más helados, se ahogan más personas: el helado es peligroso | Las dos cosas suben porque hace **calor** y la gente va a la playa. El helado es inocente.
 ! El río tiene un metro de hondo en promedio: puedo cruzarlo caminando | Tiene diez centímetros en la orilla… y **tres metros** en medio.
@@ -924,6 +962,9 @@ Toda la vuelta son 360°. Entonces cada 1 % vale **3.6 grados**.
 ? ¿Qué pasó? | Le preguntaron a la gente: «¿a quiénes apoyarías?», y podían escoger **varios**. Eso no son partes de un todo. Iba una gráfica de barras.
 + ¿Le va o no le va?
 >sino =Sí va en círculo/No va en círculo|🍕 Partes de **un** todo|💯 Que sumen 100 %|3️⃣ De dos a cinco rebanadas||📈 Algo que cambia con los días|✅ Respuestas donde se escogen varias|🔟 Doce rebanadas delgaditas
++m Rebanadas de un entero
+Una gráfica circular es un pastel: cada dato se lleva su **rebanada**.
+>sim tres pastel 2,3,4,5,6,8
 +o El pastel inclinado
 ! Un pastel en 3D se ve más bonito, así que es mejor | Al inclinarlo, la rebanada de **enfrente** se ve gorda y la de atrás flaca, aunque valgan lo mismo. Desconfía.
 + ¿A quién pones de portero?
@@ -966,6 +1007,9 @@ En un partido hay once de un lado, once del otro y un árbitro: **veintitrés** 
 +p ¿Qué quiere decir «70 % de lluvia»?
 Que en días **como este**, en siete de cada diez llovió. No dice que lloverá el 70 % del día, ni en el 70 % de la ciudad.
 ? Dijeron 70 % y no llovió. ¿Se equivocaron? | No. Tres de cada diez veces no llueve. Se equivocarían si, en cien días así, casi nunca lloviera.
++m Ciento de tiros
+Con dos dados, el 7 sale más que el 2. ¿Por qué? Cuenta de **cuántas** formas se arma cada uno.
+>sim tres dados 2
 +o O pasa o no pasa
 ! O me saco la lotería o no: 50 y 50 | Que haya **dos** resultados no los hace iguales. En el Melate hay más de 32 millones de combinaciones. Es como atinarle a **un segundo** escogido al azar de todo un año.
 ? ¿Entonces quién gana siempre? | El que **vende** los boletos.

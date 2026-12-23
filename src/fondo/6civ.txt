@@ -22,6 +22,9 @@ Si solo es lo que te alegra, es un pasatiempo. Si solo es lo que hace falta, te 
 Un sueño sin martes se queda en sueño.
 +m No quedaste en el equipo
 >decide 📋 Pegaron la lista. Tu nombre **no** está.|-🗯️ «El entrenador es un vendido» = Puede ser… pero así no aprendes nada.|-🕳️ «No sirvo para nada» = Confundes **hacer** algo mal con **ser** malo.|+👂🏽 Le pregunto qué me faltó = «Te faltan piernas; ven a entrenar». Ya tienes un **mapa**.
++m El hueco que solo tú llenas
+Mira hasta el **final**. Falta una piedra, y nadie más tiene esa forma.
+>sim tres piedras
 +h Tres espejos con voz
 >prueba 👥 tres personas que te quieran, 📝 una libreta, 🖍️ colores|Pregúntales por separado: «¿En qué soy bueno? ¿Cuándo me has visto más **feliz**?».|No discutas. Solo anota y di gracias.|Subraya lo que se **repite**.|Escribe al lado: ¿cómo puedo usarlo esta semana para ayudar a alguien?||¿Te sorprendió algo?||Casi siempre dicen una cualidad que tú ni habías notado, porque te sale **fácil**. Ahí está la trampa: lo que nos sale fácil nos parece que no vale. Y es justo el regalo.
 :v 🪞 autoconocimiento = saber quién soy; 🎯 meta = lo que quiero lograr; 📣 vocación = llamado de Dios para tu vida; 🔧 límite = lo que me cuesta o no puedo
@@ -127,6 +130,9 @@ Antes, las páginas de internet se acababan: había que apretar «siguiente». E
 + Escudos y agujeros
 >clasifica =🛡️ Me protege/🕳️ Me arriesga|Cenar con mi familia=1|Estar aburrido y solo=2|Un deporte o un instrumento=1|Amigos que se burlan si digo no=2|Un adulto al que le cuento todo=1|Dormir poco=2|Rezar=1
 Entre más escudos, menos entra el golpe. Ningún escudo solo **basta**.
++m Encuentra el riesgo
+En la casa también hay sustancias que **dañan**. Búscalas antes de que un pequeño las encuentre.
+>sim tres peligros
 +o Si pasa en mi casa
 Quizá alguien que quieres toma de más. Apréndete esto como las tablas: **no lo causé, no lo controlo, no lo curo**. No es tu culpa ni tu trabajo arreglarlo. Lo tuyo es **contarlo** a un adulto que te cuide, y seguir siendo niño. En México hay grupos gratis para familias, y contestan a cualquier hora en el **800 911 2000**.
 +p ¿Es pecado o enfermedad?
@@ -157,6 +163,9 @@ Austria, 1943. A **Franz Jägerstätter**, campesino y papá de tres niñas, lo 
 Si a un salón llega alguien que dice «los de tal color no deben entrar», ¿hay que tolerarlo? **No**. Si toleramos a los que quieren acabar con los demás, acaban con la tolerancia. A la persona se le corrige con respeto; al abuso se le pone un **alto**.
 +m Un chiste en el grupo
 >decide 😂 Mandan un sticker burlándose de cómo habla una señora indígena. Ya hay doce risas.|-🤣 Pongo la número trece = Trece risas pesan más que un golpe.|+✍🏽 «Mi abuela habla así. No da risa» = Silencio… y luego alguien borra el **sticker**.|📵 Lo ignoro = No sumaste. Tampoco restaste.
++m Un extranjero
+La gente decía: «Los samaritanos son malos». Jesús puso a uno de **ejemplo**.
+>sim tres samaritano
 +h La subasta de valores
 >prueba 🫘 cien frijoles por persona, 📝 diez tarjetas, 🔨 un subastador, 👨‍👩‍👧 familia|En cada tarjeta: ser rico, ser honesto, tener amigos, ser famoso, tener salud, ser valiente, tener fe, ser guapo, ser sabio, tener paz.|Se **subastan** una por una. Gana quien ofrezca más frijoles.|Ya no hay frijoles nuevos.|Al final, cada quien explica qué compró y qué dejó ir.||¿Qué fue lo más peleado?||Fíjate dónde pusiste tus **frijoles**, no lo que dijiste que ibas a hacer. En la vida pasa igual: los frijoles son tus **horas**. «Donde está tu tesoro, ahí está tu corazón».
 :v 💎 valor = lo que vale la pena cuidar; 🤝 tolerancia = respetar a quien piensa distinto; 🧭 convicción = lo que creo y no negocio; 🤷🏽 relativismo = pensar que no hay verdad
@@ -182,6 +191,9 @@ A 60 kilómetros por hora, chocar es como caer de un **cuarto piso**.
 ? ¿Y los de atrás? | También. Sin cinturón salen disparados contra los de **adelante**.
 +m En el taxi
 >decide 🚕 El cinturón está escondido bajo el asiento. Tu primo: «Ay, vamos aquí cerquita».|-🤷🏽 Total, son cinco cuadras = La mayoría de los choques pasa **cerca** de casa.|+🔍 «Señor, ¿me ayuda a sacarlo?» = Diez segundos. Y tu primo, sin decir nada, se pone el suyo.|😬 Me agarro del asiento = Ya leíste lo de la mochila de doscientos kilos.
++m Todos caben en la calle
+Las reglas de convivencia se ven clarito en un **crucero**.
+>sim tres semaforo
 +h El inspector de la esquina
 >prueba 👩🏽 un adulto, 📝 una tabla, ⏱️ quince minutos, 🚦 un cruce (desde la banqueta)|Cuenta cuántos coches se paran **antes** de la raya y cuántos encima.|Cuenta conductores con el **celular** en la mano.|Cuenta peatones que cruzan bien y mal.|Saca el porcentaje.||¿Quién rompió más reglas: los coches o los peatones?||Casi siempre **empatan**. Todos creemos que el problema son los otros. Lleva tu tabla a la junta de vecinos: un número convence más que cien quejas.
 :v 🚸 seguridad vial = cuidarnos en la calle; 🔁 costumbre = lo que un grupo hace siempre; 📏 norma = regla para convivir; 💍 anonimato = que nadie sepa quién fue
@@ -210,6 +222,9 @@ Muchos pueblos indígenas arreglan así sus problemas, y hoy lo copian escuelas 
 La pregunta no es «¿qué castigo merece?», sino «¿qué hay que **arreglar**?».
 +m ¡Pelea, pelea!
 >decide 👊 A la salida dos se están pegando. Veinte celulares grabando.|-📱 Grabo yo también = Sin **público** casi no habría peleas.|-🥊 Me meto a separarlos a golpes = Ahora son tres peleando.|+📣 Corro por un adulto y grito «¡ya viene la directora!» = Se acabó en diez segundos.
++m La séptima luz
+«Felices los que trabajan por la **paz**». Enciende las ocho y fíjate en la siete.
+>sim tres bienav
 +h Un círculo en la sala
 >prueba 🪶 un objeto especial, 👨‍👩‍👧 la familia, 🕯️ una vela, ⏱️ veinte minutos|Escojan un problema chico de la casa: el baño, los gritos, la tele.|Una vuelta: «Lo que **siento** es…». Nadie interrumpe.|Otra vuelta: «Lo que **yo** puedo poner es…».|Escriban un solo acuerdo.||¿Qué hizo el objeto?||Obligó a los que hablan mucho a **escuchar** y a los callados a existir. El problema no se fue por magia; pero ahora es de **todos**, y no «tu culpa».
 :v ☮️ cultura de paz = arreglar los problemas sin dañar; 🧊 exclusión = dejar a alguien fuera a propósito; 🪶 círculo de diálogo = hablar por turnos y escuchar; 🛠️ reparar = arreglar el daño que hice
@@ -233,6 +248,9 @@ En 1841, en Yucatán, **Manuel Crescencio Rejón** tuvo una idea: que cualquier 
 >flujo 👩🏽 Mis papás o un adulto de confianza|📝 Una queja en la **Comisión de Derechos Humanos**: es gratis y sin abogado|⚖️ Un **amparo**, con un juez|🌎 Si nada funciona: una corte **internacional**
 +m «Sin papeles no se puede»
 >decide 🏫 A la vecina no le reciben a su hijo en la escuela porque no tiene acta de nacimiento.|-🤷🏽 Pues que la consiga = Puede tardar meses. ¿Y mientras?|+📜 Le digo que la ley lo permite: que lo inscriban y luego la lleve = Un derecho no necesita **acta**. Mucha gente no lo sabe: díselo.|😠 Que vaya a gritarles = Con el artículo en la mano se grita menos y se logra más.
++m Tres escalones
+Para ti no son nada. Para otros son un **muro**.
+>sim tres rampa
 +h Un día sin un derecho
 >prueba 🎴 papelitos, 👨‍👩‍👧 la familia, ⏱️ dos horas, 📝 una libreta|Escriban en cada papelito: no puedes **opinar**, no puedes **escoger**, no tienes nombre (eres el número 7), no puedes salir del cuarto sin permiso.|Cada quien saca uno y lo cumple dos horas.|Los demás lo tratan así, sin crueldad.|Al final, cada quien cuenta qué sintió.||¿Cuál fue el peor?||Casi todos dicen: no tener **nombre**. Dos horas, jugando, y ya querías que terminara. Hay gente que vive así toda la vida.
 :v ✨ dignidad = lo que vale cada persona por ser persona; 📜 derecho humano = lo que nadie te puede quitar con justicia; 🛡️ amparo = protección de un juez contra una autoridad; ⛪ libertad religiosa = derecho a vivir tu fe
@@ -259,6 +277,9 @@ Roma, 458 a. C. El enemigo tiene rodeado al ejército. Los senadores van a busca
 Las leyes se obedecen aunque no hayas votado por quien las propuso. San Pablo pedía rezar por los que **gobiernan**… ¡y gobernaba Nerón! Pero hay un límite que los apóstoles pusieron claro: «Hay que obedecer a **Dios** antes que a los hombres». Si te mandan hacer un mal, la respuesta es no.
 +m La despensa
 >decide 🛍️ A tu tío le regalan una despensa a cambio de su voto y una foto de la boleta.|-🥫 «Total, todos son iguales» = Vendió seis años por frijol y **aceite**.|+🗳️ El voto es secreto: que decida solo él = Y comprar votos es **delito**. Se puede denunciar sin dar tu nombre.|🤐 Mejor no digo nada = Es tu tío. Con cariño, sí se puede platicar.
++m Libre y secreto
+¿Por qué nadie debe saber por quién votaste? **Prueba** la casilla.
+>sim tres urna
 +h Tres poderes en la cocina
 >prueba 👨‍👩‍👧 la familia, 🎴 tres papelitos, 📅 un fin de semana, 📝 una hoja|Sorteen: uno hace **reglas**, uno las **cumple** y organiza, uno decide en los pleitos.|Primera regla a votar: ¿qué se come el domingo?|Si alguien abusa, los otros dos lo **frenan**.|Roten cada día.||¿Qué pasó cuando uno tuvo dos papeles?||Se dio la razón a sí mismo. ¡**Siempre** pasa! No hace falta ser malo: hace falta ser juez de tu propio pleito. Montesquieu lo escribió en 1748, y tú lo comprobaste con unas quesadillas.
 :v 🏛️ división de poderes = repartir el poder para que nadie abuse; 🗺️ federación = estados libres unidos en un país; ↩️ veto = cuando el presidente devuelve una ley; 🗳️ democracia = gobierno que elige el pueblo
@@ -338,6 +359,9 @@ Dios puso al hombre en el jardín «para que lo **cultivara** y lo **cuidara**»
 ? ¿Fue mala suerte? | La lluvia, sí. Lo demás tenía **dueño**.
 +m La fogata
 >decide 🔥 Se acaba el día de campo. La fogata ya «casi» se apagó.|-🚗 Ya vámonos, se apaga sola = De cada diez incendios en el bosque, casi **todos** los empieza una persona.|+💧 Agua, revolver, agua otra vez, y tocar con el dorso de la mano = Si está **fría**, ya se puede ir uno tranquilo.|🟫 Le echo tierra = Abajo puede seguir prendida **horas**.
++m ¿Y si tiembla?
+Conoce tu edificio y tu ruta de salida **antes**.
+>sim tres sismo
 +h Bombas de semillas
 >prueba 🟫 cinco cucharadas de barro, 🌱 una de semillas de flores de tu región, 🍂 tres de composta, 💧 agua|Mezcla todo hasta que quede como masa.|Haz bolitas del tamaño de una canica.|Déjalas secar dos días a la sombra.|En época de lluvia, **aviéntalas** en un baldío.||¿Por qué no solo tirar las semillas?||Se las comerían los pájaros y las hormigas. El barro las **guarda** hasta que llueve. Lo inventó hace siglos la gente del campo en Japón. Es la única bomba que deja el lugar mejor que antes.
 :v 🎣 bien común = lo que es de todos; 🦤 extinción = desaparecer para siempre; 🌿 restaurar = ayudar a sanar un lugar; 💧 huella de agua = el agua que se usó para hacer algo

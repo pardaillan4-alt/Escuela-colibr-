@@ -230,6 +230,9 @@ Si compras en una empresa enorme, casi todo el dinero se va lejos. Si compras co
 El mismo billete ayuda a **cinco** familias antes de irse.
 +c El santo de los comerciantes
 **San Homobono** era sastre y vendía telas en Italia, hace más de ochocientos años. Estaba convencido de que Dios lo había hecho comerciante para tener con qué **ayudar**. Pesaba bien, no mentía sobre la tela y repartía sus ganancias con los pobres. Demostró que se puede hacer negocio **y** ser santo.
++m El viaje del cacao
+Del campo a tu mano pasan **seis** pasos. ¿Quién gana en cada uno?
+>sim tres chocolate
 +h El reto de los siete días
 >prueba 📄 una hoja en el refri, ✏️ lápiz|Cuando quieras comprar algo, **no** lo compres. Apúntalo con la fecha y el precio.|Espera siete días.|¿Todavía lo quieres?|Suma lo que **no** gastaste.||¡Más de la mitad ya ni te importa!||Las ganas son como una ola: suben y bajan. A esa fuerza de saber esperar, los cristianos la llamamos **templanza**.
 :v 🤝 comercio justo = trato en el que todos ganan lo que merecen; 🚚 intermediario = quien compra para vender más caro; 🌱 sustentable = que se puede seguir haciendo sin acabarse la Tierra; ⚖️ templanza = virtud de no dejarse mandar por las ganas

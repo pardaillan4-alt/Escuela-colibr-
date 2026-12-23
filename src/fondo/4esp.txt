@@ -115,6 +115,9 @@ Tres palabras iguales y cada una con su **trabajo**. Sin la tilde, nadie entende
 + Cambia la rayita y cambia la historia
 >antes Sin tilde: 🙂 «**Si** quiero»: falta algo, ¿si quieres qué? || Con tilde: 💍 «**Sí** quiero»: ¡se casaron!
 ? «No **se** nada» o «No **sé** nada»: ¿quién reprobó el examen? | El que **sabe** nada: No **sé** nada. El otro, ¡no nada, porque le tiene miedo al agua!
++m La fuerza de la voz
+Primero **oye** dónde pega fuerte. Luego piensa en el acento.
+>sim tres palabras tonica
 +o Estas nunca llevan
 ! **Tí** | «Ti» jamás lleva tilde: esto es para **ti**. No tiene gemelo.
 ! **Fé** | «Fe» tampoco. Ni **fue**, ni **dio**, ni **vio**.
@@ -497,6 +500,9 @@ Haz la prueba: cuenta «Los tres cerditos» desde el lobo. «Yo solo quería ped
 ? «Entraba siempre con el pie derecho, y antes de sentarse limpiaba la silla dos veces». | Alguien **maniático**, muy ordenado.
 ? «Se reía con todo el cuerpo, y las galletas le duraban lo que tardaba en repartirlas». | Alguien **alegre** y **generoso**.
 ? «Contestaba sin levantar la vista del celular». | Alguien **distraído**… o grosero.
++m Monta la escena
+Cambia el escenario y los personajes: cambia la **historia**.
+>sim tres teatro cueva
 +h El dado de los personajes
 >prueba 🎲 un dado, 📄 papel, ✏️ lápiz|Tira para el **oficio**: 1 panadera, 2 astronauta, 3 campanero, 4 ladrón de calcetines, 5 veterinaria, 6 rey.|Tira para lo que **quiere**: 1 dormir, 2 un amigo, 3 volar, 4 pedir perdón, 5 un tesoro, 6 volver a casa.|Tira para lo que **teme**: 1 la oscuridad, 2 los gatos, 3 hablar, 4 el agua, 5 quedarse solo, 6 las alturas.|Dibújalo y escribe su primera página.||«Un campanero que quiere volar y le temen a las alturas». ¡Ya hay **historia**!||Donde chocan lo que quiere y lo que teme, ahí **nace** el cuento.
 :v 🦸 protagonista = personaje principal; 🐺 antagonista = quien se le opone; 🏞️ escenario = lugar donde pasa la historia; 🎨 rasgo = característica de alguien
@@ -576,6 +582,9 @@ Y un deber: **devolverlo** limpio y a tiempo. Alguien lo está esperando.
 +p ¿Es mejor el libro o la película?
 En la película ves la cara que escogió el **director**. En el libro, la cara la pones **tú**. Hay tantos caballeros como lectores. Por eso, cuando ves la película después, casi siempre dices: «¡Así **no** era!».
 Los santos también leían. A **san Ignacio** le cambió la vida un libro: estaba herido, pidió novelas de caballeros… y en la casa solo había una vida de santos.
++m Explora un libro
+Portada, lomo, índice… Cada parte te **ayuda** a escoger.
+>sim tres libro cuento
 +h Pasaporte de lector
 >prueba 📓 un cuadernito, 🖍️ colores, 📚 un libro que escojas|Decora la portada como un pasaporte, con tu foto.|Por cada libro haz una página: **título**, autor, a dónde viajaste y un «sello» dibujado.|Ponle de una a cinco estrellas.|Escribe **una** frase para recomendárselo a alguien (sin contar el final).||¿Cuántos sellos tendrás en un año?||Con diez páginas al día lees unos **veinte libros** al año. ¡Diez páginas son un cuarto de hora!
 :v 📚 capítulo = cada parte de una novela; 🔢 clasificación = orden por temas y números; 🧾 préstamo = llevarte algo y devolverlo; 🚀 ciencia ficción = historias imaginadas a partir de la ciencia
@@ -739,6 +748,9 @@ Lo contrario de la vergüenza es el **orgullo**. Pregúntale a quien la hable: �
 ? «Almohada»: ¿árabe o náhuatl? | **Árabe**: los moros vivieron en España casi ochocientos años.
 ? «Futbol»: ¿inglés o maya? | **Inglés**: _foot_, pie, y _ball_, pelota.
 ? «Cenote»: ¿maya o francés? | **Maya**: _dzonot_, pozo.
++m ¿Dónde se habla?
+En México se hablan 68 lenguas indígenas. Busca **Oaxaca**, Yucatán y Puebla.
+>sim tres mexico
 +h El mapa de los decires
 >prueba 🗺️ un mapa de México, 📄 papelitos, 📞 familiares que vivan en otros lugares|Escoge cinco cosas: el pan, un niño, el popote, el columpio, la tienda.|Pregunta a parientes o vecinos de otros estados cómo les dicen.|Pega cada palabra en su lugar.|¿Cuál tuvo **más** nombres?||¿Alguno te dio risa?||Al de allá le dan risa las **tuyas**. Así de rica es nuestra lengua: alcanza para todos y sobra.
 :v 🗣️ variante = manera distinta de hablar la misma lengua; 🌽 nahuatlismo = palabra del náhuatl que usamos en español; 📉 lengua en riesgo = la que tiene muy pocos hablantes; 🧳 extranjerismo = palabra que viene de otro idioma
