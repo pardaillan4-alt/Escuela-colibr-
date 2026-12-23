@@ -16,6 +16,9 @@ Sopa, guisado con verdura, frijoles, tortilla y agua de fruta. Cinco cosas en la
 ? Arroz, tortilla y pasta | Tres cereales. Falta **verdura** y **frijol**, huevo o pollo.
 ? Pechuga asada, agua y nada más | Faltan verduras y algún **cereal**: tortilla o arroz.
 ? Quesadilla de flor de calabaza, frijoles y agua de limón | ¡**Completo**! Y riquísimo.
++m Un plato completo y equilibrado
+Sirve ocho alimentos en sus **cinco** grupos. Fíjate cuánto espacio le toca a cada uno.
+>sim tres plato cinco
 +o «Light», «natural», «integral»…
 ! Dice «con fruta natural», entonces es sano | Busca cuánta. A veces es el **2 %**.
 ! Es «light», puedo tomar tres | «Light» quiere decir que tiene menos **que el otro**, no que tenga poco.
@@ -70,6 +73,9 @@ En la **laringe** hay dos pliegues chiquitos. Cuando sacas aire, vibran como las
 ? ¿Por qué me quedo ronco? | Porque se **inflamaron**. Descánsalas: susurrar también las cansa.
 +p ¿Qué es el hipo? ¿Y el bostezo?
 El **hipo** es un brinco del diafragma sin permiso: el aire entra de golpe y la garganta se cierra: ¡hip! El **bostezo**… los científicos todavía no se ponen de acuerdo. Y es tan contagioso que quizá estás bostezando solo por **leer** esto.
++m El paracaídas de adentro
+El pulmón no tiene músculos: el **diafragma** lo jala. Míralo bajar y subir.
+>sim tres pulmones
 +o El enemigo que no se ve
 ! Yo no fumo, solo estoy junto al que fuma | Eres **fumador pasivo**: respiras el mismo humo. Pide que salgan afuera. Con respeto, pero pídelo.
 ! El vapeador es puro vapor de agua | No. Lleva químicos y **nicotina** que irritan los alvéolos. Y esos globitos, cuando se rompen, no se vuelven a hacer.
@@ -100,6 +106,9 @@ Durante mil años, todos creyeron que la sangre pasaba de un lado al otro del co
 Buscar la verdad no siempre da aplausos.
 + Cuidarlo es fácil
 >sino =Le gusta/Lo cansa|🏃 Correr y brincar|🫘 Frijol, pescado, nuez|😴 Dormir bien|🤗 Reír y perdonar||🧂 Mucha sal|🍟 Fritanga diaria|🚬 El tabaco|😡 Vivir enojado
++m Cuatro cuartos y cuatro puertas
+Aurículas arriba, ventrículos abajo. Las **válvulas** son puertas de un solo sentido.
+>sim tres corazon
 +h Un estetoscopio de cocina
 >prueba 🧻 un tubo de cartón o un embudo con manguera, ⏱️ reloj, 📓 papel, 👥 alguien|Pon un extremo en el pecho de la otra persona, un poco a la izquierda. Escucha.|Cuenta los latidos en **30 segundos** y multiplica por 2.|Que salte un minuto. Cuenta otra vez.|Cuenta cada minuto hasta que vuelva a la normalidad.||¿Cuántos minutos tardó en calmarse?||Mientras más **rápido** se recupera, más fuerte está ese corazón. El primer estetoscopio fue así: un **rollo de papel**, en 1816.
 :v 🫀 aurícula = cámara que recibe la sangre; 💪 ventrículo = cámara que la empuja; 🚪 válvula = puerta que no deja regresar; 🧵 capilar = el vaso más delgado
@@ -243,6 +252,9 @@ Subes un volcán y en dos horas pasas de la **palmera** al **hielo**.
 En un arco de piedra hay una piedra que, si la quitas, tira todo. En la naturaleza también. Se llaman especies **clave**:
 >tabla 🔑 Especie|🏗️ Sostiene…||**murciélago**|poliniza el agave y el cardón||**jaguar**|mantiene a raya a los venados||**abeja**|sin ella, casi no hay fruta||**perrito de la pradera**|sus túneles son casa de tecolotes y serpientes
 ? Si se acaba el murciélago, ¿quién más pierde? | El agave, el que hace **mezcal**, el que come pitayas…
++m La selva, casa llena
+En una sola hectárea de selva puede haber más de **cien** clases de árboles. Conoce a cuatro de sus vecinos.
+>sim tres habitat selva
 +o ¿Y a mí qué?
 ! El ajolote no me sirve para nada | Los médicos lo estudian para aprender a **curar** heridas. Casi la mitad de las medicinas salió de seres vivos. ¿Cuántas se perdieron antes de conocerlas?
 Y aunque no «sirvieran»: Dios los miró y **vio que era bueno**. Con eso basta.
@@ -279,6 +291,9 @@ El color no es suyo: es de unas **algas** diminutas que viven dentro y le regala
 ? Se entierra en la arena cuando baja la marea | **Playa**: la almeja.
 + Los ecosistemas que hacemos nosotros
 La **milpa**, el huerto y la chinampa también son ecosistemas. La diferencia: si el humano se va, se deshacen. Dios le pidió a Adán **cultivar y cuidar** el jardín. Las dos cosas, no solo la primera.
++m Del agua a la tierra
+Empieza en el mar y termina en el desierto. ¿Qué cambia: el agua, la luz, el **calor**?
+>sim tres habitat mar
 +h Un mar que respira
 >prueba 🫙 un frasco grande con tapa, 🌿 una planta acuática de acuario, 🐌 un caracol de agua, 🪨 grava, 💧 agua reposada un día|Pon grava, agua, la planta y el caracol. Deja un poco de aire.|Ciérralo y ponlo con luz, pero **sin sol directo**.|Obsérvalo un mes sin abrirlo.|Dibuja quién le da qué a quién.||¿Cómo vive el caracol encerrado?||La planta le da **oxígeno** y comida; el caracol le da dióxido de carbono y abono. Un mundo completo en un frasco… igual que la **Tierra** en el espacio.
 :v 🪸 arrecife = ciudad de corales; 🌊 marea = subida y bajada del mar; 🏞️ humedal = tierra inundada; 🤍 blanqueamiento = cuando el coral pierde sus algas
@@ -377,6 +392,9 @@ Las cenizas abonan **un año**. Pero el fuego mata a las lombrices, a los hongos
 ? Un cerro inclinado donde siembran maíz | **Terrazas** y una fila de magueyes.
 ? Un terreno que siempre lleva jitomate y cada vez da menos | **Rotar**: frijol o haba un año.
 ? Un jardín donde la tierra queda dura como piedra | **Composta** y taparla con hojas secas.
++m Un corte de cinco capas
+El suelo parece mugre. Mira cuánto tarda en formarse y **quién** trabaja ahí.
+>sim tres suelo
 +h ¿Qué tierra tienes?
 >prueba 🫙 un frasco alto con tapa, 🟤 tierra de tu jardín o maceta, 💧 agua, 🧼 una gotita de jabón|Llena la **tercera** parte con tierra y completa con agua y jabón.|Tapa y agita un minuto. Déjalo **quieto** un día.|Mira las capas y mídelas con regla.|Hazlo con tierra de otro lugar y compara.||¿Cuántas capas se formaron?||Abajo la **arena**, en medio el **limo**, arriba la **arcilla**, y flotando, pedacitos de hojas: la **materia orgánica**. La mejor tierra tiene un poco de todo.
 :v 🌧️ erosión = cuando el agua o el viento se llevan el suelo; 🪱 materia orgánica = restos de seres vivos; 🪜 terraza = escalón para sembrar en un cerro; 🔄 rotación = cambiar de cultivo cada año
@@ -404,6 +422,9 @@ El **pez león** es hermoso. Vivía en el otro lado del mundo. Alguien soltó un
 + Consumir con el corazón
 El papa Francisco escribió una carta sobre la **casa común**: _Laudato si’_. Ahí dice que oír el grito de la **tierra** y el grito de los **pobres** es lo mismo.
 >sino =Compro con cabeza/Compro sin pensar|📋 Con lista|🏪 En el mercado del barrio|🔧 Algo que se repara|🎁 A veces, para regalar||😢 Porque estoy triste|📺 Porque lo vi en un anuncio|🏃 Porque se acaba la oferta
++m El efecto dominó
+Una especie se acaba y las demás lo resienten. Quita una y observa **quién** cae después.
+>sim tres cadena
 +o Lo que no se compra
 ! Qué bonito perico, me lo vendieron en la carretera | De cada **cuatro** que atrapan, tres mueren antes de llegar. Si nadie compra, nadie atrapa.
 ! Un collar de coral de recuerdo | Era un animal, y tardó **décadas** en crecer.
@@ -435,6 +456,9 @@ Otra diferencia que sirve: lo que **flota** y lo que no. Descubre dónde flota e
 >sim flota
 +p ¿El agua de la llave es agua pura?
 No. Es una mezcla: agua, un poco de sales, aire y **cloro** para matar microbios. El agua de verdad pura sabe a nada… y ni siquiera conduce bien la electricidad. Los minerales son los que le dan sabor. Por eso el agua de un manantial sabe **distinta** a la de otro.
++m El método correcto
+No todas las mezclas se separan igual. Elige según la **propiedad**: tamaño, densidad, si se evapora o si la jala el imán.
+>sim tres mezclas
 +o Desaparecer no es lo mismo que irse
 ! El azúcar ya no está | Pruébala. Está ahí, en pedacitos tan chicos que no se ven. Si pesas antes y después, pesa **igual**.
 +h Agua sucia, agua clara
@@ -466,6 +490,9 @@ La arena se calienta rápido y se **enfría** rápido. Y arriba no hay nubes, qu
 En la costa es al revés: el **agua** guarda el calor y lo suelta despacito.
 +c Tres jóvenes en un horno
 La Biblia cuenta que un rey metió a tres jóvenes a un horno ardiente por no adorar su estatua. Adentro se vio a un **cuarto**, y salieron sin oler siquiera a quemado (Daniel 3). Su canto se reza todavía los domingos: «Fuego y calor, **bendigan al Señor**».
++m Calor que entra, temperatura que sube
+Calienta el vaso y observa: al hervir, el termómetro **ya no sube** aunque siga el fuego.
+>sim tres termometro
 +o La cobija no calienta
 ! Me tapo para que la cobija me dé calor | La que calienta eres **tú**. La cobija solo no lo deja escapar.
 ! Le pongo un suéter al muñeco de nieve y se derrite antes | ¡Dura **más**! El suéter tampoco deja entrar el calor.
@@ -502,6 +529,9 @@ La gravedad no es igual en todas partes.
 ? Partir leña | **Cuña**: un hacha.
 ? Sacar agua de un pozo hondo | **Polea**.
 ? Mover una piedra enorme | **Palanca**: un tubo y una piedra chica.
++m Fuerza, masa y fricción
+Tres variables. Cambia **una** a la vez y anota la distancia.
+>sim tres carrito
 +h La grúa de hilo
 >prueba 🧵 hilo o cordón, 🧶 un carrete vacío, 🥢 un lápiz, 🪣 una cubetita con canicas, ⚖️ una liga|Cuelga la cubeta de la **liga** y mide cuánto se estira.|Ahora pasa el hilo por el carrete fijo (una polea) y jala con la liga. ¿Cambió?|Pon el carrete colgando de la cubeta: polea **móvil**.|Mide otra vez la liga.||¿Con cuál se estiró menos?||Con la **móvil**: la mitad. La polea fija solo cambia la **dirección**: jalas hacia abajo, que es más cómodo. La móvil sí reparte el peso entre dos cuerdas.
 :v ⚙️ máquina simple = la que cambia el tamaño o la dirección de una fuerza; 🛑 fricción = roce que frena; 🔺 punto de apoyo = donde se sostiene la palanca; 🧵 tensión = jalón de una cuerda
@@ -538,6 +568,9 @@ Después del diluvio, Dios lo puso como señal de su **promesa** (Génesis 9). D
 ? El vidrio de la ventana | **Transparente**.
 ? Un papel encerado o vidrio del baño | **Translúcido**: pasa la luz, pero no se ve la figura.
 ? Una puerta de madera | **Opaca**: hace sombra.
++m Newton en un cuarto oscuro
+En 1666, Isaac Newton dejó entrar un rayito por la ventana y le puso un **prisma** enfrente. Haz lo mismo.
+>sim tres prisma
 +h Los tres puntitos secretos
 >prueba 📱 una pantalla encendida en blanco, 💧 una gotita de agua en la punta del dedo, 🔍 o una lupa|Con permiso, pon una gota **diminuta** en la pantalla (o usa la lupa).|Mira a través de la gota: ¿qué colores ves?|Hazlo sobre una zona amarilla. ¿Hay puntitos amarillos?|Seca la pantalla.||¿De qué está hecho el blanco de tu pantalla?||De puntitos **rojos, verdes y azules**. No hay ni uno blanco. Tu cerebro los mezcla. Y para el amarillo prende solo el rojo y el verde. ¡Millones de colores con tres foquitos!
 :v 🪞 reflexión = cuando la luz rebota; ↪️ refracción = cuando se quiebra al cambiar de medio; 🔺 prisma = vidrio que separa los colores; 🌫️ translúcido = deja pasar la luz pero no la figura
@@ -560,6 +593,9 @@ Si cuentas menos de diez, **entra** a un lugar cerrado.
 + Oídos campeones
 >tarjetas 🦇 El **murciélago** grita y «ve» con el eco|🐘 El **elefante** habla tan grave que no lo oímos: lo siente con las patas|🐬 El **delfín** le pone nombre a cada quien: un silbido|🐋 El canto de una **ballena** cruza cientos de kilómetros
 Los humanos solo oímos una **rebanada** de los sonidos que existen.
++m Cuerda, aire o parche
+Cada familia de instrumentos hace vibrar **otra cosa**. Tócalos y clasifícalos.
+>sim tres instrumentos percusion
 +o Los audífonos y tu futuro
 >termometro 0..140|30=🤫 biblioteca|60=🗣️ plática|*85=⚠️ aquí empieza el daño|110=🎧 audífonos al máximo|130=🚀 duele
 Se mide en **decibeles**. Dentro del oído hay unos pelitos que vibran. Si se quiebran, **no vuelven a salir**. Regla **60–60**: al 60 % del volumen, no más de 60 minutos seguidos.
@@ -579,6 +615,9 @@ La corriente son **electrones** que corren en círculo. Si la pista tiene un hue
 + La electricidad en tu casa
 Sigue los cables. ¿Sabes dónde están las **pastillas** en la tuya?
 >esquema casaluz
++m Conductores y aislantes
+Tapa el hueco con cada objeto. Antes de cerrar el interruptor, di si **prende**.
+>sim tres circuito
 +o Reglas que salvan vidas
 >lista 💦 **Nunca** toques un aparato con las manos mojadas|🔌 Se jala la **clavija**, no el cable|🍴 Ni tenedores ni dedos en el contacto|🪁 Nada de papalotes cerca de los cables|⚡ Si alguien se está electrocutando, **no lo toques**: baja la pastilla y llama al 911
 ! El pájaro se para en el cable y no le pasa nada, yo tampoco | El pájaro toca **un solo** cable y no toca el suelo. Tú estás parado en la tierra: la corriente pasaría por ti.

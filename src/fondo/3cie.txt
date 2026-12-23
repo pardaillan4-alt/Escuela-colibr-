@@ -44,6 +44,9 @@ El popó también habla. ¡No te rías, es ciencia!
 + La fibra es una escoba
 La **fibra** está en la fruta, la verdura, el frijol y la tortilla. No la digieres, pero va **barriendo** el camino.
 >sino =Tienen mucha fibra/Casi no tienen|🍐 Pera con cáscara|🫘 Frijoles|🥕 Zanahoria|🫓 Tortilla de maíz||🍬 Dulces|🥤 Refresco|🍞 Pan blanco
++m Una fábrica en fila
+Boca, esófago, estómago, intestinos. Dale «¡Trágalo!» y ve quién hace **qué**.
+>sim tres digestion
 +h Un estómago en una bolsa
 >prueba 🛍️ una bolsa que cierre bien, 🍞 medio bolillo, 🍋 jugo de un limón, 💧 agua|Desmorona el pan dentro de la bolsa.|Agrega el jugo de limón y un chorrito de agua.|Ciérrala bien, sin aire.|Apriétala con las manos durante tres minutos.||El pan se volvió papilla.||Tu estómago hace lo mismo: **aprieta** con sus músculos y **moja** con un jugo ácido. Pero el tuyo es mucho más fuerte que el limón.
 :v 🥗 nutriente = lo que el cuerpo aprovecha de la comida; 🧹 fibra = parte de las plantas que limpia el intestino; 🌿 vellosidades = deditos que absorben los nutrientes; 🟢 bilis = jugo del hígado que deshace la grasa
@@ -120,6 +123,9 @@ En México los empaques avisan. Si tiene **varios** sellos, no es para todos los
 Hace miles de años era difícil encontrar comida. Lo dulce, como la fruta, daba **energía** y casi nunca era venenoso. El cerebro aprendió a pedirlo. Pero hoy hay dulce en cada esquina.
 >antes Antes: 🌳 Dulce solo en la fruta madura || Hoy: 🏪 Dulce en cada tienda
 No eres débil si se te antoja. Solo hay que aprender a decir «**hoy no**».
++m Sirve un plato completo
+Cada alimento tiene su lugar. ¿Dónde pones el **queso**? ¿Y los nopales?
+>sim tres plato
 +h La mancha que delata
 >prueba 📄 una bolsa de papel café, 🥜 cacahuate, 🥔 papitas, 🍎 manzana, 🥕 zanahoria|Corta la bolsa en cuadros y escribe el nombre de cada alimento.|Frota cada uno en su cuadro.|Espera 20 minutos a que se sequen.|Mira los cuadros a contraluz.||Unos se secaron y otros dejaron una **mancha transparente**.||Esa mancha es grasa. La del cacahuate es de las buenas. ¿Cuál dejó la más grande?
 + Nadie come solo
@@ -143,6 +149,9 @@ La luz del celular le dice a tu cerebro: «¡Es de día!». Entonces no suelta l
 +p ¿Por qué no debo tomar cualquier medicina?
 >tabla 🦠 Bacterias|🧬 Virus||Causan algunas infecciones de garganta|Causan la gripa||El antibiótico **sí** las mata|El antibiótico **no** les hace nada||Lo receta el doctor|Se quita con descanso y líquidos
 Si tomas antibiótico sin necesitarlo, las bacterias aprenden a **defenderse**. Y cuando de verdad lo necesites, no servirá.
++m Siete pasos contra los microbios
+Lávate y ve cuándo se van. El paso que todos se saltan es **entre los dedos**.
+>sim tres manos
 +o Las medicinas no son dulces
 Solo te la da un adulto, con la dosis que dijo el doctor.
 >sino =Así sí/Nunca|👩‍⚕️ La dosis de la receta|🔒 Guardadas en alto|👨 Me la da un adulto||🍬 Tomarla porque sabe rico|🤝 Usar la de otra persona|🤷 Tomarla «por si acaso»
@@ -172,6 +181,10 @@ Di **qué** pasó, **dónde** estás y contesta lo que te pregunten. ¡Apréndet
 + El plan de mi familia
 Cada peligro pide algo distinto. ¡No los confundas!
 >tabla 🚨 Pasa…|🏃 Yo…||🫨 Tiembla|no corro ni grito; me alejo de vidrios y voy al punto de reunión||🔥 Hay humo|salgo **agachado**: abajo hay aire más limpio||🌊 Se inunda|subo a un lugar alto; nunca cruzo agua que corre||⛽ Huele a gas|no prendo la luz, abro ventanas, salgo y aviso
++m Detective en la cocina
+Hay **seis** peligros. Encuéntralos antes de que alguien se lastime.
+>sim tres peligros
+Haz lo mismo en tu casa, con un adulto. Un accidente que no pasó es el mejor de todos.
 +h El botiquín de la casa
 >prueba 📦 una caja con tapa, 🩹 gasas y curitas, 🧴 jabón, ✂️ tijeras sin punta, 🌡️ termómetro, 📝 una hoja|Revisen juntos qué hay y qué falta.|Tiren lo que ya caducó.|Escriban en la tapa: 911, el pediatra y un vecino.|Decidan dónde va: alto y seco, **no** en el baño.||¿Todos saben dónde está?||Un botiquín que nadie encuentra no sirve de nada.
 + Mantén la calma
@@ -226,6 +239,9 @@ Cuenta las patas y lo sabrás.
 + Una araña de cerca
 >esquema arana
 Casi todas son inofensivas y se comen los **mosquitos** de tu casa. Aun así, no las toques.
++m La máquina de rayos X
+Mira al animal y decide: ¿hay **columna** ahí adentro? Los rayos X no mienten.
+>sim tres vertebra
 +h Safari bajo una piedra
 >prueba 🔎 una lupa, 📓 una libreta, 🧤 guantes|En un jardín, levanta una piedra **hacia ti**, despacio.|Observa sin tocar durante dos minutos.|Dibuja lo que veas y cuenta sus patas.|Clasifícalos.|Regresa la piedra como estaba: es su casa.||Cochinillas, lombrices, hormigas, ciempiés… ¡todos invertebrados!||La cochinilla tiene 14 patas. No es insecto ni arácnido: es prima del **camarón**.
 :v 🦴 vertebrado = tiene columna vertebral; 🐛 invertebrado = no tiene; 🌡️ de sangre caliente = su cuerpo siempre está tibio; 🐌 molusco = animal blando, como el pulpo y el caracol
@@ -252,6 +268,9 @@ La ballena gris nada unos **16,000 km** entre ida y vuelta. ¡Y casi no come en 
 + Les copiamos
 Los inventores miran a los animales con mucha atención.
 >pares 🐦 pico del martín pescador=🚄 nariz del tren bala|🦆 patas del pato=🤿 aletas de buzo|🦅 alas=✈️ avión
++m Cada quien con su motor
+Patas, aletas, alas o puro cuerpo. Toca «¿Qué hace?» y nómbrale el **movimiento**.
+>sim tres andar
 +h Salta como pulga
 Una pulga salta más de **100** veces su tamaño.
 >prueba 📏 una cinta métrica, 🖍️ gis|Mide tu estatura.|Marca una línea y salta con los pies juntos.|Mide tu salto.|¿Es más grande o más chico que tu estatura?|Calcula: ¿hasta dónde llegarías si fueras pulga?||Si mides 1 metro con 30, llegarías a **130 metros**: ¡más que una cancha de futbol!||Las pulgas son ligerísimas y guardan energía en las patas como si fueran resortes.
@@ -274,6 +293,9 @@ En el sur de México hay un árbol con **ejército propio**.
 +p ¿Y si desaparecieran las abejas?
 >flujo 🐝 Sin abejas|🌸 Muchas flores no dan fruto|🍓 No hay fresas, sandías ni almendras|🐦 Los animales que las comen pasan hambre|😟 Y nosotros también
 De cada **tres** bocados que comes, uno se lo debes a un polinizador.
++m Un trato justo
+La flor da néctar; la abeja lleva el polen. **Las dos** ganan.
+>sim tres polen
 +h Hotel para insectos
 >prueba 🥫 una lata vacía, 🌿 ramitas huecas o carrizos, 🍂 hojas secas, 🧵 mecate|Llena la lata con ramitas bien apretadas.|Mete hojas en los huecos.|Cuélgala acostada, a la altura de tus ojos, donde dé el sol de la mañana.|Revísala cada semana sin tocar.||Llegan abejitas solitarias, catarinas y tijerillas.||Esas abejas **no viven en panal** y casi nunca pican. Solo necesitaban un cuartito.
 :v 🌼 polen = polvito amarillo que hace que la flor dé fruto; 🤝 mutualismo = los dos ganan; 😣 parásito = vive a costa de otro; 🌱 dispersar = regar semillas lejos
@@ -299,6 +321,9 @@ La estrella de mar no tiene lado derecho ni izquierdo. Puedes **girarla** y se v
 + ¿Casualidad?
 >dialogo s: Abuelo, ¿quién le enseñó a la abeja a hacer hexágonos?|ao: Si encuentras un reloj en la playa, ¿piensas que se hizo solo?|s: ¡No! Alguien lo hizo.|ao: Pues el panal es más perfecto que un reloj.
 >cita Todo lo dispusiste con medida, número y peso. | Sabiduría 11, 20
++m Las figuras de todos lados
+Un hielo, una canica, un cerro. Gira cada cuerpo y piensa en **dónde** lo has visto.
+>sim tres cuerpos
 +h Copos de nieve
 >prueba 📄 una hoja cuadrada, ✂️ tijeras|Dobla la hoja en triángulo, y otra vez en triángulo.|Dóblalo en **tres** partes iguales, como cono.|Corta la punta de arriba en diagonal.|Haz recortes en las orillas y ábrelo.||¡Un copo con seis brazos!||Los copos de verdad siempre tienen **seis** lados. Y dicen que no hay dos iguales.
 :v 🔶 hexágono = figura de 6 lados; 🌀 espiral = curva que se aleja del centro; 🦋 simetría = las partes coinciden; 🐝 celda = cada cuartito del panal
@@ -327,6 +352,9 @@ Mucho del daño empieza en una **compra**.
 + La casa común
 Dios puso al hombre en el jardín «para que lo **cultivara y lo cuidara**». El Papa Francisco escribió una carta entera sobre esto. Le puso *Laudato si’*: «Alabado seas».
 >pares 🌳 Cultivar=usar con cuidado lo que da|🛡️ Cuidar=que alcance para los que vienen
++m Xochimilco y sus vecinos
+El **ajolote** solo vive ahí, y quedan muy pocos. Conoce su laguna y luego visita los otros ecosistemas.
+>sim tres habitat laguna
 +h Embajador de una especie
 >prueba 📄 cartulina, 🖍️ colores, 📚 un libro o internet con tus papás|Escoge una especie en peligro que **no** sea famosa.|Averigua: dónde vive, qué come y qué la amenaza.|Haz un cartel con una petición concreta.|Pégalo donde lo vea mucha gente.||¡Ahora alguien más la conoce!||Nadie cuida lo que no conoce. Presentarla ya es ayudarla.
 :v 🌎 ecosistema = seres vivos y lugar, trabajando juntos; 🇲🇽 megadiverso = con muchísimas especies; ⚠️ en peligro de extinción = que puede desaparecer; 🏞️ área protegida = lugar donde se cuida la naturaleza
@@ -373,6 +401,9 @@ Porque sus partículas están más **apretadas**. Eso se llama densidad.
 + ¿Cómo mido algo redondo?
 La regla no se dobla. ¡Usa la cabeza!
 >flujo 🥤 Rodea el vaso con un hilo|✂️ Marca donde se juntan las puntas|📏 Estira el hilo sobre la regla|✅ Lee el número
++m ¿Cuánto pesa cada cosa?
+Pon la fruta de un lado y las **pesas** del otro, hasta que se empareje.
+>sim tres balanza pesas
 +o El número solo no dice nada
 ! La mesa mide 80. | ¿80 qué? ¿Metros? La mesa mide **80 centímetros**.
 ! Compré 2 de papa. | Compré **2 kilos** de papa.
@@ -395,6 +426,9 @@ No todo se derrite igual de fácil.
 ¡El vaso no se está saliendo! El agua viene del **aire**.
 >flujo 💨 El aire trae vapor de agua que no ves|🥤 Toca el vaso frío|💧 Se enfría y se vuelve gotitas|💦 El vaso «suda»
 Lo mismo pasa con el **rocío** en el pasto y con las nubes.
++m Un vaso, tres estados
+Baja a −10 y sube a 100. Es la **misma** agua todo el tiempo.
+>sim tres termometro
 +h Helado en una bolsa
 >prueba 🥛 media taza de leche, 🍚 una cucharada de azúcar, 🧊 hielo, 🧂 media taza de sal, 🛍️ dos bolsas con cierre: una chica y una grande|Pon la leche y el azúcar en la bolsa chica. Ciérrala muy bien.|Llena la grande con hielo y agrégale la sal.|Mete la chica dentro de la grande y ciérrala.|Agítala diez minutos. Usa un trapo: ¡está helada!||¡La leche se volvió helado!||La **sal** hace que el hielo se derrita y quede más frío que 0 °C. Ese frío le roba el calor a la leche hasta que se solidifica.
 :v 🍫 fusión = de sólido a líquido; ♨️ evaporación = de líquido a gas; 💧 condensación = de gas a líquido; 🧊 solidificación = de líquido a sólido
@@ -416,6 +450,9 @@ Está en **Guerrero Negro**, Baja California Sur. ¿La máquina? El **Sol**.
 >flujo 🌊 Entra agua de mar a unos charcos enormes|☀️ El Sol la evapora|🧂 Queda la sal, blanca como nieve|🚢 Sale en barcos a todo el mundo
 +h Los colores secretos del plumón
 >prueba ☕ un filtro de café o servilleta, 🖊️ un plumón negro de agua, 🥛 un vaso con poquita agua|Corta una tira del filtro.|Pinta una raya negra a dos dedos de la orilla.|Mete la punta en el agua, sin que la toque la raya.|Espera diez minutos.||¡El negro se abrió en azul, rosa, amarillo…!||El negro era una **mezcla**. El agua sube y se lleva a cada color a distinta velocidad. Los científicos separan sustancias así.
++m Separa lo que juntaste
+Filtrar, decantar, evaporar o usar el imán. Cada mezcla tiene su **truco**.
+>sim tres mezclas
 +o Las mezclas peligrosas
 En casa hay mezclas que **jamás** se deben hacer.
 >sino =Se puede/¡Peligro!|🧼 Agua con jabón|🧂 Agua con sal||☠️ Cloro con ácido o con vinagre: suelta un gas venenoso|🧴 Juntar limpiadores «para que limpie más»
@@ -441,6 +478,9 @@ Casi todos dicen que sí. **Galileo** dijo que no, hace 400 años. Y un astronau
 + Una mochila en otros mundos
 La gravedad no jala igual en todas partes.
 >barras =Una mochila de 6 kilos se siente como de…|🌍 Tierra 6|🔴 Marte 2|🌕 Luna 1
++m Cambia una sola cosa
+Mismo empujón, otra pista. Misma pista, más carga. Compara y **saca conclusiones**.
+>sim tres carrito
 +h Paracaidista de plástico
 >prueba 🛍️ una bolsa de plástico, 🧵 cuatro hilos iguales, 🧸 un muñequito|Corta un cuadrado de la bolsa.|Amarra un hilo en cada esquina.|Júntalos y amárralos al muñequito.|Suéltalo desde un lugar alto, con un adulto.|Haz otro con un cuadrado más chico.||El grande baja más despacio.||El aire empuja hacia **arriba** y frena la caída. Mientras más grande, más aire atrapa.
 :v 💪 fuerza = empujón o jalón; 🍎 gravedad = la fuerza que nos jala hacia la Tierra; 🧤 fricción = la que frena cuando algo se talla; ⚖️ palanca = barra que ayuda a levantar cosas pesadas
@@ -486,6 +526,9 @@ El murciélago lo usa para volar de noche: grita, escucha el eco y sabe **dónde
 + Tus oídos no se reparan
 >barras =Decibeles|🤫 Susurro 30|🗣️ Plática 60|🚌 Camión 90|🎆 Cohete 140
 Arriba de **85** empieza el daño. Con audífonos, usa la **mitad** del volumen y descansa cada hora.
++m Una orquesta para girar
+¿Cuál suena más **grave**? Fíjate en el tamaño antes de tocarlos.
+>sim tres instrumentos viento
 +h Xilófono de agua
 >prueba 🥛 seis vasos de vidrio iguales, 💧 agua, 🥄 una cuchara|Pon agua en los vasos: del casi vacío al casi lleno.|Golpéalos **suave** con la cuchara.|Ordénalos de grave a agudo.|Quita o pon agua hasta que suene «Estrellita».||El más lleno suena más grave.||Al golpear, vibran el vidrio y el agua juntos. Con más agua, vibran más **despacio**: sonido grave.
 + Cantar es rezar dos veces
@@ -514,6 +557,9 @@ El antiguo desperdiciaba casi todo en **calor**. Por eso quemaba al tocarlo.
 + El vampiro de la pared
 Los aparatos conectados gastan aunque estén **apagados**.
 >sino =Vampiros de luz/Ya no gastan|📺 Tele en espera|🔌 Cargador sin celular|🎮 Consola dormida||🔌 Desconectado|🔘 Regleta apagada
++m Prende el foco
+La corriente necesita un camino **completo**. Prueba con qué material se cierra.
+>sim tres circuito
 +h Horno solar
 >prueba 📦 una caja de pizza, ✨ papel aluminio, 🎬 plástico transparente, 🖤 papel negro, 🍫 chocolate y galletas|Corta una ventana en la tapa y dóblala hacia arriba.|Forra la tapa por dentro con aluminio.|Cubre la ventana con plástico.|Pon papel negro en el fondo y encima la galleta con chocolate.|Déjalo al sol del mediodía una hora, con la tapa apuntando al Sol.||¡El chocolate se derritió!||El aluminio **refleja** la luz hacia adentro, el negro la **absorbe** y el plástico no deja salir el calor.
 :v ⚡ energía = lo que hace que las cosas se muevan, brillen o se calienten; ♻️ renovable = que no se acaba; 🔌 circuito = camino cerrado de la electricidad; 🌬️ eólica = del viento

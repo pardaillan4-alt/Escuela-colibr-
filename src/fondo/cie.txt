@@ -18,6 +18,9 @@ Sirven para agarrar mejor las cosas y para saber quién eres: por eso los polic�
 + Voy cambiando, pero sigo siendo yo
 Cuando eras bebé no hablabas ni caminabas. Ahora corres, lees y ayudas en casa. Tu cuerpo cambia cada año, pero tú sigues siendo la misma persona.
 >flujo 👶 Bebé: gateaba y tomaba leche|🧒 Hoy: corro, hablo y voy a la escuela|🧑 Joven: seré más alto y más fuerte|👨 Adulto: podré trabajar y formar una familia
++m Tu cuerpo, parte por parte
+Toca cada parte y mira para qué sirve. Dios pensó en **todas**, hasta en las cejas.
+>sim tres body es
 +h Colecciona tus huellas
 >prueba ✏️ lápiz, 📄 una hoja blanca, 📎 cinta transparente|Pinta con el lápiz un cuadrito bien oscuro en la hoja.|Frota ahí la punta de un dedo.|Pega un pedacito de cinta sobre el dedo y despégala con cuidado.|Pégala en otra hoja y compárala con la de tu hermano o tu mamá.||Se ven rayitas en forma de remolino, de lazo o de arco.||El grafito del lápiz se queda en las rayitas de la piel y la cinta lo copia. Cada persona tiene un dibujo distinto.
 :v 🪪 identidad = todo lo que te hace ser tú y no otra persona; 📏 estatura = qué tan alto eres; 🖐️ huella digital = el dibujo de rayitas en la punta de tus dedos
@@ -75,6 +78,10 @@ El tacto no está solo en las manos: está en **toda la piel**. Pero la punta de
 >tarjetas 🪨 Áspero: una piedra|🪞 Liso: un espejo|🧽 Blando: una esponja|🔩 Duro: un tornillo
 ? ¿Qué pasa si una persona no puede ver? | Usa más los otros sentidos. Lee con los dedos unos puntitos que se llaman braille y camina con un bastón que le avisa qué hay adelante.
 ! Miro directo al sol para ver cómo es. | Nunca miro al sol: su luz puede lastimar mis ojos para siempre.
++m Los sentidos viven en la cara
+Casi todos: los ojos, los oídos, la nariz y la boca. El **tacto** se quedó con todo lo demás.
+>sim tres face es
+Juega a «¿Dónde está?» y luego tócate la tuya con los ojos cerrados.
 +h La caja misteriosa
 >prueba 📦 una caja, 🧦 una venda, 🥄 cinco objetos seguros|Pide a alguien que meta los objetos sin que tú los veas.|Véndate los ojos y mete la mano.|Toca, huele y agita cada objeto. Di qué crees que es.||Adivinas casi todos, ¡aunque no veas!||Cuando un sentido falta, los demás se ponen más atentos y ayudan al cerebro.
 :v 👁️ pupila = el circulito negro del ojo por donde entra la luz; 👂 tímpano = telita del oído que tiembla con el sonido; ✋ tacto = el sentido que está en toda la piel
@@ -97,6 +104,10 @@ Todo el frotado dura **20 segundos**: lo que tardas en rezar un Ave María con c
 **Higiene** es todo lo que hacemos para estar limpios y sanos.
 >tabla ☀️ Al despertar|🌙 Antes de dormir||Cara y manos: me lavo|me lavo||Dientes: después de desayunar|después de cenar||Cuerpo: me peino|me baño||Ropa: limpia para el día|pijama limpia
 ! Mis manos se ven limpias, no hace falta lavarlas. | Los microbios no se ven. Aunque parezcan limpias, me las lavo antes de comer.
++m Lo que no se ve
+Usa la **lupa** antes de lavarte. Luego lávate paso a paso y vuelve a mirar.
+>sim tres manos
+Canta «Las mañanitas» mientras te enjabonas: son más o menos veinte segundos.
 +h El experimento de la pimienta
 >prueba 🍽️ un plato con agua, 🌶️ pimienta molida, 🧼 jabón líquido|Espolvorea pimienta sobre el agua. Imagina que son microbios.|Mete un dedo seco: ¿qué pasa?|Ahora ponte una gotita de jabón en el dedo y vuelve a tocar el centro.||¡La pimienta sale huyendo hacia la orilla!||El jabón rompe la «piel» del agua y la empuja hacia afuera. En tus manos, el jabón también ayuda a despegar la mugre y los microbios.
 +m ¡Se multiplican!
@@ -130,6 +141,9 @@ A veces nos enfermamos aunque nos cuidemos. No es un castigo ni culpa de nadie. 
 >flujo 🤒 Le digo a mamá: me duele, tengo calentura|👩‍⚕️ Vamos al doctor: él sabe qué tengo|💊 Tomo la medicina: solo la que me da un adulto|🛏️ Descanso y tomo agua: así ayudo a mis defensas
 Las **vacunas** entrenan a tus defensas para que reconozcan a un microbio antes de que llegue.
 ! Tomo la medicina yo solo porque sabe rica. | La medicina solo me la da un adulto. Aunque sepa a dulce, si tomo de más me puede hacer mucho daño.
++m Una visita al dentista
+Tienes tres clases de dientes y cada una hace su trabajo. Cómete un dulce de mentiras… y **cepíllate**.
+>sim tres dientes
 :v 🦷 caries = hoyito que hacen las bacterias en un diente; 💉 vacuna = medicina que entrena a tus defensas; 🛡️ defensas = lo que tiene el cuerpo para pelear contra los microbios
 #c4
 =1
@@ -157,6 +171,9 @@ Mucha azúcar te da caries y te quita el hambre para lo que sí alimenta. Un dul
 + El desayuno: la primera gasolina
 En la noche pasaste muchas horas sin comer. Si sales sin desayunar, tu cerebro se queda sin energía y te cuesta trabajo poner atención.
 >sino =Me da fuerza/Me deja con hambre|🥚 Huevo con frijoles|🍌 Fruta|🥛 Leche||🍪 Solo galletas|🥤 Solo refresco
++m Arma el plato
+Acomoda cada alimento con su grupo. Al final, un plato completo tiene de los **tres**.
+>sim tres plato
 :v 🥕 vitaminas = lo que tienen las frutas y verduras para no enfermarnos; ⚡ energía = la fuerza para moverte y pensar; 🌾 cereales = maíz, arroz, trigo y avena; 🫘 leguminosas = frijol, lenteja, haba y garbanzo
 #c5
 =1
@@ -178,6 +195,9 @@ Las cosas no vivas también se pueden separar en dos grupos:
 >arbol =Cosas no vivas|🏔️ De la naturaleza: 🪨 piedras, 💧 agua, ☀️ Sol, 💨 aire|🏭 Hechas por personas: 🪑 silla, 🚗 coche, ✏️ lápiz, 👕 ropa
 Dios creó la naturaleza y nos dio inteligencia y manos para fabricar todo lo demás.
 ? ¿La silla de madera está viva? | No. El árbol sí estuvo vivo, pero cuando lo cortaron y lo hicieron silla dejó de crecer y de alimentarse.
++m Una semilla está viva
+Parece piedrita, pero espera su momento. Una piedra **nunca** va a germinar.
+>sim tres ciclo frijol
 +h Detective de seres vivos
 >prueba 📓 cuaderno, ✏️ lápiz|Haz dos columnas: «vivos» y «no vivos».|Camina por tu casa o el parque durante diez minutos.|Anota o dibuja lo que veas en la columna que le toca.|Si dudas, hazle las cuatro preguntas.||Encuentras muchos más seres vivos de los que creías: plantas, hormigas, pájaros, moscas…||Estamos rodeados de vida. Muchos seres vivos son pequeños o están quietos, y no nos fijamos en ellos.
 :v 🌱 ser vivo = nace, crece, se alimenta, puede tener hijos y muere; 🐣 reproducirse = tener hijos parecidos a uno; 🪨 cosa no viva = no nace, ni crece, ni se alimenta
@@ -199,6 +219,9 @@ Cada animal y cada planta vive donde encuentra lo que necesita: comida, agua, re
 >pares 🐻‍❄️ Oso polar=🧊 hielo y frío|🌵 Nopal=☀️ sol y poca agua|🐟 Pez=🌊 agua|🐒 Mono=🌴 selva con árboles
 El lugar donde vive un ser vivo se llama **hábitat**: es su casa en la naturaleza.
 ! Me llevo la mariposa a mi casa en un frasco. | La observo, la dibujo y la dejo libre. En el frasco se moriría.
++m Salimos al campo
+Busca a los animales. Toca «¿Quién está **perdido**?» y encuentra al que no es de ahí.
+>sim tres habitat bosque
 :v 🔎 observar = mirar con mucha atención los detalles; 📓 registrar = anotar o dibujar lo que vi; 🌲 hábitat = el lugar donde vive un animal o una planta
 #c6
 =1
@@ -257,6 +280,9 @@ Una mascota no es un juguete: siente hambre, frío, miedo y dolor.
 +m Todos se necesitan
 El coyote come conejos, y el conejo come pasto. ¿Qué pasa si falta alguien?
 >sim ecosistema
++m Corre, nada, vuela, salta
+Cada animal tiene el cuerpo que necesita para **moverse**. ¿Con qué parte se empuja cada uno?
+>sim tres andar
 :v 🐄 herbívoro = come plantas; 🐆 carnívoro = come otros animales; 🐻 omnívoro = come plantas y animales; 🐕 doméstico = vive con las personas
 #c19
 =1
@@ -279,6 +305,9 @@ Cada etapa es valiosa. Los abuelitos necesitan que les tengas paciencia, como el
 +m De semilla a planta
 Mueve los días. Luego pruébala sin agua y sin luz.
 >sim planta
++m Del huevo a la gallina
+Pasa el tiempo y mira cómo cambia. Al final… ¡vuelve a empezar! Por eso se llama **ciclo**.
+>sim tres ciclo gallina
 :v 🦋 metamorfosis = cambio muy grande de un animal al crecer; 🐣 cría = hijo pequeño de un animal; 🔄 ciclo de vida = nacer, crecer, reproducirse y morir
 #c20
 =1
@@ -296,6 +325,9 @@ Los animales no son malos: se **defienden** cuando tienen miedo. Y algunas plant
 ! Lo piso o le aviento una piedra para que se vaya. | Me alejo despacio y aviso. Si lo molesto, se defiende y me puede picar.
 + Prevenir es mejor
 >sino 👟 Sacudo mis zapatos antes de ponérmelos|🛏️ Reviso la cama|🥾 Uso botas en el campo|🧤 Pido permiso para tocar a un perro||🪨 Meter la mano bajo las piedras|🍄 Comer hongos o bayas del campo|🐕 Molestar a un perro mientras come
++m Lo que nos regalan
+El suéter, el pan, la miel. Todo empezó en una planta o en un animal. **Da gracias** y cuídalos.
+>sim tres origen
 :v 🐝 polen = polvito de las flores que ayuda a hacer frutos; ☠️ venenoso = que tiene una sustancia que hace daño; 🛡️ prevenir = hacer algo antes para que no pase un accidente
 #c8
 =1
@@ -393,6 +425,9 @@ El calor siempre se va de lo más caliente a lo más frío. Por eso la sopa se e
 + Cuidado con lo caliente
 >sino 🧤 Usar guantes de cocina|🚪 Alejarme de la estufa|🕯️ Prender velas con un adulto||🍳 Jugar cerca de la lumbre|🔌 Tocar un foco prendido|🔥 Jugar con cerillos
 Si te quemas: pon la quemadura bajo el chorro de **agua fresca** y avisa. No le pongas pasta de dientes ni mantequilla.
++m Persigue la sombra
+El Sol camina por el cielo y la sombra le huye: siempre está del **otro** lado.
+>sim tres sombra
 +h Teatro de sombras
 >prueba 🔦 una linterna, 🧱 una pared blanca, 🖐️ tus manos|Apaga la luz y alumbra la pared con la linterna.|Pon tus manos en medio y haz un perro o una paloma.|Acerca y aleja las manos de la linterna.||Si acercas la mano a la linterna, la sombra crece. Si la alejas, se hace chiquita.||Entre más cerca estás de la luz, más luz tapas.
 +m Juega con tu sombra
@@ -443,6 +478,9 @@ El **agua** puede estar de las tres formas: hielo, agua y vapor.
 ~3 ¿Flota o se hunde?
 >lam flota
 No depende solo del tamaño: un tronco enorme flota y una canica chiquita se hunde. Lo que importa es si pesa mucho o poco **para su tamaño**.
++m ¿Flota o se hunde?
+Tíralos al agua. Pero antes de soltar cada uno, **adivina**. Eso hacen los científicos.
+>sim tres prueba agua
 +h Haz la prueba en una cubeta
 >prueba 🪣 cubeta con agua, 🍃 hoja, 🪙 moneda, ✏️ lápiz, 🔵 canica, 🍎 manzana|Antes de meter cada cosa, di qué crees que va a pasar. Eso se llama **hacer una hipótesis**.|Métela al agua y observa.|Haz dos columnas en tu cuaderno: «flota» y «se hunde».||La hoja, el lápiz de madera y la manzana flotan. La moneda y la canica se hunden.||La manzana tiene aire por dentro. El metal y el vidrio pesan mucho para su tamaño.
 :v 🧱 material = de lo que está hecha una cosa; 🪟 transparente = que se puede ver a través de él; 🔎 hipótesis = lo que crees que va a pasar antes de probarlo
@@ -469,6 +507,9 @@ Por eso es mejor usar cosas que duren y no tirar lo que todavía sirve.
 +m ¿Qué jala el imán?
 El imán atrae las cosas de **hierro**. ¿Y las demás? Pruébalo.
 >sim iman
++m ¿Qué jala el imán?
+Prueba los seis objetos. Uno de metal te va a **engañar**.
+>sim tres prueba iman
 :v 🔎 propiedad = algo que distingue a un material: duro, liso, pesado…; 🥚 frágil = que se rompe con facilidad; 🎀 flexible = que se dobla sin romperse
 #c11
 =1
@@ -491,6 +532,9 @@ Reducir es la R más importante: la mejor basura es la que **no se hace**.
 Dios puso al ser humano en la Tierra para cuidarla, como un jardinero cuida su jardín. No es nuestra para acabárnosla: también es para los niños que van a nacer.
 >sino 🌳 Sembrar un árbol|🛍️ Llevar bolsa de tela|💡 Apagar la luz al salir|🐕 Tratar bien a los animales||🚯 Tirar basura en la calle|🥤 Usar popotes y vasos desechables|🔥 Quemar basura
 ? ¿Y yo qué puedo hacer si soy chiquito? | ¡Mucho! Si cada niño de tu ciudad recoge una basura al día, se quitan miles. Las cosas grandes se hacen con muchos poquitos.
++m Cada cosa en su bote
+La cáscara, la botella y el pañal no van juntos. Ayúdales a encontrar su **bote**.
+>sim tres basura
 :v 🍌 orgánica = basura que viene de seres vivos y se pudre; 🥫 inorgánica = basura que no se pudre: plástico, vidrio, metal; ♻️ reciclar = convertir la basura en cosas nuevas; 🌱 composta = tierra que se hace con restos de comida
 #c14
 =1
@@ -536,6 +580,9 @@ Cada planta da fruto en su tiempo: es la fruta de **temporada**. En su temporada
 + No tirar la comida
 El papa Francisco decía que tirar comida es como robársela a quien tiene hambre. Sírvete poquito; si te quedas con hambre, pides más.
 >sino 🥣 Servirme lo que sí me voy a comer|🧊 Guardar lo que sobró|🤲 Compartir con quien no tiene||🗑️ Tirar un plato lleno|🍎 Morder una manzana y dejarla
++m Antes de llegar a tu mesa
+Mira el producto y busca **de dónde** salió. La tienda no cuenta.
+>sim tres origen
 :v 🏭 industrializado = alimento preparado en una fábrica; 📅 caducidad = último día en que se puede comer; 🥭 temporada = la época del año en que se da una fruta
 #c24
 =1
@@ -554,6 +601,9 @@ Fíjate: regó **las dos igual**. Solo cambió una cosa, la luz. Así supo que e
 >tarjetas 🔎 Lupa: agranda las cosas pequeñas|📏 Regla: mide qué tan largo|⚖️ Balanza: compara qué pesa más|🌡️ Termómetro: mide el calor|⏱️ Reloj: mide el tiempo|📓 Cuaderno: guarda lo que descubro
 + Reglas para no lastimarme
 >sino 👩 Experimentar con un adulto|🧤 Usar guantes si hace falta|🧼 Lavarme las manos al terminar||👅 Probar líquidos que no conozco|🔥 Usar fuego yo solo|🧴 Mezclar productos de limpieza
++m Tu primer laboratorio
+Pregunta, adivina, prueba y **anota** qué pasó. Así de simple empieza un científico.
+>sim tres prueba luz
 +h El volcán que hace espuma
 >prueba 🥛 un vaso, 🧂 bicarbonato, 🍶 vinagre, 🍽️ un plato hondo|Pon el vaso sobre el plato y échale dos cucharadas de bicarbonato.|Haz tu hipótesis: ¿qué crees que va a pasar?|Agrega vinagre poquito a poco.||¡Sube una espuma, como en un volcán!||El vinagre y el bicarbonato se juntan y hacen un gas. El gas forma burbujas que empujan hacia arriba.
 :v 🧪 experimento = una prueba para contestar una pregunta; 💭 hipótesis = lo que creo que va a pasar; 📓 resultado = lo que de verdad pasó

@@ -77,6 +77,12 @@ La nariz no es solo un hoyito: limpia, calienta y moja el aire antes de mandarlo
 >formula 🌮 Comida + 💨 Oxígeno = ⚡ Energía
 La sangre lleva las dos cosas a todo el cuerpo. Con esa energía corres, piensas y te mantienes calientito.
 =3
++m El viaje de un bocado
+Sigue la manzana. Entra por la boca y tarda más de **un día** en terminar el recorrido.
+>sim tres digestion
++m Respira junto con ellos
+Pon una mano en la panza. Cuando el **diafragma** baja, la panza sale y entra el aire.
+>sim tres pulmones
 +o Mitos de la panza
 ! Si me trago un chicle, se queda siete años adentro. | No es cierto: sale con lo demás. Pero no te lo tragues, porque te puedes atragantar.
 ! Puedo hablar y reír con la boca llena. | Cuidado: la comida se puede ir por el tubo del aire. Mastica, traga y luego platica.
@@ -131,6 +137,9 @@ Las frutas de temporada son más ricas y más baratas, porque no viajaron tanto.
 +p ¿Por qué rezamos antes de comer?
 Porque la comida no aparece sola. Detrás de un plato hay muchas manos… y las de Dios primero.
 >flujo ☀️ Dios da el sol y la lluvia|🧑‍🌾 El campesino siembra|🚚 Alguien la lleva|👩‍🍳 Alguien la cocina|🙏 Yo doy gracias
++m Ponle a cada grupo lo suyo
+Llega la comida, una cosa a la vez. ¿En qué parte del plato **va**?
+>sim tres plato
 +h Arma el arcoíris
 >prueba 🖍️ colores, 📄 una hoja con tu plato dibujado|Durante un día, pinta en el plato el color de cada verdura y fruta que comas.|Al final cuenta los colores.||Entre más colores, mejor.||Cada color trae vitaminas distintas: el naranja de la zanahoria no es igual al verde de la espinaca.
 :v 🌾 cereales = maíz, trigo, arroz, avena; 🫘 leguminosas = semillas en vaina, como frijol y lenteja; 🥔 tubérculos = se comen y crecen bajo la tierra, como la papa; 🌽 nixtamal = maíz cocido con cal
@@ -171,6 +180,9 @@ No tienen patas ni alas: ¡tú los llevas!
 +p ¿Por qué me da un poco de fiebre después de la vacuna?
 Porque tus defensas están **entrenando**. Es como cuando te cansas después de practicar futbol. Dura poco y tus papás te cuidan.
 * Hace muchos años existía una enfermedad terrible llamada **viruela**. Gracias a las vacunas desapareció del mundo.
++m ¡A cepillar!
+Come el dulce, mira qué llega… y cepilla de la **encía** hacia el diente.
+>sim tres dientes
 +h Los microbios de brillantina
 >prueba ✨ brillantina, 🧴 crema, 🧼 agua y jabón|Ponte crema en las manos y espolvorea brillantina: son los microbios.|Saluda de mano a alguien y toca una puerta. ¿Quedó brillantina?|Enjuágate solo con agua. ¿Se fue?|Ahora con jabón, veinte segundos.||Solo con jabón se van todos.||El jabón despega la grasa donde se esconden los microbios. El agua sola no puede.
 :v 🦠 microbio = ser vivo tan chiquito que no se ve; 💉 vacuna = enseña a tu cuerpo a defenderse; 🛡️ defensas = soldados de tu cuerpo; 📒 cartilla = libreta donde apuntan tus vacunas
@@ -195,6 +207,9 @@ Porque el pollito ya nace con la forma de una gallina: pico, patas y alas. Solo 
 + ¿Y las personas?
 También nacemos, crecemos y morimos. Pero nosotros somos **más** que un ciclo: Dios nos hizo a su imagen y nos dio un alma que vive para siempre.
 >flujo 👶 Nacemos|🧒 Crecemos|👨‍👩‍👧 Amamos y servimos|✝️ Volvemos con Dios
++m La que cambia por completo
+De huevo a oruga, de oruga a crisálida. Toca «¿Qué sigue?» y ponte a **prueba**.
+>sim tres ciclo mariposa
 +h Mira una metamorfosis
 >prueba 🐛 orugas del jardín, 🫙 un frasco grande con hoyitos en la tapa, 🍃 hojas de la planta donde estaba|Pon la oruga con hojas frescas; cámbialas cada día.|Mete una ramita para que se cuelgue.|Dibuja lo que ves cada día, sin tocarla.|Cuando salga la mariposa, espera a que se le sequen las alas y suéltala.||En unas dos semanas la oruga ya es mariposa.||Dentro de la crisálida su cuerpo se deshace y se vuelve a armar. ¡Uno de los milagros más bonitos de la creación!
 :v 🔄 ciclo = algo que se repite en orden; 🦋 metamorfosis = cambio completo de forma; 🐛 crisálida = capullo donde se transforma la oruga; 👣 etapa = cada parte de un camino
@@ -223,6 +238,9 @@ Aunque siembres la semilla de cabeza, la raíz da la vuelta y baja. La planta si
 +m Asómate a la flor
 Busca los puntitos blancos del centro: ahí nacen las **semillas**.
 >sim tres flor
++m De semilla a vaina
+Gira el plato y ve pasar los meses. ¿Qué sale primero, la **raíz** o las hojas?
+>sim tres ciclo frijol
 +h Cuatro frijoles detectives
 >prueba 🫘 cuatro frijoles, 🥛 cuatro vasos, ☁️ algodón, 💧 agua|Vaso 1: algodón mojado y con luz.|Vaso 2: algodón **seco** y con luz.|Vaso 3: mojado, dentro de un clóset oscuro.|Vaso 4: lleno de agua hasta arriba.|Observa una semana y anota.||El 1 crece verde. El 2 no hace nada. El 3 crece larguísimo y pálido. El 4 se pudre.||La semilla necesita **agua y aire** para despertar. Después, para ponerse verde y fuerte, necesita **luz**.
 :v 🌱 germinar = cuando la semilla despierta y brota; 🐝 polen = polvito que ayuda a hacer semillas; 🌿 tallo = tubo que sostiene y sube el agua; 🌰 semilla = plantita dormida con su comida
@@ -246,6 +264,12 @@ Tú estuviste nueve meses junto al corazón de tu mamá. Desde el **primer momen
 +p ¿Hay animales raros?
 ¡Sí! El **ornitorrinco** pone huevos y también da leche. El **caballito de mar** es especial: la mamá pone los huevos en una bolsa del papá, y él los cuida hasta que nacen.
 >venn 🐔 Ovíparos: gallina; tortuga||Los dos: ornitorrinco||🐄 Dan leche: vaca; perro; ballena
++m Veintiún días de paciencia
+La gallina calienta el huevo y lo voltea. Adentro, un pollito se arma **poco a poco**.
+>sim tres ciclo gallina
++m Nacer en el agua
+La rana nace sin patas y con **branquias**. ¡Parece otro animal!
+>sim tres ciclo rana
 +h La cáscara fuerte
 >prueba 🥚 cuatro mitades de cascarón, 📚 unos libros|Pide que te guarden cuatro mitades de huevo limpias.|Ponlas boca abajo, como iglús, formando un cuadrado.|Coloca un libro encima, con cuidado. Luego otro.|¿Cuántos aguantan?||¡Varios libros! Y parecía tan frágil…||La forma de **cúpula** reparte el peso. Por eso muchas iglesias tienen cúpulas.
 :v 🥚 ovíparo = nace de un huevo; 🐄 vivíparo = se forma dentro de su mamá; 🔥 empollar = calentar los huevos con el cuerpo; 🐣 cría = hijo de un animal
@@ -266,6 +290,9 @@ El agua también tiene **oxígeno**, pero revuelto. Las **branquias** lo sacan c
 + Las plantas también saben nadar
 >escena mar|🐠@20,40,50|🌿@38,60|🐢@56,56,60|🪸@78,60|🐟@88,34,110
 Las **algas** no tienen raíces que beban: toman el agua por todo el cuerpo. ¡Y producen cerca de la mitad del oxígeno del planeta!
++m De paseo por el fondo
+Aquí nadie camina derecho. Toca a los que viven en el agua **salada**. Luego cambia a la laguna.
+>sim tres habitat mar
 +h Patas de pato
 >prueba 🖐️ tu mano, 🛍️ una bolsita de plástico, 🪣 una cubeta con agua|Mete la mano abierta, con los dedos separados, y empuja el agua.|Ahora mete la mano en la bolsita y empuja otra vez.|¿Cuándo sientes más fuerza?||¡Con la bolsita empujas mucha más agua!||La piel entre los dedos del pato hace lo mismo: convierte la pata en un remo.
 :v 🌊 acuático = que vive en el agua; 🏜️ terrestre = que vive en la tierra; 🐟 branquias = con ellas respiran los peces; 🔧 adaptación = algo de su cuerpo que le ayuda a vivir ahí
@@ -289,6 +316,9 @@ El pingüino tiene muchísima grasa y plumas para el **frío**. En el desierto s
 Si se tala el bosque, los animales se quedan sin hogar.
 >causas 🪓 Se cortan los árboles|🔥 Hay un incendio >> 🏚️ Se pierde el hábitat >> 🐆 El jaguar no encuentra comida|🚶 Se va o se muere
 Cuidar los árboles es cuidar la casa de otros. Dios nos encargó su **jardín**.
++m Cinco casas distintas
+Selva, desierto, bosque, mar y laguna. En cada una hay animales que **no** aguantarían en las otras.
+>sim tres habitat desierto
 +h Un hábitat en un frasco
 >prueba 🫙 un frasco grande, 🪨 piedritas, 🌱 tierra y una planta chiquita, 💧 agua|Pon piedritas en el fondo.|Encima, tierra húmeda.|Siembra la plantita y ciérralo.|Déjalo con luz, pero sin sol directo.||En las paredes aparecen gotitas ¡y casi no hay que regarlo!||El agua sube, se pega al vidrio y vuelve a caer, como la lluvia. Es un mundo chiquito.
 :v 🏠 hábitat = lugar donde vive un ser vivo; 🕳️ refugio = lugar para protegerse; 🔧 adaptado = preparado para vivir ahí; 🪓 talar = cortar árboles
@@ -314,6 +344,9 @@ Pásate la lengua por los tuyos: tienes de los dos. Por eso puedes comer de todo
 + Los que limpian el mundo
 Cuando una hoja o un animal muere, los hongos y las lombrices lo convierten en **tierra buena**. Ahí crece otra vez el pasto. ¡Nada se desperdicia!
 >ciclo =🔄 Todo se aprovecha|🌿 Crece la planta|🐇 La come un animal|🍂 Un día muere|🍄 Los hongos la vuelven tierra
++m Quita uno y mira
+Quita a la rana. ¿Qué pasa con los chapulines? ¿Y con las **plantas**?
+>sim tres cadena
 +h La cadena de papel
 >prueba 📄 tiras de papel de colores, 🩹 pegamento|Dibuja un ser vivo en cada tira: sol, planta, herbívoro, carnívoro.|Haz eslabones y únelos en orden.|Cuelga la cadena.|Ahora corta el eslabón de la planta.||¡Todo lo que estaba abajo se cae!||Así pasa en la naturaleza: si falta uno, los demás lo resienten.
 :v 🔗 cadena alimentaria = quién se alimenta de quién; 🐇 herbívoro = come plantas; 🐺 carnívoro = come animales; 🍄 descomponedor = convierte lo muerto en tierra
@@ -354,6 +387,9 @@ El calor siempre va de lo **caliente** a lo **frío**, nunca al revés.
 + ¿Quién deja pasar el calor?
 >sino =Lo dejan pasar rápido/Lo detienen|🥄 Metal||🪵 Madera|🧶 Lana|🧤 Tela gruesa
 Por eso las ollas son de metal y los mangos, de madera o plástico.
++m Sube la temperatura
+Del congelador a la olla: el agua cambia de cara. Luego toca «Lee tú» y **lee** el termómetro.
+>sim tres termometro
 +h ¿Tus manos dicen la verdad?
 >prueba 🥣 tres tazones: agua fría, tibia y calientita (que no queme)|Mete una mano en la fría y otra en la calientita. Cuenta hasta 30.|Ahora mete las **dos** en la tibia.|¿Qué siente cada mano?||¡Una dice «está caliente» y la otra «está fría»!||Tu piel **compara**, no mide. Para saber la temperatura de verdad necesitas un termómetro.
 :v 🌡️ temperatura = qué tan caliente o frío está algo; 📏 grado Celsius = medida de la temperatura; 🤒 fiebre = temperatura alta del cuerpo; 🔥 calor = energía que pasa de lo caliente a lo frío
@@ -374,6 +410,9 @@ Lo que se junta, a veces se puede separar. ¿Con qué herramienta?
 Busca estas **pistas**:
 >tarjetas 🎨 Cambió de color|👃 Huele diferente|🫧 Salen burbujas|🔥 Da luz o calor
 El huevo crudo es transparente. Ya frito es blanco y duro. ¡Se volvió otra cosa!
++m Revuelve y ve si desaparece
+Unas cosas se **esconden** en el agua. Otras no hay modo.
+>sim tres mezclas
 +h El volcán que hace burbujas
 >prueba 🥛 un vaso, 🥄 una cucharada de bicarbonato, 🧴 vinagre, 🎨 colorante rojo|Pon el vaso sobre un plato.|Echa el bicarbonato y unas gotas de color.|Agrega un chorrito de vinagre.|¡Hazte para atrás!||Sale espuma por todos lados.||El vinagre y el bicarbonato forman un **gas** nuevo, el mismo de las burbujas del refresco. Ya no se puede regresar.
 :v 🥣 mezcla = dos o más cosas juntas; 🍬 disolver = romperse en pedacitos que no se ven; 🔁 reversible = que puede regresar a como estaba; 🔥 irreversible = que ya no regresa
@@ -395,6 +434,9 @@ Porque la sombra no es un dibujo tuyo: es el **hueco** donde no llegó la luz. P
 Mira qué hace cuando se topa con un espejo, con agua o con un prisma:
 >sim luz
 * El arcoíris sale cuando la luz del Sol atraviesa las gotas de lluvia. Dios lo puso como señal de su **alianza** con Noé.
++m Un reloj sin manecillas
+Mueve el Sol y mira la sombra. Así sabían la **hora** los antiguos.
+>sim tres sombra
 +h Teatro de sombras
 >prueba 🔦 una lámpara, 🧱 una pared blanca, 🖐️ tus manos|Apaga la luz y prende la lámpara apuntando a la pared.|Pon tus manos en medio: haz un perro, un pájaro, un conejo.|Acércate a la lámpara y luego aléjate.||Cerca de la lámpara, la sombra es gigante. Cerca de la pared, es chiquita y nítida.||Entre más cerca estás de la luz, más rayos tapas.
 :v 💡 fuente de luz = lo que produce luz; 🌑 sombra = lugar donde no llega la luz; 🪟 transparente = deja ver a través; 🪵 opaco = no deja pasar la luz
@@ -422,6 +464,9 @@ Si tienes que **gritar** para que te oigan, ese ruido ya puede lastimar tus oíd
 Salen al mismo tiempo, pero la luz es mucho más rápida: primero ves y luego oyes.
 >flujo ⚡ Ves el relámpago|🔢 Cuentas: uno, dos, tres…|🔊 Oyes el trueno
 Cada **tres segundos** es un kilómetro. Si contaste 6, cayó a dos kilómetros. ¡Métete a la casa!
++m Todo suena porque tiembla
+Toca cada instrumento. Algo **vibra**: una cuerda, un parche, el aire. ¿Qué es en cada uno?
+>sim tres instrumentos cuerda
 +h Teléfono de vasos
 >prueba 🥤 dos vasos de cartón, 🧵 cinco metros de hilo, ✏️ un lápiz|Haz un hoyito en el fondo de cada vaso.|Pasa el hilo y hazle un nudo por dentro.|Cada quien toma un vaso y **estiran** el hilo.|Uno habla y el otro escucha.||¡Se oye clarito! Pero si el hilo se afloja, nada.||Tu voz hace vibrar el vaso, el hilo lleva la vibración y el otro vaso la vuelve sonido.
 :v 〰️ vibrar = temblar muy rápido; 🐦 agudo = finito, como silbato; 🥁 grave = grueso, como tambor; 🔊 volumen = qué tan fuerte suena
@@ -446,6 +491,9 @@ Cada imán tiene dos lados: **norte** y **sur**. ¿Qué pasa si los acercas?
 + El imán que guiaba a los barcos
 La **brújula** es una aguja con imán. Siempre apunta hacia el norte, porque la Tierra es como ¡un imán gigante!
 >flujo 🧭 La aguja gira|🌍 La Tierra la jala|⬆️ Apunta al norte|⛵ El marinero sabe a dónde va
++m Hielo, piso o pasto
+El mismo empujón no llega igual de lejos. ¿Quién lo **frena**?
+>sim tres carrito
 +h Carrera de clips
 >prueba 📎 clips, 🧲 un imán, 📄 cartón, 🖍️ colores|Dibuja una pista en el cartón.|Pon el clip encima y el imán **debajo**.|Mueve el imán para que el clip recorra la pista.|Pruébalo con un libro en lugar del cartón.||El clip camina solo. Con el libro ya no.||La fuerza del imán **atraviesa** el cartón, pero se hace más débil con la distancia.
 :v 👋 fuerza = empujón o jalón; 🛑 fricción = roce que frena; 🌍 gravedad = fuerza con que la Tierra nos jala; 🧲 polo = cada lado del imán
@@ -526,6 +574,9 @@ El suelo donde crece tu comida tarda **cientos de años** en formar unos cuantos
 + Un encargo de Dios
 Dios puso al hombre en el jardín para que lo **cultivara y lo cuidara**. No somos dueños: somos **administradores**.
 >cita El Señor Dios tomó al hombre y lo puso en el jardín de Edén para que lo cultivara y lo cuidara | Génesis 2, 15
++m De la naturaleza a tu casa
+Detrás de cada cosa hay un **recurso natural** y alguien que trabajó.
+>sim tres origen
 +h Detective de la casa
 >prueba 📝 una hoja, ✏️ un lápiz|Haz una tabla con cuatro columnas: madera, metal, vidrio, plástico.|Busca cinco cosas de cada una en tu casa.|¿De qué recurso natural viene cada columna?||¡Todo viene de la naturaleza!||Hasta el plástico: se hace con petróleo.
 :v 🎁 recurso natural = lo que usamos de la naturaleza; 🌱 renovable = que vuelve a crecer; 🛢️ no renovable = que se acaba; 🧑‍🌾 administrador = quien cuida lo de otro
@@ -547,6 +598,9 @@ Porque un bote con yogur viejo **ensucia** todo el papel que estaba limpio, y en
 >flujo 🥛 Vacío el envase|💧 Lo enjuago tantito|👇 Lo aplasto|♻️ Lo separo
 + De basura a cosa nueva
 >pares 📰 periódico=🥚 cartón de huevo|🧴 botellas=🧥 una chamarra|🥫 latas=🚲 una bici|🍾 frascos=🍾 frascos nuevos
++m Separar es el primer paso
+Si todo va revuelto, nada se puede reciclar. **Separa** nueve cosas y ve cuántas aciertas.
+>sim tres basura
 +h Papel hecho por ti
 >prueba 📰 papel usado, 🪣 una cubeta con agua, 🥣 licuadora con un adulto, 🧺 un colador plano, 🧻 una tela|Rompe el papel en pedacitos y remójalo un día.|El adulto lo licúa con agua.|Extiende la pasta en el colador y escúrrela.|Voltéala sobre la tela y aplástala.|Déjala secar dos días.||¡Tienes una hoja nueva! Hazle una tarjeta a tu mamá.||El papel está hecho de hilitos de árbol. Al mojarse se sueltan y al secarse se vuelven a abrazar.
 :v ⬇️ reducir = usar menos; 🔁 reutilizar = volver a usar; ♻️ reciclar = convertir en algo nuevo; 🌱 composta = tierra buena hecha con restos de comida

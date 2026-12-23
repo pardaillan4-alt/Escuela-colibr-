@@ -20,6 +20,9 @@ Si hablas o te ríes con la boca llena, la tapita se confunde… ¡y te atragant
 + Tus inquilinos buenos
 En tu intestino grueso viven **billones** de bacterias. No te enferman: terminan de deshacer la fibra y hasta fabrican vitaminas para ti. Les gustan los frijoles, la fruta, la avena y el yogur.
 >flujo 🫘 Comes fibra|🦠 Tus bacterias se la comen|💊 Fabrican vitaminas|🛡️ No dejan lugar para las malas
++m Con ayudantes y todo
+Ahora mira también el **hígado** y el **páncreas**. La comida no pasa por ellos, pero sin sus jugos nadie digiere.
+>sim tres digestion fondo
 +h El pan que se vuelve dulce
 >prueba 🍞 un pedazo de bolillo sin nada, ⏱️ un reloj|Mastica el pan **un minuto entero**, sin tragarlo.|Fíjate a qué sabe al principio.|¿A qué sabe al final?||¡Cada vez sabe más **dulce**!||No le pusiste azúcar. Las enzimas de tu saliva cortaron el almidón y lo volvieron azúcar. Acabas de sentir la digestión química en tu lengua.
 :v ✂️ enzima = sustancia que corta los alimentos; 🟢 bilis = jugo del hígado que deshace la grasa; 🚪 epiglotis = tapita que protege el camino del aire; 🦠 flora intestinal = bacterias buenas que viven en el intestino
@@ -47,6 +50,9 @@ Durante más de mil años, los médicos creyeron que el hígado **fabricaba** sa
 +p ¿Qué es el pulso?
 Cada vez que el corazón aprieta, las arterias se **estiran** un poquito, como una manguera. Donde una arteria pasa cerca de la piel, lo puedes sentir: la muñeca y el cuello.
 ? Cuento 20 latidos en 15 segundos. ¿Cuántos en un minuto? | 15 cabe 4 veces en 60: 20 × 4 = **80** latidos.
++m La bomba, por dentro
+Sigue la sangre **azul** hacia los pulmones y la **roja** hacia el cuerpo. (En realidad, las dos son rojas: una más oscura).
+>sim tres corazon
 +h Mira tu pulso
 >prueba 🟠 una bolita de plastilina, 🥤 un popote cortado|Clava el popote en la plastilina, parado como bandera.|Acuesta tu brazo, con la palma hacia arriba.|Pon la bolita donde **sientas** el pulso, debajo del pulgar.|No te muevas y mira la punta del popote.||¡Se mueve solito con cada latido!||Es la arteria, que empuja. Brinca un minuto y mira otra vez: ahora va casi al **doble**.
 :v 🚪 válvula = puerta que solo abre hacia un lado; 💛 plasma = parte líquida de la sangre; 🧵 capilar = vaso finísimo; 👆 pulso = empujón que se siente en las arterias
@@ -99,6 +105,9 @@ No toda. El **cerebro** está hecho, en buena parte, de grasa. Y hay vitaminas q
 + La mesa también alimenta
 Comer no es echarle gasolina a un coche. En la mesa se **platica**, se perdona y se dan las gracias. Jesús hizo cosas importantísimas comiendo: el milagro de Caná, la Última Cena, el pescado asado con sus amigos después de resucitar.
 >lista 🙏 Bendecimos los alimentos|📵 Sin celular|👂 Escuchamos cómo les fue a los demás|🍽️ Servimos lo que sí nos vamos a comer
++m El plato nuevo, en tus manos
+Cinco grupos. La **mitad** es verde. ¿Dónde quedó el aguacate?
+>sim tres plato cinco
 +h El plato de papel
 >prueba 🍽️ un plato de papel, 📏 regla, 🖍️ colores, 📰 recortes o dibujos|Divídelo a la **mitad**: ahí van verduras y frutas.|La otra mitad pártela en cuatro pedazos, de mayor a menor.|Llénalo con comida que **sí** hay en tu casa.|Compáralo con lo que comieron hoy.||¿Qué parte quedó más vacía?||A casi todas las familias les falta la mitad verde. No se arregla en un día: agreguen **una** verdura más esta semana.
 :v 🫘 leguminosa = semilla que crece en vaina; 🌾 cereal = grano como maíz, trigo, arroz y avena; 🥑 grasa saludable = la que ayuda al cerebro y al corazón; ⚖️ proporción = cuánto de cada cosa
@@ -169,6 +178,9 @@ Un banco de tres patas no se cae. Si le cortas una, sí. Tu salud también tiene
 Tu cerebro tiene un «botón de premio». Se prende con un abrazo, un gol o un mango. Las **drogas** lo aprietan a la fuerza, mil veces.
 >causas 😎 Curiosidad|👥 Presión de otros >> 🚬 Lo prueba >> 🧠 El cerebro pide más|😞 Lo demás ya no le gusta|⛓️ Ya no puede parar
 A eso se le llama **adicción**. No es que la persona sea mala: está enferma y necesita ayuda. Tú puedes **rezar** por ella y avisar a un adulto.
++m Dormido, tranquilo, corriendo
+Cambia el ritmo y mira cuánto trabaja el **diafragma**.
+>sim tres pulmones
 +o El engaño del vapeador
 ! Es vapor de **agua**. | No es agua. Es un líquido con **nicotina** y químicos que irritan el pulmón.
 ! Si fuera malo, no tendría sabor a **dulce**. | ¡Justo por eso se lo ponen! Quieren atrapar niños.
@@ -235,6 +247,9 @@ Bajo el mar frío de California crecen bosques de algas gigantes. Hace dosciento
 Cuando la ley protegió a las nutrias, regresó **todo** el bosque. A un animal así, que sostiene a los demás, se le llama _especie clave_.
 +p ¿Los descomponedores son sucios?
 Sin ellos, el mundo estaría tapado de hojas, troncos y animales muertos, desde el principio de los tiempos. Son los **recicladores** de Dios. Nada se desperdicia.
++m Si falta uno…
+Quita a cada quien, uno por uno. Escribe **qué predices** antes de tocar el botón.
+>sim tres cadena
 +h Un pan que desaparece
 >prueba 🍞 dos rebanadas de pan, 💧 agua, 🛍️ dos bolsas transparentes que cierren bien|Humedece **una** rebanada con unas gotas.|Mete cada una en su bolsa y ciérralas con cinta.|Déjalas en un lugar oscuro.|Míralas diario durante 10 días. **¡No abras las bolsas!**||Aparecen manchas verdes, blancas y negras.||Son **hongos**: sus esporas ya estaban en el aire. En la húmeda crecen antes, porque necesitan agua. Al final, tira las bolsas cerradas.
 :v 🌱 productor = ser vivo que fabrica su alimento; 🐭 consumidor = ser vivo que come a otros; 🍄 descomponedor = el que deshace lo muerto; 🕸️ red alimentaria = muchas cadenas unidas
@@ -262,6 +277,9 @@ Mucha gente cree que el **coral** es una planta, o una roca. ¡Es un animal! Son
 Frente a Quintana Roo está el **segundo** arrecife más grande del mundo.
 +p ¿Por qué no hay cactus en la selva?
 ¡Si ahí sobra el agua! Justo por eso. El cactus se **pudre**, y los árboles altos le tapan el sol. Nadie es «el mejor»: cada quien es el mejor **en su lugar**.
++m Cinco ecosistemas en un país
+México tiene casi todos. Recórrelos y luego caza al **perdido**.
+>sim tres habitat bosque
 +h Dos esponjas en el desierto
 >prueba 🧽 dos esponjas iguales, 💧 agua, 🛍️ papel encerado o plástico, ⚖️ una báscula de cocina|Mójalas igual y exprímelas poquito.|Envuelve **una** en papel encerado. La otra, sin nada.|Déjalas al sol tres horas.|Pésalas o tócalas.||La envuelta sigue **mojada**. La otra se secó.||Acabas de comprobar para qué sirve la cáscara encerada del sahuaro.
 :v 🌎 ecosistema = seres vivos y lugar, que se ayudan; 🏜️ adaptación = truco del cuerpo para vivir en un lugar; 🇲🇽 megadiverso = con muchísimas especies; 🪸 pólipo = animalito que construye el coral
@@ -282,6 +300,9 @@ El mar tenía ganas de vivir. Solo necesitaba que lo dejaran **descansar**.
 + Tres preguntas antes de comprar
 >flujo ❓ ¿De verdad lo necesito?|🔁 ¿Se puede arreglar, prestar o heredar?|🗑️ ¿Dónde va a acabar cuando ya no sirva?
 El papa **Francisco** escribió una carta a todo el mundo, _Laudato si'_, para recordarnos que la Tierra es la **casa común**. No es nuestra: Dios nos la prestó, y hay que entregarla en buen estado.
++m Tres de cada cuatro cultivos
+Dependen, mucho o poco, de una abeja, un murciélago o un colibrí. Mira **cómo** lo hacen.
+>sim tres polen
 +h Dos cerros en la cocina
 >prueba 🟫 dos charolas con tierra, 🌱 pasto o alpiste germinado, 🚿 una regadera, 📚 un libro para inclinarlas|En una charola siembra alpiste y espera a que crezca (una semana).|La otra, solo con tierra.|Inclínalas y pon un traste abajo de cada una.|Riega las dos **igual**.|Mira el agua que cae.||La de tierra sola suelta **lodo**. La del pasto, agua casi limpia.||Las raíces son una red que abraza la tierra. Eso hace un bosque con un cerro entero.
 :v 🏜️ erosión = cuando el agua o el viento se llevan la tierra; 🌳 reforestar = volver a plantar árboles; 🏞️ área protegida = lugar cuidado por la ley; 🏠 casa común = la Tierra, que es de todos
@@ -297,6 +318,9 @@ Receta: por cada puño de **verde** (cáscaras), tres puños de **café** (hojas
 >flujo 🍌 Semana 1: cáscaras y hojas|♨️ Semana 3: ¡se calienta sola!|🪱 Semana 8: ya no se reconoce nada|🌱 Mes 4: tierra negra que huele a bosque
 +p ¿Por qué se calienta?
 Porque hay **millones** de bacterias trabajando y comiendo. Una composta grande llega a los 60 °C: ¡podrías quemarte la mano! Ese calor mata las semillas de hierba y los microbios malos.
++m ¿Orgánico o inorgánico?
+La cáscara vuelve a ser tierra. La lata puede volver a ser **lata**. El pañal… ahí se queda.
+>sim tres basura
 +o Errores de composta
 ! Le echo carne, queso y aceite. | Huelen horrible y atraen **ratas**. Solo cosas de plantas, y cascarón de huevo.
 ! Huele a podrido, ya se echó a perder. | Le falta **aire** y le sobra agua. Agrega hojas secas y voltéala.
@@ -366,6 +390,9 @@ Hoy se usan digitales, que no traen mercurio.
 ? ¿Desde qué hora tuvo fiebre? | Más de 38 °C es fiebre: a las **12** ya la tenía.
 ? ¿Va mejorando? | **Sí**: a la medianoche ya estaba normal.
 Por eso el doctor siempre pregunta: «¿Cuánto tenía, y a qué hora?». Un número suelto dice poco. Varios cuentan una **historia**.
++m Cada rayita vale 2
+Aprende a leer entre los números. Toca «Lee tú» **cinco** veces seguidas.
+>sim tres termometro
 +h Fabrica un termómetro
 >prueba 🍼 una botellita de vidrio, 🥤 un popote transparente, 🟠 plastilina, 🧃 agua con colorante, 🥣 un traste con agua caliente de la llave|Llena la botella **hasta el tope** de agua pintada.|Mete el popote y sella la boca con plastilina, que no entre aire.|Marca hasta dónde llega el agua en el popote.|Mete la botella en el agua caliente y espera.||¡El agua **sube** por el popote!||Al calentarse, el agua se estira un poquito y no tiene a dónde ir más que hacia arriba. Así funcionaban los termómetros de vidrio.
 :v 🌡️ grado Celsius = unidad para medir la temperatura; 🤒 fiebre = temperatura del cuerpo de más de 38 °C; ☠️ mercurio = metal líquido y venenoso; 📏 escala = rayitas con números para medir
@@ -422,6 +449,9 @@ El **Mar Muerto**, en Tierra Santa, tiene casi **diez** veces más sal que el ma
 + La leche que nos engaña
 La leche se ve pareja. ¿Homogénea? Mírala con un **microscopio**: está llena de gotitas de grasa nadando. ¡Heterogénea! Todo depende de con qué ojos la veas.
 >antes A simple vista: 🥛 Blanca y pareja || Con microscopio: ⚪ Miles de bolitas de grasa|💧 Nadando en agua
++m Homogénea o heterogénea
+Echa, revuelve y mira. ¿Se ve parejo, o se ven **las partes**?
+>sim tres mezclas
 +h El huevo submarino
 >prueba 🥚 un huevo crudo, 🥛 un vaso alto de agua, 🧂 sal, 🥄 una cuchara|Pon el huevo en el agua: se va al **fondo**.|Sácalo y agrega 2 cucharadas de sal. Prueba otra vez.|Sigue de una en una hasta que flote.|Agrega agua dulce **despacito**, por la orilla.||¡Se queda flotando a la **mitad**!||El agua muy salada pesa más y lo empuja hacia arriba. El huevo flota donde se juntan las dos aguas. ¡Es el Mar Muerto en un vaso!
 :v 🥤 homogénea = que se ve igual en todas partes; 🥗 heterogénea = en la que se notan las partes; 🟣 concentración = cuánto hay de algo en una mezcla; 🛑 saturada = que ya no puede disolver más
@@ -450,6 +480,9 @@ Porque lo fuerte puede ser **pesado**, caro o frágil. Los aviones no son de hie
 Un ingeniero suizo volvió del campo con su perro lleno de **abrojos**. Los miró con el microscopio: ¡tenían ganchitos! Así inventó el _velcro_.
 >antes En el campo: 🌿 Ganchitos del abrojo|🐕 Se atoran en el pelo || En tu tenis: 🪝 Una tira de ganchitos|🧶 Otra tira de bucles
 Muchos inventos comienzan con alguien que se fijó en algo que a otros solo les **estorbaba**.
++m Elástico, opaco, magnético
+Un mismo objeto, cuatro pruebas. Llena una **tabla** con tus resultados.
+>sim tres prueba doblar
 +h Laboratorio de impermeables
 >prueba 🥤 cuatro vasos, 🧵 pedazos de algodón, papel de cocina, bolsa y lana, 🪢 ligas, 💧 un gotero o cuchara|Tapa cada vaso con un material y sujétalo con la liga.|Echa **10 gotas** encima de cada uno.|Espera dos minutos.|Mira cuánta agua cayó adentro.|Haz una tabla: material y gotas.||¿Cuál fue el mejor para la lluvia? ¿Cuál para **secar** los trastes?||¡El peor impermeable es el mejor trapo! No hay materiales malos. Hay materiales en el lugar **equivocado**.
 :v 💎 dureza = resistencia a ser rayado; 🎈 elasticidad = estirarse y volver a la forma; ☔ impermeable = que no deja pasar el agua; 🔌 conductor = que deja pasar la electricidad o el calor
@@ -476,6 +509,9 @@ Las fuerzas vienen en **parejas**. Si tú empujas la pared, la pared te empuja a
 Lo descubrió **Isaac Newton**. Decía que el universo está tan bien ordenado que tuvo que pensarlo Alguien muy inteligente.
 +m Levanta más con menos
 >sim poleas
++m Fricción: el freno invisible
+Sin fricción, el carrito **nunca** se detendría. Prueba en hielo y casi lo ves.
+>sim tres carrito
 +h Cohete de globo
 >prueba 🎈 un globo, 🥤 un popote, 🧵 cinco metros de hilo, 🩹 cinta|Mete el hilo por el popote y amarra las puntas a dos sillas, bien tenso.|Infla el globo **sin amarrarlo** y pégalo al popote con cinta.|¡Suéltalo!|Repite con el globo más inflado.||¡Sale disparado por el hilo!||El aire sale para **atrás** y empuja al globo para **adelante**. Con más aire, más fuerza y más lejos. Así mismo sale un cohete de la Tierra.
 :v 🛑 fricción = fuerza que frena cuando dos cosas se rozan; 🍎 gravedad = fuerza que jala hacia la Tierra; 😴 inercia = las cosas siguen como estaban; ⚖️ equilibrio = cuando las fuerzas se cancelan
@@ -501,6 +537,9 @@ Lo hacen tan lento que no lo notamos. El tallo se dobla hacia la luz. El zarcill
 Cada vez que **repites** un movimiento, tu cerebro hace más grueso el cable que va a ese músculo. La primera vez es una vereda. A las cien, es una carretera.
 >flujo 1️⃣ Lento y torpe|🔁 Repites todos los días|🧠 El cable se hace grueso|✨ Te sale sin pensar
 Por eso nadie «nace» sabiendo escribir bonito, tocar guitarra o meter goles.
++m Diseñados para moverse
+Mira la forma del cuerpo y luego el movimiento. **Nada** está ahí por casualidad.
+>sim tres andar
 +h La mano que no sabe
 >prueba ✍️ papel y lápiz, ⏱️ un reloj, 📅 cinco días|Escribe tu nombre 10 veces con tu mano **contraria**. Mide cuánto tardas.|Guarda la hoja con la fecha.|Repite cinco días seguidos.|Compara la primera hoja con la última.||¡Tardas menos y se lee **mejor**!||En cinco días tu cerebro hizo un camino nuevo. Lo mismo pasa con todo lo que ahora te cuesta.
 :v 💪 bíceps = músculo que dobla el brazo; ✋ motricidad fina = movimientos precisos con músculos chiquitos; 🏃 motricidad gruesa = movimientos grandes; 🦴 articulación = donde se juntan dos huesos
@@ -582,6 +621,9 @@ La **bitácora** es el cuaderno donde se apunta todo, **también** lo que salió
 + ¿Todo lo que se puede hacer se debe hacer?
 No. La tecnología es buena cuando **sirve** a las personas y cuida la creación. El mismo metal hace un arado o una espada.
 >lista 🤝 ¿A quién ayuda?|⚠️ ¿A quién podría lastimar?|🗑️ ¿Qué basura deja?|💰 ¿Lo puede tener también el que tiene poco?
++m Prueba, falla, corrige
+Un prototipo casi nunca sale a la primera. Aquí falta una pieza: ¿cuál **funciona**?
+>sim tres circuito
 +h Quítale la sal al agua
 >prueba 🥣 un tazón grande, 🥛 un vaso chico y pesado, 🧂 agua con dos cucharadas de sal, 🛍️ plástico transparente, 🪢 una liga, 🪨 una piedrita|Echa el agua salada en el tazón y pon el vaso vacío **en medio**.|Tapa con el plástico y la liga, bien cerrado.|Pon la piedrita encima, arriba del vaso.|Déjalo al sol todo el día.|Prueba el agua del vaso.||¡No sabe a **sal**!||Junta poquita: ese es el problema por resolver. ¿Cómo lo harías más grande, más rápido o más barato? **Esa** es la pregunta de un inventor.
 :v 🔨 prototipo = primer modelo para probar una idea; 📓 bitácora = cuaderno donde se apunta todo el proceso; 💧 desalinizar = quitarle la sal al agua; ♻️ reutilizar = usar otra vez en algo nuevo
