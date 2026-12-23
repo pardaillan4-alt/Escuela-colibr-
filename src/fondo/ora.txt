@@ -1,0 +1,137 @@
+// Aprendo a orar (para todas las edades)
+#or1
+=1
++ Se parece mucho a tener un amigo
+>parejas =Con un amigo y con Dios|👋🏽 «¡Hola!»=La señal de la cruz|😄 «¡Adivina qué me pasó!»=Contarle tu día|🙇🏽 «Perdón por lo de ayer»=Pedir perdón|🙋🏽 «¿Me echas la mano?»=Pedir por alguien|🤫 Estar juntos sin hablar=El silencio
++c Entre las ollas
+Ávila, España, hace 450 años. Las monjas estaban tristes: les tocaba cocina, y así no podían rezar en la capilla. **Santa Teresa** se rio.
+>escena cocina|re.feliz@36="No se apuren: también entre las ollas anda el Señor."|s.sorpresa@76="¿De veras?"
+? ¿Entonces puedo rezar lavando los platos? | Sí. Y en la fila de las tortillas, y en el camión. A Él no le molesta el **jabón**.
+=2
++p ¿Para qué, si Él ya lo sabe todo?
+Tu mamá sabe que la quieres. ¿Por eso ya no se lo dices? No rezas para **informarle** a Dios. Rezas para estar con Él.
++ ¿Y me contesta?
+>tarjetas 📖 En la Biblia: una frase que parece escrita para **ti**|👵🏽 En alguien: tu abuela te dice justo lo que te hacía falta|💡 Por dentro: una idea buena, que llega con **paz**|⏳ Con un «todavía no»: como cuando pedías el cuchillo a los dos años
++o Tu cabeza es un chango
+Brinca de rama en rama. Empiezas un Padre Nuestro y acabas pensando en el futbol. No te enojes: **regrésala**. Cada vez que regresas, le estás diciendo otra vez «te quiero». ¿Te distrajiste diez veces? Le dijiste diez «te quiero».
+=3
++m Hoy no estoy de humor
+>decide 😡 Estás furioso con tu hermano. Es hora de rezar.|-😇 Rezo bonito, como si nada = A Dios le llegó un **disfraz**. Tú te quedaste afuera.|+😤 «Señor, estoy furioso. Y no tengo ganas de perdonar» = Eso sí es platicar. Los salmos están llenos de oraciones **enojadas**.|-🚪 Hoy no rezo: así no se puede = Justo hoy era cuando más falta te hacía.
++h Una silla para Él
+>prueba 🪑 una silla, 🚪 un cuarto tranquilo, ⏱️ tres minutos|Pon una silla vacía frente a ti.|Siéntate y acuérdate: Él está **ahí**. No lo ves, como no ves el aire.|Cuéntale tu día en voz baja, como a un amigo.|Quédate callado un ratito.||¿Se siente raro?||Un poquito, al principio. Santa Teresa decía que rezar es eso: **platicar** muchas veces, a solas, con quien sabemos que nos ama.
+:v 🙏🏽 orar = platicar con Dios; 📿 oración vocal = la que ya tiene palabras, como el Padre Nuestro; 💛 oración del corazón = la que inventas tú; 🎵 salmo = poema de la Biblia para rezar
+
+#or2
+~1 Arma tu rincón
+No tiene que ser grande. Una repisa, una esquina, una caja de zapatos forrada.
+>sim tres rincon
+=2
++ ¿Qué está diciendo tu cuerpo?
+>parejas =Sin abrir la boca|🧎🏽 De rodillas=«Tú eres Dios, y yo soy chiquito»|🧍🏽 De pie=«Aquí estoy, listo»|🪑 Sentado=«Te escucho»|🙌🏽 Con los brazos arriba=«¡Qué grande eres!»|🤲🏽 Con las palmas abiertas=«No traigo nada; dame Tú»
++c El cuarto que nadie le pudo quitar
+Siena, Italia, hace más de 650 años. **Catalina** tiene unos quince. Sus papás quieren casarla y ella dice que no. Para convencerla le quitan su **cuarto** y le dejan el quehacer de una casa llena de hermanos.
+>flujo 🚪 Se queda sin cuarto|🧹 Barre, lava y sirve la mesa|💛 Se hace un cuartito **por dentro**|🤫 Trabaja sin salirse de ahí|😇 Hoy es santa Catalina
+? ¿Tú tienes ese cuarto? | Sí. Todos. Entras cerrando los ojos un segundo y diciendo: «Jesús, aquí **estoy**». Nadie te lo puede quitar, ni aunque compartas recámara con tres.
+~3 Una vela y un ratito
+Primero respira despacio tres veces. Haz la señal de la cruz. Y luego… nada.
+>sim vela
++ El mejor lugar es el que sí usas
+>tarjetas 🛏️ En la cama: el día completo en tres frases|🚌 En el camión: por el **chofer** y por los que van parados|🏥 En el hospital: aunque sea con los puros ojos|⚽ Antes del partido: no para ganar, sino para jugar **limpio**
++p ¿Por qué juntamos las manos y cerramos los ojos?
+Para que las manos no agarren y los ojos no se vayan de paseo. No es obligación. Hay quien reza mejor **viendo** una imagen, o la montaña.
++h El juego de los ruidos
+>prueba 👂🏽 tus oídos, ⏱️ dos minutos, 🪑 una silla, 🤫 nadie hablando|Cierra los ojos y cuenta los ruidos de **lejos**: un perro, un coche.|Luego los de cerca: el refri, tu hermana.|Luego los tuyos: tu respiración.|Cuando ya no encuentres más, di: «Jesús, aquí estoy».||¿Se acabó el ruido?||No. Ahí seguía, pero ya no te **jalaba**. El silencio no es que nada suene. Es que tú ya no le haces caso.
+:v 🕯️ presencia de Dios = darme cuenta de que está aquí; 🤫 recogimiento = juntar la cabeza y el corazón en un solo lugar; 🙇🏽 adorar = reconocer que Él es Dios; 🏠 iglesia doméstica = la familia que reza junta
+
+#or3
+=1
++ ¿No es lo mismo adorar que dar gracias?
+Casi. Das gracias por lo que te **dio**. Adoras por lo que Él **es**, aunque hoy no te dé nada.
+>sino =🌟 Adorar/🎁 Dar gracias|«¡Qué grande eres!»|«Eres bueno»|Me quedo con la boca abierta viendo las estrellas||«Gracias por mi perro»|«Gracias porque ya no me duele la muela»|Cuento los regalos del día con los dedos
+=2
+=3
++c Gracias… ¿por las pulgas?
+Alemania, 1944. **Betsie y Corrie** son hermanas. Están presas por haber escondido a familias judías en su casa. La barraca donde duermen está llena de **pulgas**. Betsie quiere dar gracias por todo.
+>dialogo mb.feliz[Betsie]: Gracias, Señor, porque estamos juntas. Gracias por la Biblia. Y gracias por las pulgas.|ma.enojo[Corrie]: ¡Por las pulgas no!|mb[Betsie]: Dice que en **todo**, Corrie.
+? ¿Para qué podía servir una pulga? | Semanas después se enteraron: los guardias no querían entrar ahí… por las **pulgas**. Gracias a ellas podían leer la Biblia en voz alta cada noche.
+=4
++c Los que le sostuvieron los brazos
+Es una batalla muy antigua (Éxodo 17). Mientras **Moisés** reza con las manos en alto, su pueblo va ganando. Se cansa, las baja… y van perdiendo.
+>escena desierto|hb@30|vb.arriba@50|hb@70
+? ¿Qué hicieron Aarón y Hur? | Lo sentaron en una piedra y le **sostuvieron** los brazos, uno de cada lado, hasta que se metió el Sol. Eso haces tú cuando rezas por alguien.
++p ¿Y si no me lo da?
+>tarjetas ✅ A veces dice «sí»|⏳ A veces, «**todavía** no»|🎁 A veces, «tengo algo mejor»
+Jesús también pidió, en el Huerto, que le quitaran lo que venía. Y terminó así: «Que se haga tu **voluntad**». Eso no es rendirse. Es confiar.
++ ¿Cuál es cuál?
+>clasifica =🌟 Adorar/😔 Perdón/🎁 Gracias/🙋🏽 Pedir|«Dios mío, qué grande eres»=1|«Cuida a mi tía en su viaje»=4|«Perdóname: hoy contesté feo»=2|«¡Qué rico estuvo el mango!»=3|«Santo, santo, santo»=1|«Dale trabajo a mi papá»=4|«Hoy metí gol. ¡Es tuyo!»=3|«Ten piedad de mí»=2
++h La mano que reza
+>prueba ✋🏽 tu mano, 🖊️ una pluma, ⏱️ un minuto|**Pulgar**, el que está más cerca: reza por los que viven contigo.|**Índice**, el que señala: por los que te enseñan y te curan.|**Medio**, el más alto: por los que mandan.|**Anular**, el más débil: por los enfermos y los que están solos.|**Meñique**, el más chico: por ti.||¿Por qué tú hasta el final?||Porque cuando llegas al meñique ya se te **acomodó** el corazón. Y lo que ibas a pedir quizá cambió de tamaño.
+:v 🌟 adoración = amar a Dios por ser quien es; 🎁 acción de gracias = reconocer sus regalos; 🙋🏽 petición = pedir por mí; 🤝 intercesión = pedir por otros
+
+#or4
+=1
++c El muchacho que creyó que le hablaban a él
+Egipto, hacia el año 270. **Antonio** tiene unos veinte años, muchas tierras y una hermanita. Sus papás acaban de morir. Entra a Misa justo cuando están leyendo:
+>cita Si quieres ser perfecto, vende lo que tienes, dáselo a los pobres, y sígueme. | Jesús, en Mateo 19, 21
+? ¿Nunca la había oído? | Muchas veces. Ese domingo sintió que se la decían **a él**. Repartió sus tierras, dejó a su hermana en buenas manos y se fue al desierto a rezar. Vivió más de cien años, y miles lo siguieron. Una sola frase.
+~2 Lee, escoge, contesta y calla
+>sim lectio
+A esto los monjes le llaman **lectio divina**. Se dice «lexio».
++ ¿Por dónde empiezo?
+>tabla 🪞 Hoy estoy…|📖 Busca…||asustado|**Mateo 14, 22**: caminar sobre el agua||triste|**Salmo 23**: el Señor es mi pastor||enojado|**Mateo 18, 21**: ¿cuántas veces perdono?||contento|**Lucas 1, 46**: el canto de María||arrepentido|**Lucas 15, 11**: el papá que corre||aburrido|**1 Samuel 17**: David y el gigante
++ Métete a la historia
+San Ignacio enseñaba otra manera. No la leas desde afuera: **súbete** a la barca. ¿A qué huele? ¿Quién va junto a ti? ¿Te salpica?
+>sim tres tormenta
+? Ya estás adentro. ¿Qué le dices? | Lo que te salga. «¡Despierta!» también es una oración, y muy **buena**.
++p ¿Por qué tan despacito?
+Un dulce no se traga: se **chupa**. Es mejor una frase que te dure todo el día que tres páginas que se te olviden en la puerta.
+=3
++o No es una bola mágica
+Abrir la Biblia con los ojos cerrados y poner el dedo «a ver qué me va a pasar» no es rezar: es jugar a la **suerte**. Dios no te manda horóscopos. Te cuenta quién es Él y cuánto te quiere.
++h Una frase en la bolsa
+>prueba 📄 un papelito, ✏️ tu mejor letra, 👖 un pantalón con bolsa, 📅 tres días|Escoge una frase corta del Evangelio y escríbela.|Métela en la bolsa.|Cada vez que metas la mano, sácala y **léela**.|Cámbiala el lunes por otra.||¿Todavía necesitas el papel?||Al tercer día ya te la sabes. Se pasó de la bolsa al **corazón**. Por eso, cuando te la sabes bien, dices que te la sabes «de corazón».
+:v 📖 lectio divina = leer la Biblia rezando; 💭 meditar = darle vueltas a una frase; 👀 contemplar = mirar a Jesús con cariño, sin decir nada; ✝️ Evangelio = los cuatro libros que cuentan la vida de Jesús
+
+#or5
+=1
+=2
++ Un día con Él
+>ciclo =Un día completo|🌅 Me despierto: «te ofrezco este **día**»|🍽️ Como: doy gracias|🔔 A mediodía: el Ángelus|🎒 Camino: le voy contando|🌙 Me acuesto: repaso mi día
+Son cinco paradas de un minuto. **Cinco minutos** de mil cuatrocientos cuarenta.
++c El papá que rezaba en lo oscuro
+Wadowice, Polonia, hacia 1932. A **Karol** se le murió su mamá cuando tenía ocho años, y luego su hermano mayor. Quedan él y su papá. Una noche se despierta, y ve que su papá no está en la cama.
+>escena alcoba|pa.hinca@30|m.sorpresa@56
+? ¿Qué hacía el papá? | Estaba de **rodillas**, rezando en lo oscuro, sin que nadie lo viera. Karol lo encontró así muchas veces. No le dijo nada. Años después, siendo el papa **Juan Pablo II**, contó que ese fue su primer seminario.
+=3
++p ¿Por qué lo primero, si tengo sueño?
+Antes de arrancar, el chofer acomoda el **volante**. Diez segundos. Después cuesta más enderezarlo. No hace falta que estés despierto del todo: basta con que Él sea el primero en saber que ya abriste los ojos.
++m Ya calientito
+>decide 🛏️ Ya te tapaste, ya apagaste la luz. Te acuerdas de que no rezaste.|-😴 Mañana rezo el doble = Nadie come el doble el martes por no haber comido el lunes.|+🌙 Ahí mismo: «Gracias por…, perdón por…, cuida a…» = Tres frases, desde la almohada. Le **bastan**.|-😰 Me levanto a rezar todo desde el principio, asustado = Dios no pasa **lista**. Con cariño, no con susto.
++o Si comes fuera de casa
+¿Te da pena bendecir la mesa en un restaurante? Hazlo **chiquito**: la señal de la cruz, despacio, y un «gracias» por dentro. A lo mejor el de junto llevaba años sin acordarse.
++h Tres cuerditas
+>prueba 🧵 un hilo verde, 🧵 uno rojo, 🧵 uno azul, 🛏️ tu cama, 📅 una semana, 🤫 un minuto|Amárralos en la cabecera.|Al acostarte, toca el **verde**: algo bueno de hoy. Gracias.|Toca el **rojo**: algo que estuvo mal. Perdón.|Toca el **azul**: algo para mañana. Ayúdame.||¿Cuál te costó más?||Al principio, casi siempre el rojo. Luego descubres que el difícil es el **verde**: hay tantas cosas buenas que no sabes cuál escoger.
+:v 🌅 ofrecimiento = regalarle a Dios el día antes de estrenarlo; 🍽️ bendecir = pedir que Dios haga bien; 🌙 examen de la noche = repasar el día con Él; 🏫 seminario = la escuela de los futuros sacerdotes
+
+#or6
+=1
++ ¿Por qué hablamos con ella?
+No la **adoramos**: se adora solo a Dios. Le pedimos que rece por nosotros, como cuando le dices a tu mamá: «Ándale, dile tú a mi papá». En la boda de Caná hizo exactamente eso.
+>dialogo vm[María]: Ya no tienen vino.|je[Jesús]: Todavía no llega mi hora.|vm.feliz[María]: Ustedes, hagan lo que Él les **diga**.
++ El Avemaría, ¿quién la escribió?
+Entre tres. Fíjate:
+>flujo 😇 «Dios te salve, llena de gracia, el Señor es contigo»: lo dijo el **ángel**|🤰🏽 «Bendita tú eres entre las mujeres»: lo dijo su prima **Isabel**|⛪ «Santa María, Madre de Dios, ruega por nosotros»: lo decimos **todos**|⏰ «Ahora»: hoy, en este momento, y también en el último
+=2
++ Toca el Ángelus
+>sim angelus
++c Las campanas de 1456
+El ejército más poderoso de su tiempo rodea la ciudad de **Belgrado**. El papa Calixto III manda que en todas las iglesias toquen las campanas a media jornada, y que todos recen por los que están adentro. El 22 de julio, la ciudad se **salva**.
+? ¿Y las campanas? | Se quedaron. En muchos pueblos todavía suenan a las **doce**. La próxima vez que las oigas, ya sabes qué te están pidiendo.
+=3
++ Cada día, un pedazo de su vida
+>tabla 📅 ¿Qué día?|📿 Misterios||lunes y sábado|**gozosos**: Jesús niño||jueves|**luminosos**: Jesús predica||martes y viernes|**dolorosos**: Jesús da la vida||miércoles y domingo|**gloriosos**: Jesús vence
++p ¿No es aburrido repetir?
+¿Cuántas veces le has dicho «te quiero» a tu mamá? Nunca te contestó: «Ya me lo dijiste **ayer**». Los labios repiten para que el corazón **mire**: a Jesús en el pesebre, en la cruz, resucitado.
++h ¿Cuál es tu Virgen?
+>prueba 📷 fotos o recortes, 📓 una hoja grande, 👵🏽 tu familia, ✏️ lápiz|Pregúntale a cada quien: «¿Cuál es **tu** Virgen?».|Dibuja o pega cada imagen, con el nombre de quien la escogió.|Averigua de dónde es.|Recen juntos un Avemaría por cada una.||¿Cuántas salieron?||La de Guadalupe, la del Carmen, la de San Juan de los Lagos, la de Zapopan, la del Rosario… Muchos vestidos, y una sola **mamá**.
+:v 🌹 rosario = «corona de rosas»: cada Avemaría es una flor; 📿 misterio = un momento de la vida de Jesús; 🔔 Ángelus = la oración del mediodía; 🙋🏽 rogar por = pedir en favor de alguien
