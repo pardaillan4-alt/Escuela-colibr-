@@ -50,6 +50,9 @@ Porque el Sol calienta el **suelo**, y el suelo calienta el aire. Arriba el aire
 Cada mil metros que subes, la temperatura baja unos **seis** grados.
 + ¿Dónde escogió vivir la gente?
 >tabla 🗻 Forma|👨‍👩‍👧 ¿Qué se hace ahí?||Valle: tierra buena y agua|ciudades y siembras||Llanura: plana y calientita|ganado, caña y arroz||Meseta: plana y alta|trigo, maíz y ciudades grandes||Montaña: fría y empinada|bosques, minas y ovejas
++m El Popo por dentro
+México tiene más de **cuarenta** volcanes. Sube la presión y mira.
+>sim tres volcan
 +h Un mapa que se toca
 >prueba 🧂 una taza de sal, 🌾 dos tazas de harina, 💧 una taza de agua, 🎨 pinturas|Mezcla todo hasta tener una masa suave.|Sobre un cartón forma una costa, una llanura, un valle y dos montañas.|Déjalo secar dos días.|Pinta de **verde** lo bajo, de **amarillo** lo de en medio y de **café** lo más alto.||¡Tienes un mapa en relieve!||Los mapas usan esos mismos colores: así sabes qué tan alto es un lugar sin tocarlo.
 :v 🗻 sierra = fila larga de montañas; 🏞️ valle = tierra baja entre montañas; 📏 altitud = qué tan alto está un lugar desde el mar; 🟫 meseta = tierra plana y alta, como mesa
@@ -241,6 +244,9 @@ No había agua arriba. La subían en **cántaros**, todos los días. ¿Te imagin
 +p ¿Cómo sabemos todo esto si no hay fotos?
 Gracias a los **arqueólogos**. Son detectives que excavan con brochitas.
 >tarjetas 🏺 Una olla: qué comían|🦴 Un hueso: qué edad tenía|🌽 Un granito quemado: qué sembraban|🎨 Un mural: cómo se vestían
++m Teotihuacan, pintada de rojo
+Hoy la ves gris. Toca «Hace 1 500 **años**» y espera la sorpresa.
+>sim tres teotihuacan
 +h Mueve una montaña
 >prueba 📚 tres libros pesados, ✏️ seis lápices redondos, 🧵 una cuerda|Amarra los libros y jálalos por la mesa.|Ahora pon los lápices debajo, acostados.|Jala otra vez.|Cuando salga un lápiz por atrás, ponlo adelante.||¡Casi se mueven solos!||Al **rodar** hay menos fricción que al arrastrar. Quizá así movieron las cabezas.
 :v 🗿 colosal = enorme, gigantesco; 🔍 arqueólogo = quien estudia el pasado buscando objetos bajo la tierra; 🛣️ calzada = avenida ancha; 🏛️ gobernante = el que manda en un pueblo
@@ -273,6 +279,9 @@ Cada **glifo** podía ser una palabra o un sonido. Escribían en piedra y en lib
 Hace unos 1,100 años la gente dejó muchas ciudades grandes. No fue magia ni extraterrestres.
 >causas ☀️ Sequías muy largas|⚔️ Guerras entre ciudades|🌳 Cortaron demasiados árboles >> 🏚️ Falta la comida >> 🚶 La gente se va a otros lugares
 Pero los mayas **no** desaparecieron. ¡Más de setecientas mil personas hablan hoy maya!
++m La sombra que baja
+Un año entero en una pirámide… y dos tardes con **serpiente**.
+>sim tres chichen
 +h Tu edad en maya
 >prueba 🫘 frijoles, 🥢 palitos, 🐚 una conchita o botón|El frijol vale 1. El palito vale 5.|Escribe tu edad.|Escribe la edad de tu hermano o de tu primo.|¿Puedes escribir el 19 con las menos piezas posibles?||El 19 lleva tres palitos y cuatro frijoles.||Es un sistema muy inteligente: con solo **tres** signos se escribe cualquier número.
 :v 🪶 quetzal = ave de plumas verdes larguísimas; ✍️ glifo = dibujo que se lee; ☀️ sequía = mucho tiempo sin lluvia; ⭐ astronomía = estudio del cielo
@@ -302,6 +311,9 @@ Nadie tenía de todo. Caminaban semanas con la carga en la **espalda**.
 Tenían muchos dioses y creían que, sin **sacrificios humanos**, el Sol se apagaría. Era un error muy triste. Buscaban a Dios, pero todavía no conocían el Evangelio.
 >sino =Lo que admiramos/Lo que nos duele|🌽 Inventaron el maíz|⭐ Conocían el cielo|🏙️ Ciudades ordenadas||💔 Sacrificios|⛓️ Había esclavos|⚔️ Guerras
 Nosotros sabemos la buena noticia: **Jesús** ya entregó su vida por todos. Dios no pide sangre; pide un corazón que ame.
++m La ciudad de los mexicas
+¿Por dónde entrarías tú? Busca las **calzadas**.
+>sim tres tenochtitlan
 +h Haz nixtamal con tus ojos
 >prueba 🌽 un puño de maíz seco, 🫓 una tortilla, 🔍 una lupa|Mira el grano seco: ¿ves su cascarita brillante?|Muerde despacio la tortilla y mira si encuentras cascaritas.|Pregunta en una tortillería si te enseñan el nixtamal.||La cascarita ya no está.||La **cal** la aflojó. Sin ese truco no se puede hacer masa.
 :v 🌽 nixtamal = maíz cocido con cal; ⚫ obsidiana = vidrio negro que hacen los volcanes; 🎒 mercader = quien viaja para vender y comprar; 🌾 teocintle = el abuelito del maíz
@@ -336,6 +348,9 @@ La historia no es una película de buenos y malos. En los **dos** lados hubo gen
 +m Cruza el mar con Colón
 ¿Cuánto tiempo pasaron sin ver tierra?
 >sim viaje colon
++m Sube a la carabela
+Veintitantos hombres, meses de **mar** y ni una pared para dormir. Busca al vigía.
+>sim tres carabela
 +h Teléfono de traductores
 >prueba 👥 cuatro personas, 📄 un papel con un mensaje|El primero lee el mensaje en secreto.|Se lo dice al segundo con **otras** palabras.|El segundo al tercero, y el tercero al cuarto.|El último lo dice en voz alta.||¿Llegó igual?||Traducir es difícil: en cada paso algo puede cambiar. ¡Por eso Malintzin fue tan importante!
 :v 🗣️ intérprete = quien traduce lo que otros hablan; 🤝 aliado = quien lucha de tu lado; 💰 tributo = lo que un pueblo pagaba a otro más fuerte; ⚖️ encomendero = español al que le tocaba cuidar indígenas… y que muchas veces abusó
@@ -441,6 +456,9 @@ En 1873 se inauguró el primer ferrocarril grande: de México a **Veracruz**. An
 +m El camino del cura Hidalgo
 En diez meses recorrió medio país:
 >sim viaje hidalgo
++m Llega el tren
+Antes, de Veracruz a México eran días de **mula**. Échale leña.
+>sim tres locomotora
 +h ¿Cómo platican dos que piensan distinto?
 >prueba 👥 dos personas, ⏱️ un minuto para cada una|Escojan algo en que no estén de acuerdo.|Uno habla un minuto. El otro **solo** escucha.|El segundo repite lo que entendió.|Cambien.|Busquen una cosa en la que sí estén de acuerdo.||¿Encontraron algo en común?||Si los mexicanos de 1858 hubieran hecho esto, se habrían salvado muchas vidas.
 :v 🏛️ república = país donde se elige a quien gobierna; 📜 reforma = cambio importante en las leyes; ⚔️ intervención = cuando un país se mete en otro por la fuerza; 🚂 ferrocarril = tren

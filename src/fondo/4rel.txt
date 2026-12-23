@@ -77,6 +77,9 @@ Hay ruido, huele feo y a veces nos peleamos. ¡Como en el arca! Pero nadie en su
 ? Llovió 40 días y 40 noches. ¿Cuántas horas? | 40 × 24 = **960** horas.
 ? Medía 30 codos de alto y tenía 3 pisos. ¿Cuántos codos por piso? | **10** codos: unos 5 metros. ¡Cabía la jirafa!
 ? Un codo son 45 centímetros. ¿Cuántos metros eran 50 codos? | 50 × 45 = 2 250 cm: **22 metros y medio**.
++m Cuarenta días y cuarenta noches
+Un año entero encerrados. Mueve los **días** hasta el final.
+>sim tres arcanoe
 +h Fabrica un arcoíris
 >prueba 🥛 un vaso de vidrio con agua, 📄 una hoja blanca, ☀️ una ventana con sol|Pon el vaso lleno en la orilla de una mesa, donde le pegue el sol.|Coloca la hoja en el **piso**, del otro lado.|Mueve el vaso hasta que aparezcan los colores.|Píntalos en el orden en que salen.||Rojo, naranja, amarillo, verde, azul, añil y violeta.||La luz blanca trae **todos** los colores juntos y el agua los separa. Desde Noé, cada arcoíris dice lo mismo: Dios cumple.
 :v 🤝 alianza = pacto de amor para siempre; 📏 codo = medida antigua, casi medio metro; 🟤 brea = pasta negra que no deja pasar el agua; 🔎 figura = algo del Antiguo Testamento que anuncia a Jesús
@@ -189,6 +192,9 @@ Diez veces dijo «sí»… y diez veces se arrepintió en cuanto pasó el susto.
 ? ¿Te ha pasado prometer algo cuando tienes miedo y olvidarlo después? | A todos. Por eso el propósito se cumple **ese mismo día**.
 +c La canción de Miriam
 Del otro lado del mar, **Miriam**, la hermana de Moisés, tomó su pandero, y todas las mujeres salieron a bailar. Cantaron que el Señor había echado al mar caballo y jinete. Es una de las canciones más **antiguas** de la Biblia. ¡Lo primero que hicieron al ser libres fue cantar!
++m Entre dos muros de agua
+Atrás, el ejército. Adelante, el **mar**. Tú traes la vara.
+>sim tres marrojo
 +h La cena que cuenta una historia
 >prueba 🥬 una hoja amarga (berro o endivia), 🍎 manzana picada con canela y nuez, 🌿 perejil, 🧂 agua con sal, 🫓 pan sin levadura|Prueba la hoja amarga: es la **esclavitud**.|Moja el perejil en agua salada: son las **lágrimas**.|La manzana parece lodo: es el barro de los **ladrillos**.|El pan plano: la **prisa**.|Que el más chico pregunte: «¿Por qué esta noche es distinta?».||Que conteste el más grande, contando la historia.||Los judíos lo hacen así desde hace más de tres mil años. **Jesús niño** también hizo esa pregunta.
 :v 🚪 éxodo = salida; 🐑 Pascua = paso: de la esclavitud a la libertad; 🔥 zarza = arbusto con espinas; 🫓 ázimo = pan sin levadura
@@ -330,6 +336,9 @@ Saber mucho no te salva. Hay que **seguir** escuchando.
 + Los templos de hoy
 Jesús dijo: «Destruyan este templo y en tres días lo levanto». Hablaba de su **cuerpo**. San Pablo agrega: ustedes son templo del Espíritu Santo.
 >formula 🏛️ Templo de piedra → ✝️ Jesús → 🙋 **Tú**, si estás en gracia
++m La casa más bonita de Israel
+Quítale el techo. Solo **un** hombre, un día al año, pasaba detrás del velo.
+>sim tres templo
 +h Frascos de sabiduría
 >prueba 🫙 un frasco, 📄 veinte papelitos, 📖 una Biblia abierta en Proverbios|Busquen en familia **diez** proverbios que entiendan (del capítulo 10 al 20).|Cópialos con letra bonita.|En los otros diez, escribe dichos de tus abuelos.|Cada mañana saquen uno y vívanlo ese día.||¿Hay alguno igual en los dos montones?||¡Seguro! La sabiduría de los abuelos muchas veces viene de la Biblia, aunque ya nadie se **acuerde**.
 :v 🦉 sabiduría = saber vivir bien, no solo saber cosas; 🗣️ proverbio = dicho corto con un consejo; 🧵 velo = cortina que separaba lo más santo; 🗿 ídolo = lo que alguien pone en el lugar de Dios

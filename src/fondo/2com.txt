@@ -137,6 +137,9 @@ Si llegara a tu casa alguien muy importante, te levantarías. En el Evangelio es
 Fíjate bien: el sacerdote pone vino en el cáliz y le agrega **una gotita de agua**. ¿Para qué?
 >formula 🍷 El vino: Jesús + 💧 La gotita: nosotros = 🤝 Ya nadie los puede separar
 Cuando la veas caer, dile por dentro: «Señor, esa gotita **soy yo**».
++m La primera Consagración
+Fue en esta mesa, un **jueves** en la noche. Toca el pan.
+>sim tres cena
 + Mi ofrenda invisible
 En la canasta va el pan. ¿Y tú qué llevas? Pon en el altar cosas que nadie ve.
 >tarjetas 📚 Mi esfuerzo: la tarea que me costó|😢 Mi dolor: cuando me sentí solo|😊 Mi alegría: lo que me salió bien|🤝 Mi familia: con nombre y todo
@@ -227,6 +230,9 @@ El centurión daba órdenes y sus soldados obedecían. Entendió que a Jesús lo
 + El altar de cerca
 Toca cada cosa para saber para qué sirve.
 >esquema altar
++m Una iglesia para girarla
+Encuentra las ocho cosas. Di para qué **sirve** cada una antes de leer.
+>sim tres iglesia
 +p ¿Es una mesa o es un altar?
 ¡Las dos cosas! Es **mesa**, porque ahí Jesús nos da su Cuerpo. Y es **altar**, porque ahí se hace presente su sacrificio. Por eso el sacerdote lo **besa** al llegar y al irse.
 >formula 🍞 Mesa de la Cena + ✝️ Lugar del sacrificio = ⛪ El altar

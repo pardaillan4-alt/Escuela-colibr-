@@ -207,6 +207,9 @@ El hongo suelta jugos **afuera**, deshace la hoja muerta y luego la chupa. ¡Dig
 +s Plantas que cazan
 En los cerros de México vive la **grasita**: una plantita con hojas pegajosas donde se quedan los mosquitos. ¿Entonces es heterótrofa? ¡No! Sí hace fotosíntesis. Caza porque vive en tierra tan pobre que le falta **nitrógeno**, y lo saca de los bichos.
 * México es el país con **más especies** de grasitas en todo el mundo.
++m Por qué una planta no necesita comer
+Tiene su propia **cocina**. Encuéntrala.
+>sim tres celula vegetal
 +h La hoja con sombrero
 >prueba 🌿 una planta con hojas grandes, 📄 cartulina negra, 📎 clips|Cubre **una** hoja por los dos lados con la cartulina.|Déjala así una semana. Riega la planta normal.|Quita la cartulina y compara.||La hoja tapada está **pálida**, casi amarilla.||Sin luz, la hoja deja de fabricar clorofila. ¿Para qué tener cocina, si no hay fuego? Déjala al sol unos días y se recupera.
 :v 🌱 autótrofo = que fabrica su alimento; 🐇 heterótrofo = que come a otros seres vivos; 🟢 clorofila = sustancia verde que atrapa la luz; 🍬 glucosa = azúcar que fabrica la planta

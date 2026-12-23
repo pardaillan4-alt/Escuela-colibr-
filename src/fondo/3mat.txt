@@ -1306,6 +1306,9 @@ Una construcción de 5 × 5 × 2 tiene un **hueco** en medio de 3 × 3 × 2.
 >sim volumen
 +p ¿Por qué las pirámides no se caen?
 Porque abajo hay **muchos** bloques y arriba poquitos. Cada piso descansa en uno más grande. Haz una escalonada: 25, 16, 9, 4 y 1. ¿Cuántos usas? **55**.
++m Adivina las sombras
+¿Cuántos cubitos tiene? Algunos se **esconden**.
+>sim tres vistas
 +h Ciudad de azúcar
 >prueba 🧊 terrones de azúcar o cubos de papel, 🧴 pegamento, 📄 cartón, 📓 libreta|Diseña tres edificios. Uno debe ser una **iglesia** con torre.|Escribe sus medidas y calcula cuántos cubitos necesitas.|Constrúyelos.|Cuenta cuántos usaste de verdad.|Hazles su letrero.||¿Coincidió con tu cálculo?||Si no, algo cambió en el camino. A los arquitectos también les pasa: por eso siempre compran un poquito **de más**.
 

@@ -280,6 +280,9 @@ No hay un transporte mejor que todos: depende de a dónde vas, qué llevas y cu�
 + Los colores del semáforo
 >flujo 🔴 Rojo: alto. Los coches se detienen|🟡 Amarillo: ¡cuidado! Ya va a cambiar|🟢 Verde: los coches avanzan. Tú esperas en la banqueta
 Para los peatones hay un muñequito: **rojo**, espera; **verde**, cruza.
++m ¡Todos a bordo!
+Échale **leña** al fuego y mira cómo corre.
+>sim tres locomotora
 :v 🚶 peatón = persona que va caminando; 🚦 semáforo = luces que ordenan el paso; 🛤️ terrestre = que va por la tierra; 🌊 acuático = que va por el agua; ☁️ aéreo = que va por el aire
 #h8
 =1
@@ -357,6 +360,9 @@ Es una planta **mexicana**. En náhuatl se llama _cuetlaxóchitl_. Las partes ro
 >partes 🌺 Flor de nochebuena|Hojas rojas: parecen pétalos, y atraen a los insectos|Botones amarillos: esas son las verdaderas flores|Hojas verdes: fabrican su alimento
 + Los regalos y el Regalo
 >sino =Lo importante/Lo que distrae|👶 Jesús nació por mí|👨‍👩‍👧 Estar en familia|🤲 Ayudar a quien no tiene|⛪ La Misa de Navidad||🛍️ Comprar y comprar|🎁 Pelear por el regalo más grande
++m Un nacimiento para girarlo
+Prende la **estrella**. ¿Quién llega primero, los pastores o los Reyes?
+>sim tres belen
 +h Prepara tu corazón para el Niño Jesús
 >prueba 📦 una cajita, 🌾 tiras de papel amarillo|Pon la cajita junto al nacimiento: es el pesebre.|Cada vez que hagas algo bueno, mete una tira de «paja».|En Nochebuena, acuesta ahí al Niño Jesús.||El pesebre queda suavecito.||Cada acto de amor es un regalo para Jesús: así se prepara el corazón en Adviento.
 :v 🕯️ peregrino = persona que viaja a un lugar santo; 🐂 pesebre = cajón donde comen los animales, ahí acostaron a Jesús; 🎶 villancico = canción de Navidad
@@ -395,4 +401,7 @@ Juan Diego era un indígena humilde de Cuautitlán que caminaba muchas horas par
 Cuentan que de niño **Felipe** era muy travieso. Su nana decía: «¿Felipillo santo? ¡Cuando la higuera reverdezca!». La higuera del patio estaba seca.
 >flujo 👦 Niño inquieto|⛵ Joven aventurero: se fue a Filipinas|✝️ Se hizo fraile: cambió su vida|🇯🇵 Murió por Jesús en Japón: en 1597|🌳 La higuera seca echó hojas: eso cuenta la tradición
 Es el **primer santo mexicano**. ¡Dios puede hacer santo hasta al más travieso!
++m Juan Diego sube al cerro
+Mueve la barra y acompáñalo hasta las **rosas**.
+>sim tres tepeyac
 :v ⛵ misionero = quien lleva el mensaje de Jesús a otros lugares; 🙏 fraile = hombre que consagra su vida a Dios en una comunidad; 🌹 mártir = quien prefiere morir antes que negar a Jesús

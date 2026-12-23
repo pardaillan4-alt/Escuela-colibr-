@@ -157,6 +157,9 @@ Porque el jabón necesita **tiempo**. Una puntita de sus partículas agarra la g
 >sim bacterias
 + Las cuatro llaves de la cocina
 >lista 🧼 **Lavar** manos, frutas y tablas|🥩 **Separar** lo crudo de lo cocido|🔥 **Cocer** bien: carne y huevo|🧊 **Enfriar**: no dejar comida más de dos horas afuera
++m Una célula de las tuyas
+Compárala con una bacteria: aquí hay **núcleo**, pasillos y hasta camión de basura.
+>sim tres celula
 +h Yogur hecho en casa
 >prueba 🥛 un litro de leche, 🥄 dos cucharadas de yogur natural, 🍲 una olla, 🧣 una cobija, 🧑 un adulto|Con ayuda, calienten la leche hasta que casi hierva. Déjenla enfriar hasta que esté **tibia**, como para un bebé.|Agreguen el yogur y revuelvan suave.|Tapen, envuelvan con la cobija y **no lo muevan** en ocho horas.|Refrigeren y prueben con fruta.||¿Quién cuajó la leche?||Dos cucharadas de bacterias que se **duplicaron** toda la noche. Comieron el azúcar de la leche y soltaron un ácido que la hizo espesa. ¡Diste trabajo a millones!
 :v 🔬 microorganismo = ser vivo que solo se ve con microscopio; 💊 antibiótico = medicina que mata bacterias, no virus; 🫧 fermentar = cuando los microbios transforman un alimento; 🍞 levadura = hongo que infla el pan
@@ -307,6 +310,9 @@ Algunas plantas se copian solas. No necesitan boda.
 +o Mi planta se puso amarilla
 ! Le falta agua, le echo más | A veces le sobra: las raíces **se ahogan**. Mete el dedo: si está húmedo, no riegues.
 ! La puse en el clóset para que no le dé el sol | Sin luz no hay comida. Busca una **ventana**.
++m Dentro de una hoja
+Miles de estas caben en una **hoja**. Busca dónde se hace la fotosíntesis.
+>sim tres celula vegetal
 +h El popote de la planta
 >prueba 🥬 dos tallos de apio con hojas o dos flores blancas, 🥤 dos vasos, 🎨 colorante rojo y azul|Pon agua con mucho colorante en cada vaso.|Corta la punta de los tallos y mételos.|Espera **un día**. Mira las hojas o los pétalos.|Corta el apio de lado: ¿ves los puntitos de color?||¿Por dónde subió el agua?||Por los puntitos: ¡es el **xilema**! Si partes el tallo de una flor en dos y pones cada mitad en un color, sale una flor de **dos** colores.
 :v 🔵 xilema = tubería que sube el agua; 🟠 floema = tubería que reparte el azúcar; 🍃 estoma = poro de la hoja por donde respira; ✂️ esqueje = rama que se planta y echa raíz
@@ -317,6 +323,9 @@ El agua que bebiste hoy ya la bebió un **dinosaurio**. Y fue nube, río, sudor 
 >sim agua
 ~2 ¿Cuánto descansa una gota?
 >tabla 💧 Si cae en…|⏱️ Se queda…||el **aire**|unos 9 días||un **río**|unas semanas||el **suelo**|uno o dos meses||un **lago**|décadas||el **mar**|¡unos **3 000 años**!||el **hielo** de la Antártida|¡hasta 800 000 años!
++m Todo el ciclo, de una vez
+Gira la isla y encuentra las **cinco** etapas.
+>sim tres agua
 + De toda el agua, ¿cuánta puedo beber?
 Imagina que toda el agua del mundo cabe en **100** vasos:
 >flujo 🌊 **97** son de mar: salados|🧊 **2** están congelados en los polos|⛰️ Casi **1** está escondido bajo la tierra|🏞️ Los ríos y lagos no llenan ni **una cucharada**

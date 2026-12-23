@@ -4,6 +4,9 @@
 + Tres equipos para un solo paso
 Para dar un paso trabajan juntos más de **200** músculos. Cada equipo tiene su tarea.
 >tabla 💼 Su trabajo|🚲 En una bici serían…||🦴 Huesos: sostienen y protegen|el cuadro||💪 Músculos: jalan de los huesos|las piernas que pedalean||🦵 Articulaciones: dejan doblar y girar|los ejes de las ruedas
++m Huesos y bisagras
+Ponlo a bailar y fíjate dónde se **dobla**: ahí hay una articulación.
+>sim tres esqueleto
 + No todas se doblan igual
 Mueve tu codo y luego tu hombro. ¿Notas la diferencia?
 >tabla 📍 ¿Dónde está?|🚪 Se mueve como…|🔄 ¿Cuánto?||codo y rodilla|la bisagra de una puerta|solo de ida y vuelta||hombro y cadera|una bola dentro de un tazón|para todos lados||cuello|una perilla|gira||cráneo|piezas pegadas|no se mueve
@@ -81,6 +84,9 @@ Algunos mensajes viajan a más de **400** kilómetros por hora.
 + Un reflejo en cámara lenta
 >flujo ✋ Toco la olla caliente|⚡ El aviso sube a la médula|↩️ La médula contesta sola: «¡Quita la mano!»|🧠 Después se entera el cerebro: «¡Auch!»
 La médula **no le pregunta** al cerebro. Esperar la respuesta te costaría una quemada.
++m El que manda
+Cada color hace un **trabajo**. ¿Cuál estás usando para leer esto?
+>sim tres cerebro
 +h ¿Qué tan rápido reaccionas?
 >prueba 📏 una regla de 30 cm, 🧒 un compañero|Tu compañero sostiene la regla parada, con el 0 hacia abajo.|Pon tus dedos abiertos junto al 0, sin tocarla.|Cuando la suelte, ¡atrápala!|Mira en qué número la agarraste.|Repítelo cinco veces.||Mientras más chico el número, más rápido fuiste.||El ojo vio, el cerebro decidió y la mano obedeció: tres mensajes en menos de medio segundo. **Esto no es un reflejo**: tú lo decidiste.
 =3
@@ -191,6 +197,9 @@ Los campesinos usan estos trucos desde hace siglos.
 >tarjetas 🥔 Tubérculo: la papa echa brotes por sus «ojos»|🧅 Bulbo: la cebolla y el tulipán|🍓 Guías: la fresa se estira y echa raíz|🌿 Esqueje: un pedazo de tallo en agua
 Las plantas que nacen así son **iguales** a su mamá. Las de semilla son un poquito distintas.
 =3 >esquema flor
++m La cocina de la hoja
+Busca los **cloroplastos**: ahí la planta cocina con luz.
+>sim tres celula vegetal
 +h Burbujas de oxígeno
 >prueba 🍃 una hoja verde recién cortada, 🥛 un vaso transparente con agua, ☀️ un lugar con mucho sol|Mete la hoja en el agua hasta el fondo. Ponle una piedrita para que no flote.|Deja el vaso al sol.|Espera una hora.|Mira de cerca la hoja y el vidrio.||¡Está llena de burbujitas!||La hoja sigue haciendo fotosíntesis y suelta **oxígeno**. Prueba con otra hoja en la sombra: verás muchas menos.
 + Un árbol es un regalo

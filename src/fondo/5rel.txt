@@ -176,6 +176,9 @@ Cada primavera, los judíos cenaban para recordar que Dios los sacó de **Egipto
 Esa noche, Jesús hizo algo que no venía en el libro.
 >antes La Pascua antigua: 🐑 Un cordero|🩸 Sangre en las puertas|⛓️ Libres de Egipto || La Pascua nueva: ✝️ **Jesús** es el Cordero|[chalice] Su Sangre en el cáliz|🕊️ Libres del **pecado**
 Por eso, en Misa, el sacerdote dice: «Este es el **Cordero** de Dios».
++m Jueves en la noche
+Mira quién se recarga en Jesús… y quién ya se va por la **puerta**.
+>sim tres cena
 +c El patrón con toalla
 Los pies de todos venían llenos de polvo. Lavarlos era trabajo del **último** de los esclavos. Nadie se movía. Entonces Jesús se quitó el manto y se amarró una toalla.
 >dialogo hb.sorpresa[Pedro]: ¡No me lavarás los pies jamás!|je[Jesús]: Si no te lavo, no podrás estar conmigo.|hb[Pedro]: ¡Entonces también las manos y la cabeza!
@@ -237,6 +240,9 @@ Una sola palabra. ¿Cuál es tu nombre? También a ti te llama **así**.
 + ¿Y a mí qué me toca?
 >flujo 🌰 Un grano se entierra|🌑 Parece perdido|🌱 Se abre|🌾 Sale **espiga**, y es el mismo grano, pero mejor
 «Creo en la resurrección **de la carne**»: tú, completo, con tu cara y tu nombre. Y los que ya se fueron, también.
++m Lo que vieron las mujeres
+Pasa del viernes al **domingo**. Fíjate en las sábanas.
+>sim tres sepulcro
 +h El huevo que cuenta la historia
 >prueba 🥚 huevos cocidos, 🎨 colorante rojo o cáscara de cebolla morada, 🧑 un adulto, 🥣 un tazón|Píntalos de **rojo**, como en Oriente: la sangre de Cristo.|El cascarón es la **tumba**: cerrada, fría, parece piedra.|En Pascua, cada quien toma uno y los choca con otro diciendo: «¡Cristo ha resucitado!». «¡**Verdaderamente** ha resucitado!».|El que se rompe… ¡se abrió la tumba!||¿Por qué un huevo?||Porque por fuera parece una piedra muerta, y adentro hay **vida** esperando. Los cristianos lo regalan en Pascua desde hace más de mil años.
 :v 🌅 Resurrección = Jesús vive para siempre con cuerpo glorioso; 🧻 sudario = tela que cubría el cuerpo; 👩‍🏫 Rabuní = «maestro mío»; 🕯️ Pascua = paso de la muerte a la vida
@@ -363,6 +369,9 @@ Santa **Isabel de Hungría** era princesa y mamá de tres. Escondía pan en su m
 +p ¿Cómo sabré lo que Dios quiere de mí?
 Nadie recibe una carta con sello del cielo. Pero hay **pistas**:
 >flujo 💓 ¿Qué me da una alegría que **dura**?|🎁 ¿Para qué soy bueno?|🌍 ¿Qué necesita la gente?|👂 ¿Qué me dicen los que me conocen y quieren?|🙏 Señor, ¿qué dices **tú**?
++m El corazón del Vaticano
+Desde este **balcón** el mundo conoce al nuevo Papa.
+>sim tres sanpedro
 +h Entrevista a una vocación
 >prueba 🎙️ una libreta, ❓ cinco preguntas, 🙋 un sacerdote, una religiosa o un matrimonio de muchos años|Pregunta: ¿a qué edad lo supo? ¿Tuvo miedo?|¿Qué es lo más bonito? ¿Y lo más difícil?|¿Qué le diría a un niño de mi edad?|Dale las gracias y **reza** por esa persona esa noche.||¿Qué fue lo que más te sorprendió?||Que casi todos tuvieron **miedo**. Y que casi todos dicen: «Valió la pena». La vocación no es sentirse seguro: es confiar en quien te llama.
 :v 🔒 cónclave = encierro para elegir al Papa; ⛪ diócesis = territorio de un obispo; 🏡 laico = bautizado que no es sacerdote ni religioso; 🤍 voto = promesa hecha a Dios

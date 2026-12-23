@@ -107,6 +107,9 @@ A las doce del día muchos católicos se detienen un momento a recordar esto. Su
 + ¿Quién lo recibió y quién no?
 >sino =Lo recibieron/No lo recibieron|🐑 Los pastores|👑 Los Magos|🐂 Hasta los animales||🏨 Los de la posada: «No hay lugar»|😠 El rey Herodes: le dio miedo
 Cada Navidad Jesús vuelve a tocar la puerta… ahora la de **tu corazón**.
++m Junto a los pastores
+Gira el portal. Busca al ángel, a las ovejas y a san **José**, que no dice nada.
+>sim tres belen
 + La huida a Egipto
 Herodes quería matar al Niño. Un ángel le avisó en sueños a san José: «¡Levántate y huye!». Esa misma noche se fueron.
 >region =De Belén a Egipto|med|z:28,27,38,34|*belen!i|*31.25;30.05|@31.0,29.4=Egipto|>belen,34.3;31.3,32.3;30.9,31.25;30.05=Huyen de noche
@@ -171,6 +174,9 @@ Es largo, pero está muy bien ordenado. Va así:
 + Una cena muy especial
 Esa noche era la **Pascua**: el pueblo recordaba cuando Dios los sacó de Egipto. Comían cordero y pan sin levadura. Pero Jesús hizo algo **nuevo**.
 >tabla 🐑 La Pascua de Moisés|✝️ La cena de Jesús||Se ofrecía: un cordero|Jesús, el Cordero de Dios||Los libró de: ser esclavos en Egipto|ser esclavos del pecado||Comían: pan sin levadura|el Pan de Vida
++m El cuarto de arriba
+Toca el **pan** y luego el **cáliz**. Ahí está la Misa de tu domingo.
+>sim tres cena
 + ¿Qué cambió y qué no?
 Cuando Jesús dijo «Esto es mi Cuerpo», pasó algo que **los ojos no ven**.
 >antes Antes: 🍞 Es pan|🍷 Es vino || Después: ✝️ Es Jesús, aunque sigue pareciendo pan|✝️ Es su Sangre, aunque sigue pareciendo vino
@@ -214,6 +220,9 @@ Por eso sabemos que a Jesús lo encontramos en el **pan partido**: la Misa.
 >dialogo s.triste: ¿Y por qué no se quedó con nosotros?|ab: En realidad sí se quedó, y mejor que antes.|s.duda: ¿Cómo?|ab: Antes solo podía estar en un lugar. Ahora está en **todos los Sagrarios** del mundo y en tu corazón.
 + ¡Aleluya! Qué cambia para mí
 >sino =Porque Jesús resucitó/…ya no tengo que|🌅 Voy a vivir para siempre|💪 El bien gana|😊 Mis seres queridos viven con Dios||😨 Tenerle miedo a la muerte|😞 Pensar que el mal es más fuerte
++m Corre al sepulcro
+Llegas con las mujeres, cuando todavía está oscuro. Toca «Al tercer **día**».
+>sim tres sepulcro
 :v 🌅 Resurrección = volver a la vida para nunca más morir; ☁️ Ascensión = Jesús sube al Cielo; 🎉 Pascua = la fiesta más grande de los cristianos
 #pc22
 =1
@@ -267,6 +276,9 @@ Cabe adentro de un parque grande. Ahí está la **Basílica de San Pedro**, cons
 >dialogo l: Padre, ¿usted no tiene hijos?|pr: Tengo muchísimos: todos los de la parroquia. Por eso me dicen **padre**.
 + ¿Y yo qué misión tengo?
 >pares 🏫 En la escuela=🤝 defiendo al que molestan|🏠 En casa=🧹 ayudo con alegría|⚽ En el juego=✅ no hago trampa|📱 En las pantallas=🗣️ no me burlo de nadie
++m La casa del Papa
+Busca el **balcón**, la ventana y la chimenea del humo blanco.
+>sim tres sanpedro
 :v ⛪ diócesis = conjunto de parroquias que cuida un obispo; 🔑 sucesor = quien ocupa el lugar de otro; 🙏 laico = cristiano que vive su fe en la familia y el trabajo
 #pc25
 =1
@@ -619,6 +631,9 @@ Todavía no tienes que saberlo. Solo pregúntale de vez en cuando: «Jesús, ¿q
 + La Misa es el Calvario y es la mesa
 >tabla ✝️ Es sacrificio|🍞 Es banquete||Jesús se ofrece al Padre por nosotros, como en la cruz|Jesús nos da de comer su Cuerpo||Por eso hay un altar|Por eso hay una mesa con mantel||Yo ofrezco mi semana, lo bueno y lo difícil|Yo recibo fuerza
 No es que Jesús muera otra vez: es el **mismo** sacrificio, que se hace presente hoy.
++m Conoce el lugar
+Antes de la Misa, conoce la **casa**. ¿Dónde está el sagrario?
+>sim tres iglesia
 =2
 + Mi mapa de la Misa
 >flujo 🚶 Llegamos: canto, cruz y perdón|👂 Dios nos habla: lecturas, salmo y Evangelio|🗣️ Le contestamos: Credo y peticiones|🍞 Llevamos pan y vino|🔔 ¡Consagración!: Jesús está aquí|🙌 Padre Nuestro y la paz|✝️ Comunión|📣 «Pueden ir en paz»: ¡a vivirlo!

@@ -132,6 +132,9 @@ En Siena, el 21 de junio a mediodía, el Sol se veía en el fondo de un pozo. Es
 490 a. C. Los persas desembarcan en **Maratón**. Atenas manda a **Filípides** a pedir ayuda a Esparta: 240 kilómetros en dos días. ¡A pie! Los atenienses ganaron casi solos, siendo muchos menos. La leyenda agrega que un mensajero corrió de Maratón a Atenas, gritó «¡**Vencimos**!» y cayó. Por eso la carrera más dura de las Olimpiadas mide 42 kilómetros.
 + Hablas griego y no lo sabías
 >parejas =¿Qué quiere decir?|📞 Teléfono=Voz de lejos|🦛 Hipopótamo=Caballo de río|🗳️ Democracia=Poder del pueblo|✝️ Evangelio=Buena noticia|💭 Filosofía=Amor a la sabiduría
++m Sube a la Acrópolis
+Quítale el **techo** y busca a Atenea.
+>sim tres partenon
 +h El reloj que gotea
 >prueba 🥤 un vaso de plástico, 📌 un alfiler, 🫙 un frasco, ⏱️ reloj|Con ayuda, haz un hoyito en el fondo del vaso.|Ponlo sobre el frasco, llénalo y mide cuánto tarda en vaciarse.|Hagan una **asamblea** familiar: ¿a dónde vamos el domingo?|Cada quien habla lo que dure el agua. Ni una gota más.||¿Qué pasó con los que hablan mucho?||Aprendieron a decirlo en **corto**. Y los callados tuvieron su turno completo. En Atenas usaban este reloj en los juicios: la **clepsidra**, «ladrona de agua». Al rico y al pobre les tocaba la misma.
 :v 🏛️ polis = ciudad que es un país; 🗳️ democracia = gobierno del pueblo; 💭 filosofía = amor a la sabiduría; ⏳ clepsidra = reloj de agua
@@ -159,6 +162,9 @@ Año 404. El emperador ya es cristiano, pero en la arena de Roma todavía pelean
 ? ¿Y Aelia, su hermana? | Aprendía a leer, a hilar y a llevar la casa. La casaban a los **catorce**. A Félix, el esclavo, nadie le preguntaba nada.
 +m Un puente sin pegamento
 >sim arcos
++m El Coliseo, hoy y antes
+Míralo recién estrenado, con sus **velas** de barco.
+>sim tres coliseo
 +h El camino que no se encharca
 >prueba 🫙 dos cajas o frascos transparentes, 🪨 piedras y grava, 🏖️ arena, 💧 agua|Frasco A: pura tierra apretada.|Frasco B: como los romanos: piedras, grava, arena y encima piedritas planas.|Échales la **misma** agua a los dos.|Píquenlos con el dedo.||¿En cuál se hizo lodo?||En el **A**. En el B el agua bajó entre las piedras y la superficie quedó firme. Los romanos no pelearon contra la lluvia: le hicieron un **camino** a ella también.
 :v 🏛️ república = gobierno sin rey, con leyes; 👑 emperador = el que manda en muchos pueblos; 📜 edicto = orden escrita del gobernante; 🛣️ calzada = camino de piedra
@@ -186,6 +192,9 @@ En las ciudades, cada oficio tenía su **gremio**.
 Una catedral tardaba cien o doscientos años. El que puso la primera piedra sabía que moriría sin ver el techo. Arriba, donde **nadie** mira, hay ángeles tallados con todo cuidado. Cuentan que a un tallador le preguntaron por qué se esmeraba en algo que nadie vería. «Dios lo ve».
 +m Pinta la luz
 >sim vitral rosa
++m Defiende el castillo
+Sube el **puente**. ¿Qué te falta para aguantar tres meses?
+>sim tres castillo
 +h ¿Cuánto cuesta una Biblia?
 >prueba 📄 una hoja buena, 🖋️ pluma, 📖 Biblia, ⏱️ reloj|Copia **un** versículo con tu mejor letra. La primera, enorme y adornada.|Mide el tiempo.|La Biblia tiene unos 31 000 versículos. Multiplica.|Divide entre 60 y luego entre 8 horas de trabajo.||¿Cuántos días tardarías?||Si hiciste tres minutos, son 1 550 horas: **casi doscientos días** sin descansar. Por eso una Biblia valía lo que una casa… y la encadenaban al escritorio. No para esconderla: para que **todos** pudieran leerla.
 :v 🏰 feudo = tierra que un señor da a otro; 🤝 vasallo = quien jura servir a un señor; 🔨 gremio = grupo de un mismo oficio; ⛪ gótico = estilo de catedrales altas y llenas de luz
@@ -328,6 +337,9 @@ Luego el Papa le pidió pintar el techo de la **Capilla Sixtina**. «Soy esculto
 >sim viaje gama
 +p ¿El hombre en el centro?
 El Renacimiento volvió a mirar al ser humano: su cuerpo, su mente, su libertad. Eso es el **humanismo**. Algunos se marearon y pensaron: «Entonces ya no hace falta Dios». Otros, como **Fra Angélico**, rezaban antes de tomar el pincel. ¿Quién tenía razón? Mira el techo de la Sixtina: el hombre es bellísimo… porque **Alguien** le está dando la vida con un dedo.
++m Así se cruzaba el océano
+Mira las tres velas: dos para correr y una para **esquivar** el viento.
+>sim tres carabela
 +h ¿Eres un cuadrado?
 >prueba 📏 cinta de medir, 📝 papel, 👨‍👩‍👧 toda la familia, 🧮 calculadora|Mide a cada quien de la cabeza a los pies.|Mide sus brazos **abiertos**, de punta a punta.|Mide el pie y el antebrazo, del codo a la muñeca.|Anota todo en una tabla.||¿Qué se parece?||La altura y los brazos abiertos son casi **iguales**: cabes en un cuadrado. Y tu pie mide lo que tu antebrazo. Leonardo lo dibujó en 1490. No lo inventó él: lo leyó en un libro romano… y fue a **comprobarlo** con una cinta.
 :v 🎨 renacimiento = volver a nacer; 💰 mecenas = quien paga a los artistas; 📐 perspectiva = dibujar lo lejano más chico; 🧍🏽 humanismo = poner atención en el ser humano

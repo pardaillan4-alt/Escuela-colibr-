@@ -948,6 +948,9 @@ En 1999, una nave llegó a **Marte**… y se destruyó. ¿Qué pasó? Un equipo 
 ! Si duplico los tres lados, el volumen se duplica | 2 × 2 × 2 = 8: ¡cabe **ocho** veces más! Compruébalo con cubos de azúcar.
 +p ¿Cómo mido una piedra?
 No tiene largo ni ancho parejos. **Arquímedes** lo resolvió en la tina: métela en agua. Lo que **sube** el agua es su volumen. Cuentan que salió corriendo y gritando: «¡**Eureka**!», que en griego es «¡Lo encontré!».
++m ¿Cuántos conos llenan un cilindro?
+Di tu número **antes** de tocar el botón.
+>sim tres vaciar
 +h ¡Eureka en la cocina!
 >prueba 🥛 una taza medidora con ml, 💧 agua, 🥔 una papa chica, 🪨 una piedra|Pon **300 ml** de agua.|Mete la papa hasta que se hunda. ¿A cuánto subió?|Resta: eso mide la papa en **cm³**.|Hazlo con la piedra y con un huevo.||¿Cuál es más grande: la papa o la piedra?||El agua no se equivoca: cada mililitro que subió es un **centímetro cúbico**. Acabas de medir algo que no tiene fórmula.
 :v 📦 volumen = el espacio que ocupa; 🥛 capacidad = lo que le cabe; ⚖️ libra = 454 gramos; 📏 pulgada = 2.54 centímetros
@@ -978,6 +981,9 @@ Pon sal en papel negro y mírala con lupa. ¡Cubos perfectos hechos por nadie…
 ? Un cuerpo tiene 6 caras y 8 vértices. ¿Cuántas aristas? | 6 + 8 − 2 = **12**.
 +o Rueda, pero no es esfera
 ! El cilindro es un poliedro | Los poliedros solo tienen caras **planas**. El cilindro tiene una curva: es un cuerpo **redondo**.
++m Solo hay cinco
+Separa las caras del **dodecaedro** y cuéntalas.
+>sim tres poliedros
 +h El dado que hiciste tú
 >prueba 📄 cartulina, 📏 regla, ✂️ tijeras, 🩹 pegamento|Dibuja una **cruz** de seis cuadrados de 5 cm, con pestañas.|Antes de armarlo, escribe los números: las caras **opuestas** deben sumar **7**.|Ármalo y tíralo 30 veces.|Anota cuántas veces salió cada número.||¿Salió parejo?||Si algún número sale mucho más, tu dado está **cargado**: una cara pesa más por el pegamento. ¡Los dados honestos son difíciles de hacer!
 :v 💎 poliedro = cuerpo de caras planas; ⭐ poliedro regular = todas sus caras iguales; 🥫 cuerpo redondo = tiene una cara curva; 📄 desarrollo plano = la plantilla para armarlo

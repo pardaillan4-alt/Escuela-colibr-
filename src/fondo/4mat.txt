@@ -617,6 +617,9 @@ Hay **once** plantillas distintas que sí arman un cubo. ¿Encuentras otra?
 >antes Prisma: 📦 **Dos** bases iguales|🧱 Sus lados son **rectángulos**|⬛ Arriba es igual que abajo || Pirámide: 🔺 **Una** sola base|📐 Sus lados son **triángulos**|📍 Todo se junta en una punta
 +p ¿Por qué las latas son redondas y las cajas no?
 Las cajas embonan sin dejar huecos: caben más en el camión. Pero las latas aguantan mejor la **presión**, no tienen esquinas que se golpeen y gastan menos metal. Cada forma tiene su razón. Las abejas también lo saben: escogieron el **hexágono**.
++m Tres sombras
+Antes de tocar «De lado», **imagínala** y dibújala.
+>sim tres vistas
 +h Construye con bombones
 >prueba 🍡 malvaviscos chicos o bolitas de plastilina, 🥢 palillos sin punta, 📄 papel|Los malvaviscos son **vértices**; los palillos, **aristas**.|Arma un cubo. ¿Cuántos de cada uno usaste?|Arma una pirámide cuadrada.|Inventa un cuerpo y cuenta sus caras.|Comprueba: caras + vértices − aristas.||¿Te dio 2?||¡Claro! Y si no, contaste mal una cara (casi siempre se olvida la de **abajo**). Euler nunca falla.
 :v ⬜ cara = parte plana; 📏 arista = orilla donde se juntan dos caras; 📍 vértice = esquina; 📄 desarrollo plano = el cuerpo desarmado

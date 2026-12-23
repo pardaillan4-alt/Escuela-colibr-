@@ -271,6 +271,9 @@ Dios siempre escucha. A veces cura el cuerpo. A veces da **fuerza** y paz, que t
 Sí. En **Lourdes** han pasado miles de curaciones. Un grupo de médicos las estudia durante años. Solo si no hay ninguna explicación, el obispo dice: «Es un milagro».
 >flujo 🙏 Alguien se cura de golpe|🩺 Muchos doctores lo revisan|⏳ Esperan años, por si regresa la enfermedad|📋 Nadie puede explicarlo|⛪ La Iglesia lo reconoce
 De más de siete mil casos, la Iglesia ha reconocido unos **setenta**. ¡Es muy cuidadosa!
++m Dentro de la barca
+Los que gritaban eran **pescadores**. Toca el botón y mira la cara del lago.
+>sim tres tormenta
 +h Cazador de milagros
 >prueba 📓 una libreta, ✏️ lápiz, 📅 una semana|Cada noche escribe algo que te asombró.|Puede ser un amanecer, un perdón, un bebé.|Al final de la semana léelos todos.||¿Cuántos juntaste?||Un milagro grande pasa pocas veces. Pero Dios **sostiene** el mundo a cada segundo. Que tu corazón lata también es regalo suyo.
 :v ✨ signo = señal que apunta a algo más grande; 🏺 tinaja = olla muy grande de barro; 🛏️ paralítico = que no puede mover las piernas; 🤒 leproso = enfermo de la piel al que nadie quería acercarse
@@ -392,6 +395,9 @@ Abrió el camino de México a **Zacatecas**. Se hizo rico, lo regaló todo y a l
 +m A pie desde el mar
 Doce frailes caminaron de la costa a la capital. Acompáñalos:
 >sim viaje frailes
++m El cerro del Tepeyac
+Mueve los **encuentros**, uno por uno. ¿En cuál baja ella del cerro?
+>sim tres tepeyac
 +h Un Padre Nuestro en dibujos
 >prueba 📄 una tira larga de papel, 🖍️ colores|Dobla la tira como acordeón.|Dibuja en cada pedazo una frase: un papá y una nube para «Padre nuestro que estás en el cielo».|Un pan para «danos hoy nuestro pan».|No escribas **ni una** letra.|Enséñaselo a alguien y que lo rece siguiendo los dibujos.||¿Lo pudo rezar?||Así aprendieron a rezar miles de niños indígenas hace quinientos años. ¡Hiciste un **catecismo** de verdad!
 :v 🌍 evangelizar = llevar la buena noticia de Jesús; ⛪ capilla abierta = altar al aire libre; 📖 catecismo = libro que explica la fe; 🎭 pastorela = obra de teatro sobre los pastores de Belén

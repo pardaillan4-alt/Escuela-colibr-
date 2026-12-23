@@ -183,6 +183,9 @@ Al salir, Dios puso un **arcoíris** en el cielo: «Nunca más habrá un diluvio
 + Cuando veas un arcoíris…
 Acuérdate de que es la firma de Dios en el cielo. Un arcoíris sale cuando el sol brilla **mientras todavía llueve**. Así es la vida: aunque haya problemas, Dios está ahí.
 ! Obedezco solo si entiendo por qué. | Noé obedeció porque **confiaba**. A veces primero obedecemos a papá y mamá y luego entendemos.
++m Súbete al arca
+Mueve los **días** con tu dedo. ¿Cuándo empieza a flotar?
+>sim tres arcanoe
 :v ⛵ arca = barco muy grande y cerrado; 🌊 diluvio = lluvia enorme que inunda todo; 🤝 alianza = promesa de amor entre Dios y las personas
 #r17
 =1
@@ -240,6 +243,9 @@ Caminaron **cuarenta años**. Dios nunca los dejó solos:
 >pares 🍞 Tenían hambre=❄️ Dios mandó maná, un pan del cielo|💧 Tenían sed=🪨 salió agua de una roca|☁️ No sabían el camino=🔥 una nube de día y fuego de noche los guiaban|❓ No sabían cómo vivir=📜 les dio los Diez Mandamientos
 +p ¿Qué tiene que ver conmigo?
 >tabla 🏜️ El pueblo de Israel|🧒 Yo||Era esclavo de: el faraón|el pecado||Pasó por: el mar|el agua del Bautismo||Comió: maná|a Jesús en la Eucaristía||Iba hacia: la Tierra Prometida|el Cielo
++m Abre el mar
+Extiende la vara, como Moisés. Luego gira el dibujo: ¿ves los **peces** en el muro de agua?
+>sim tres marrojo
 :v ⛓️ esclavitud = no ser libre; 🍞 maná = pan que Dios mandó del cielo; 📜 mandamientos = las diez reglas de amor que Dios dio a Moisés; 🌾 Pascua = «paso»: cuando Dios pasó liberando a su pueblo
 #r20
 =1
@@ -322,6 +328,9 @@ María es **una sola**. Tiene muchos nombres porque se ha aparecido en distintos
 =1
 + La corona de Adviento
 >lista 🕯️ Primera vela, morada: la esperanza. ¡Jesús viene!|🕯️ Segunda vela, morada: la conversión. Limpio mi corazón|🕯️ Tercera vela, rosa: la alegría. ¡Ya falta poco!|🕯️ Cuarta vela, morada: el amor. Como María esperó a Jesús|⭕ La corona es un círculo: porque Dios no tiene principio ni fin
++m El portal de Belén
+Acércate despacito. El Niño está **dormido**.
+>sim tres belen
 =2
 + El viaje a Belén
 El emperador quería contar a toda la gente, y cada quien tenía que ir al pueblo de su familia. José era de **Belén**, así que tuvieron que ir, aunque María ya iba a tener a su bebé.
@@ -357,6 +366,9 @@ La fiesta se llama **Epifanía**, que quiere decir «se muestra»: Jesús se mue
 + La rosca de Reyes
 >partes ⭕ La rosca|Redonda, sin principio ni fin: como el amor de Dios|Frutas de colores: las joyas de las coronas|El muñequito escondido: el Niño Jesús, a quien escondieron de Herodes|A quien le sale: ¡invita los tamales el 2 de febrero!
 ? ¿Y yo qué estrella sigo? | Todo lo que te acerca a Jesús es tu estrella: tus papás, la Biblia, la Misa, un buen amigo.
++m ¡Ya vienen los Reyes!
+Toca la **corona** y mira quién llega.
+>sim tres belen
 :v 💨 incienso = resina que se quema y perfuma, se usa para alabar a Dios; 🌟 Epifanía = fiesta en que Jesús se muestra a todos los pueblos; 🙇 adorar = reconocer que solo Dios es Dios
 #r24
 ~1 Un niño como tú
@@ -421,6 +433,9 @@ Tener miedo no es malo. Lo importante es **a quién le hablas** cuando tienes mi
 + La barca es la Iglesia
 Desde hace dos mil años, la Iglesia es como esa barca. Ha pasado muchas tormentas y **no se ha hundido**, porque Jesús va adentro.
 >cita No tengan miedo | Jesús lo dijo muchas veces a sus amigos
++m Despierta a Jesús
+¡Qué olas! Toca el botón cuando ya no **aguantes**.
+>sim tres tormenta
 :v ⛵ barca = barco pequeño de los pescadores; 🌊 lago de Galilea = lago grande donde Jesús pasó mucho tiempo; 😌 confianza = estar tranquilo porque alguien me cuida
 #r26
 =1
@@ -484,6 +499,9 @@ Por eso la cruz, que era algo horrible, para nosotros es la señal del **amor**.
 + ¿Y a mí qué me toca?
 Como Jesús venció a la muerte, **tú también** vas a vivir para siempre con Él si lo quieres. Por eso los cristianos no tenemos miedo a la muerte.
 >pares 🥚 Cascarón roto=🪨 el sepulcro vacío|🕯️ Cirio encendido=☀️ Jesús es la luz|🔔 Campanas=🎉 ¡aleluya, está vivo!|🐣 Pollito que nace=🌱 vida nueva
++m Al tercer día
+Primero mira el viernes: todo oscuro. Después toca el **sol**.
+>sim tres sepulcro
 :v 🪨 sepulcro = cueva donde ponían a los muertos; ✨ resucitar = volver a la vida para nunca más morir; 🎉 aleluya = «¡alaben a Dios!»; 🌅 Pascua = la fiesta de la Resurrección
 #r9
 =1
@@ -528,6 +546,9 @@ Los santos están vivos con Dios. Cuando les pides algo, ellos **rezan por ti**.
 + Un paseo por el templo
 Imagina que entramos juntos. Vamos despacito:
 >flujo 🚪 La puerta: atrás se queda el ruido|💧 Agua bendita: me persigno y recuerdo mi Bautismo|🪑 Las bancas: aquí se sienta la familia de Dios|📖 El ambón: desde ahí se lee la Palabra|🍞 El altar: ahí Jesús se hace presente en la Misa|🏮 El Sagrario: ¡ahí está Jesús!
++m Entra a la iglesia
+Toca los números. ¿Tu parroquia tiene **todo** esto?
+>sim tres iglesia
 =2
 + Mi cuerpo también reza
 Cada postura quiere decir algo. No nos paramos y nos sentamos nomás porque sí.

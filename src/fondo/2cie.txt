@@ -27,6 +27,9 @@ Estos tres amigos tienen **siete años**. Ninguno está mal: cada cuerpo tiene s
 La forma de un hueso depende de su trabajo.
 >tabla 🦴 Forma|📍 Dónde|🎯 Para qué||largos|brazos y piernas|movernos lejos||planos|cráneo y costillas|proteger como escudo||cortos|muñeca y tobillo|movimientos finos
 * El hueso más chiquito está adentro de tu oído: se llama **estribo** y es como un grano de arroz. El más largo es el **fémur**, en tu muslo.
++m Tu esqueleto en 3D
+Toca un hueso y luego búscalo en tu **cuerpo**.
+>sim tres esqueleto
 + Un hueso por dentro
 Los huesos no son piedras: están **vivos**. Mira lo que hay adentro.
 >esquema hueso
@@ -101,6 +104,9 @@ Por eso, con gripa, la comida no sabe a nada.
 Cubre todo tu cuerpo. En las puntas de los dedos siente muchísimo; en la espalda, poquito.
 >esquema piel 1,2,3,5,6
 =2 >tabla ✅ Sí|🚫 No||Ojos: descansar cada rato y ver a lo lejos|pegarme a la pantalla o mirar al Sol||Oídos: volumen bajo|meter hisopos o lápices||Nariz: sonarme suave|meter objetos||Lengua: soplar a la sopa|comer hirviendo||Piel: bloqueador y sombrero|tallarme si pica
++m Adentro de tu ojo
+El árbol entra… ¡y llega de **cabeza**!
+>sim tres ojo
 +h ¿Uno o dos puntos?
 >prueba 📎 un clip abierto con dos puntas, 🙈 los ojos cerrados|Dobla el clip para que las puntas queden a un dedo de distancia.|Toca suavecito la yema de su dedo: ¿siente una punta o dos?|Haz lo mismo en el brazo y en la espalda.|Cambien de lugar.||En el dedo siente dos. En la espalda, ¡solo una!||En los dedos hay muchísimos sensores juntitos; en la espalda están muy separados.
 :v 👁️ pupila = hoyito negro por donde entra la luz; 🥁 tímpano = telita del oído que vibra; 🧠 cerebro = recibe los mensajes y los entiende; 🌀 ilusión = cuando el cerebro ve algo que no es así
@@ -214,6 +220,9 @@ Parece una piedrita, pero adentro duerme una **plantita** con su lonchera.
 +p ¿Cómo sabe la raíz que debe ir hacia abajo?
 Aunque siembres la semilla de cabeza, la raíz da la vuelta y baja. La planta siente la **fuerza de la Tierra**, la misma que hace caer una pelota.
 >antes Semilla de cabeza: 🙃 La raíz sale hacia arriba || Unos días después: ⬇️ La raíz se dobla y baja|⬆️ El tallo se dobla y sube
++m Asómate a la flor
+Busca los puntitos blancos del centro: ahí nacen las **semillas**.
+>sim tres flor
 +h Cuatro frijoles detectives
 >prueba 🫘 cuatro frijoles, 🥛 cuatro vasos, ☁️ algodón, 💧 agua|Vaso 1: algodón mojado y con luz.|Vaso 2: algodón **seco** y con luz.|Vaso 3: mojado, dentro de un clóset oscuro.|Vaso 4: lleno de agua hasta arriba.|Observa una semana y anota.||El 1 crece verde. El 2 no hace nada. El 3 crece larguísimo y pálido. El 4 se pudre.||La semilla necesita **agua y aire** para despertar. Después, para ponerse verde y fuerte, necesita **luz**.
 :v 🌱 germinar = cuando la semilla despierta y brota; 🐝 polen = polvito que ayuda a hacer semillas; 🌿 tallo = tubo que sostiene y sube el agua; 🌰 semilla = plantita dormida con su comida
@@ -491,6 +500,9 @@ La lluvia arranca un poquitito de sal de las piedras y el río la lleva al mar. 
 De cada **100** gotas de agua de la Tierra, solo unas 3 son dulces, y casi todas están congeladas.
 >pastel 🌊 Salada 97|💧 Dulce 3
 Por eso hay que cuidarla tanto.
++m Una montaña con fuego
+Sube la **presión** y aléjate.
+>sim tres volcan
 +h Montañas de plastilina
 >prueba 🟤 plastilina o masa, 🍽️ una charola, 💧 agua|Haz montañas, un valle, una llanura y un lago.|Con un gotero deja caer agua en la punta más alta.|¿Por dónde corre?|Marca el camino con un palito.||El agua siempre baja y busca el camino más fácil.||Así se forman los ríos: el agua va cavando su propio camino.
 :v ⛰️ relieve = las formas del terreno; 🏞️ valle = tierra plana entre montañas; 🌾 llanura = terreno muy plano; 🌋 volcán = montaña por donde sale magma

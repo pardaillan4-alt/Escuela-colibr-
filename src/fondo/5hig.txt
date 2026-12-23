@@ -82,6 +82,9 @@ Cuando los veían morir **perdonando**, muchos romanos preguntaban: «¿Qué tie
 + ¿Todavía pasa?
 Sí. En el siglo XX hubo **más** mártires que en los tres primeros siglos. En varios países, hoy, ir a Misa es peligroso.
 ? ¿Qué puedo hacer yo? | Rezar por ellos, y no tener pena de **persignarme** en un restaurante.
++m El lugar de los mártires
+Hoy hay una **cruz** en la arena. Compara el Coliseo de hoy con el del año 80.
+>sim tres coliseo
 +h Un mensaje en la pared
 >prueba 🎨 plastilina o yeso, 🥢 un palito, 📄 papel|Aplana la plastilina: es tu lápida.|Graba tres símbolos: un pez, un **ancla** (esperanza) y una paloma con olivo (paz).|Agrega dos palabras como las de las catacumbas: «**En paz**».|Enséñasela a alguien sin explicar. ¿Adivina?||¿Por qué ponían dibujos y no discursos?||Porque muchos no sabían leer, y porque un dibujo **esconde** el secreto a los de afuera. En esas paredes casi no hay cruces ni tristeza: hay jardines, pájaros y banquetes.
 :v 🕯️ catacumba = cementerio bajo tierra; 🐟 ichthys = pez, en griego; ⚓ símbolo = dibujo que dice algo más; 🔥 persecución = cuando castigan a alguien por su fe
@@ -329,6 +332,9 @@ Escribió miles de páginas. Un día, después de Misa, dejó la pluma. «No pue
 Tomás decía que, mirando el mundo, la **razón** puede llegar hasta la puerta de Dios. Una pista:
 >flujo 🎳 Esta pieza la tumbó otra|🎳 Y a esa, otra|🎳 Y a esa, otra…|👆 Alguien tuvo que empujar la **primera**|✨ A ese «alguien», decía, todos lo llamamos Dios
 La fe pasa por esa puerta y descubre algo más: que ese Dios nos **ama**.
++m Entra por el rosetón
+Gírala. Luego mírala por dentro: tiene forma de **cruz**.
+>sim tres catedral
 +h Un arco sin pegamento
 >prueba 🧱 plastilina o papas, 🔪 cuchillo de plástico, 🥣 un tazón, 📏 regla|Haz nueve bloques iguales, como **rebanadas**: más angostos abajo que arriba.|Acomódalos sobre el tazón volteado.|Pon al final el de arriba: la **clave**.|Quita el tazón con cuidado.||¿Se cayó?||Si están bien cortados, ¡se sostiene **solo**! Cada piedra empuja a la de junto. Mientras más peso le pones arriba, más se aprieta. Así siguen de pie puentes romanos de hace dos mil años.
 :v 🗝️ clave = la piedra de hasta arriba del arco; 🦾 arbotante = brazo de piedra que detiene el muro; 🌹 rosetón = ventana redonda de colores; 🎓 universidad = comunidad de maestros y alumnos

@@ -61,6 +61,9 @@ Así es la Tierra por dentro: una cáscara finísima, partida en unas quince pie
 >capas 🏔️ **Corteza**: 5 a 70 km|🟠 **Manto**: roca caliente que fluye como melcocha, 2 900 km|🟡 **Núcleo externo**: hierro líquido, 2 200 km|⚪ **Núcleo interno**: una bola sólida, tan caliente como la superficie del Sol
 ~2 Tres maneras de encontrarse
 >sim placas
++m ¿Sobre qué flotan las placas?
+Quítale un gajo a la Tierra. Las placas son pura **cáscara**.
+>sim tres capas
 + Debajo de tus pies
 >esquema subduccion
 +m Doscientos millones de años en un minuto

@@ -43,6 +43,9 @@ Un truco: la mano con la que haces la Señal de la Cruz es la **derecha**.
 + Mi cuerpo merece respeto
 Tu cuerpo es un regalo de Dios y es solo tuyo. Las partes que cubre el traje de baño son **íntimas**: solo mamá, papá o el doctor, con ellos presentes, pueden verlas para cuidarte.
 >flujo ✋ Digo «¡NO!»: fuerte y claro, si algo no me gusta|🏃 Me alejo: aunque sea alguien conocido|🗣️ Lo cuento: a mamá, papá o mi maestra. Nunca guardo ese secreto
++m ¡Que bailen tus huesos!
+Debajo de la piel tienes esto. Ponlo a **bailar**.
+>sim tres esqueleto
 +h El juego de «Simón dice»
 >prueba 👨‍👩‍👧 dos o más jugadores|Uno es Simón y da las órdenes: «Simón dice: toca tu codo derecho».|Los demás obedecen solo si la orden empieza con «Simón dice».|Usen partes difíciles: tobillo, muñeca, cadera, ceja, talón.||Al principio te equivocas, y luego lo haces sin pensar.||Tu cerebro va aprendiendo el nombre y el lugar de cada parte cada vez que juegas.
 :v 🫀 órgano = parte de adentro del cuerpo con un trabajo especial; 🦵 articulación = unión entre dos huesos donde el cuerpo se dobla; 👕 tronco = la parte del centro: pecho, panza y espalda
@@ -219,6 +222,9 @@ Los pueblos antiguos de México observaron con paciencia y descubrieron que esta
 + ¿Qué pasa si le falta algo?
 Una planta necesita cuatro cosas. Si le falta una, se nota:
 >causas 🌑 Sin luz: se pone amarilla|🏜️ Sin agua: se marchita|🌊 Con demasiada agua: se pudre la raíz >> 🥀 La planta se enferma >> 💧 La riego poquito y seguido|☀️ La pongo cerca de la ventana
++m Una flor por dentro
+Le quitamos dos pétalos. ¿A qué viene la **abeja**?
+>sim tres flor
 +h Haz germinar un frijol
 >prueba 🫘 un frijol, 🫙 un frasco, 🧻 algodón, 💧 agua|Moja el algodón y ponlo en el frasco.|Coloca el frijol entre el algodón y el vidrio, para que puedas verlo.|Ponlo cerca de una ventana y humedece el algodón cada día, sin encharcar.|Dibújalo cada mañana.||Como al tercer día sale una colita blanca: es la raíz. Después sale el tallo y, en más o menos una semana, las hojas.||La semilla guarda comida para empezar a crecer. La raíz siempre sale primero, porque lo primero que necesita es agua.
 :v 🌱 germinar = cuando la semilla despierta y le sale una raíz; 🌽 milpa = campo donde crecen juntos maíz, frijol y calabaza; 💨 oxígeno = la parte del aire que necesitamos para respirar
@@ -410,6 +416,9 @@ De esos tres vasos, casi todo está congelado en los polos. ¡Nos queda apenas u
 Una llave que gotea parece poca cosa. Pero gota a gota, en un día puede llenar **dos garrafones**.
 >flujo 💧 Una gota|🥤 Un vaso|🪣 Una cubeta|🫙 Dos garrafones
 ? ¿Se puede tomar agua de la llave? | Mejor no. Bebe agua hervida, de garrafón o filtrada, para que no te dé dolor de panza.
++m El viaje de una gota
+Síguela: sube, se vuelve **nube**, cae y regresa.
+>sim tres agua
 +h Atrapa la lluvia escondida
 >prueba 🥣 un tazón con agua, 🎞️ plástico para envolver, 🥛 un vaso chico, 🪨 una piedrita|Pon el vaso vacío dentro del tazón con agua.|Tapa el tazón con el plástico y pon la piedrita en medio, sobre el vaso.|Déjalo al sol unas horas.||¡Aparecen gotas en el plástico y caen dentro del vaso!||El Sol evaporó el agua, el vapor chocó con el plástico, se enfrió y se hizo gotas: es una lluvia en chiquito.
 +m El viaje de una gota

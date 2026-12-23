@@ -220,6 +220,9 @@ En **Chichén Itzá**, dos veces al año, al ponerse el Sol, la sombra dibuja en
 + Lo que nos dejaron
 >tarjetas 🌽 El maíz|🍫 El chocolate|🥑 Palabras: aguacate, papalote, cuate|📅 Un calendario muy exacto|🌿 Plantas que curan|🏺 Artesanías
 ! Los pueblos antiguos ya no existen. | Sus nietos siguen aquí. Más de siete millones de mexicanos hablan hoy una **lengua indígena**.
++m La serpiente de luz
+Los mayas la hicieron con pura sombra. Mueve la **hora** hasta que aparezca.
+>sim tres chichen
 +h Construye tu pirámide
 >prueba 🧊 terrones de azúcar, cajas de cerillos vacías o bloques|Haz la base con 25 piezas: 5 por lado.|Encima pon 16, luego 9, luego 4 y arriba 1.|Ponle su escalera de cartón.|¿Cuántas piezas usaste?||25 + 16 + 9 + 4 + 1 son **55**.||Una base ancha y una punta chica hacen que la pirámide no se caiga ni con temblores.
 :v 🔺 pirámide = construcción ancha abajo y angosta arriba; ⭐ astrónomo = quien estudia el cielo; 📅 calendario = manera de contar los días; 🗿 cabeza colosal = escultura gigante de los olmecas
@@ -244,6 +247,9 @@ Todos los niños iban a la escuela, ricos y pobres. En esa época, ¡casi en nin
 No. Eran un pueblo muy inteligente, pero también hacían **guerras** y ofrecían **sacrificios humanos** a sus dioses. Todavía no conocían a Jesús, que ya había dado su vida por todos.
 >sino =Algo admirable/Algo muy triste|🌽 Las chinampas|🏫 Escuela para todos|🏙️ Una ciudad limpísima||⚔️ Guerras para tener prisioneros|💔 Sacrificios humanos
 De cada pueblo se aprende lo bueno y se reconoce lo malo.
++m Una ciudad sobre el agua
+Gírala. Busca las **canoas**, las chinampas y los dos volcanes.
+>sim tres tenochtitlan
 +h Escribe un códice
 >prueba 📄 una tira larga de papel, 🖍️ colores|Dobla la tira como acordeón.|Dibuja tu día sin usar **letras**: el Sol, un plato, unas huellas que caminan.|Usa huellitas de pies para decir «fui a…».|Que alguien trate de leerlo.||¡Se puede contar una historia con puros dibujos!||Los códices usaban dibujos y colores. Las huellas de pies querían decir «viaje».
 :v 🏝️ islote = isla muy pequeña; 📜 códice = libro antiguo hecho con dibujos; 🌽 chinampa = isla hecha a mano para sembrar; 🛣️ calzada = camino ancho sobre el agua
@@ -299,6 +305,9 @@ La tilma está hecha de fibra de maguey. Normalmente dura unos **veinte años**.
 Fue un indígena sencillo que caminaba kilómetros para ir a Misa. En 2002, san **Juan Pablo II** lo declaró santo, en la Basílica.
 >escena campo|in.reza@32=San Juan Diego|🌹@62,34|🌹@70,40|🌹@78,34
 Dios escogió al más humilde para la tarea más grande.
++m Cuatro días de diciembre
+Empieza el sábado 9 y termina el **martes 12**.
+>sim tres tepeyac
 +h Mi tilma
 >prueba 👕 una tela o papel de estraza, 🖍️ colores|Recorta una tilma de papel.|Dibuja adentro lo que hoy te da miedo o te preocupa.|Encima pega rosas de papel.|Reza un Ave María y dile: «Tú eres mi mamá».||La puedes poner junto a tu cama.||Ella nos sigue diciendo: «¿No estoy yo aquí?».
 :v 🧥 tilma = capa que usaban los indígenas; ⛰️ Tepeyac = cerro donde se apareció la Virgen; ⛪ Basílica = iglesia muy importante; 🌹 señal = prueba que pidió el obispo

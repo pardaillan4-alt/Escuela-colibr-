@@ -125,6 +125,9 @@ Dios quería que lo dejara por las buenas. El corazón **duro** del faraón traj
 El pueblo tenía el mar adelante y los soldados atrás. ¡No había salida! Moisés dijo: «No tengan miedo. El Señor **peleará** por ustedes».
 Cuando sientas que no hay salida, reza. Dios sabe abrir caminos donde no los hay.
 =4
++m Dos muros de agua
+Extiende la **vara** poco a poco. ¿Tú habrías cruzado?
+>sim tres marrojo
 +h Pan sin levadura
 >prueba 🌾 dos tazas de harina, 💧 media taza de agua, 🧂 una pizca de sal, 👩 un adulto|Mezcla todo y amasa.|Haz tortillitas delgadas.|El adulto las cuece en el comal, tres minutos por lado.|Cómanlas juntos y cuenten la historia de Moisés.||¡Queda plano y crujiente!||Los israelitas salieron tan rápido que no hubo tiempo de esperar a que el pan se esponjara.
 :v ⛓️ esclavo = persona sin libertad, obligada a trabajar; 🐑 Pascua = «paso»: Dios pasó y los salvó; 🌾 maná = pan que caía del cielo; 📜 mandamiento = lo que Dios nos pide para vivir bien
@@ -224,6 +227,9 @@ Tardaron **siete** años en construirlo. Usaron cedro, piedra y oro. Las piedras
 >tabla 🏛️ En el Templo|⛪ En tu parroquia||fuente para lavarse|agua bendita||altar de los sacrificios|altar de la Misa||candelabro siempre encendido|la lamparita roja||el Arca en el lugar santísimo|**Jesús** en el Sagrario
 + Un final triste
 De viejo, Salomón se rodeó de lujos y dejó de escuchar a Dios. Su reino se **dividió**. Empezar bien es bueno; **terminar** bien es mejor.
++m Quítale el techo al Templo
+Adentro hay dos cuartos y un **velo** grueso. ¿Qué hay detrás?
+>sim tres templo
 +h Pide sabiduría hoy
 >prueba 📝 tres situaciones difíciles, 🙏 un momento de oración|Escribe: «Dos amigos se pelearon y los dos quieren que les dé la razón».|Reza: «Señor, dame un corazón que sepa escuchar».|Piensa: ¿qué haría Salomón?|Platícalo con tus papás.||A veces la mejor respuesta es **escuchar a los dos**.||La sabiduría es un don del Espíritu Santo: se pide y se practica.
 :v 💡 sabiduría = saber vivir según Dios; 🏛️ Templo = casa de Dios en Jerusalén; ⚖️ juicio = decisión de quien tiene que ser justo; 🌲 cedro = árbol de madera fina
