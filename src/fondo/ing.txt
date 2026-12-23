@@ -2255,3 +2255,418 @@ Un día le preguntaron a Jesús por el campeón de todos los mandamientos: [[Whi
 +h Medallas en la casa
 >prueba círculos de cartón, listón, plumones|Piensa en lo mejor de cada persona de tu casa.|Hazle una medalla: [[The best listener]], [[The bravest dad]], [[The fastest dish-washer]].|Entrégalas en la cena, con aplausos.||Alguien la va a guardar en un cajón **toda la vida**.||Es fácil ver el peor defecto. Se necesita amor para encontrar el mejor don.
 :v 🥇 [[the winner]] = el ganador; 🤣 [[joke]] = chiste; 🫧 [[bubble]] = burbuja; 🏔️ [[the highest]] = el más alto (montes); 🧒🏽 [[the youngest]] = el más chico
+
+#en41
++c La noticia
+El puente del señor Kelly quedó terminado. Es precioso. Y eso quiere decir una cosa. Emma sale a la barda con la cara que uno pone cuando carga algo pesado: [[We're going to go home.]] A Irlanda. En **julio**.
+>escena barda|ek.triste@26="[[We're going to go home…]]"|l.triste@52|m.sorpresa@70|t.triste@88
+Nadie sabe qué decir. Jack se metió debajo de la cama y desde ahí grita: [[I'm not going to go!]]
+=1
+=2
++ Tres vagones para el futuro
+Para los **planes**, el inglés arma un trenecito. Es igual que en español: «voy **a** visitar».
+>vagones I=yo:q|am=voy:a|going to=a:e|visit=visitar:v|my cousins=a mis primos:c
+>vagones He=él:q|isn't=no va:n|going to=a:e|come out=salir:v
++m Haz la maleta
+>sim tres suitcase
++ ¿Cuándo?
+>tabla =Time words|En inglés|En español||[[tomorrow]]|mañana||[[in three days]]|en tres días||[[next week]]|la próxima semana||[[this summer]]|este verano||[[one day]]|algún día
++ Lo que se ve venir
+También sirve cuando ya tienes la **prueba** enfrente.
+>parejas ☁️ [[Look at those black clouds!]]=[[It's going to rain.]]|🍦 [[Your ice cream is very soft.]]=[[It's going to fall!]]|🥱 [[The baby is tired.]]=[[She's going to sleep.]]|🎂 [[There are six candles.]]=[[He's going to be six.]]
++m El plan
+>charla barda||l@26|ek@72||l: What are you going to miss?=¿Qué vas a extrañar?||ek.triste: Everything. The sun, the tamales… you.=Todo. El sol, los tamales… a ti.||l.piensa: We're going to have a party before you go.=Vamos a hacer una fiesta antes de que te vayas.||ek.feliz: With a piñata?=¿Con piñata?||l.feliz: With two! And is Jack going to come out?=¡Con dos! ¿Y Jack va a salir?||ek.duda: Only if there is cake.=Solo si hay pastel.
++ Arma la frase
+>arma We are going to paint the fence again.=Vamos a pintar la barda otra vez.|Are you going to write to me?=¿Me vas a escribir?|It isn't going to be easy.=No va a ser fácil.
++ Lo que se oye en las canciones
+[[I'm **gonna** miss you.]] ¿[[Gonna]]? Es [[going to]] dicho de volada. Lo vas a oír en canciones y películas. Se **oye**, pero en la escuela no se escribe.
+>boca ng|going=ir|packing=empacar|leaving=irse
++ Detective de lectura
+>pista en: What is Toño going to do?|Toño got up early on Saturday.|He is wearing old clothes.|+He has a brush and three cans of paint.|His grandfather is making coffee.||He has a brush and paint. He is going to paint the fence!
++o ¡Ojo!
+! [[I going to travel.]] | [[I**'m** going to travel.]]
+! [[She is going to goes.]] | [[She is going to **go**.]]
+! [[I go to visit you in July.]] | [[I**'m going to** visit you in July.]]
++e El Niño que también se mudó
+>cuento =Get up, Joseph!||noche|jo.dormido@36|an.senala@68::An angel speaks to Joseph in a dream. Get up! Herod is going to look for the child!=Un ángel le habla a José en un sueño. ¡Levántate! ¡Herodes va a buscar al niño!||judea|jo@24|🫏@50,62|vm@76::They are going to walk for many days. They don't know the road.=Van a caminar muchos días. No conocen el camino.||egipto|jo@28|vm@52|bb@66,50::They are going to live in Egypt. New language, new food, new neighbors.=Van a vivir en Egipto. Otro idioma, otra comida, otros vecinos.||hogar|jo.feliz@28|nj.feliz@52|vm.feliz@76::Some years later, they go home. And God was with them all the way.=Unos años después, vuelven a casa. Y Dios estuvo con ellos todo el camino.
++s Adiós y [[goodbye]]
+¿Sabes qué quiere decir «adiós»? **A Dios**. Es la mitad de «a Dios te encomiendo». Y [[goodbye]] esconde lo mismo, apachurrado por los siglos: [[**God be with ye**]], «Dios esté con ustedes». Dos idiomas, un solo secreto. Cuando dos amigos se despiden, los dos se quedan en las mismas **manos**.
++h Tres planes en el refrigerador
+>prueba una hoja, un calendario, un imán|Escribe tres planes con fecha: [[On Saturday, I'm going to call my grandpa.]]|Que uno sea para **alguien más**.|Pégalos donde todos los vean y tacha los que cumplas.||Un plan con fecha se cumple mucho más que un «un día de estos».||Los planes se hacen con lápiz: Dios también tiene los suyos.
+:v 🌉 [[to finish]] = terminar; 📦 [[to pack]] = empacar; 🏡 [[to move]] = mudarse; 💔 [[to miss]] = extrañar; 🎉 [[farewell party]] = fiesta de despedida
+
+#en42
++c El meñique
+Es el último sábado en la barda. Emma levanta el dedo chiquito: [[I will write every Sunday.]] Lucía lo engancha con el suyo: [[And I will answer.]]
+>escena barda|ek.saluda.feliz@32="[[I will write every Sunday.]]"|l.saluda.feliz@56="[[I will answer.]]"|jk.arriba@84,84
+Jack quiere el suyo por escrito y con testigos: [[I will never forget Monday.]] (La gata. No el día.) Monday bosteza. En su idioma, eso es un **sí**.
+=1
+=2
++ Una sola palabra para todos
+[[Will]] no cambia nunca. Ni s, ni nada. El futuro, por fin, es fácil.
+>vagones I=yo:q|will=(futuro):a|help=ayudar:v|you=a ti:c
+>vagones It=(nadie):q|won't=no va a:n|be=ser:v|easy=fácil:d
++ Se encoge al hablar
+>tabla =Así se oye|Completo|De volada||[[I will]]|[[I**'ll**]]||[[you will]]|[[you**'ll**]]||[[she will]]|[[she**'ll**]]||[[will not]]|[[**won't**]]
++ ¿Ya lo tenías planeado?
+>sino =[[going to]]: ya estaba en el plan/[[will]]: lo decides o lo prometes ahora|🧳 [[We're going to fly on Friday.]]|🎂 [[I'm going to be eleven.]]|📅 [[They're going to have a party.]]||📞 [[The phone! I'll get it.]]|🥵 [[You're hot? I'll open the window.]]|🤙🏽 [[I'll always be your friend.]]
++m El que siempre cumple
+>sim tres stars
++ De quizá a seguro
+>escala quizá>segurísimo|🤔 [[Maybe I'll go]]|🙂 [[I'll probably go]]|💪🏽 [[I'll definitely go]]
++m La máquina de promesas
+>frases I'll=Prometo;We'll=Prometemos / write every Sunday.=escribir cada domingo.;pray for you.=rezar por ti.;call on your birthday.=llamar en tu cumpleaños.;come and visit one day.=ir a visitarte un día.
++m Instrucciones para una gata
+>charla patio||jk@26|t@72||jk: Will you take care of Monday?=¿Vas a cuidar a Monday?||t: Yes, I will. I promise.=Sí. Te lo prometo.||jk.duda: Will you give her fish on Fridays?=¿Le darás pescado los viernes?||t.feliz: Every Friday.=Todos los viernes.||jk.triste: Will she forget me?=¿Se le va a olvidar quién soy?||t: No, she won't. I'll show her your photo.=No. Yo le voy a enseñar tu foto.
++ Antes de prometer, cuenta hasta diez
+>decide 🎟️ Le prometiste a Toño ir a su partido. Te invitan al cine a la misma hora|+[[I promised. I'll go to the movies another day.]] = Una promesa vale más **justo** cuando cuesta.|-No le dices nada y te vas al cine = Toño voltea a la tribuna todo el partido, buscándote.|Le hablas, le explicas y le preguntas = Si de verdad no puedes, se avisa antes, y de frente. Eso también es cumplir.
++ ¿Cómo suena?
+[[Won't]] suena «uóunt», con o. [[Want]] suena «uánt». ¡Cuidado, que dicen lo **contrario**!
+>oido won't=🚫 no lo haré/want=🙋🏽 querer|will=🔮 futuro/wheel=🎡 rueda
++ Detective de lectura
+>pista en: Will Mateo be on time for school?|It is seven forty-five.|School starts at eight, and it is ten minutes away.|+Mateo is still in his pajamas, and he can't find his shoes.|His mom is waiting at the door.||He is in his pajamas and he can't find his shoes. He'll probably be late!
++o ¡Ojo!
+! [[I will to help you.]] | [[I will help you.]] Sin [[to]].
+! [[She wills come.]] | [[She will come.]]
+! [[When you will arrive, call me.]] | [[When you arrive, call me.]] El futuro va una sola vez.
++e Dos hermanos y un campo
+>cuento =Yes, I will. No, I won't||trigal|vb.senala@24|jb.enojo@64::A father says to his first son: Work in the field today. The son says: No, I won't!=Un papá le dice a su primer hijo: Trabaja hoy en el campo. El hijo dice: ¡No, no iré!||trigal|jb.carga@50::Later, he is sorry. He goes to the field and he works all day.=Luego se arrepiente. Va al campo y trabaja todo el día.||trigal|vb.senala@24|hb.feliz@64::The father says the same to his second son. He says: Yes, father, I will!=El papá le dice lo mismo a su segundo hijo. Él dice: ¡Sí, padre, ya voy!||casa|hb.dormido@50::But he doesn't go. Now, tell me: which son did what his father wanted?=Pero no va. A ver, dime: ¿cuál de los dos hizo lo que quería su padre?
+Lo preguntó **Jesús**. Decir [[I will]] es fácil. Lo que cuenta son los pies.
++s La promesa que no tiene «quizá»
+En las bodas en inglés, cuando el padre pregunta, los novios contestan dos palabras: [[I do]], o [[I will]]. Con eso basta para toda la vida. Y la última frase de Jesús en el Evangelio de san Mateo es una promesa parecida: [[I am with you always, until the end of the age.]] «Yo estoy con ustedes **todos los días**, hasta el fin del mundo». No dice [[maybe]]. No dice [[probably]].
++h El frasco de las promesas
+>prueba un frasco, tiras de papel|Escribe tres promesas **chiquitas** que sí puedas cumplir esta semana: [[I'll set the table on Tuesday.]]|Mételas al frasco. Saca una cada dos días y cúmplela.|Las cumplidas pasan a otro frasco.||Ver cómo se llena el segundo da un gusto enorme.||El que cumple en lo chiquito es alguien en quien se puede **confiar**.
+:v 🤙🏽 [[pinky promise]] = promesa de meñique; 🧠 [[to forget]] = olvidar; 📝 [[in writing]] = por escrito; 🔮 [[future]] = futuro; 🤞🏽 [[to keep a promise]] = cumplir una promesa
+
+#en43
++c El reglamento de Jack
+El club de la barda va a seguir, aunque sea de lejos. Pero hace falta un **reglamento**. Jack ya trae el suyo, en tres hojas pegadas con cinta:
+>escena parque|jk.arriba@22,84="[[Rule number one!]]"|📜@38,30,60|t.duda@54|s.feliz@70|m.feliz@88
+[[Rule 1: You must give Jack your dessert. Rule 2: You mustn't laugh at Jack. Rule 3: See rule 1.]] Votación: cinco en contra, uno a favor.
+=1
+=2
++ Cuatro fuerzas
+>tabla =¿Qué tan fuerte?|Palabra|Quiere decir|Ejemplo||[[must]]|es obligatorio|[[You must wear a seatbelt.]]||[[mustn't]]|está prohibido|[[You mustn't play with fire.]]||[[should]]|es un consejo|[[You should drink water.]]||[[don't have to]]|no hace falta|[[You don't have to pay.]]
+Cuidado con las dos de «no»: [[you mustn't come]] es «no **debes** venir». [[You don't have to come]] es «no hace falta que vengas».
++ ¿Con cuánta fuerza?
+>clasifica =[[must]]/[[mustn't]]/[[should]]|🚦 [[stop at a red light]]=1|📱 [[use a phone at Mass]]=2|📚 [[read a little every day]]=3|💺 [[wear a seatbelt]]=1|🥊 [[hit people]]=2|😴 [[go to bed early]]=3
++ Letreros que mandan
+>memoria 🛑 stop=alto|🚭 no smoking=no fumar|🤫 silence=silencio|🚷 do not enter=no pasar|🚯 don't litter=no tires basura|🚸 children crossing=cruce de niños
++m Diez palabras en una montaña
+>sim tres commandments
++ El hilo del papalote
+¿Las reglas te quitan libertad? Pregúntale a un papalote.
+>antes [[With the string]]: 🪁 Sube y sube|🌬️ El viento lo levanta || [[Without the string]]: 📉 Se cae|🌳 Se atora en un árbol
+El hilo parece que lo detiene. Y es justo lo que lo hace **volar**. Los mandamientos son así.
++m En la alberca
+>charla parque||jk@26|en@74||jk.feliz: Can I run here?=¿Puedo correr aquí?||en: No. You mustn't run. The floor is wet.=No. No debes correr. El piso está mojado.||jk.duda: Must I wear this ugly hat?=¿Tengo que usar esta gorra tan fea?||en.feliz: Yes, you must. Everybody must.=Sí. Todos la usan.||jk.piensa: And do I have to know how to swim?=¿Y tengo que saber nadar?||en.senala: No, but you should stay near your dad.=No, pero deberías quedarte cerca de tu papá.
++ ¿Cómo suena?
+La primera **t** de [[mustn't]] es muda: «másent».
+>boca uh|must=deber|trust=confiar|come=venir
++ Detective de lectura
+>pista en: Where are you?|You must be quiet.|You mustn't eat or drink.|+You can take three books home, but you must bring them back in two weeks.|You should wash your hands first.||You can take three books home: you are in a library!
++o ¡Ojo!
+! [[You must to go.]] | [[You must go.]] Sin [[to]].
+! [[You don't must run.]] | [[You **mustn't** run.]]
+! [[He musts study.]] | [[He must study.]]
++e La mano en sábado
+>cuento =A good day to do good||hogar|je@30|hb.triste@56|vb.serio@84::It is the day of rest. Jesus sees a man with a bad hand.=Es el día de descanso. Jesús ve a un hombre con la mano enferma.||hogar|je@34|vb.enojo@60|hb.enojo@82::Some men say: You mustn't work today!=Algunos dicen: ¡Hoy no debes trabajar!||hogar|je.senala@34|vb.duda@66::Jesus asks: What should we do on God's day, good or bad?=Jesús pregunta: ¿Qué debemos hacer en el día de Dios, el bien o el mal?||hogar|je.saluda.feliz@34|hb.arriba.feliz@66::He heals the man's hand. The first rule is love.=Le cura la mano. La primera regla es el amor.
++s La regla de oro
+Cabe en un renglón y sirve para todo. La dijo Jesús en la montaña: [[Treat others the way you want them to treat you.]] «Traten a los demás como quieran que ellos los traten». Al final, el club escogió **esa**. Y nada más. Jack pidió agregar lo del postre. Le dijeron: «Ya está incluido: si quieres que te conviden, convida».
++h Las tres de la casa
+>prueba una cartulina, tu familia completa|Escojan entre todos **tres** reglas para la casa, en inglés.|A cada una pónganle su porqué: [[We must say sorry, because we love each other.]]|Fírmenla. También los papás.||Una regla con porqué se cumple mucho más que un «porque lo digo yo».||Las reglas cuidan lo que **amas**.
+:v 📜 [[rule]] = regla; 🗳️ [[to vote]] = votar; 💺 [[seatbelt]] = cinturón de seguridad; 🪁 [[string]] = hilo; ⚖️ [[fair]] = justo
+
+#en44
++c Se perdió un pelirrojo
+Última salida juntos: el bosque de Chapultepec, un domingo, lleno a reventar. Compran globos. Se dan la vuelta. Y Jack **no está**.
+>escena parque|ek.triste@24="[[He has red hair and freckles!]]"|po.piensa@50|yk.triste@78
+Emma corre con un policía. Le tiemblan las piernas, pero las palabras salen: [[He's six. He has red hair and freckles. He's wearing a green dinosaur T-shirt.]] El policía lo repite por radio. **Cuatro minutos**. Ahí está, sentadito junto a una estatua, sin moverse, como le enseñó su mamá: [[You were lost]], les dice. [[I was here.]]
+=1
+=2
+=3
+=4
++ Si un día te pasa a ti
+>lista 🗿 **Quédate quieto**. Es más fácil encontrar a alguien que no se mueve|👮🏽 Pide ayuda a un policía, a quien atiende un puesto o a una mamá con niños|📞 Di tu nombre completo y el teléfono de tus papás|🙅🏽 No te vayas con **nadie**, aunque prometa llevarte con ellos
+En inglés: [[I'm lost. Can you call my mom, please?]]
++m Arma una cara
+>sim tres looks
++ Tres preguntas que se confunden
+>tabla =Se parecen, pero no|Pregunta|Quiere saber…|Contestas||[[What does he **look like**?]]|cómo es por fuera|[[He has red hair.]]||[[What is he **like**?]]|cómo es por dentro|[[He's funny and brave.]]||[[**How** is he?]]|cómo está hoy|[[He's fine, thanks!]]
++ ¿Tiene, es o trae?
+>clasifica =[[He has]]/[[He is]]/[[He's wearing]]|👩🏻‍🦰 [[red hair]]=1|📏 [[tall]]=2|🧢 [[a cap]]=3|🟤 [[freckles]]=1|🦁 [[brave]]=2|👓 [[glasses]]=3
++ Los adjetivos se forman
+Si hay varios, hacen fila: primero el **tamaño**, luego la **forma**, al final el **color**.
+>vagones She=ella:q|has=tiene:v|long=largo:d|curly=chino:d|black=negro:d|hair=cabello:c
+Y todos **antes** de la cosa. Nunca después.
++m El reporte
+>charla parque||po@26|ek@74||po: Don't worry. What's his name?=No te preocupes. ¿Cómo se llama?||ek.triste: Jack Kelly. He's my little brother.=Jack Kelly. Es mi hermanito.||po.piensa: What does he look like?=¿Cómo es?||ek: He's short. He has red hair and freckles.=Es bajito. Tiene el pelo rojo y pecas.||po.idea: Is he wearing a dinosaur T-shirt?=¿Trae una playera de dinosaurio?||ek.sorpresa.feliz: Yes! Did you find him?=¡Sí! ¿Lo encontraron?
++ Lo que no se ve
+>sino =[[Outside]]/[[Inside]]|👀 [[brown eyes]]|💇🏽 [[short hair]]|📏 [[tall]]||🤝 [[loyal]]: leal|🎁 [[generous]]: generoso|⏳ [[patient]]: paciente
+Lo de afuera te lo dice un espejo. Lo de adentro, solo un **amigo**.
+Y una regla: las palabras que describen, ayudan. Las que se burlan del cuerpo de alguien se quedan años clavadas. Esas, ni en inglés.
++ ¿Cómo suena?
+>boca sh|short=bajo|shy=tímido|T-shirt=playera
++ Detective de lectura
+>pista en: Which girl is Sofía?|There are three girls at the door.|The first girl has short black hair.|+The second girl has long brown hair and paint on her hands.|The third girl is wearing a yellow dress.||Long brown hair and paint on her hands. It is Sofía, of course!
++o ¡Ojo!
+! [[She has the hair long.]] | [[She has **long hair**.]]
+! [[He has six years.]] | [[He **is** six years old.]]
+! [[How is your teacher? She's tall.]] | [[**What** is she **like**?]] o [[What does she look like?]]
++e El más chico de ocho hermanos
+>cuento =God looks at the heart||israel|vb.piensa@24|hb@52|hb@78::Samuel is looking for a new king. The first brother is tall and strong. Is it him?=Samuel busca un nuevo rey. El primer hermano es alto y fuerte. ¿Será él?||israel|vb.sorpresa@36|✨@70,60,120::God says: No. People look at the outside. I look at the heart.=Dios dice: No. La gente se fija en lo de afuera. Yo miro el corazón.||campo|jb.feliz@40|🐑@64,46|🐑@82,38::The youngest brother is with the sheep. His name is David. He is brave and he sings to God.=El hermano más chico está con las ovejas. Se llama David. Es valiente y le canta a Dios.||israel|vb.saluda.feliz@34|jb.reza@64::It's him! says God. And the little shepherd becomes a king.=¡Es él!, dice Dios. Y el pastorcito se vuelve rey.
++s Tu mejor retrato
+Nadie más en el mundo tiene tus huellas, ni tu risa, ni tus **pecas** en ese orden. Hay más de ocho mil millones de personas y no hay una repetida. Pero todas comparten algo, y es lo primero que la Biblia cuenta de ti: [[God created man in his own **image**.]] Cuando describas a alguien, acuérdate de a quién se parece.
++h Retrato a ciegas
+>prueba dos hojas, dos lápices, dos sillas espalda con espalda|Siéntense de espaldas. Uno describe a alguien de la familia en inglés, **sin decir quién**.|El otro lo dibuja solo con lo que oye.|Volteen… y adivinen.||El dibujo sale chistosísimo y la descripción, cada vez mejor.||Al final, digan tres cosas de cómo es esa persona **por dentro**.
+:v 🧍🏽 [[to look like]] = parecerse, verse; 🟤 [[freckles]] = pecas; 👩🏻‍🦰 [[redhead]] = pelirrojo; 🔎 [[lost]] = perdido; 🫀 [[inside]] = por dentro
+
+#en45
++c Puerta catorce
+Llegó el día. En el aeropuerto, el vuelo a Dublín tiene dos horas de retraso. Nunca un retraso hizo **tan feliz** a nadie. Jack saca su libreta y se pone a trabajar: le pregunta a todo el mundo de dónde es.
+>escena aeropuerto|jk.feliz@28,84="[[Where are you from?]]"|re.feliz@50="[[I'm from Colombia!]]"|l@72|m@88
+Una monja de Colombia. Un cocinero de Italia. Dos hermanas de Kenia. Un señor de Polonia que le regaló un dulce. En dos horas, Jack juntó **once** países. Sin salir de la puerta catorce.
+=1
+=2
+=3
++m Dale vuelta al mundo
+>sim tres world
++ La libreta de Jack
+>mundo =Jack's notebook|mexico=[[Mexico]]|colombia=[[Colombia]]|brasil=[[Brazil]]|polonia=[[Poland]]|italia=[[Italy]]|kenia=[[Kenya]]|corea=[[South Korea]]|filipinas=[[the Philippines]]
++ Del país a su gente
+No hay una sola regla: hay **familias** de terminaciones.
+>fabrica =Del país a su gente|Mexico>Mexican=mexicano=no:Mexicish,Mexicese|Italy>Italian=italiano=no:Italish,Italese|Ireland>Irish=irlandés=no:Irelandish,Irelandan|Poland>Polish=polaco=no:Polandish,Polandese|China>Chinese=chino=no:Chinish,Chinan
+Y una regla que nunca falla: siempre con **mayúscula**. En español, no. En inglés, sí.
++ Hola por el mundo
+>parejas 🇮🇹 [[Italy]]=Ciao|🇫🇷 [[France]]=Bonjour|🇧🇷 [[Brazil]]=Olá|🇰🇪 [[Kenya]]=Jambo|🇮🇪 [[Ireland]]=Dia duit
++m Dos horas de regalo
+>charla aeropuerto||jk@26|gc@72||jk.saluda.feliz: Hi! Where are you from?=¡Hola! ¿De dónde eres?||gc.feliz: I'm from Kenya. My name is Grace.=Soy de Kenia. Me llamo Grace.||jk.sorpresa: Are there lions in your house?=¿Hay leones en tu casa?||gc: No! We live in a big city. Are there leprechauns in yours?=¡No! Vivimos en una ciudad grande. ¿Y en la tuya hay duendes?||jk.feliz: Only one. My sister says it's me.=Solo uno. Mi hermana dice que soy yo.||gc.senala: We're going to live in Mexico. Is it nice?=Vamos a vivir en México. ¿Es bonito?
+Jack se puso serio. Volteó a ver a Lucía. [[It's the best place in the world. You need good neighbors.]]
++ El vuelo
+>mundo =Mexico City → Dublin|mexico=[[Mexico]]|irlanda=[[Ireland]]|>-99.1;19.4,-55;46,-6.3;53.3=[[8,500 kilometers]]|z:-125,5,15,66
++ La despedida
+Los llaman. Lucía y Emma no lloran. Bueno, **sí**. Se dan el abrazo más largo de la historia de los aeropuertos.
+>escena aeropuerto|ek.triste.saluda@22="[[See you soon!]]"|🧳@36,42|l.triste.saluda@54|m.saluda@72|s.triste@90
+—[[God be with you]] —dice Lucía.
+—Y con tu espíritu —contesta Emma, en **español**.
++ ¿Cómo suena?
+En [[country]], la **o** no suena a o: «kántri».
+>boca uh|country=país|Monday=lunes|cousin=primo
++ Detective de lectura
+>pista en: Where is Anna from?|Anna is ten years old.|She loves music and snow.|+Her passport is white and red, and she says «Cześć» to her mother.|She is going to Rome with her class.||She says «Cześć». That is Polish. She is from Poland!
++o ¡Ojo!
+! [[I'm mexican.]] | [[I'm **M**exican.]]
+! [[I'm of Mexico.]] | [[I'm **from** Mexico.]]
+! [[the Ireland, the Mexico]] | [[Ireland, Mexico]], sin [[the]]. (Pero sí: [[**the** United States]].)
++e Cuando todos entendieron
+>cuento =Everybody understood||hogar|vm.reza@50|hb.reza@26|jb.reza@74::The friends of Jesus were in a room with Mary. The door was closed.=Los amigos de Jesús estaban en un cuarto con María. La puerta estaba cerrada.||hogar|vm.feliz@50|hb.sorpresa@26|jb.sorpresa@74|🔥@26,18,150|🔥@50,18,150|🔥@74,18,120::Suddenly, a strong wind and fire! The Holy Spirit came.=De pronto, ¡un viento fuerte y fuego! Vino el Espíritu Santo.||israel|hb.arriba.feliz@30|rt.sorpresa@56|vb.sorpresa@80::They opened the door. The city was full of people from many countries.=Abrieron la puerta. La ciudad estaba llena de gente de muchos países.||israel|hb.feliz@26|rt.feliz@52|vb.arriba.feliz@78::And everybody heard the good news in their own language!=¡Y cada uno oyó la buena noticia en su propio idioma!
++s El saludo más bonito del mundo
+En irlandés, para decir «hola» se dice _Dia duit_, que suena más o menos «día guich». Quiere decir: **Dios contigo**. ¿Y sabes qué se contesta? _Dia is Muire duit_: «Dios **y María** contigo». Cada saludo sube un escaloncito. Por eso la Iglesia se llama [[catholic]]: es una palabra griega que quiere decir **universal**. Cabe el que dice _ciao_, el que dice _jambo_ y el que dice «quiúbole».
++h Pasaportes del mundo
+>prueba cartulina, colores, un mapa|Escoge tres países y haz su pasaporte: bandera, saludo y una comida.|Preséntate con cada uno: [[Hello! I'm from Kenya. I'm Kenyan.]]|Busca cómo se dice «Ave María» en uno de esos idiomas.||A la misma hora, alguien lo está rezando allá.||Tienes **hermanos** en países que ni sabes dónde quedan.
+:v 🛂 [[passport]] = pasaporte; ✈️ [[flight]] = vuelo; ⏰ [[delay]] = retraso; 🌐 [[language]] = idioma; 🏳️ [[flag]] = bandera
+
+#en46
++c [[Show and tell]]
+Primer día de escuela en Irlanda. La maestra le pide a Emma que cuente de México. Antes de que empiece, sus compañeros ya hicieron un dibujo: un cactus, un burro y un señor dormido con sombrero.
+>escena salon|ek.senala.feliz@24="[[This is Mexico, too!]]"|🌋@44,46,40|mt.feliz@64|fi.feliz@84
+Emma sonríe. Abre su mochila y va sacando: una foto de un volcán con **nieve**. Una barra de chocolate. Un caracol del Caribe. Una pluma de quetzal, de papel. [[It isn't one place]], dice. [[It's a hundred places.]]
+=1
+=2
+=3
++m Ocho Méxicos
+>sim tres places
++ ¿Verdad o cuento?
+>clasifica =[[True]]/[[False]]|❄️ [[There is snow in Mexico.]]=1=en el Pico de Orizaba, todo el año|👒 [[Everybody wears a big hat.]]=2|🍫 [[People drank chocolate here 3,000 years ago.]]=1|🏜️ [[All of Mexico is a desert.]]=2=también hay selvas y bosques|🗣️ [[People speak 68 indigenous languages, too.]]=1|🌮 [[Mexicans eat only tacos.]]=2
++ Famoso por…
+>vagones Oaxaca=Oaxaca:q|is=es:v|famous for=famoso por:d|its mole=su mole:c
+>mx =[[Famous for…]]|oax=[[mole]]|mich=[[butterflies]]|yuc=[[cenotes]]|jal=[[mariachi]]|chih=[[canyons]]|ver=[[coffee and vanilla]]
++ Tres maneras de describir
+>tabla =Describing places|Empieza con…|Ejemplo||[[There is / There are…]]|[[There are thousands of beaches.]]||[[It has…]]|[[It has a cathedral from 1649.]]||[[You can…]]|[[You can see whales in winter.]]
++m Preguntas en Irlanda
+>charla salon||fi@26|ek@72||fi: Is it always hot in Mexico?=¿Siempre hace calor en México?||ek: No! In the mountains, it's very cold.=¡No! En las montañas hace mucho frío.||fi.duda: What is the most beautiful place?=¿Cuál es el lugar más bonito?||ek.piensa: That's hard. A painted fence on Orange Street.=Está difícil. Una barda pintada en la calle Naranjo.||fi.sorpresa: Is it in the tourist books?=¿Sale en los libros de turismo?||ek.feliz: Not yet!=¡Todavía no!
++ Palabras que México le regaló al inglés
+Vienen del **náhuatl**, la lengua de don Beto. Media humanidad las dice todos los días sin saberlo.
+>parejas [[tomato]]=tomatl|[[avocado]]=ahuacatl|[[chili]]=chilli|[[coyote]]=coyotl|[[ocelot]]=ocelotl|[[guacamole]]=ahuacamolli
++ ¿Cómo suena?
+>boca th|north=norte|south=sur|earth=tierra
++ Detective de lectura
+>pista en: Which place is it?|It is in the south-east of Mexico.|It is hot and flat.|+There are no rivers on the land: the water is under the ground, in cenotes.|The Maya people live there.||The water is under the ground, in cenotes. It is Yucatán!
++o ¡Ojo!
+! [[Mexico have many volcanoes.]] | [[Mexico **has** many volcanoes.]]
+! [[famous by its food]] | [[famous **for** its food]]
+! [[Popocatépetl is a mountain very high.]] | [[…a **very high mountain**.]]
++e Los dos volcanes
+>cuento =The sleeping lady||meso|az@24|jb.feliz@54|iw.feliz@76::Long ago, a brave young man loved a princess. Her name was Izta. His name was Popo.=Hace mucho, un joven valiente amaba a una princesa. Ella se llamaba Izta. Él, Popo.||meso|co.enojo@30|iw.triste@70::Popo went to war. A bad man told her a lie: Popo is dead.=Popo se fue a la guerra. Un hombre malo le mintió: Popo murió.||valle|jb.triste@36|iw.dormido@66::When Popo came back, Izta was asleep forever. He carried her to the mountains.=Cuando Popo volvió, Izta dormía para siempre. Él la llevó cargando a las montañas.||valle|🌋@66,90|❄️@30,40,60::Today, she is a white mountain. And he is a volcano. He still watches over her.=Hoy, ella es una montaña blanca. Y él, un volcán. Todavía la cuida.
+Es una **leyenda**: no pasó así, pero dice algo cierto sobre el amor que no se va. Desde la Ciudad de México, en las mañanas claras, se ven los dos.
++s Uno de los países con más vida
+En México vive más o menos **una de cada diez** especies de plantas y animales del planeta. Está entre los cinco países con más variedad de vida, y ocupa apenas un pedacito del mundo. Cuando Dios repartió flores, lagartijas y mariposas, aquí se le pasó la mano. [[Take care of it.]] Es tuyo.
++h Tu lugar en un folleto
+>prueba una hoja doblada en tres, colores, fotos o dibujos|Escoge tu pueblo o tu colonia. No tiene que ser famoso.|Escribe en inglés: [[There is… It has… You can… It's famous for…]]|Regálaselo a alguien que venga de fuera.||Para presumir un lugar primero hay que **mirarlo**.||Nadie más va a contar tu calle como tú.
+:v 🏞️ [[landscape]] = paisaje; 🏛️ [[ancient]] = antiguo; 🐋 [[whale]] = ballena; 🏔️ [[canyon]] = barranca, cañón; 🧳 [[tourist]] = turista
+
+#en47
++c Asunto: [[I MISS YOU!!!]]
+Domingo, nueve de la mañana. Lucía lleva una hora viendo la pantalla de su mamá. De pronto: ¡_ding_! Emma **cumplió**.
+>doc 📧 New message|To: Lucía|Subject: I MISS YOU!!!|Message: Dear Lucía, How are you? I'm fine. It's raining, of course! My new room is small, but I can see the sea. Jack put a painted stick next to his bed. It's from our fence! Look at the photo. / Write soon! / Love, Emma
+Lucía busca la foto. No hay foto. A los dos minutos llega otro correo, sin saludo ni nada: [[I forgot the photo. Again. Sorry!!!]]
+=1
+=2
+=3
++m De papel
+Antes del correo electrónico había esto. Y todavía hay.
+>sim tres letter
++ Las partes, en orden
+>ordena =An email|📌 [[Subject]]: [[My new school]]|👋🏽 [[Dear Lucía,]]|🙂 [[How are you? I hope you are well.]]|📖 [[I have a lot of news…]]|✍🏽 [[Write soon!]]|💗 [[Love, Emma]]
++ ¿A quién le escribes?
+>sino =A tu amiga/A tu maestra|[[Hi, Lucía!]]|[[How are you?]]|[[See you!]]|[[Love,]]||[[Dear Mrs. Kelly,]]|[[I hope you are well.]]|[[Thank you for your help.]]|[[Best wishes,]]
++ ¿Qué palabra falta?
+>huecos en: [Dear] Emma, thank you for your email. I [hope] you are well. Here it's hot and sunny. Monday had five [kittens]! I'm sending you a [photo]. Write [soon]! Love, Lucía.|cat|never
++ Cómo se dicta un correo
+La @ se dice [[at]]. El punto se dice [[dot]]. Así:
+>vagones lucia=lucia:c|at=arroba:e|school=school:c|dot=punto:e|com=com:c
++ Reglas para escribir sin peligro
+>lista 👨‍👩‍👧 Un adulto sabe a **quién** le escribes y con qué cuenta|🔐 Tu contraseña, tu dirección y tu escuela no se escriben. Nunca|🚫 Si te escribe un desconocido, no contestes: enséñaselo a tus papás|📷 Fotos tuyas, solo a tu familia y con permiso|💬 No escribas nada que no dirías con la persona **enfrente**
++ La respuesta de Lucía
+>karaoke en: 50,80|Dear Emma, / I read your email three times. / The street is very quiet now. / Toño painted a little boat on the fence, / so you can come back. / Grandma prays for you every night, / in Spanish. / I think God understands. / Love, Lucía.
++m ¿Qué le ponemos?
+>charla cocina||l@26|m@72||l.duda: How do I finish the email?=¿Cómo termino el correo?||m: Best wishes, Lucía.=Saludos cordiales, Lucía.||l: No! She's my best friend, not my dentist.=¡No! Es mi mejor amiga, no mi dentista.||m.piensa: Then… Love, Lucía.=Entonces… Con cariño, Lucía.||l.feliz: Perfect. And did you add the photo?=Perfecto. ¿Y le pusiste la foto?||m.sorpresa: Oh, no!=¡Ay, no!
++ ¿Cómo suena?
+>boca ii|email=correo|dear=querida|please=por favor
++ Detective de lectura
+>pista en: Is it a letter to a friend?|The letter has two short paragraphs.|It starts with «Dear Sir or Madam».|+It finishes with «Yours faithfully», and the signature is very serious.|The paper is white.||«Dear Sir or Madam» and «Yours faithfully» are very formal. It isn't to a friend!
++o ¡Ojo!
+! [[Dear Emma:]] | [[Dear Emma**,**]] En inglés, a los amigos, con **coma**.
+! ESCRIBIR TODO CON MAYÚSCULAS | En un correo, eso es **gritar**.
+! [[See the photo attached]]… y no pegarla | Primero la foto, luego el texto. Le pasa a todo el mundo.
++e Cartas desde la cárcel
+>cuento =The best letters||celda|hb.piensa@50|✉️@72,34,40::Paul was in prison. He couldn't visit his friends, so he wrote letters.=Pablo estaba en la cárcel. No podía visitar a sus amigos, así que escribió cartas.||celda|hb.feliz@50::He wrote: Be happy in the Lord always! In prison!=Escribió: ¡Estén siempre alegres en el Señor! ¡En la cárcel!||barco|jb.feliz@50|✉️@66,30,70::A friend carried each letter for weeks, by sea and by road.=Un amigo llevaba cada carta durante semanas, por mar y por tierra.||templo|mt@50|l@24|m@76::Two thousand years later, we still read his letters at Mass.=Dos mil años después, todavía leemos sus cartas en Misa.
+Casi todas empiezan igual: [[Grace and peace to you.]] «Gracia y paz a ustedes». No está mal para empezar un **correo**.
++s La arroba pesaba once kilos
+¿Sabías que la **@** es mucho más vieja que las computadoras? Los comerciantes españoles la usaban para escribir «arroba», una medida de peso: unos **once kilos y medio**. Se vendía lana, vino y aceite por @. En 1971, un ingeniero llamado Ray Tomlinson buscaba un signo que nadie usara en los nombres, para mandar el primer correo entre computadoras. La vio ahí, arrumbada en el teclado. Y así una medida de lana terminó en todos los correos del mundo.
++h Un correo de verdad
+>prueba la cuenta de correo de un adulto, diez minutos|Escoge a alguien de tu familia que viva lejos.|Escríbele con las seis partes: asunto, saludo, pregunta, noticia, despedida y firma.|Revisa dos veces. ¿Pegaste la **foto**?||Alguien que no te esperaba va a sonreír frente a una pantalla.||Escribir es una manera de **visitar**.
+:v 📌 [[subject]] = asunto; 📎 [[to attach]] = adjuntar; 📤 [[to send]] = enviar; 🔐 [[password]] = contraseña; 📥 [[inbox]] = bandeja de entrada
+
+#en48
++c Dos playas, el mismo sábado
+Emma tuvo una idea: hacer algo **juntos**, el mismo día. Ella y Jack van a limpiar su playa, en Irlanda. Mateo, Lucía y Toño, la orilla del canal, en Xochimilco.
+>escena irlanda|ek.carga@20|jk.feliz.arriba@42,84="[[I found a boot!]]"|🥾@58,28|🥤@70,24|🧴@82,26
+Jack encuentra una bota. Luego la otra. Luego una **llanta**, y quiere quedársela. En la tarde se mandan las fotos: nueve bolsas allá, once acá. [[It's the same water]], escribe Emma. Y es cierto: todo el mar es **uno**.
+=1
+=2
+=3
++m Cada cosa en su bote
+>sim tres trash
++ Tres palabras con r
+>tabla =En este orden|Palabra|Quiere decir|Idea||1️⃣ [[Reduce]]|usa menos|[[Say no to the straw.]]||2️⃣ [[Reuse]]|úsalo otra vez|[[A jar is a pencil box.]]||3️⃣ [[Recycle]]|que se vuelva otra cosa|[[Paper becomes paper.]]
+Van en ese orden por algo. La mejor basura es la que **nunca existió**.
++ Órdenes amables
+Para pedir o mandar, el verbo va solito al principio. Para prohibir, [[Don't]].
+>clasifica =[[Do it!]]/[[Don't!]]|💡 [[turn off the lights]]=1|🚿 [[leave the water running]]=2|🌳 [[plant a tree]]=1|🍌 [[throw food away]]=2|🛍️ [[bring your own bag]]=1|🔥 [[burn trash]]=2
++ ¿Cuánto dura?
+Son cálculos aproximados, y dependen del lugar.
+>tabla =Adiós… algún día|Cosa|Se deshace en…||🍎 [[an apple core]]|unas semanas||📄 [[a newspaper]]|un par de meses||🥫 [[a can]]|muchas décadas||🥤 [[a plastic bottle]]|cientos de años||🫙 [[a glass jar]]|miles de años
+Tu bisnieto podría encontrarse **tu** botella.
++m El jardín del primer día
+Dios no nos regaló una bodega. Nos encargó un jardín.
+>sim tres creation
++m De playa a canal
+>charla llamada||ek@25|m@76||ek: How was your Saturday?=¿Cómo estuvo tu sábado?||m.feliz: Great! We collected eleven bags of trash.=¡Muy bien! Juntamos once bolsas de basura.||ek.sorpresa: Eleven! We filled nine.=¡Once! Nosotros llenamos nueve.||m: A heron watched us all morning.=Una garza nos estuvo viendo toda la mañana.||ek.feliz: Maybe she wanted to say thank you.=A lo mejor quería dar las gracias.||m.piensa: Next month, again?=¿El próximo mes, otra vez?
++ ¿Cómo suena?
+>boca r|recycle=reciclar|river=río|rain=lluvia
++ Detective de lectura
+>pista en: Does this family waste water?|The Lópezes have a small garden.|They wash the dishes together.|+They keep the water from the shower in a bucket and give it to the plants.|They grow tomatoes.||They use the shower water again for the plants. They don't waste it!
++o ¡Ojo!
+! [[Don't to waste water.]] | [[Don't waste water.]]
+! [[We should to plant trees.]] | [[We should plant trees.]]
+! Reciclar la servilleta con grasa | Con grasa ya no se puede: va a la basura.
++e Un encargo
+>cuento =Take care of it||prado|🌳@20,100|🌷@50,34|🦋@66,30,90|🐇@82,34::God made the world and it was very good.=Dios hizo el mundo, y era muy bueno.||prado|di@30|hb.feliz@66::He put man in the garden, to work in it and to take care of it.=Puso al hombre en el jardín, para trabajarlo y cuidarlo.||campo|m.carga@24|l@44|🌱@60,30|t.feliz@80::Today, the garden is everywhere: your street, your river, your school.=Hoy el jardín está en todas partes: tu calle, tu río, tu escuela.||irlanda|ek.feliz@30|jk.feliz@50,84|🐑@74,46::One day, other children will live here. Leave it more beautiful for them.=Un día, otros niños vivirán aquí. Déjaselo más bonito.
++s La casa de todos
+En 2015, el papa **Francisco** escribió una carta al mundo entero sobre el cuidado de la creación. La llamó _Laudato si'_, «Alabado seas», como el cántico de san Francisco de Asís. Dice que la tierra es nuestra **casa común**, y que cuidarla va junto con cuidar a los pobres, porque son los primeros que sufren cuando se ensucia. No es una moda. Es de buena educación: nadie deja tirada la casa del que lo invitó.
++h Una semana con menos
+>prueba una bolsa, siete días, tu familia|Durante una semana, pongan en una bolsa aparte solo el **plástico** que tiran.|El domingo, vacíenla en el patio y mírenla.|Escojan una cosa para dejar de usar: [[We don't need plastic bags.]]||Verla junta impresiona más que mil discursos.||Se empieza por **una**. La siguiente semana, otra.
+:v 🥤 [[straw]] = popote; 🏖️ [[shore]] = orilla; 💧 [[to waste]] = desperdiciar; 🪣 [[to keep]] = guardar; 🌍 [[common home]] = casa común
+
+#en49
++c La Señora de la tilma
+Doce de diciembre, en un pueblito de Irlanda. Llueve. En la iglesia hay quince personas y un padre con frío. En la pared, Emma pegó una **imagen** que trajo en la maleta. Una viejita se acerca: [[Who is that beautiful Lady?]]
+>escena templo|vg@50|ek.senala.feliz@24|jk.reza@36,84|pr.feliz@72|gk.feliz@88
+El padre Brendan le hace una seña a Emma: «Cuéntales tú». Ella pasa al frente, con su rebozo. Respira. Y empieza: [[This happened in my other country, a long time ago…]]
+=1
+=2
+=3
++ Lee: el cerro
+>cuento =Our Lady of Guadalupe, part one||meso|in.sorpresa@36|🐦@62,30,110|🐦@76,28,130::It was December 1531. Juan Diego was walking to church. He heard birds singing on Tepeyac Hill.=Era diciembre de 1531. Juan Diego iba caminando a la iglesia. Oyó cantar pájaros en el cerro del Tepeyac.||meso|in.hinca@30|vg@66::A beautiful Lady called his name. She spoke Nahuatl, his own language.=Una hermosa Señora lo llamó por su nombre. Hablaba náhuatl, su propia lengua.||meso|in.reza@30|vg@66::I am the Mother of the true God, she said. Please, ask the bishop to build a church here.=Soy la Madre del verdadero Dios, le dijo. Por favor, pídele al obispo que haga aquí una iglesia.||colonial|in@30|ob.duda@66::The bishop listened, but he wasn't sure. Bring me a sign, he said.=El obispo lo escuchó, pero no estaba seguro. Tráeme una señal, le dijo.
++ Lee: las rosas
+>cuento =Our Lady of Guadalupe, part two||meso|in.triste@36|vg@68::His uncle was dying. Juan Diego was afraid. Our Lady said: Am I not here, who am your Mother?=Su tío se moría. Juan Diego tenía miedo. La Virgen le dijo: ¿No estoy yo aquí, que soy tu Madre?||meso|in.sorpresa.feliz@40|🌹@58,40|🌹@68,36|🌹@78,40::She told him to climb the hill. It was winter, but there were roses everywhere!=Le dijo que subiera al cerro. Era invierno, ¡y había rosas por todas partes!||colonial|in.arriba@30|🌹@46,28|ob.sorpresa@70::He put them in his tilma and went to the bishop. He opened it, and the roses fell.=Las puso en su tilma y fue con el obispo. La abrió, y cayeron las rosas.||colonial|vg@50|ob.hinca@24|in.reza@76::And there, on the tilma, was her picture. The bishop knelt down and cried.=Y ahí, en la tilma, estaba su imagen. El obispo se arrodilló y lloró.
++m El cerro en 3D
+>sim tres guadalupe
++ Las cuatro preguntas del lector
+>parejas [[Who?]]=[[Juan Diego and Our Lady]]|[[Where?]]=[[on Tepeyac Hill]]|[[When?]]=[[in December 1531]]|[[What?]]=[[Her image appeared on his tilma.]]
++ ¿Qué pasó primero?
+>ordena =The story in order|🐦 [[He heard birds.]]|👑 [[Our Lady called him.]]|❔ [[The bishop asked for a sign.]]|🌹 [[He found roses in winter.]]|🧥 [[He opened his tilma.]]
++ ¿Verdad o mentira?
+>clasifica =[[True]]/[[False]]|🗣️ [[Our Lady spoke Nahuatl.]]=1|☀️ [[It was summer.]]=2=era diciembre|⛪ [[She asked for a church.]]=1|🙅🏽 [[The bishop never believed him.]]=2=al final cayó de rodillas|🌹 [[There were roses in winter.]]=1
++ Sus palabras
+>karaoke en: 40,60|Listen, my youngest son. / Do not be afraid. / Am I not here, / who am your Mother? / Are you not under my shadow? / Are you not in my arms? / Do you need anything else?
++m Después de Misa
+>charla parroquia||pr@26|ek@72||pr.feliz: Thank you, Emma. Everybody was very quiet.=Gracias, Emma. Todos estaban calladitos.||ek.duda: Father, why did she choose Juan Diego?=Padre, ¿por qué escogió a Juan Diego?||pr.piensa: Why do you think?=¿Tú por qué crees?||ek.piensa: Maybe because he listened.=A lo mejor porque la escuchó.||pr.feliz: And because he went back when nobody believed him.=Y porque volvió cuando nadie le creía.||ek.feliz: I want to be like him.=Quiero ser como él.
++ ¿Cómo suena?
+>boca sh|bishop=obispo|she=ella|shadow=sombra
++ Detective de lectura
+>pista en: Did Juan Diego give up?|The first time, the bishop didn't believe him.|He walked home sadly.|+The next day, he went to the bishop's house again.|It was a long walk.||He went again the next day. No, he didn't give up!
++o ¡Ojo!
+! [[Our Lady appear]] | [[Our Lady appear**ed**]]
+! [[Juan Diego he saw]] | [[Juan Diego saw]] Un solo sujeto basta.
+! [[in 12 December]] | [[**on** December 12]]
++s La tilma que no debería existir
+La tilma es de fibra de **maguey**, como un costal. Esa tela suele deshacerse en unos veinte o treinta años. La de Juan Diego tiene casi **quinientos**. En 1921, alguien puso una bomba escondida en un florero, justo debajo. Estalló. Rompió el altar y dobló un crucifijo de metal como si fuera de cera. A la imagen no le pasó **nada**. El crucifijo doblado todavía está en la Basílica: puedes ir a verlo.
++h Cuéntala tú
+>prueba cinco dibujos, alguien que te escuche|Haz un dibujo de cada momento: pájaros, Señora, obispo, rosas, tilma.|Cuenta la historia en inglés con una sola frase por dibujo.|Termina con la frase de Ella: [[Am I not here, who am your Mother?]]||Cuando la cuentas, dejas de ser lector y te vuelves **mensajero**.||Como Juan Diego.
+:v ⛰️ [[hill]] = cerro; 🔖 [[sign]] = señal; 🧥 [[cloak]] = manto; 🌑 [[shadow]] = sombra; 📯 [[messenger]] = mensajero
+
+#en50
++c Otra vez la barda
+La casa de junto estuvo vacía todo el verano. Un sábado, Lucía oye un **camión de mudanza**. Bajan cajas, una cama, una guitarra. Y una niña, sentada en la banqueta, con cara de no entender nada. Lucía la reconoce. ¡La puerta catorce!
+>escena barda|l.saluda.feliz@30="[[Hello! I'm Lucía. Welcome!]]"|m.feliz@14|gc.sorpresa@66|🧳@82,40
+Hace dos años, Lucía no sabía decir ni [[hello]]. Hoy no lo piensa: agarra dos quesadillas, cruza la calle, y le sale solito: [[Hello! I'm Lucía. Welcome to the neighborhood! Are you hungry?]]
+Grace sonríe por primera vez en todo el día.
+=1
+=2
+=3
+=4
++ Mira hasta dónde llegaste
+>tiempo 1 👋🏽 [[Hello! I'm…]] Saludar y contar|2 🏘️ [[It's next to the park.]] Tu casa, tu escuela, tu pueblo|3 💬 [[Can you help me?]] Platicar de verdad|4 🔁 [[She always listens.]] Contar cómo es la vida|5 📖 [[Once upon a time…]] Contar lo que pasó|6 🌍 [[I will write to you.]] Decir quién eres y a dónde vas
++ El esqueleto de una presentación
+Siete huesos, y se sostiene sola.
+>flujo 👋🏽 [[Good morning, everyone!]]: saluda y mira a los ojos|🙋🏽 [[My name is… I'm … years old.]]: quién eres|🏡 [[I live in… with…]]: dónde y con quién|🎨 [[I love …ing.]]: qué te gusta|✝️ [[I'm Catholic. I believe…]]: qué crees|🚀 [[I'm going to…]]: qué sueñas|🙏🏽 [[Thank you for listening!]]: gracias
++ La de Lucía
+>karaoke en: 50,80|Good morning, everyone! / My name is Lucía and I'm eleven years old. / I live in Mexico with my parents, / my grandmother and my brother Mateo. / I love baking bread and making new friends. / Two years ago, I didn't speak English. / Then, a girl named Emma moved next door. / We painted a fence together. / I'm Catholic, and I believe / that God puts people on our street for a reason. / One day, I'm going to visit Ireland. / Thank you for listening!
++m Arma la tuya
+>frases I love=Me encanta;I'm good at=Se me da bien;I enjoy=Disfruto / drawing.=dibujar.;singing.=cantar.;playing soccer.=jugar futbol.;telling stories.=contar historias.;cooking.=cocinar.
+>frases I'm going to=Voy a;One day, I want to=Un día quiero / help sick people.=ayudar a los enfermos.;travel the world.=viajar por el mundo.;have a big family.=tener una familia grande.;be a priest or a nun.=ser sacerdote o religiosa.;build bridges.=construir puentes.
++ Grábate
+Pon tus datos en lugar de los puntitos. Escúchate y vuelve a grabar. La tercera siempre sale mejor.
+>sim graba Good morning, everyone!=¡Buenos días a todos!|My name is… and I'm … years old.=Me llamo… y tengo … años.|I live in… with my family.=Vivo en… con mi familia.|I believe in God, and I know that He loves me.=Creo en Dios, y sé que me ama.|Thank you for listening!=¡Gracias por escucharme!
++ Lo que creo
+Es el **Credo de los Apóstoles**. Millones de personas lo han dicho en inglés, durante siglos. Hoy, tú.
+>karaoke en: 50,80|I believe in God, the Father almighty, / Creator of heaven and earth, / and in Jesus Christ, his only Son, our Lord, / who was conceived by the Holy Spirit, / born of the Virgin Mary, / suffered under Pontius Pilate, / was crucified, died and was buried; / he descended into hell; / on the third day he rose again from the dead; / he ascended into heaven, / and is seated at the right hand / of God the Father almighty; / from there he will come / to judge the living and the dead. / I believe in the Holy Spirit, / the holy catholic Church, / the communion of saints, / the forgiveness of sins, / the resurrection of the body, / and life everlasting. Amen.
++m No la escondas
+>sim tres light
++m La nueva vecina
+>charla barda||l@28|gc@72||l.feliz: Do you remember me? From the airport!=¿Te acuerdas de mí? ¡Del aeropuerto!||gc.sorpresa.feliz: Gate fourteen! I remember Jack!=¡La puerta catorce! ¡Me acuerdo de Jack!||l: He says you need good neighbors here.=Él dice que aquí hacen falta buenos vecinos.||gc.duda: I don't speak Spanish. I'm a little scared.=No hablo español. Tengo un poco de miedo.||l.senala: I was scared, too. Look, that's our fence.=Yo también tuve miedo. Mira, esa es nuestra barda.||gc.feliz: It's beautiful. Can I paint something on it?=Es preciosa. ¿Puedo pintarle algo?
++ Tres secretos para hablar en público
+>lista 🐢 **Despacio**. Los nervios corren; tú no|👀 Mira a **una** persona que te sonría, y háblale a ella|🔁 ¿Te equivocaste? Sonríe, repite y sigue. Nadie se acuerda del tropezón: se acuerdan de cómo te **levantaste**
++o ¡Ojo!
+! [[I have eleven years.]] | [[I **am** eleven years old.]] ¡La primera y la última trampa del curso!
+! Aprendértela palabra por palabra | Apréndete los **siete huesos**. La carne le sale nueva cada vez.
+! «Es que mi inglés no es perfecto» | El de nadie. Emma decía [[«tengo caliente»]] y todos la querían igual.
++e La barda pintada
+>cuento =The painted fence||barda|l.duda@28|ek.triste@72::Once upon a time, a girl moved to a new country. She didn't know anybody.=Había una vez una niña que se mudó a otro país. No conocía a nadie.||barda|l.feliz@30|ek.feliz@70|🎨@50,40::Her neighbor said hello. Together, they painted a white fence with many colors.=Su vecina le dijo hola. Juntas pintaron de colores una barda blanca.||llamada|ek.saluda.feliz@25|l.saluda.feliz@76::Now, she lives far away. But every Sunday, they write to each other.=Ahora vive lejos. Pero cada domingo se escriben.||barda|gc.feliz@34|l.feliz@54|🎨@70,40|m.feliz@86::And next Saturday, a new color is going to appear on that fence.=Y el próximo sábado va a aparecer un color nuevo en esa barda.
++s Listos para dar razón
+San Pedro les escribió a los primeros cristianos un consejo que parece hecho para esta lección: estén siempre listos para explicar por qué tienen **esperanza**, y háganlo [[with gentleness and respect]], con dulzura y con respeto. No hace falta ganar una discusión. Hace falta que alguien te pregunte por qué estás **contento**… y que sepas contestar. Ahora, hasta en dos idiomas.
++h Tu video
+>prueba un celular prestado, un adulto, tres minutos|Practica tu presentación tres veces frente al espejo.|Grábala completa. No la repitas más de dos veces: que se vea **de verdad**.|Con permiso, mándasela a alguien que te quiera y que esté lejos.||Guarda ese video. En cinco años vas a querer abrazar a quien sale ahí.||[[Well done. See you soon… neighbor!]]
+:v 🎤 [[speech]] = discurso; 👂🏽 [[to listen]] = escuchar; 🌅 [[hope]] = esperanza; 🏘️ [[neighborhood]] = colonia; 🏁 [[Well done!]] = ¡bien hecho!
