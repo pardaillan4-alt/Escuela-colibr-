@@ -8,11 +8,15 @@ const LABS=[
  ["eclipse","🌑","Eclipses",["Mueve la Luna hasta que tape por completo al Sol.","¿Quién queda en medio en el eclipse de Luna?"]],
  ["sombra","🌤️","La sombra",["¿A qué hora la sombra es más corta?","¿Hacia qué lado cae la sombra en la mañana? ¿Y en la tarde?","Pídele a alguien que mida tu sombra a las 9 y a las 12."]],
  ["volcan","🌋","Volcán",["¿Con cuánta presión empieza la erupción?","¿Cómo se llama la boca del volcán?","¿Qué pasa si bajas la presión después de la erupción?"]],
- ["placas","🏔️","Placas de la Tierra",["¿Cuál movimiento hace montañas?","¿Cuál produce volcanes en México?","Mira la calle en «Se rozan»: ¿qué le pasó?"]]]],
+ ["placas","🏔️","Placas de la Tierra",["¿Cuál movimiento hace montañas?","¿Cuál produce volcanes en México?","Mira la calle en «Se rozan»: ¿qué le pasó?"]],
+ ["erosion","🌧️","La lluvia y el cerro",["Haz llover con seis árboles y luego sin ninguno.","¿De qué color se pone el río? ¿Por qué?"]],
+ ["gravedad","🦘","Saltar en otros mundos",["¿Dónde saltas más alto?","¿Cuánto pesaría tu mochila en Júpiter?"]]]],
 ["Agua y materia","com",[
  ["agua","💧","El ciclo del agua",["Sigue una gota desde el mar hasta que vuelve al mar.","¿Qué pasa si sube el calor del Sol?"]],
  ["estados","🧊","Hielo, agua y vapor",["¿A qué temperatura se derrite el hielo?","¿Cuándo se mueven más rápido las partículas?"]],
- ["separar","🥣","Separar mezclas",["Encuentra la manera de separar las cuatro mezclas.","¿Por qué el filtro no sirve para la sal?"]]]],
+ ["separar","🥣","Separar mezclas",["Encuentra la manera de separar las cuatro mezclas.","¿Por qué el filtro no sirve para la sal?"]],
+ ["flota","🥚","¿Flota o se hunde?",["Encuentra dónde flota el huevo.","¿Hay algo que flote en la miel y se hunda en el agua?"]],
+ ["calor","🥄","Cómo viaja el calor",["¿Cuál bolita cae primero?","¿Qué playera usarías en la playa?"]]]],
 ["Seres vivos","cie",[
  ["planta","🌱","La planta crece",["¿Qué sale primero: la raíz o el tallo?","¿Qué pasa sin agua? ¿Y sin luz?","¿En qué día salen las flores?"]],
  ["fotosintesis","🍃","La hoja, fábrica de comida",["¿Qué entra a la hoja y qué sale de día?","¿Se llena el frasco de azúcar en la noche?"]],
@@ -20,7 +24,9 @@ const LABS=[
  ["bacterias","🦠","Las bacterias se multiplican",["¿Cuántas hay después de 2 horas?","¿Qué pasa cuando te lavas con jabón?"]]]],
 ["Mi cuerpo","esp",[
  ["latido","❤️","El corazón",["¿Cuándo late más rápido?","Pon dos dedos en tu cuello y cuenta tus latidos durante 15 segundos.","¿De qué color se pinta la sangre que ya tiene oxígeno?"]],
- ["respira","🫁","Los pulmones",["Respira al mismo ritmo que el dibujo.","¿Hacia dónde se mueve el diafragma cuando entra el aire?"]]]],
+ ["respira","🫁","Los pulmones",["Respira al mismo ritmo que el dibujo.","¿Hacia dónde se mueve el diafragma cuando entra el aire?"]],
+ ["sangre","🩸","El viaje de la sangre",["Sigue al glóbulo de la carita: ¿dónde cambia de color?","¿Cuántas veces pasa por el corazón en un viaje completo?"]],
+ ["bebe","👶🏽","Antes de nacer",["¿En qué semana empieza a latir su corazón?","Pregúntale a tu mamá cuándo te sintió moverte."]]]],
 ["Fuerza, luz y sonido","civ",[
  ["circuito","💡","Circuito eléctrico",["Cierra el interruptor y mira por dónde corre la electricidad.","¿Qué materiales prenden el foco? ¿En qué se parecen?"]],
  ["iman","🧲","El imán",["Antes de probar, adivina qué va a jalar.","¿Atrae a todos los metales?"]],
