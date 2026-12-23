@@ -52,7 +52,31 @@ const LABS=[
  ["espejo","🪞","El espejo",["Pinta la mitad de una cara y mira el resto.","Usa los dos espejos y haz un azulejo.","Completa la mariposa."]],
  ["reloj","🕰️","El reloj",["Da una vuelta completa a la manecilla grande. ¿Qué hizo la chica?","Pon la hora en que te levantas."]],
  ["reloj dura 10:30 75","⏱️","¿Cuánto dura?",["Si la Misa empieza a las 12:00 y dura 55 minutos, ¿a qué hora sales?","Pon la hora en que empieza tu programa y cuánto dura."]],
- ["grafica","📊","Gráfica de barras",["Haz que haya un empate de tres.","Pregunta en tu familia y pon los datos de verdad."]]]]];
+ ["grafica","📊","Gráfica de barras",["Haz que haya un empate de tres.","Pregunta en tu familia y pon los datos de verdad."]]]],
+["Matemáticas para expertos","mat",[
+ ["potencias 4","🧊","Al cuadrado y al cubo",["¿Por qué se dice «al cuadrado»?","¿Cuántos cubitos tiene un cubo de 10?"]],
+ ["ritmos 4,6","🐸","El mínimo común múltiplo",["¿Cuándo coinciden el 6 y el 8?","¿Qué pasa si un número es el doble del otro?"]],
+ ["losetas","🟧","El máximo común divisor",["Encuentra la loseta más grande para cada piso.","¿Hay una loseta que sirva siempre?"]],
+ ["sumafrac 1/2+1/3","➕","Sumar fracciones distintas",["¿En cuántos pedazos cortas para sumar 1/2 y 2/5?","¿Hay más de una respuesta?"]],
+ ["porfrac 1/2x3/4","🥧","Fracción de una fracción",["¿Cuánto es la mitad de la tercera parte?","¿Por qué el resultado es más chico?"]],
+ ["porciento 25","💯","El tanto por ciento",["¿Cuánto es el 10 % de 400? ¿Y el 1 %?","Pon un descuento de 30 %."]],
+ ["recorre","↔️","Por 10, por 100…",["¿Qué se mueve: el punto o las cifras?","Divide 72 entre 100."]],
+ ["proporcion 15 3","📈","Lo proporcional",["¿Qué le pasa a la recta si sube el precio?","¿Por qué empieza en la esquina?"]],
+ ["enteros 3 -5","🛗","Números negativos",["Estás en el sótano 4. ¿Cuánto subes para llegar al piso 3?","¿Qué hay entre el 1 y el −1?"]],
+ ["ecuacion","⚖️","La balanza de la x",["Quita algo de un solo lado. ¿Qué pasa?","Inventa una ecuación donde x sea 7."]],
+ ["plano","🏴‍☠️","El plano y el tesoro",["Encuentra cinco tesoros seguidos.","Une puntos y dibuja un barco."]],
+ ["plano 4","➕","Los cuatro cuadrantes",["¿Dónde está el (−3, 2)?","Dibuja una figura que pase por los cuatro lados."]],
+ ["cortar","✂️","De dónde sale el área",["Convierte el romboide en rectángulo.","¿Por qué se divide entre 2 en el triángulo?"]],
+ ["altura","📏","Las alturas",["Haz que la altura caiga afuera.","Cambia de base: ¿cambia el área?"]],
+ ["compas 7 5 4","🧭","Regla y compás",["Haz un triángulo equilátero.","Encuentra tres medidas que no se puedan."]],
+ ["rebanadas","🍕","El área del círculo",["Abre las rebanadas hasta el final.","¿Qué pasa si haces 72 rebanadas?"]],
+ ["escala 5","🗺️","La escala",["¿Cuál es el camino más corto de San Juan a Las Palmas?","Cambia la escala: ¿cambia el dibujo?"]],
+ ["husos","🌍","¿Qué hora es allá?",["¿A qué hora de México amanece en Roma?","¿Puedes llamar a Tokio a mediodía?"]],
+ ["grafica media","⚖️","Media y mediana",["Empareja las barras. ¿A qué altura quedan?","Cambia solo un dato: ¿cuál cambia más, la media o la mediana?"]],
+ ["circular","🥧","Gráfica circular",["Haz que cada sabor tenga 25 %.","¿Cuántos grados son el 10 %?"]],
+ ["ruleta","🎡","La ruleta",["Pinta una ruleta donde el rojo salga la mitad de las veces.","Gírala 100 veces y compara."]],
+ ["maya 47","🐚","Números mayas",["Escribe tu edad y la de tu mamá.","¿Cómo se escribe el 20?"]],
+ ["palillos triangulos","🔺","Sucesiones con figuras",["¿Cuántos palillos lleva la figura 10?","Descubre la regla de la escalera."]]]]];
 const labCard=()=>`<section class="reto lab-c" style="--sc:var(--com);border-color:var(--com)"><span class="sic" style="--sc:var(--com)" aria-hidden="true">${ilu("🔬")}</span><div><h3>Laboratorio</h3><p>${LABS.reduce((a,g)=>a+g[2].length,0)} simuladores para mover, probar y descubrir.</p></div><button class="btn" data-act="lab" style="--sc:var(--com)">Entrar</button></section>`;
 function labView(){LS=null;begin();app(`<button class="back" data-act="home">${ui("back")} Inicio</button><header class="vhead" style="--sc:var(--com);--ss:var(--com-s)"><span class="sic" aria-hidden="true">${ilu("🔬")}</span><div><h1>Laboratorio</h1><p>Mueve, prueba y descubre. ¡Aquí no hay respuestas malas!</p></div></header>${LABS.map(([t,c,L],i)=>`<h2 class="sec">${t}</h2><div class="lab-g" style="--sc:var(--${c});--ss:var(--${c}-s)">${L.map((x,j)=>`<button type="button" data-act="labo" data-v="${i}:${j}">${ilu(x[1])}<b>${x[2]}</b></button>`).join("")}</div>`).join("")}`);scrollTo(0,0)}
 function labOpen(v){const[i,j]=v.split(":").map(Number),g=LABS[i],x=g&&g[2][j];if(!x)return labView();LS=null;begin();const q=gd("sim "+x[0]),nx=g[2][j+1]?`${i}:${j+1}`:LABS[i+1]?`${i+1}:0`:"0:0",[a,b]=nx.split(":").map(Number);
