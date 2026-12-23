@@ -1,6 +1,6 @@
 /* ========= Inglés en 3D, parte 7: escenas que ya existían, contadas en inglés =========
    >sim tres annunciation · ourfather · mass [1-5] · prodigal · holyweek · guadalupe · nazareth · prayercorner · moves · comesfrom
-             · creation · jonah · trinity · stars · trash · light · letter · rainbow · samaritan · commandments · grow [mariposa|rana|gallina]
+             · creation · jonah · trinity · stars · trash · light · letter · rainbow · samaritan · commandments · grow [mariposa|rana|gallina] · catch · zacchaeus
    t3en(nombre nuevo, escena original, {n,s,t…}, [[español, inglés]…]): lo que se dice, los botones y los letreros se cambian al vuelo.
    Si el texto en español termina en «…», se cambia desde ahí hasta el final (menos la postura en cursiva). */
 const t3en=(id,base,o,D)=>{const b=T3[base];if(!b){console.error("t3en",base);return}
@@ -187,3 +187,16 @@ t3en("grow","ciclo",{n:"It was… It is…",s:"Un ser vivo que cambia: "+enM("It
  ["Cientos de bolitas…","[[They were eggs in the water.]] Eran bolitas de **gelatina** en el agua."],["Nada y respira con…","[[It was an egg. Now it is a tadpole.]] Nada como un **pez**. No tiene patas."],["Primero le salen…","[[It was small. Now it has legs!]] ¡Ya tiene **patas**!"],["Ya respira **aire**…","[[It was a tadpole. Now it is a frog!]] ¡Era un renacuajo y ahora **salta**!"],
  ["La gallina lo empolla…","[[It was an egg. It was warm.]] La gallina lo calienta **21 días**."],["Pica por dentro con…","[[The egg is broken. Hello, chick!]] ¡Ya **salió**!"],["Sale mojado; en…","[[It was wet. Now it is soft and yellow.]] Ahora está **esponjoso**."],["A los **5 meses**…","[[It was a chick. Now it is a hen!]] ¡Era un pollito y ahora es **gallina**!"],
  ["Huevos","[[eggs]]"],["huevos","[[eggs]]"],["Huevo","[[egg]]"],["huevo","[[egg]]"],["Oruga","[[caterpillar]]"],["oruga","[[caterpillar]]"],["Crisálida","[[chrysalis]]"],["crisálida","[[chrysalis]]"],["Mariposa","[[butterfly]]"],["mariposa","[[butterfly]]"],["Renacuajo","[[tadpole]]"],["renacuajo","[[tadpole]]"],["Con patas","[[with legs]]"],["con patas","[[with legs]]"],["Rana","[[frog]]"],["rana","[[frog]]"],["Cascarón roto","[[broken egg]]"],["cascarón roto","[[broken egg]]"],["Pollito","[[chick]]"],["pollito","[[chick]]"],["Gallina","[[hen]]"],["gallina","[[hen]]"]]);
+
+t3en("catch","red",{n:"The big catch",s:"La pesca milagrosa en el lago de Galilea, contada en inglés.",t:"[[It was a long, dark night on the lake.]] Toca para ver qué **pasó**."},[
+ ["Toda la noche… y nada","All night… and nothing"],["Pedro y su hermano Andrés…","[[Peter and Andrew went fishing. They caught nothing.]] La red salió **vacía**."],
+ ["«Echen las redes»","“Put out your nets”"],["Jesús les dice: «Vayan…","[[Jesus came and said: Try again! And Peter did it.]] Pedro contestó: «Porque **tú** lo dices»."],
+ ["¡No cabían!","So many fish!"],["Tantos peces que…","[[They took so many fish that the nets broke!]] ¡La barca casi se **hundía**!"],
+ ["Pescadores de hombres","“Follow me”"],["Pedro cae de rodillas…","[[They left everything and went with Jesus.]] Dejaron **todo** y se fueron con Él."]]);
+
+t3en("zacchaeus","zaqueo",{n:"Zacchaeus in the tree",s:"Zaqueo se sube a un árbol para ver a Jesús, contado en inglés.",t:"[[Did you see him? He is in the tree!]] Toca para ver qué **hizo**."},[
+ ["No alcanza a ver","He couldn't see"],["Zaqueo cobraba…","[[Zacchaeus was rich, but he was short. He wanted to see Jesus.]] Quería ver a Jesús y no **alcanzaba**."],
+ ["¡Se trepa!","He climbed a tree!"],["¿Un señor importante…","[[Did people laugh? Yes, they did. Did he care? No, he didn't.]] Se rieron, y a él no le **importó**."],
+ ["«Baja pronto»","“Come down!”"],["Jesús se detiene justo…","[[Jesus stopped and called his name: Zacchaeus, I want to go to your house today!]] Lo llamó por su **nombre**."],
+ ["Fiesta en su casa","Dinner at his house"],["La gente reniega…","[[Did Jesus eat with him? Yes! And some people got angry.]] «¡Se fue a comer con un **pecador**!»."],
+ ["Cambió de verdad","He changed"],["«Doy la **mitad**…","[[He gave half of his money to the poor.]] Y devolvió **cuatro** veces lo que había robado."]]);

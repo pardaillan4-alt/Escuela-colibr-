@@ -1831,7 +1831,7 @@ Con eso alcanza para un mango con chile. Nadie lo vio. Jack aprieta el billete�
 >sim tres stand prices
 + Cerca y lejos
 Una mano basta para saber cuál usar. ¿Lo puedes **tocar**? [[This]]. ¿Lo tienes que señalar? [[That]].
->tabla =Cuatro palabras para señalar|Cuántos|👋🏽 Cerca|👉🏽 Lejos||uno|[[this hat]]|[[that hat]]||varios|[[these shoes]]|[[those shoes]]
+>tabla =Cuatro palabras para señalar|Cuántos|✋🏽 Cerca|🔭 Lejos||uno|[[this hat]]|[[that hat]]||varios|[[these shoes]]|[[those shoes]]
 >vagones How much=¿cuánto?:p|are=cuestan:v|these=estos:e|shoes?=zapatos:c
 + ¿Lo necesito o lo quiero?
 Antes de pagar, párate y pregúntate. Las dos valen, pero no son iguales.
@@ -1939,3 +1939,319 @@ En la Navidad de **1223**, en un pueblito llamado Greccio, Francisco quiso ver c
 +h Tu propio cántico
 >prueba una hoja, colores, salir al patio|Mira a tu alrededor un minuto completo, callado.|Escoge tres cosas que Dios hizo y escribe: [[Praised be You, my Lord, through **Sister Rain**…]]|Dibújalas alrededor y léelo en voz alta esta noche.||Vas a oírte agradecer cosas que nunca habías visto.||El que llama **hermano** al agua, no la desperdicia.
 :v 🐺 [[wolf]] = lobo; 🌳 [[woods]] = bosque; 🔧 [[to repair]] = reparar; 🙌🏽 [[to praise]] = alabar; 👕 [[to wear]] = traer puesto
+
+#en33
++c [[That was me!]]
+¡Grandma Rose llegó a México! En persona es más chiquita que en la pantalla, y abraza fortísimo. De su maleta saca un álbum viejo. En la primera foto hay una niña flaca, con trenzas, sentada entre ovejas.
+>escena casa|gk.feliz@24="[[That was me!]]"|🖼️@46,40,34|ek.sorpresa@66|jk.feliz@86,84
+Jack mira la foto. Mira a su abuela. Mira la foto. [[You were… small?]] Para Jack, las abuelas nacen con **lentes**.
+=1
+=2
++ Ayer y hoy
+El verbo [[be]] tiene su ropa de hoy y su ropa de ayer.
+>tabla =El ropero de [[be]]|Quién|Hoy|Ayer||[[I]]|[[am]]|[[was]]||[[he, she, it]]|[[is]]|[[was]]||[[you, we, they]]|[[are]]|[[were]]
+>vagones Grandma=la abuela:q|was=era:v|a little girl=una niña chiquita:c
++m Era un huevo…
+>sim tres grow mariposa
++m Ayer, hoy y mañana
+>ayerhoy I was at school.=Estaba en la escuela.|I am at home.=Estoy en la casa.|I will be at Mass.=Estaré en Misa.
++ ¿Was o were?
+>clasifica =[[was]]/[[were]]|🙋🏽 [[I]]=1|👥 [[they]]=2|👵🏼 [[Grandma]]=1|👫 [[my friends]]=2|🌧️ [[the weather]]=1|🐑 [[the sheep, all of them]]=2
++m Cuando la abuela era chiquita
+>charla casa||jk@26|gk@72||jk: Were you good at school, Grandma?=¿Eras buena en la escuela, abuela?||gk: I was good at singing and bad at sitting!=¡Era buena para cantar y mala para estar sentada!||jk.feliz: Were there phones?=¿Había teléfonos?||gk: There was one phone in the whole village.=Había un teléfono en todo el pueblo.||jk.sorpresa: One?! Was it boring?=¡¿Uno?! ¿Era aburrido?||gk.feliz: Never. There were eight children in my house.=Nunca. Éramos ocho niños en mi casa.
++ Había una vez… y había muchas
+«Había» también se parte en dos, según cuántos.
+>vagones There was=había:e|one=un:d|phone=teléfono:c
+>vagones There were=había:e|eight=ocho:d|children=niños:c
++m La noche de Belén
+>sim tres nativity
+[[Jesus was born in a stable. There were shepherds near there. The night was cold, but Mary and Joseph were happy.]]
++ ¿Cómo suena?
+>boca w|was=era|were=eran|weren't=no eran
++ Detective de lectura
+>pista en: Were they rich?|Rose's family was big.|There were two bedrooms for ten people.|+Her shoes were her sister's old shoes.|They were very happy.||Her shoes were her sister's old shoes: they weren't rich. But they were happy!
++o ¡Ojo!
+! [[I had six years.]] | [[I **was** six years old.]] La edad no se tiene: se **es**.
+! [[We was happy.]] | [[We **were** happy.]]
+! [[I born in Puebla.]] | [[I **was** born in Puebla.]]
++s [[I was born]]
+En español dices «nací», como si lo hubieras hecho tú. En inglés se dice [[I **was** born]]: «**fui** nacido». Y tiene toda la razón. Nadie se da la vida a sí mismo. Es lo primero que recibiste, y te lo **regalaron**. Dios te pensó, y tu mamá te esperó. Por eso los cumpleaños se festejan con regalos: para recordar el primero.
++h El álbum que habla
+>prueba una foto vieja de tu familia, una libreta|Pídele a un abuelo o a un tío una foto de cuando era niño.|Pregunta: [[Where were you? How old were you? Were you happy?]]|Escribe debajo tres frases con [[was]] y [[were]].||Vas a oír una historia que nadie te había contado, porque nadie había **preguntado**.||Tus abuelos fueron niños antes de ser tuyos.
+:v 👧🏼 [[braids]] = trenzas; 🏡 [[village]] = pueblo; 😴 [[boring]] = aburrido; 📅 [[last year]] = el año pasado; 🐣 [[to be born]] = nacer
+
+#en34
++c Operación Doña Chelo
+Doña Chelo, la del puesto de frutas, se enfermó. Su puesto amaneció solo. Cuatro niños se organizan: Toño carga cajas, Emma limpia, Mateo acomoda. Y Jack, orgullosísimo, anuncia: [[I watered the plants!]]
+>escena mercado|t.carga@16|ek.feliz@36|m@54|🪴@70,36|jk.feliz.arriba@86,84="[[I watered the plants!]]"
+Todas. Una por una. Durante media hora. Eran de **plástico**.
+=1
+=2
+=3
++ La colita del pasado
+Lo que ya pasó lleva [[-ed]]. Y qué descanso: es igual para **todos**. [[I helped, you helped, she helped]]. Sin s.
+>vagones Yesterday=ayer:t|we=nosotros:q|helped=ayudamos:v|our neighbor=a nuestra vecina:c
+>fabrica =La máquina del ayer|clean>cleaned=limpió=no:cleand,cleant|live>lived=vivió=ya trae la e: solo d=no:liveed,livd|study>studied=estudió=la y se vuelve i=no:studyed,studed|stop>stopped=se detuvo=se dobla la p=no:stoped,stopd|play>played=jugó=vocal antes de la y: no cambia=no:plaied,playd
++ Tres sonidos para una colita
+Casi nunca se dice «ed». Escucha: [[helped]] es «jelpt»; [[played]], «pleid»; y solo después de **t** o **d** se oye «id»: [[wanted]].
+>clasifica =[[t]]/[[d]]/[[id]]|🤝 [[helped]]=1|⚽ [[played]]=2|🙋🏽 [[wanted]]=3|🍳 [[cooked]]=1|🧹 [[cleaned]]=2|🏠 [[visited]]=3
++m El que sí se detuvo
+>sim tres samaritan
++ ¿Hace cuánto?
+>tabla =Time words|En inglés|En español||[[yesterday]]|ayer||[[last night]]|anoche||[[last week]]|la semana pasada||[[two days ago]]|hace dos días
+[[Ago]] va **al final**: primero cuánto, luego «hace».
++m La visita
+>charla recamara||t@24|cl@74||t.feliz: Good morning, Doña Chelo! We opened your stand.=¡Buenos días, doña Chelo! Abrimos su puesto.||cl.sorpresa: You worked there? All day?=¿Trabajaron ahí? ¿Todo el día?||t: Yes. Emma cleaned, and I carried the boxes.=Sí. Emma limpió y yo cargué las cajas.||cl.feliz: And what did Jack do?=¿Y qué hizo Jack?||t.piensa: He… watered your plastic flowers.=Él… regó sus flores de plástico.||cl.feliz: Good! They needed it!=¡Qué bueno! ¡Les hacía falta!
++ Arma la frase
+>arma We helped our neighbor yesterday.=Ayer ayudamos a nuestra vecina.|I visited my cousins last week.=Visité a mis primos la semana pasada.|She stopped and listened.=Se detuvo y escuchó.
++ Detective de lectura
+>pista en: Did it rain last night?|Mateo opened the window.|The air smelled fresh.|+The street was wet and there were puddles.|The birds were singing.||The street was wet and there were puddles. It rained last night!
++o ¡Ojo!
+! [[Yesterday I play soccer.]] | [[Yesterday I play**ed** soccer.]]
+! [[I helped her two days before.]] | [[…two days **ago**.]]
+! Decir «jélp-ed» | «jelpt», de un solo golpe.
++e La monja del corazón enorme
+>cuento =Small things, great love||salon|re.feliz@50::Teresa lived in India. She worked in a school for girls.=Teresa vivía en la India. Trabajaba en una escuela de niñas.||tren|re.piensa@50|✨@66,30,130::One day, on a train, God called her: Come, be my light!=Un día, en un tren, Dios la llamó: ¡Ven, sé mi luz!||calle|re.carga@36|vb@62::She walked in the poorest streets. She washed and cared for the sick.=Caminó por las calles más pobres. Lavó y cuidó a los enfermos.||calle|re.feliz@24|re.feliz@50|re.feliz@76::Other women joined her. They opened houses all over the world.=Otras mujeres se le unieron. Abrieron casas por todo el mundo.
+Es santa **Teresa de Calcuta**. Decía que no todos podemos hacer cosas grandes, pero sí cosas chiquitas con mucho amor.
++s La semana de la creación, en pasado
+Todo lo que existe cabe en un verbo regular en pasado: [[God **created** the heavens and the earth.]] Es la primera frase de la Biblia. Y hay otro igual de corto, que cuenta lo que hizo Jesús por ti: [[He **loved** me.]] Lo escribió san Pablo. En pasado, porque ya lo hizo. Y no lo ha dejado de hacer.
++h Diario de ayer
+>prueba una libreta, cinco minutos antes de dormir|Escribe tres cosas que hiciste hoy, como si ya fuera mañana: [[I played… I helped… I learned…]]|Marca con una estrella la que hiciste **por alguien**.|Hazlo una semana.||Los días sin estrella te enseñan tanto como los otros.||Revisar el día con Dios se llama **examen de conciencia**.
+:v 🪣 [[bucket]] = cubeta; 🌱 [[to water]] = regar; 📦 [[to carry]] = cargar; 🧺 [[to wash]] = lavar; 💐 [[fake]] = de mentiras
+
+#en35
++c [[I goed!]]
+Jack llega del mercado con la cara embarrada hasta las orejas. [[I goed with Mateo and I eated three mangos!]] Emma se tapa la boca para no reírse.
+>escena cocina|jk.feliz@28,84="[[I goed and I eated!]]"|🥭@46,34,40|ek.feliz@64|yk.feliz@86
+—[[Went]] y [[ate]] —le dice su mamá, limpiándolo—. Todos los niños de Irlanda dicen [[goed]] cuando son chiquitos. Quiere decir que estás pensando: encontraste la **regla**. Lo que pasa es que algunos verbos no hacen caso.
+=1
+=2
+=3
++ Rebeldes en familia
+No los aprendas uno por uno. Muchos se rebelan **en grupo**.
+>tabla =Mira cómo se parecen|Familia|Hoy|Ayer||🔔 i → a|[[sing, drink, swim]]|[[sang, drank, swam]]||💭 → ought|[[think, buy, bring]]|[[thought, bought, brought]]||😐 no cambian|[[put, cut, hit]]|[[put, cut, hit]]
++m Encuentra su pasado
+>parejas [[go]]=[[went]]|[[eat]]=[[ate]]|[[see]]=[[saw]]|[[have]]=[[had]]|[[come]]=[[came]]|[[give]]=[[gave]]
+>parejas [[take]]=[[took]]|[[make]]=[[made]]|[[say]]=[[said]]|[[find]]=[[found]]|[[write]]=[[wrote]]|[[run]]=[[ran]]
++m La gran pesca
+Fíjate cuántos rebeldes salen: [[went, caught, came, said, took, broke, left]].
+>sim tres catch
++ ¿Qué palabra falta?
+>huecos en: Last Sunday we [went] to Mass. I [saw] my cousin Ana. She [gave] me a book. After that, we [ate] tamales and my uncle [told] a funny story.|goed|eated
++m El domingo de Emma
+>charla barda||s@26|ek@72||s: What did you do on Sunday?=¿Qué hiciste el domingo?||ek.feliz: We went to Xochimilco with Grandma!=¡Fuimos a Xochimilco con la abuela!||s.feliz: Did she like it?=¿Le gustó?||ek: She loved it. She sang with the mariachis.=Le encantó. Cantó con los mariachis.||s.sorpresa: In Spanish?=¿En español?||ek.feliz: In Irish! And they understood everything.=¡En irlandés! Y le entendieron todo.
++m El profeta que se fue por otro lado
+>sim tres jonah
++ ¿Cómo suena?
+[[Said]] no es «said»: es «sed». Y [[thought]], [[bought]] y [[caught]] acaban igualito: «-ot».
+>oido saw=👀 vio/so=➡️ así que|bought=🛍️ compró/boat=⛵ barco
++ Detective de lectura
+>pista en: Where did Toño go?|Toño got up at five.|He put on his boots and his hat.|+He came home with corn and mud on his hands.|He slept all afternoon.||Corn, and mud on his hands. He went to the milpa with his grandfather!
++o ¡Ojo!
+! [[I goed]] | [[I **went**]]
+! [[I did went]] | [[I went]]
+! [[She sayed]] | [[She **said**]], «sed»
++s El impostor
+¿Por qué [[go]] tiene un pasado tan raro? Porque [[went]] **no es suyo**. Era el pasado de otro verbo viejo, [[wend]], «encaminarse». Hace unos quinientos años, [[go]] se lo quedó y nunca lo devolvió. Y no te burles: en español, «yo **fui**» tampoco se parece nada a «ir». ¡Se lo pidió prestado al verbo «ser»!
++h La baraja de los rebeldes
+>prueba veinticuatro tarjetas, plumón|Escribe doce verbos y doce pasados, uno por tarjeta.|Voltéalas y juega memoria: solo ganas el par si dices una frase: [[I **saw** a dog.]]|Juega diario una semana.||El quinto día ya no piensas: te **salen**.||Los rebeldes se vuelven amigos cuando los ves seguido.
+:v 🥾 [[mud]] = lodo; 🎣 [[to catch]] = atrapar; 🛍️ [[to buy]] = comprar; 💭 [[to think]] = pensar; 👋🏽 [[to leave]] = irse, dejar
+
+#en36
++c El caso del pastel
+Falta medio pastel. El del cumpleaños de mañana. En la cocina hay migajas, un tenedor sucio y un sospechoso: Jack, con betún en la **nariz**.
+>escena cocina|ek.enojo.senala@20="[[Did you eat the cake?]]"|🍰@38,34,44|jk.sorpresa@56,84="[[No, I didn't!]]"|gk.duda@82
+—[[Did you eat the cake?]]
+—[[No, I didn't! I only… smelled it. Very near.]]
+Nadie le cree. Hasta que, desde la puerta, se oye una tosecita: [[Did you see my glasses? I think I left them… next to the cake.]] Es **Grandma Rose**. Con migajas en el suéter.
+=1
+=2
+=3
++ Did se roba el pasado
+¿Te acuerdas de [[does]], que se robaba la s? [[Did]] hace lo mismo, pero con el **pasado**. El verbo se queda limpio.
+>cruza She ate the cake. / Did she eat the cake? / 1-2 2-1 2-3 3-4 4-5
+Un solo pasado por frase. Si [[did]] ya lo trae, el verbo descansa.
++ Las llaves de un detective
+>tabla =Question words|Llave|Pregunta||[[Who]] quién|[[Who did you see?]]||[[What]] qué|[[What did you eat?]]||[[Where]] dónde|[[Where did you go?]]||[[When]] cuándo|[[When did it happen?]]||[[Why]] por qué|[[Why did you do it?]]
+>arma Did you sleep well?=¿Dormiste bien?|Where did you find it?=¿Dónde lo encontraste?|I didn't break the window.=Yo no rompí la ventana.
++m El interrogatorio
+>charla cocina||m@26|gk@74||m.piensa: Where were you at ten o'clock, Mrs. Rose?=¿Dónde estaba a las diez, señora Rose?||gk.duda: I was… in the kitchen.=Estaba… en la cocina.||m.senala: Did you see the cake?=¿Vio usted el pastel?||gk: Yes, I did. It was very beautiful.=Sí. Estaba muy bonito.||m: And did you eat it?=¿Y se lo comió?||gk.feliz: I didn't eat it all! I left half for you.=¡No me lo comí todo! Les dejé la mitad.
++ Antes de acusar
+Jack tenía betún en la nariz, y no fue él. ¿Te ha pasado?
+>decide 🖍️ Aparece un rayón en la pared. Tu hermanito tiene una crayola en la mano|+[[Did you do it?]], le preguntas, tranquilo = Preguntar primero. Si fue él, le das la oportunidad de decir la **verdad**. Si no, te ahorras una injusticia.|-[[You did it!]], le gritas = Tal vez sí fue. Pero si no… ¿cómo se borra eso?|Vas por un trapo y lo invitas a limpiar = Buena idea también: primero se arregla, luego se platica.
++m ¿Lo viste? ¡Está en el árbol!
+>sim tres zacchaeus
++m El trébol de san Patricio
+[[Did pirates take him to Ireland? Yes, they did. Did he hate them? No, he didn't.]]
+>sim tres shamrock
++ Detective de lectura
+>pista en: Did Sofía finish her homework?|Sofía came home at two.|She had lunch with her mom.|+Her notebook is still in her backpack, and it is closed.|She went to bed at nine.||Her notebook is still closed in her backpack. No, she didn't!
++o ¡Ojo!
+! [[Did you went?]] | [[Did you **go**?]]
+! [[I didn't saw it.]] | [[I didn't **see** it.]]
+! [[You ate the cake?]] | [[**Did** you eat the cake?]]
++e La primera pregunta del mundo
+>cuento =Where are you?||prado|hb.feliz@36|mb.feliz@60|🌳@84,96::God made a beautiful garden for Adam and Eve. They could eat from all the trees but one.=Dios hizo un hermoso jardín para Adán y Eva. Podían comer de todos los árboles, menos de uno.||prado|🌳@50,110|🐍@66,40|mb.duda@26|hb.duda@84::They didn't listen. They ate, and they were afraid. They hid.=No hicieron caso. Comieron y les dio miedo. Se escondieron.||prado|di@50|hb.triste@20|mb.triste@80::God asked: Where are you? Did you eat the fruit?=Dios preguntó: ¿Dónde están? ¿Comieron del fruto?||prado|hb.triste@34|mb.triste@58|✨@80,50,120::It was her! It was the snake! But God made a promise: a Savior will come.=¡Fue ella! ¡Fue la serpiente! Pero Dios hizo una promesa: vendrá un Salvador.
++s ¿Por qué pregunta, si ya sabe?
+[[Did you eat…?]] fue de las primeras preguntas de la historia, y la hizo **Dios**. Él ya sabía la respuesta. Entonces, ¿para qué? Para darles la oportunidad de decir: «Sí, fui yo. Perdón». No la aprovecharon. Tú, cuando te pregunten, aprovéchala: [[Yes, I did. I'm sorry.]] Son cinco palabras, y quitan una tonelada de encima.
++h Detective por un día
+>prueba una lupa de papel, una libreta, tu familia|Escoge un «misterio» de la casa: ¿quién dejó la luz prendida?|Haz tres preguntas con [[Did you…?]] a cada sospechoso.|Escribe tu conclusión: [[Dad didn't do it. The cat did!]]||Los buenos detectives **escuchan** más de lo que acusan.||Y todos son inocentes hasta que haya pruebas.
+:v 🔍 [[clue]] = pista; 🍞 [[crumbs]] = migajas; 🕵🏽 [[suspect]] = sospechoso; 🙈 [[to hide]] = esconderse; 🧁 [[frosting]] = betún
+
+#en37
++c La noche sin luz
+Se fue la luz en toda la colonia. Sin tele, sin internet, sin nada. Las dos familias juntan las sillas alrededor de **una** vela. Grandma Rose baja la voz: [[Once upon a time…]]
+>escena noche|gk.idea@20="[[Once upon a time…]]"|🕯️@40,40|jk.sorpresa@54,84|l.feliz@70|t.feliz@88
+Cada quien agrega un pedazo. Emma pone un castillo. Toño, una milpa encantada. Jack, por supuesto, un **dinosaurio**. Cuando regresa la luz, todos gritan lo mismo: [[Turn it off!]] ¡Apáguenla!
+=1
+=2
+=3
++ La montaña del cuento
+Casi todos los cuentos del mundo suben y bajan por la misma montaña.
+>flujo 🏡 [[Once upon a time]]: quién y dónde|⚡ [[Suddenly]]: ¡algo pasa!|⛰️ [[Then… after that…]]: cada vez más difícil|🌅 [[Finally]]: se resuelve|🏁 [[The end]]
++ No todo es then
+[[Then I got up and then I ate and then I went…]] ¡Qué sueño! Cambia de escalón.
+>tabla =Escalones para subir|En inglés|Sirve para…||[[At first]]|empezar||[[A little later]]|que pase el tiempo||[[Suddenly]]|sorprender||[[Meanwhile]]|«mientras tanto», en otro lugar||[[In the end]]|terminar
++m El hijo que volvió
+>sim tres prodigal
++m Ordena la historia
+>historia =What happened first?||casa|m@36|l@64|🌱@50,30::[[First, they planted a seed.]]||lluvia|🌱@50,46|m.feliz@80::[[Then, it rained for a week.]]||prado|🌻@50,80|l.sorpresa@24|m.sorpresa@76::[[Suddenly, there was a flower!]]||barda|l.feliz@30|gk.feliz@66|🌻@48,40,40::[[Finally, they gave it to Grandma.]]
++m Dilo de seis maneras
+Un cuento vive en la voz.
+>dado [[Suddenly, the door opened…]]|😱 con mucho miedo|🤫 como un secreto|😂 muerto de risa|🐢 en cámara lenta|🤖 como robot|👑 como un rey
++m Un cuento entre dos
+>charla noche||jk@26|gk@72||gk: Once upon a time, there was a small sheep.=Había una vez una oveja chiquita.||jk.feliz: And a dinosaur!=¡Y un dinosaurio!||gk.piensa: OK. A dinosaur lived near the sheep.=Está bien. Un dinosaurio vivía cerca de la oveja.||jk.sorpresa: Suddenly, the sheep got lost!=¡De repente, la oveja se perdió!||gk: The dinosaur looked for her all night.=El dinosaurio la buscó toda la noche.||jk.feliz: And finally, he found her and carried her home!=¡Y al final la encontró y la llevó cargando a su casa!
+¿Te suena? Sin darse cuenta, Jack contó una parábola de **Jesús**… con dinosaurio.
++ ¿Cómo suena?
+En [[once]], la o empieza como «ua»: «uans». Igual que [[one]].
+>boca w|once=una vez|one=uno|woke up=se despertó
++ Detective de lectura
+>pista en: Is it the beginning, the middle or the end?|The dragon was tired.|He put his head on the princess's lap.|+He never burned a house again, and the town had a big party.|The stars were bright.||«Never again» and a big party: it is the end of the story!
++o ¡Ojo!
+! [[One time upon a time]] | [[**Once** upon a time]]
+! Empezar en presente y seguir en pasado | Escoge uno. Los cuentos casi siempre van en **pasado**.
+! [[Finally, he came. Finally, he ate.]] | [[Finally]] solo se usa **una** vez: al final.
++s Los guardianes de los cuentos
+En Irlanda, el contador de historias tenía hasta nombre de oficio: **seanchaí**, que se dice «shánaji». Iba de casa en casa, y a cambio de un cuento le daban cena y un lugar junto al fuego. Algunos se sabían cientos de historias de memoria. Jesús también enseñaba así. San Marcos dice que no les hablaba **sin parábolas**. Una regla se olvida. Un hijo que regresa y un papá que corre, no.
++h El cuento de la vela
+>prueba una lámpara, tu familia, una noche|Apaguen todo, menos una luz chiquita.|Empieza tú: [[Once upon a time, there was…]] Cada quien agrega una frase, con [[Then]], [[Suddenly]] o [[After that]].|El último dice [[Finally…]] y [[The end]].||Grábenlo. El próximo año se van a morir de risa.||Las familias que se cuentan cuentos se **acuerdan** de más cosas.
+:v 🏰 [[castle]] = castillo; 🐉 [[dragon]] = dragón; ⛈️ [[meanwhile]] = mientras tanto; 🕯️ [[candle]] = vela; 🔌 [[power cut]] = apagón
+
+#en38
++c La vela en la ventana
+Es 24 de diciembre. Grandma Rose pone una vela prendida en la ventana. —En Irlanda —explica—, la noche de Navidad se deja una luz para que **María y José** sepan que aquí sí hay lugar.
+>escena noche|🕯️@18,36,40|gk.feliz@34="[[So they can find us.]]"|ab.sorpresa@58|l.feliz@82
+La abuelita se queda viéndola con los ojos muy abiertos. Señala la calle, donde ya vienen cantando los niños con la **posada**: «En el nombre del cieeelo…». [[The same story!]], dice. ¡Es la misma historia! Dos abuelas, dos países, una sola puerta abierta.
+=1
+=2
+=3
++m El portal
+>sim tres nativity
++ Dos maneras de esperar al mismo Niño
+>tabla =Christmas|🇲🇽 México|🇮🇪 [[Ireland]]||posadas, del 16 al 24|[[a candle in the window]]||nacimiento con musgo|[[a crib and a holly wreath]]||tamales y ponche|[[turkey and Christmas pudding]]||Misa de Gallo|[[Midnight Mass]]
+Lo de la comida cambia. El último renglón es **igual**.
++m Canta bajito
+>sim canta silent
++m La semana más importante
+>sim tres holyweek
++ De la cuna a la Pascua
+>ordena =The life of Jesus|👼 [[The angel visited Mary]]|⭐ [[Jesus was born]]|🌊 [[John baptized Him]]|🍞 [[He gave us the Eucharist]]|✝️ [[He died on the cross]]|🌅 [[He rose again]]
++m El domingo en la mañana
+>sim tres tomb
++m ¿Quién toca?
+>charla noche||jo@22|vm@38|pa@74||jo: In the name of Heaven, can we stay here?=En el nombre del cielo, ¿nos podemos quedar aquí?||pa.duda: Who are you? It's late!=¿Quiénes son? ¡Es tarde!||jo: I'm Joseph, and this is my wife, Mary.=Soy José, y ella es mi esposa, María.||pa.sorpresa: Mary? Is that really you?=¿María? ¿De verdad eres tú?||vm.feliz: Yes. The baby is coming.=Sí. Ya viene el niño.||pa.arriba.feliz: Come in! Come in! Our house is your house!=¡Pasen! ¡Pasen! ¡Nuestra casa es su casa!
++ ¿Cómo suena?
+En [[Christmas]] la **t** no se oye: «krísmas». Tampoco en [[listen]] ni en [[castle]].
+>boca ii|Easter=Pascua|Jesus=Jesús|tree=árbol
++ Detective de lectura
+>pista en: What feast is it?|The church is full of flowers.|Everybody sings Alleluia.|+The big new candle is burning next to the altar, and the tomb is empty.|The children look for eggs in the garden.||The new candle and the empty tomb: it is Easter!
++o ¡Ojo!
+! [[Merry Easter!]] | [[**Happy** Easter!]] [[Merry]] casi solo se usa en Navidad.
+! [[Jesus borned]] | [[Jesus **was born**]]
+! Pensar que la Navidad es la fiesta más grande | Es la **Pascua**. Nació para salvarnos, y ahí lo hizo.
++s Palabras con el secreto adentro
+[[Christmas]] es [[Christ]] + [[Mass]]: **la Misa de Cristo**. Lo dice la palabra, aunque el centro comercial no lo diga. Y [[holiday]], «vacaciones», viene de [[holy day]]: **día santo**. Los días libres nacieron para descansar… con Dios.
++h Tu luz en la ventana
+>prueba una vela de pilas, una tarjeta, una ventana|En Nochebuena, pon tu luz donde se vea desde la calle.|Junto a ella, una tarjeta: [[There is room for you here.]] «Aquí sí hay lugar para ti».|Reza por alguien que esa noche esté **solo**.||Alguien que pase la va a ver, y tú nunca vas a saber quién.||Hay visitas que uno recibe sin darse cuenta.
+:v 🎄 [[Christmas Eve]] = Nochebuena; 🌿 [[holly]] = acebo; 🥚 [[Easter egg]] = huevo de Pascua; 🕛 [[midnight]] = medianoche; 🚪 [[room]] = lugar, cuarto
+
+#en39
++c El duelo de las abuelas
+—[[My grandma is taller than yours!]] —presume Jack.
+—¡No es cierto! ¡La mía! —contesta Mateo.
+>escena barda|jk.arriba@14,84="[[My grandma is taller!]]"|gk.duda@38|ab.duda@58|m.arriba@84
+Las ponen de espaldas. Traen un libro y se los acomodan encima de la cabeza. El libro queda… **derechito**. Miden exactamente lo mismo. Las dos abuelas se miran, se ríen con la misma risa, y se van juntas a la cocina. Jack no se rinde: [[My grandma is **funnier** than yours!]]
+=1
+=2
+=3
++m ¿Quién gana?
+>sim tres sizes
++ La máquina de comparar
+>fabrica =Ponle -er|tall>taller=más alto=no:taler,tallier|big>bigger=más grande=se dobla la g=no:biger,biggier|happy>happier=más feliz=la y se vuelve i=no:happyer,happer|nice>nicer=más bonito=ya trae la e=no:niceer,nicier|good>better=mejor=¡este es rebelde!=no:gooder,goodier
++ ¿-er o more?
+Las palabras **cortas** cambian por dentro. A las **largas** se les pone [[more]] adelante, para no hacerlas eternas.
+>clasifica =[[-er]]/[[more]]|⚡ [[fast]]=1|🌷 [[beautiful]]=2|🧓🏽 [[old]]=1|💸 [[expensive]]=2|😄 [[funny]]=1|🧠 [[intelligent]]=2
+>vagones Emma=Emma:q|is=es:v|older=mayor:d|than=que:e|Jack=Jack:c
+>vagones Love=el amor:q|is=es:v|more important=más importante:d|than=que:e|gold=el oro:c
++ Iguales
+Si empatan, como las abuelas: [[**as** tall **as**]].
+[[Grandma Rose is as tall as Abuelita.]] «Es **tan** alta **como**…».
++ Refranes gemelos
+>parejas [[Better late than never.]]=Más vale tarde que nunca|[[Two heads are better than one.]]=Dos cabezas piensan mejor|[[Easier said than done.]]=Del dicho al hecho hay mucho trecho|[[Actions speak louder than words.]]=Obras son amores
++m ¿Cuál es mejor?
+>charla cocina||gk@26|ab@72||gk: Your kitchen is warmer than mine.=Su cocina es más calientita que la mía.||ab.feliz: And your bread is softer than mine.=Y su pan es más suave que el mío.||gk.duda: But your soup is spicier. Much spicier!=Pero su sopa pica más. ¡Mucho más!||ab: Is it better with more chili?=¿Es mejor con más chile?||gk.sorpresa: No, no! It's better with less!=¡No, no! ¡Es mejor con menos!||ab.feliz: Tomorrow, we cook together. That's better than everything.=Mañana cocinamos juntas. Eso es mejor que todo.
++ La comparación que duele
+Comparar elefantes es divertido. Compararte **tú** con los demás, casi nunca.
+>sino =Te amarga/Te hace crecer|😞 [[She is smarter than me.]]|📱 [[His life is better than mine.]]||🌱 [[I read better than last year.]]|🤝 [[He is faster. I can learn from him.]]
+Compárate con el que eras **ayer**. Dios no te hizo para ganarle a nadie. Te hizo para ser tú.
++ Detective de lectura
+>pista en: Who is older, Toño or Diego?|Toño and Diego are good friends.|Diego is taller than Toño.|+Toño finished primary school last year, and Diego is in fourth grade.|They like the same music.||Toño already finished primary school, so he is older. Diego is only taller!
++o ¡Ojo!
+! [[more tall]] | [[tall**er**]]
+! [[more better]] | [[**better**]], solito
+! [[taller that]] | [[taller **than**]]
++e Dos casas
+>cuento =Which house is stronger?||playa|jb.feliz@30|🏠@66,70::Two men build a house. The first man is faster. He builds on sand.=Dos hombres hacen una casa. El primero es más rápido. La hace sobre arena.||israel|hb@30|🪨@50,50|🏠@72,70::The second man is slower, but he is wiser. He builds on rock.=El segundo es más lento, pero más sabio. La hace sobre roca.||tempestad|🏠@50,64::Then, a big storm comes. The wind is stronger and stronger!=Luego viene una gran tormenta. ¡El viento es cada vez más fuerte!||israel|hb.feliz@30|🏠@52,70|jb.triste@80::The house on the rock is still there. The words of Jesus are stronger than any storm.=La casa sobre la roca sigue ahí. Las palabras de Jesús son más fuertes que cualquier tormenta.
++s Lo que es más grande que tu corazón
+San Juan escribió una comparación que vale oro para los días en que te sientes muy mal contigo mismo: [[God is **greater** than our hearts.]] «Dios es más grande que nuestro corazón». Aunque tú no te perdones, Él **sí**. Aunque tú no te entiendas, Él **sí**.
++h La familia en la puerta
+>prueba el marco de una puerta o una tira de papel, un lápiz|Marca la altura de cada quien, con su nombre y la fecha.|Escribe cinco comparaciones: [[Mom is taller than Grandma. I am taller than last year!]]|Vuelve a medir en tres meses.||La única carrera que vale es contra tu **raya** anterior.||Y hay cosas que crecen y no se ven en la pared.
+:v 📏 [[than]] = que (al comparar); 🌶️ [[spicier]] = más picante; 🪶 [[softer]] = más suave; 🦉 [[wiser]] = más sabio; ⚖️ [[the same]] = igual
+
+#en40
++c El concurso de los récords
+Mañana Grandma Rose regresa a Irlanda. El club decide despedirla con el **Concurso de los Récords**: la burbuja más grande, la carcajada más fuerte, el chiste más malo.
+>escena parque|gk.feliz@16|🫧@34,40,90|jk.arriba.feliz@50,84="[[I'm the best at bad jokes!]]"|ek@68|t.feliz@86
+Jack compite con este: [[What's the longest word in English? «Smiles»! There is a **mile** between the first s and the last s!]] (Una [[mile]] es una milla.) Gana por mucho [[the worst joke]]. Es el día más feliz de su vida.
+=1
+=2
+=3
++m El museo de los récords
+>sim tres records
++ Tres escalones
+>tabla =Uno, dos, ¡campeón!|Es…|Más que otro|El más de todos||[[tall]]|[[taller]]|[[the tallest]]||[[funny]]|[[funnier]]|[[the funniest]]||[[beautiful]]|[[more beautiful]]|[[the most beautiful]]||[[good]]|[[better]]|[[the best]]||[[bad]]|[[worse]]|[[the worst]]
+Al campeón nunca le falta su corona: [[**the**]].
++ La máquina de campeones
+>fabrica =Hazlo campeón|small>the smallest=el más chico=no:the smaller,smallest|big>the biggest=el más grande=se dobla la g=no:the bigest,the most big|happy>the happiest=el más feliz=la y se vuelve i=no:the happyest,the most happy|good>the best=el mejor=no:the goodest,the better|bad>the worst=el peor=no:the baddest,the worse
++ Récords de dos países
+>tabla =Mexico and Ireland|Récord|🇲🇽|🇮🇪||[[the highest mountain]]|Pico de Orizaba: 5 636 m|Carraun­toohil: 1 038 m||[[the biggest city]]|Ciudad de México|Dublín||[[the longest river inside the country]]|Lerma-Santiago|Shannon
++ Arma la frase
+>arma She is the kindest person I know.=Es la persona más amable que conozco.|This is the best day of my life!=¡Este es el mejor día de mi vida!|What is the most difficult subject?=¿Cuál es la materia más difícil?
++m La última noche
+>charla barda||gk@28|l@72||l: What was the best part of your trip?=¿Cuál fue la mejor parte de su viaje?||gk.piensa: The pyramids were the biggest thing.=Las pirámides fueron lo más grande.||l: And the most delicious?=¿Y lo más rico?||gk.feliz: Your grandmother's soup. And the spiciest!=La sopa de tu abuela. ¡Y lo más picante!||l.feliz: But the best?=¿Pero lo mejor?||gk: This painted fence. My grandchildren aren't alone.=Esta barda pintada. Mis nietos no están solos.
++ ¿Cómo suena?
+>boca th|the best=el mejor|the fastest=el más rápido|the youngest=el más joven
+Antes de vocal, [[the]] se dice «di»: [[the oldest]], «di óuldest».
++ Detective de lectura
+>pista en: Who won the race?|Five children ran in the park.|Emma was faster than Mateo.|+Nobody was faster than Sofía.|Jack was the youngest and he ran with one shoe.||Nobody was faster than Sofía. She was the fastest. She won!
++o ¡Ojo!
+! [[the most big]] | [[the **biggest**]]
+! [[He is best student.]] | [[He is **the** best student.]]
+! [[the best of the world]] | [[the best **in** the world]]
++e ¿Quién es el más grande?
+>cuento =The greatest||israel|hb.enojo@28|jb.enojo@50|vb.duda@74::The friends of Jesus had a fight. Who is the greatest? Me! No, me!=Los amigos de Jesús se pelearon. ¿Quién es el más grande? ¡Yo! ¡No, yo!||hogar|je@50|hb.triste@22|jb.triste@78::Jesus sat down and asked: What did you talk about? Nobody answered.=Jesús se sentó y preguntó: ¿De qué hablaban? Nadie contestó.||hogar|je.feliz@40|np.feliz@60|hb.sorpresa@84::Jesus called a little child and hugged him.=Jesús llamó a un niño chiquito y lo abrazó.||hogar|je.saluda@34|np.feliz@54|hb.feliz@80::Do you want to be the greatest? Be the last. Serve everybody.=¿Quieres ser el más grande? Sé el último. Sirve a todos.
++s El mandamiento más grande
+Un día le preguntaron a Jesús por el campeón de todos los mandamientos: [[Which is **the greatest**?]] No dudó. **Uno**: ama a Dios con todo tu corazón, con toda tu alma y con toda tu mente. **Dos**: ama a tu prójimo como a ti mismo. Si alguna vez se te olvidan los diez, guarda estos dos. Adentro van los demás.
++h Medallas en la casa
+>prueba círculos de cartón, listón, plumones|Piensa en lo mejor de cada persona de tu casa.|Hazle una medalla: [[The best listener]], [[The bravest dad]], [[The fastest dish-washer]].|Entrégalas en la cena, con aplausos.||Alguien la va a guardar en un cajón **toda la vida**.||Es fácil ver el peor defecto. Se necesita amor para encontrar el mejor don.
+:v 🥇 [[the winner]] = el ganador; 🤣 [[joke]] = chiste; 🫧 [[bubble]] = burbuja; 🏔️ [[the highest]] = el más alto (montes); 🧒🏽 [[the youngest]] = el más chico

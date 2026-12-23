@@ -241,6 +241,8 @@ const LABS=[
  ["tres annunciation","🕊️","The Annunciation",["¿Qué contestó María? Dilo en inglés."]],
  ["tres nazareth","🏡","A house in Nazareth",["Encuentra [[the well]] y [[the roof]]."]],
  ["tres samaritan","🫏","The Good Samaritan",["¿Quién sí se detuvo?"]],
+ ["tres catch","🐟","The big catch",["¿Qué verbos en pasado oíste? [[went, came…]]"]],
+ ["tres zacchaeus","🌳","Zacchaeus in the tree",["¿Qué hizo después de la cena?"]],
  ["tres prodigal","👣","The Prodigal Son",["¿En qué momento corre el papá?"]],
  ["tres holyweek","🌿","Holy Week",["Di los cinco días en inglés."]],
  ["tres guadalupe","🌹","Our Lady of Guadalupe",["Cuéntale la historia a alguien que no hable español."]],
