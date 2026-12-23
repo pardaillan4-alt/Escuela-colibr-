@@ -438,7 +438,7 @@ El canguro da 3 saltos de **4**. La rana da 4 saltos de **3**. ¿Quién llega m�
 ¡Empatan! Los dos llegan al **12**.
 =3
 + ¿Se puede convertir?
->sino =✅ Sí/❌ No|5 + 5 + 5 = 3 × 5|2 + 2 + 2 + 2 = 4 × 2|10 + 10 = 2 × 10||5 + 4 + 5|1 + 2 + 3|7 + 7 + 6
+>sino =✅ Sí/❌ No|5 + 5 + 5 = 3 × 5|2 + 2 + 2 = 3 × 2|10 + 10 = 2 × 10||5 + 4 + 5|1 + 2 + 3|7 + 7 + 6
 + Un grupo más
 ¿Se te olvidó 6 × 6? Si te sabes **5 × 6**, ya casi llegas.
 >flujo 5 × 6 = 30|➕ un grupo más de 6|6 × 6 = **36**

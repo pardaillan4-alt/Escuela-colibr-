@@ -426,7 +426,7 @@ La leche se ve pareja. ¿Homogénea? Mírala con un **microscopio**: está llena
 #4c16
 ~1 La lista de preguntas
 Para conocer un material no basta verlo. Hay que **molestarlo** un poquito.
->tabla ❓ Pregunta|🏷️ Propiedad|✅ Ejemplo||¿Se raya?|dureza|el diamante no||¿Se estira y regresa?|elasticidad|la liga||¿Se dobla sin romperse?|flexibilidad|el alambre||¿Deja pasar la luz?|transparencia|el vidrio||¿Deja pasar el agua?|impermeabilidad|el hule no||¿Deja pasar la electricidad?|conductividad|el cobre
+>tabla ❓ Pregunta|🏷️ Propiedad|✅ Ejemplo||¿Se raya?|dureza|el diamante no||¿Se estira y regresa?|elasticidad|la liga||¿Se dobla sin romperse?|flexibilidad|el alambre||¿Deja pasar la luz?|transparencia|el vidrio||¿Deja pasar el agua?|si no pasa, es **impermeable**|el hule no||¿Deja pasar la electricidad?|conductividad|el cobre
 ~2 Quién raya a quién
 **Dureza** no es «que no se rompa». Es que **no se raye**. Un vidrio es duro, pero frágil.
 >escala blando>duro|💅 Uña: 2|🪙 Moneda: 3|🪟 Vidrio: 5|💎 Diamante: 10

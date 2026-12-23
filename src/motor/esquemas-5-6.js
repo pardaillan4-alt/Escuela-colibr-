@@ -1,6 +1,6 @@
 /* ============ Dibujos con partes para 5.º y 6.º ============
    Mismo formato que esquemas.js: EQ.nombre={t,h,s,p}. Nuevos: arrecife, microbios, etiqueta, cometa, respiratorio, tallo, casaluz */
-(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL,PIES}=EQH,{gir,mec,lat,bri,flo,fla,flu,va,ond}=mv,K="#22324a";
+(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL,PIES}=EQH,{gir,pau,mec,lat,ond,bri,flo,des,fla,vib,flu,va}=mv,K="#22324a";
 
 /* ===== Ciencias ===== */
 EQ.arrecife={t:"Un arrecife de coral",h:304,s:()=>fondo(304,"#58bfe6","#1f6fb0")+L(4,i=>p(`M${50+i*86} 0L${10+i*92} 200L${64+i*92} 200L${78+i*86} 0Z`,"#fff","",0,'opacity=".10"'))+p("M0 232Q60 214 130 226T270 220T360 230V304H0Z","#e9cf9a")+p("M0 252Q90 238 180 250T360 246V304H0Z","#d9b878")+L(18,i=>c(10+(i*53)%342,266+(i*17)%32,2.2+(i%2),"#b8925a"))+
@@ -56,7 +56,7 @@ EQ.casaluz={t:"Por dónde anda la electricidad de tu casa",h:310,s:()=>fondo(310
 })();
 
 /* ===== Historia de la Iglesia: catacumba, icono, manuscrito, basilica ===== */
-(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL}=EQH,{fla,bri,lat}=mv,K="#22324a";
+(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL,PIES}=EQH,{gir,pau,mec,lat,ond,bri,flo,des,fla,vib,flu,va}=mv,K="#22324a";
 EQ.catacumba={t:"Una catacumba bajo la tierra",h:318,s:()=>{const lo=(x,y,s,w)=>r(x,y,w||42,15,2,"#efe6d2","#8a6a44",2)+(s||""),pez=(x,y)=>p(`M${x-9} ${y}Q${x} ${y-7} ${x+7} ${y}Q${x} ${y+7} ${x-9} ${y}M${x+7} ${y}l6-5v10z`,"","#b5473a",1.8),an=(x,y)=>p(`M${x} ${y-6}v12M${x-4} ${y-3}h8M${x-6} ${y+2}q6 8 12 0`,"","#b5473a",1.8),pa=(x,y)=>p(`M${x-7} ${y+1}q6 6 12-2l4-4-3-1q-4-4-7 0-2 4-6 7z`,"","#b5473a",1.7);
  return fondo(318,"#bfe1f8","#e6f3fb")+p("M0 62Q90 54 180 60T360 56V318H0Z","#a97a4b")+p("M0 62Q90 54 180 60T360 56V74Q270 70 180 74T0 78Z","#7fae5a")+L(26,i=>c(12+(i*61)%340,88+(i*47)%222,2+(i%3),"#936539"))+
  /* pinos romanos */L(3,i=>{const x=[176,284,334][i],s=[1,.86,.7][i];return g(`translate(${x} 62) scale(${s})`,p("M0 0V-30","","#7a5230",5)+e(0,-38,25,11,"#3f8a4c","#275c33",2.4))})+
@@ -98,7 +98,7 @@ EQ.basilica={t:"Una iglesia vista desde arriba",h:330,s:()=>{const M="#c9b28a",S
 })();
 
 /* ===== Religión 5.º: jerusalen, cenapascual, barcaiglesia, cochevirtudes ===== */
-(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL}=EQH,{fla,bri,lat,flo,flu,gir}=mv,K="#22324a";
+(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL,PIES}=EQH,{gir,pau,mec,lat,ond,bri,flo,des,fla,vib,flu,va}=mv,K="#22324a";
 EQ.jerusalen={t:"Jerusalén el día de la Pasión",h:330,s:()=>{const ca=(x,y,w,h,k)=>r(x,y,w,h,2,k||"#f3e2bd","#a8895a",2)+p(`M${x+3} ${y+h/2}h${w-6}`,"","#cdb383",1.4),ol=(x,y,s)=>g(`translate(${x} ${y}) scale(${s||1})`,p("M0 6V-2","","#7a5a34",3)+e(0,-8,9,7,"#7d9a5a","#4f6b34",1.8));
  return fondo(330,"#e9d6a8","#ddc48e")+
  /* monte de los Olivos y torrente */p("M286 0H360V330H300Q276 250 290 170T286 0Z","#c9cf94","",0)+p("M270 0Q258 90 272 170T262 330","","#b9a06c",22)+p("M270 0Q258 90 272 170T262 330","","#8fc1dd",5,'stroke-dasharray="13 7"')+L(9,i=>ol(306+(i*17)%44,34+i*32,.8+(i%3)*.16))+
@@ -145,7 +145,7 @@ EQ.cochevirtudes={t:"El coche de las cuatro virtudes",h:262,s:()=>{const ru=(x,y
 })();
 
 /* ===== Español 5.º y 6.º: recibo, conceptual, guion ===== */
-(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv}=EQH,{fla,bri}=mv,K="#22324a";
+(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv,PIEL,PIES}=EQH,{gir,pau,mec,lat,ond,bri,flo,des,fla,vib,flu,va}=mv,K="#22324a";
 EQ.recibo={t:"Un recibo de luz",h:336,s:()=>fondo(336,"#eef3f8","#dbe5ef")+r(62,12,236,312,8,"#fff","#8a94a3",3)+r(62,12,236,40,8,"#1d8c5c","",0)+r(62,38,236,14,0,"#1d8c5c","",0)+p("M84 20l-10 17h9l-4 12 13-18h-9l5-11z","#ffd84a","#a8821a",1.8)+t(104,38,"LUZ DEL VALLE",15,"#fff","start")+
  t(74,72,"Rosa Pérez Luna",12.5,K,"start")+t(74,88,"Calle Jacaranda 14",11,"#5a6b82","start")+r(212,60,76,34,6,"#eaf6ef","#1d8c5c",2)+t(250,74,"No. de servicio",8.5,"#1d6b48")+t(250,88,"0471 2290",11,K)+
  r(74,102,212,26,5,"#f3f6fa","#b9c5d3",1.6)+t(82,119,"Periodo: 1 mar a 30 abr",11.500,K,"start")+
@@ -167,4 +167,60 @@ EQ.guion={t:"Una página de un guion de teatro",h:330,s:()=>{const li=(x,y,w,k)=
  t(68,228,"GATO.",12.5,"#1d6fb8","start")+t(108,228,"(Se pone unos lentes).",11,"#8a5a28","start")+t(68,244,"¿Y tú por qué no?",12,K,"start")+
  t(180,274,"(Se apaga la luz. TELÓN).",11.500,"#8a5a28")+p("M150 296q30 14 60 0","","#b9a88a",2)+t(180,312,"1",10,"#8a8178")},
  p:[[26,38,72,38,"Título","llama la atención"],[334,60,254,57,"Acto y escena","cambia de escena cuando entra o sale alguien"],[334,94,268,92,"Acotación de lugar","dice cómo es el escenario"],[26,122,61,120,"Personaje","en mayúsculas, para saber quién habla"],[334,156,240,161,"Acotación de gesto","no se dice: se hace"],[334,182,266,177,"Parlamento","lo que sí se dice en voz alta"],[334,208,206,201,"Signos","te dicen la emoción"],[26,276,102,271,"Telón","fin de la escena"]]};
+/* ===== Geografía ===== */
+/* contorno de las tierras vistas desde lejos (proyección ortográfica); los cortes siguen la orilla del globo */
+const orto=EQH.orto=(lon,lat,cx,cy,R,ks)=>{const D=Math.PI/180,l=-lon*D,f=lat*D,cl=Math.cos(l),sl=Math.sin(l),cf=Math.cos(f),sf=Math.sin(f),M=[cl,0,sl,sf*sl,cf,-sf*cl,-cf*sl,sf,cf*cl],G=glbData(),F=v=>v.toFixed(1),pt=(a,b)=>F(cx+a*R)+" "+F(cy-b*R),borde=a=>F(cx+R*Math.cos(a))+" "+F(cy+R*Math.sin(a));
+ return(ks||Object.keys(GLBT)).map(k=>G[k].map(({V})=>{const n=V.length/3,P=[];let vi=0,s0=-1;for(let i=0;i<n;i++){const p=V[3*i],q=V[3*i+1],s=V[3*i+2],z=[M[0]*p+M[1]*q+M[2]*s,M[3]*p+M[4]*q+M[5]*s,M[6]*p+M[7]*q+M[8]*s];P.push(z);if(z[2]>=0)vi++}
+  if(!vi)return"";if(vi===n)return"M"+P.map(z=>pt(z[0],z[1])).join("L")+"Z";for(let i=0;i<n;i++)if(P[i][2]>=0&&P[(i+n-1)%n][2]<0){s0=i;break}
+  const cut=(a,b)=>{const u=a[2]/(a[2]-b[2]||1e-9);return Math.atan2(-(a[1]+(b[1]-a[1])*u),a[0]+(b[0]-a[0])*u)};let o="",f0=null,e=null;const arc=(a,b)=>{let d=b-a;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return`A${R} ${R} 0 0 ${d>0?1:0} ${borde(b)}`};
+  for(let j=0;j<n;j++){const i=(s0+j)%n,pv=P[(i+n-1)%n],nx=P[(i+1)%n],z=P[i];if(z[2]<0)continue;if(pv[2]<0){const a=cut(pv,z);if(f0==null){f0=a;o+="M"+borde(a)}else o+=arc(e,a)}o+="L"+pt(z[0],z[1]);if(nx[2]<0){e=cut(z,nx);o+="L"+borde(e)}}
+  if(e!=null&&f0!=null)o+=arc(e,f0);return o+"Z"}).join("")).join("")};
+EQH.ortoP=(lo,la,lon,lat,cx,cy,R)=>{const D=Math.PI/180,l=(lo-lon)*D,a=la*D,f=lat*D;return[+(cx+R*Math.cos(a)*Math.sin(l)).toFixed(1),+(cy-R*(Math.cos(f)*Math.sin(a)-Math.sin(f)*Math.cos(a)*Math.cos(l))).toFixed(1)]};
+/* paralelo visto con la cámara en el Ecuador: una línea derecha */
+EQ.latitudes={t:"Las cinco líneas que rodean la Tierra",h:300,s:()=>{const X=186,Y=150,R=118,y=a=>Y-R*Math.sin(a*Math.PI/180),w=a=>R*Math.cos(a*Math.PI/180),li=(a,k,d)=>p(`M${(X-w(a)).toFixed(1)} ${y(a).toFixed(1)}H${(X+w(a)).toFixed(1)}`,"",k,3.4,d?`stroke-dasharray="${d}"`:""),T=orto(-92,0,X,Y,R),Z=[[-90,-66.5,"#a9d6ee","#ffffff"],[-66.5,-23.4,"#4da3d8","#7ccb6d"],[-23.4,23.4,"#2f8fc9","#ffb545"],[23.4,66.5,"#4da3d8","#7ccb6d"],[66.5,90,"#a9d6ee","#ffffff"]];
+ return fondo(300,"#1a2452","#2b3a78")+L(34,i=>c((i*97)%356+2,(i*61)%296+2,i%4?.9:1.6,"#fff"))+
+ `<defs><clipPath id="latC"><circle cx="${X}" cy="${Y}" r="${R}"/></clipPath>${Z.map((z,i)=>`<clipPath id="latZ${i}"><rect x="${X-R}" y="${y(z[1]).toFixed(1)}" width="${2*R}" height="${(y(z[0])-y(z[1])).toFixed(1)}"/></clipPath>`).join("")}<radialGradient id="latG" cx=".36" cy=".32" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#06123c" stop-opacity=".4"/></radialGradient></defs>`+
+ `<g clip-path="url(#latC)">`+Z.map((z,i)=>r(X-R,y(z[1]).toFixed(1),2*R,(y(z[0])-y(z[1])+.6).toFixed(1),0,z[2])+`<path d="${T}" fill="${z[3]}" clip-path="url(#latZ${i})"/>`).join("")+p(T,"","#3b5a48",1)+c(X,Y,R,"url(#latG)")+"</g>"+
+ li(66.5,"#dff3ff","7 6")+li(23.4,"#ff8a1f","10 6")+li(0,"#ff4d55")+li(-23.4,"#ff8a1f","10 6")+li(-66.5,"#dff3ff","7 6")+
+ bri(2.6,.55,1,[-46,-23,0,23,46].map(d=>flecha(4,Y+d,Math.max(24,X-Math.sqrt(R*R-d*d)-6),Y+d,"#ffe066",3)).join(""))+
+ [[66.5,"66°",5],[23.4,"23°",5],[0,"0°",-7],[-23.4,"23°",5],[-66.5,"66°",5]].map(([a,q,d])=>t(X+w(a)+6,y(a)+d,q,14,"#fff","start")).join("")+t(X,Y-R-8,"90°",14,"#fff")+t(X,Y+R+18,"90°",14,"#fff")+c(...EQH.ortoP(-106.4,23.2,-92,0,X,Y,R),5,"#d2383f","#fff",2)},
+ p:[[238,22,190,33,"Polo Norte","hielo que flota en el mar; seis meses de día y seis de noche"],[98,40,140,43,"Círculo Polar Ártico","de aquí para arriba, un día al año el Sol no se mete"],[334,72,262,103,"Trópico de Cáncer","pasa por Mazatlán, justo en el punto rojo"],[343,150,300,150,"Ecuador","parte la Tierra en dos mitades iguales: norte y sur"],[334,228,262,197,"Trópico de Capricornio","pasa por Brasil, África y Australia"],[238,280,190,267,"Polo Sur","tierra firme con un hielo de dos kilómetros de grueso"]]};
+
+EQ.cumbres={t:"La montaña más alta de cada continente, a la misma escala",h:300,s:()=>{const B=264,k=.0224,Y=m=>B-m*k,
+ /* perfil: puntos [distancia al centro de -1 a 1, altura de 0 a 1]; la nieve empieza en «nv» metros */
+ M=(x,m,w,f,s,nv,Q)=>{const P=Q.map(([a,h])=>[x+a*w,B-h*m*k]),F=v=>v[0].toFixed(1)+" "+v[1].toFixed(1),yn=Y(nv),top=Q.reduce((a,q,i)=>q[1]>Q[a][1]?i:a,0),cor=(i,j)=>{const a=P[i],b=P[j],u=(yn-a[1])/(b[1]-a[1]);return[a[0]+(b[0]-a[0])*u,yn]},i0=P.findIndex(v=>v[1]<yn),i1=P.length-1-P.slice().reverse().findIndex(v=>v[1]<yn),A=cor(i0-1,i0),C=cor(i1,i1+1),an=C[0]-A[0],n=Math.max(3,Math.round(an/9));
+  return p("M"+P.map(F).join("L")+"Z",f,s,2.4)+p("M"+P.slice(top).map(F).join("L")+`L${(x+w*.24).toFixed(1)} ${B}L${(x+w*.13).toFixed(1)} ${(B-m*k*.4).toFixed(1)}L${(x+w*.05).toFixed(1)} ${(B-m*k*.7).toFixed(1)}Z`,"#0b1830","",0,'opacity=".17"')+
+   p("M"+F(A)+P.slice(i0,i1+1).map(v=>"L"+F(v)).join("")+"L"+F(C)+L(n,i=>`L${(C[0]-an*(i+.5)/n).toFixed(1)} ${(yn+(i%2?5:11)).toFixed(1)}L${(C[0]-an*(i+1)/n).toFixed(1)} ${(yn+(i%2?1:-3)).toFixed(1)}`)+"Z","#fff","#a9bccb",1.3)+p("M"+P.slice(top,i1+1).map(F).join("L")+"L"+F(C)+`L${(x+w*.1).toFixed(1)} ${(yn+4).toFixed(1)}Z`,"#7fa3c4","",0,'opacity=".28"')};
+ return fondo(300,"#7cc2ee","#e6f6ff")+[2000,4000,6000,8000].map(m=>p(`M34 ${Y(m)}H360`,"","#fff",1.6,'stroke-dasharray="3 6" opacity=".9"')+t(31,Y(m)+4,m/1000+" km",10,"#335a7a","end")).join("")+
+ flo(6,26,0,g(`translate(150 ${Y(10000)})`,p("M-22 0q0-5 8-5h22q10 0 16 5-6 5-16 5h-22q-8 0-8-5Z","#fff","#5b7894",2)+p("M-3 2L-13 15h7L8 2ZM-19-3l-5-9h6l6 8Z","#dbe7f2","#5b7894",1.8)+L(4,i=>c(-6+i*6,-1,1.3,"#5b7894"))))+t(196,Y(10000)+4,"los aviones vuelan aquí",10,"#335a7a","start")+
+ [[70,Y(7400)],[216,Y(7700)]].map(([x,y],i)=>flo(5+i,14,0,p(`M${x-26} ${y}q-2-9 8-9 3-9 13-7 9-5 14 4 11-1 9 9 0 4-6 4h-32q-6 0-6-1Z`,"#fff","",0,'opacity=".85"'))).join("")+
+ M(312,8849,72,"#7d6a86","#4a3c56",5600,[[-1,0],[-.8,.16],[-.62,.34],[-.5,.4],[-.36,.58],[-.22,.76],[-.1,.92],[0,1],[.09,.93],[.18,.8],[.3,.7],[.42,.52],[.56,.42],[.76,.2],[1,0]])+
+ M(256,6961,62,"#a06a4e","#5c3a28",5000,[[-1,0],[-.76,.24],[-.56,.46],[-.38,.62],[-.24,.84],[-.1,.94],[0,1],[.14,.93],[.26,.85],[.4,.6],[.58,.44],[.78,.2],[1,0]])+
+ M(202,5895,66,"#8f7f58","#544828",5150,[[-1,0],[-.72,.24],[-.5,.52],[-.34,.8],[-.24,.94],[-.14,.98],[0,1],[.14,.98],[.24,.93],[.36,.76],[.52,.5],[.74,.22],[1,0]])+
+ M(148,5642,54,"#7c8a96","#46525c",3600,[[-1,0],[-.74,.26],[-.54,.54],[-.38,.8],[-.26,.98],[-.18,1],[-.06,.88],[.06,.88],[.18,.985],[.27,.95],[.4,.74],[.56,.5],[.76,.24],[1,0]])+
+ M(97,5636,56,"#6f6152","#3f362b",4500,[[-1,0],[-.74,.16],[-.52,.38],[-.34,.64],[-.18,.9],[-.09,1],[-.02,.965],[.06,.965],[.12,.97],[.2,.88],[.36,.62],[.54,.37],[.76,.15],[1,0]])+
+ M(46,4892,46,"#b9d0e0","#7f98aa",1500,[[-1,0],[-.72,.3],[-.5,.56],[-.3,.82],[-.12,.94],[0,1],[.16,.9],[.34,.74],[.56,.46],[.78,.22],[1,0]])+
+ p("M0 260Q90 254 180 261T360 258V300H0Z","#7cc06a")+p("M0 270Q90 264 180 271T360 268V300H0Z","#66ad57")+t(180,291,"nivel del mar: 0",12,"#fff")},
+ p:[[340,36,312,66,"Everest: 8 849 m","Asia; el techo del mundo"],[256,76,256,108,"Aconcagua: 6 961 m","América; está en Argentina"],[202,98,202,132,"Kilimanjaro: 5 895 m","África; un volcán con nieve cerca del Ecuador"],[148,102,139,138,"Elbrús: 5 642 m","Europa; tiene dos puntas"],[97,100,93,138,"Pico de Orizaba: 5 636 m","la más alta de México"],[48,118,46,155,"Vinson: 4 892 m","Antártida; puro hielo"]]};
+
+EQ.espacio60={t:"El espacio que ocupan sesenta personas",h:344,s:()=>{const K9=["#d9534f","#3f8fd0","#f0b429","#5aa469","#8a6fc0","#e8833a","#7f8b99"],coche=(x,y,i)=>g(`translate(${x} ${y})`,r(0,0,27,13,4,K9[i%7],"#2b3848",1.2)+r(7,2,5,9,1.5,"#cfe6f5")+r(18,2.5,4,8,1.5,"#cfe6f5")),bici=(x,y,i)=>g(`translate(${x} ${y})`,p("M0 5H4M13 5H18","","#1d2733",2.6)+p("M4 5H14M13 1.500V8.500","","#dfe6ee",1.6)+e(8,5,4.600,3.600,K9[i%7],"#1d2733",1.1)+c(9,5,2,"#4a2c1a"));
+ const calle=(y,h)=>r(0,y,360,h,0,"#6c7683")+r(0,y-4,360,4,0,"#c9c2b4")+r(0,y+h,360,4,0,"#c9c2b4");
+ return fondo(344,"#d8efcf","#c3e4b8")+L(9,i=>c(16+i*41,(i%2?173:12),7,"#6fb562","#3f8240",1.6))+
+ calle(26,132)+L(3,j=>p(`M0 ${59+j*33}H360`,"","#fff",2,'stroke-dasharray="14 10" opacity=".8"'))+L(40,i=>coche(4+(i%10)*36,36+Math.floor(i/10)*33,i*3+1))+
+ calle(188,58)+flo(3,8,0,L(60,i=>bici(-2+(i%15)*24+(Math.floor(i/15)%2)*10,190+Math.floor(i/15)*14,i*5+2)))+
+ calle(272,38)+p("M0 291H360","","#fff",2,'stroke-dasharray="14 10" opacity=".55"')+flo(4,60,0,g("translate(120 277)",r(0,0,88,27,6,"#2f9e6b","#17553a",2.4)+L(5,i=>r(9+i*15,4,10,19,2,"#5cc592","#17553a",1))+r(81,3,5,21,2,"#cfe6f5")+t(39,18,"60",13,"#fff")))+
+ L(8,i=>c(14+i*47,333,7,"#6fb562","#3f8240",1.6))},
+ p:[[24,14,60,42,"En coches: cuarenta","tapan toda la calle, y casi todos llevan a una sola persona"],[24,176,60,209,"En bicicletas: sesenta","ocupan menos de la mitad"],[250,258,196,290,"En un camión: uno","¡todos caben aquí! Y sobra calle para una ambulancia"]]};
+
+EQ.invernadero={t:"La cobija de la Tierra",h:320,s:()=>fondo(320,"#17224f","#6fb7ea")+L(20,i=>c((i*83)%356+2,(i*31)%60+3,i%4?.9:1.5,"#fff"))+
+ /* capa de gases */p("M0 120Q180 62 360 120V176Q180 118 0 176Z","#f4b66a","",0,'opacity=".34"')+p("M0 120Q180 62 360 120","","#ffd9a0",2.4,'stroke-dasharray="5 6"')+[[60,128],[112,112],[168,104],[222,106],[276,118],[322,136],[88,146],[142,128],[198,124],[250,132],[300,150]].map(([x,y],i)=>flo(3+i%3,5,-4,g(`translate(${x} ${y}) rotate(${i*41})`,c(-7,0,4,"#e5484d","#8e2328",1.2)+c(7,0,4,"#e5484d","#8e2328",1.2)+c(0,0,4.6,"#4a4a55","#22222a",1.2)),i*.4)).join("")+
+ /* suelo */p("M0 262Q180 214 360 262V320H0Z","#5fae5a")+p("M0 276Q180 230 360 276V320H0Z","#4b9a4c")+
+ /* fábrica */g("translate(270 226)",r(0,6,52,34,2,"#b9786a","#6b3f36",2)+p("M0 6l13-10v10l13-10v10l13-10v10l13-10v10","#c98a7c","#6b3f36",2)+r(6,-28,9,30,1,"#8a5a4e","#6b3f36",2)+r(20,-20,9,22,1,"#8a5a4e","#6b3f36",2)+L(3,i=>r(8+i*14,18,8,9,1,"#ffe08a","#6b3f36",1.4)))+flo(4,-10,-14,p("M276 192q-10-3-7-12-9-7 1-13-1-11 11-9 6-6 12 1 10 1 7 10 6 8-3 12-1 10-11 8-5 5-10 3Z","#5a5f6b","",0,'opacity=".75"'))+
+ /* coche */g("translate(214 246)",p("M0 12q0-6 6-6l5-7h14l6 7q7 0 7 6v3H0Z","#e5484d","#8e2328",2)+c(9,16,4.4,"#2b3040","#111",1.4)+c(29,16,4.4,"#2b3040","#111",1.4)+c(-6,13,2.6,"#7a7f8b")+c(-12,10,3.4,"#7a7f8b","",0,'opacity=".7"'))+
+ /* árboles */[[30,250,1],[58,240,1.25],[88,238,1]].map(([x,y,z])=>g(`translate(${x} ${y}) scale(${z})`,r(-3,0,6,18,1,"#7a5230")+c(0,-8,14,"#2f8f4e","#1f6636",2)+c(-6,-2,8,"#38a25a")+c(6,-13,6,"#4bb56b"))).join("")+
+ gir(40,42,40,L(12,i=>p(`M${(40+Math.cos(i*.524)*30).toFixed(1)} ${(42+Math.sin(i*.524)*30).toFixed(1)}L${(40+Math.cos(i*.524)*40).toFixed(1)} ${(42+Math.sin(i*.524)*40).toFixed(1)}`,"","#ffb02e",5)))+c(40,42,25,"#ffd34d","#f08a1d",4)+
+ flecha(66,64,128,222,"#ffe066",6)+flu("M66 64L126 216","#fff",3,"8 14",1.2)+
+ flecha(150,224,186,40,"#ff7a59",5)+flu("M150 224L184 48","#ffd0c2",3,"8 14",1.6)+
+ p("M170 226Q192 150 206 140Q226 142 236 214","","#ff5a4d",6)+p("M229 204L237 220 244 203","","#ff5a4d",6)+flu("M170 226Q192 150 206 140Q226 142 236 212","#ffd0c2",3,"8 14",1.4),
+ p:[[92,28,66,44,"Luz del Sol","atraviesa la cobija y calienta el suelo"],[134,286,136,238,"Suelo tibio","devuelve ese calor hacia el cielo"],[214,30,186,54,"Calor que escapa","se va al espacio: así no nos cocemos"],[338,92,306,124,"Gases (CO₂ y otros)","la cobija: sin ella, la Tierra sería un hielo"],[258,176,226,166,"Calor que regresa","rebota en los gases y nos abriga; con más gases, regresa de más"],[340,200,300,176,"Humo","fábricas, coches y quemas hacen más gruesa la cobija"],[22,206,54,228,"Árboles","se comen el CO₂ y la adelgazan"]]};
 })();

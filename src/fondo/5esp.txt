@@ -257,7 +257,7 @@ No es solo tu culpa. Está **diseñado** así: colores, sonidos, videos que empi
 Llama a alguien que está lejos: «¡Lupiiiita!». La que se **alarga** es la sílaba tónica.
 >sim acento
 ~2 Tres reglas y una sorpresa
->tabla 🎯 Tipo|📏 Lleva tilde si…|💬 Ejemplo||**aguda** (última)|termina en n, s o vocal|camión, café||**grave** (penúltima)|**no** termina en n, s o vocal|árbol, lápiz||**esdrújula** (antepenúltima)|**siempre**|México, brújula
+>tabla 🎯 Tipo|📏 Lleva tilde si…|💬 Ejemplo||**aguda** (última)|termina en n, s o vocal|camión, café||**grave** (penúltima)|**no** termina en n, s o vocal|árbol, lápiz||**esdrújula** (tercera desde el final)|**siempre**|México, brújula
 La sorpresa: a veces una tilde rompe un diptongo: ma**í**z, r**í**o, ba**ú**l.
 + Una rayita que cambia el sentido
 >parejas =¿Cuál es cuál?|👉 él=Esa persona: «**Él** llegó»|📰 el=El artículo: «**el** gato»|➕ más=Cantidad: «quiero **más**»|🔀 mas=«Pero»: «quise ir, **mas** no pude»|🧠 sé=De saber: «yo **sé** nadar»|🪞 se=«**Se** peinó»

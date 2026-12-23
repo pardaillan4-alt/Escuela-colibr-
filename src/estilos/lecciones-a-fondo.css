@@ -156,6 +156,7 @@ button.lh-pg svg{width:16px;height:16px}
 .gth .gm{background:color-mix(in srgb,var(--card) 78%,transparent)}
 .gtl{padding:7px 12px 0;text-align:center;font:700 14.500px var(--body);color:var(--soft);border-top:1.500px solid var(--line)}
 .gtc{padding:7px 9px 11px;text-align:center;font-size:16.500px;line-height:1.36;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.gd-tabla.ch .gtc{padding-inline:4px;font-size:15.500px}.gd-tabla.xch .gtc{font-size:14.500px}
 .gtc+.gtc{border-left:1.500px solid var(--line)}
 .gtr:not(.hd)+.gtr:not(.hd){border-top:1.500px solid var(--line)}
 .gtr:not(.hd)+.gtr .gtc,.gtr.hd+.gtr .gtc{padding-top:11px}
@@ -405,6 +406,7 @@ button.lh-pg svg{width:16px;height:16px}
 .sim-g button .il{width:24px;height:24px;margin:0}
 .sim-g button.on{background:var(--sc);border-color:var(--sc);color:var(--on)}
 .sim-g.act button{border-color:var(--sc);color:color-mix(in srgb,var(--sc) 86%,var(--ink));box-shadow:0 3px 0 color-mix(in srgb,var(--sc) 70%,transparent)}
+.sim-g.act button.on{color:var(--on)}
 .sim-g.act button:active{transform:translateY(2px);box-shadow:none}
 .sim-g button:disabled{opacity:.45}
 .sim-g.fila{display:flex!important;flex-wrap:nowrap}.sim-g.fila button{flex:1 1 0;min-width:0;padding:7px 4px}
