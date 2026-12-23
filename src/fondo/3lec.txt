@@ -1,0 +1,289 @@
+// Cuentos de 3.º
+#3l1
++ Antes de leer
+Uno es soldado desde niño. El otro cuida ovejas. Van a **pelear**.
+>escena prado|go.serio@30,176|jb@72,84|🐑@88,32
+? ¿Quién crees que gane? Di también por qué. | Guarda tu respuesta. Al final vemos si le atinaste.
+~1 El gigante del valle
+El ejército de **Israel** estaba de un lado del valle. Los **filisteos**, del otro. Cada día salía un gigante llamado **Goliat**, con casco de bronce y una lanza enorme, y gritaba:
+>escena prado|so.sorpresa@10|so.triste@23|go.enojo.arriba@66,176="¡Que alguien venga a pelear conmigo!"
+Los soldados temblaban de miedo. Así pasaron **cuarenta** días.
++ ¿Cuánto pesaba lo que traía?
+>barras =En kilos, más o menos|🧒🏽 Tú 27|🛡️ Su coraza 57|🔱 La punta de su lanza 7
+? ¿Cuántos niños como tú pesan lo mismo que esa coraza? | Dos, y sobra un poquito: 27 + 27 = 54.
+~2 El muchacho del queso
+**David** era un muchacho pastor. Ese día solo iba a llevarles comida a sus hermanos soldados: trigo tostado, panes y quesos.
+>dialogo hb.enojo[Su hermano]: ¿A qué viniste? ¿Y con quién dejaste las ovejas?|jb[David]: ¡Nada más **pregunté**!|ry.duda[El rey Saúl]: No puedes pelear. Eres un niño.|jb[David]: Dios me libró del **león** y del oso cuando cuidaba mis ovejas. También me librará de este gigante.
++p ¿De dónde sacó el valor?
+David no empezó por el gigante. Empezó por lo **chiquito**.
+>flujo 🐑 Cuidar ovejas: todos los días|🐻 Defenderlas de un oso|🦁 Y de un león|👹 Goliat
+Cada vez, Dios estuvo con él. Por eso ahora se **acordó**.
+~3 La armadura no le quedó
+El rey Saúl le ofreció su **armadura**. Le quedaba grande y pesada. ¡No podía ni caminar! David se la quitó. Tomó solo su honda y escogió **cinco** piedras lisas del arroyo.
+>sino =Se quitó/Se llevó|🪖 El casco del rey|🛡️ La coraza|⚔️ La espada||🐑 Su ropa de pastor|🪨 Cinco piedras|🙏🏽 Su confianza
+? ¿Por qué no quiso pelear como soldado? | Porque no lo era. Dios no le pidió ser **otro**: le pidió ser David.
+~4 Cara a cara
+Goliat se burló al verlo tan joven. David respondió:
+>cita Tú vienes con espada y lanza; yo vengo en el nombre del Señor. | David a Goliat, en 1 Samuel 17
+Hizo girar su honda, la piedra golpeó la frente del gigante y Goliat **cayó**.
++m El valle de Elá
+Ahora hazlo tú. La piedra sale derechito, por donde apunta la **flecha**.
+>sim tres david
++ El mismo gigante, dos miradas
+>antes Los soldados: 👀 Miraban a Goliat|😨 «Es enorme»|🏃🏽 Se escondían || David: 🙏🏽 Miraba a Dios|😌 «Dios es más grande»|👣 Dio un paso
++ De pastor a rey
+Años después, David llegó a ser **rey** de Israel. Y nunca se le olvidó el campo: escribió una canción que empieza «El Señor es mi **pastor**».
+>tiempo Niño 🐑 Pastor: cuida las ovejas de su papá|Muchacho 🪨 Goliat: gana con una honda|Joven 🏃🏽 Perseguido: el rey le tiene envidia|30 años 👑 Rey de Israel
++ Pon en orden los cuadros
+>historia =¿Cómo fue?||prado|so.sorpresa@16|go.arriba@66,150::Goliat grita cada día.||campo|jb@34|ry.duda@66::David le dice al rey que él irá.||arroyo|jb.piensa@22|🪨@72,24|🪨@84,20::Escoge cinco piedras.||prado|jb.arriba.feliz@30|so.arriba@62|so.arriba@80::Israel celebra.
++ Detective de cuentos
+>pista ¿Qué frase prueba que David confiaba en Dios desde **antes** de ganar?|Llevaba comida a sus hermanos.|+«Dios me librará de este gigante».|Escogió cinco piedras lisas.|La armadura le quedaba grande.||Lo dijo antes de tirar la piedra. Después de ganar, **cualquiera**.
++ Lee con la luz
+>karaoke 60,85,100|Goliat se burló al verlo tan joven. / David respondió: Tú vienes con espada y lanza; yo vengo en el nombre del Señor. / Hizo girar su honda, la piedra golpeó la frente del gigante y Goliat cayó.
++m Tu gigante
+>decide 📚 Mañana expones frente a todos. Te tiemblan las piernas.|+🙏🏽 Rezo, practico dos veces y paso = Como David: primero lo que ya sabes hacer, y con **Dios** al lado.|-🤒 Digo que me duele la panza = El gigante va a volver a gritar el lunes.|-😏 Me burlo de los que pasan antes = Así te ves menos nervioso… pero le pasas tu **miedo** a otro.
++h Una honda que no lastima
+>prueba 🧦 un calcetín largo, 📰 una bola de papel, 🌳 un patio vacío, 👩🏽 un adulto|Mete la bola de papel hasta la punta del calcetín.|Gíralo como David y suéltalo.|Marca dónde cayó. Prueba soltarlo antes, y después.||¿Hacia dónde salió?||En línea **recta**, hacia donde apuntaba cuando lo soltaste. Por eso David practicó tantos años. ¡Con piedras **nunca**!
+:v 🪢 honda = correa para lanzar piedras; 🛡️ armadura = ropa de metal para la guerra; 🏞️ valle = tierra plana entre dos montes
+
+#3l2
++ Antes de leer
+Un sacerdote… ¿caminando en una **cuerda**? ¿Qué andará tramando?
+>escena oratorio|db.arriba.feliz@50,150|m.sorpresa@16|l.arriba@30|t.arriba@72|s.feliz@88
+~1 Los muchachos de la calle
+Hace casi doscientos años, en la ciudad de **Turín**, Italia, muchos muchachos pobres vivían en la calle. No iban a la escuela, trabajaban en lugares **peligrosos** y nadie los cuidaba.
+>escena turin|t.triste.sentado@22|m.triste@46|s.serio@68|🧱@86,30
+>tarjetas 🧱 Cargaban ladrillos: catorce horas al día|🧹 Limpiaban chimeneas: por dentro, porque cabían|⛓️ Algunos acababan en la cárcel: por robar pan
++ Cuando él era niño
+Juan Bosco también fue pobre, y perdió a su papá a los **dos** años. A los diez aprendió un truco para juntar amigos:
+>sim cuerda
+~2 Un patio
+Don Bosco los invitó a un **patio**. Allí jugaban, aprendían a leer, aprendían un oficio y rezaban. A ese lugar lo llamó «**oratorio**».
+>mapa =Oratorio|⚽ Patio: hacer amigos|📖 Escuela: leer y contar|👞 Taller: un oficio|⛪ Iglesia: rezar|🏠 Casa: alguien que te espera
++ El primero de todos
+8 de diciembre de 1841. Un muchacho de dieciséis años entra a la iglesia porque hace frío. El sacristán lo corre a **escobazos**.
+>dialogo pr[Don Bosco]: ¿Por qué le pega? ¡Es mi **amigo**!|t.duda[Bartolomé]: ¿Yo?|pr[Don Bosco]: ¿Sabes leer? ¿Sabes cantar?|t.triste[Bartolomé]: No, señor. No sé nada.|pr.feliz[Don Bosco]: ¿Y sabes **chiflar**?|t.feliz[Bartolomé]: ¡Eso sí!
+? ¿Por qué le preguntó si sabía chiflar? | Para encontrar algo que **sí** sabía. Bartolomé sonrió. El domingo siguiente trajo a seis amigos.
++ Fueron creciendo
+>barras =Muchachos en el oratorio, más o menos|1841 1|1842 20|1844 200|1846 400
+~3 El cura de los trucos
+Don Bosco era muy **alegre**: hacía trucos de magia, malabares y caminaba sobre una cuerda para que los niños se acercaran. Después les hablaba de **Jesús**.
+>flujo 🎩 Hace un truco|😮 Se acercan|😄 Se ríen juntos|👂🏽 Lo escuchan|❤️ Conocen a Jesús
+~4 El secreto
+Su secreto era el **amor**:
+>cita No basta amar a los jóvenes: ellos deben sentir que son amados. | San Juan Bosco
+Muchos de esos muchachos se convirtieron en buenos cristianos y honrados **ciudadanos**.
++ ¿Lo siente… o no?
+Imagina que tu hermanito te quiere enseñar un dibujo. Las dos veces lo quieres. ¿Pero lo **siente**?
+>clasifica =Lo siente/No lo siente|👀 Dejo el celular y lo miro=1|📱 «Ajá, está bonito», sin voltear=2=No lo viste. Él sí lo **notó**.|🧎🏽 Me agacho y le pregunto=1|⏰ «Luego, luego»=2=Luego no es una hora.|📌 Lo pego en la pared=1|😮‍💨 Resoplo=2=El cuerpo también habla.
++ Tres llaves
+Así educaba Don Bosco:
+>parejas =¿Qué hace cada llave?|💡 Razón=Te explico el porqué|⛪ Religión=Rezamos juntos|😊 Cariño=Te lo digo sonriendo
+? Tu mamá te pide apagar la tele, te dice por qué y te da un beso. ¿Qué llaves usó? | **Razón** y **cariño**. Y si luego rezan en la cena, las tres.
++s El perro gris
+Volvía de noche por calles peligrosas. Varias veces apareció un perro enorme y gris, que lo acompañaba y espantaba a los ladrones. Lo llamó **Grigio**, «gris» en italiano. Nadie supo nunca de quién era.
+>escena noche|db@36|🐕@58,60|🌙@86,30,140
++ Dilo como te toque
+>dado «Ven, yo te ayudo»|🥰 con cariño|😤 de mala gana|🥱 con flojera|🤖 como robot|😄 con alegría|⏰ con prisa
+? ¿Con cuál volverías a pedir ayuda? | Las palabras eran las **mismas**. Lo que cambió fue el amor… y si se siente.
++ Detective de cuentos
+>pista ¿Qué frase dice **para qué** hacía los trucos?|Era muy alegre.|Hacía malabares.|+Para que los niños se acercaran.|Vivía en Turín.||No era para lucirse. Era un **anzuelo**.
++ Lee con la luz
+>karaoke 60,85,100|Un sacerdote, Juan Bosco, los invitó a un patio. / Allí jugaban, aprendían a leer, aprendían un oficio y rezaban. / No basta amar a los jóvenes; ellos deben sentir que son amados.
++m El que mira desde lejos
+>decide ⚽ Están jugando en el parque. Un niño nuevo los mira, sentado en la banqueta.|+👋🏽 «¿Le sabes? ¡Vente!» = Es tu «¿sabes **chiflar**?». Con eso empezó todo.|-🙈 Hago como que no lo vi = Ya viste a uno que sí lo vio, en la iglesia de Turín.|-🗣️ «Si quiere jugar, que pida» = Quizá le da pena. A Bartolomé también le daba.
++h Un truco para juntar amigos
+>prueba 🥣 un plato hondo con agua, 🌶️ pimienta molida, 🧼 jabón para trastes|Espolvorea pimienta sobre el agua.|Mete un dedo limpio: no pasa nada.|Ponte una gota de jabón en el dedo y vuelve a tocar.|¡La pimienta **huye**! Enséñaselo a alguien.||¿Es magia?||Es ciencia. El agua tiene una «pielecita» estirada, y el jabón la **rompe**. Don Bosco siempre explicaba sus trucos al final.
+:v ⛪ oratorio = lugar para rezar, jugar y aprender; 👞 oficio = trabajo que se aprende, como carpintero; 🤹🏽 malabares = juego de lanzar y cachar varias cosas
+
+#3l3
++ Antes de leer
+Un papá le regala algo a **uno** solo de sus hijos. ¿Qué crees que va a pasar?
+>escena israel|hb.enojo@14|hb.serio@28|jt.feliz.arriba@52|vb.feliz@72|hb.enojo@88
+~1 La túnica de colores
+Jacob tenía **doce** hijos, pero quería mucho a José y le regaló una **túnica** de colores. Sus hermanos sintieron **envidia**.
+? ¿Fue buena idea del papá? | Lo quería mucho. Pero los otros once también eran sus **hijos**, y se sintieron de sobra.
++ Un sueño… y qué manera de contarlo
+>dialogo jt.feliz[José]: Soñé que atábamos trigo en el campo. ¡Y sus manojos se **inclinaban** ante el mío!|hb.enojo[Un hermano]: ¿O sea que tú vas a mandarnos?|jt.feliz[José]: Y luego soñé con el sol, la luna y once estrellas…|vb.duda[Jacob]: José… ¿y ese sueño?
+El sueño venía de Dios. Pero José, a los diecisiete años, todavía no sabía **cuándo** callarse.
+~2 El pozo
+Un día, los hermanos **vendieron** a José a unos comerciantes que iban a Egipto. A su papá le dijeron que una fiera lo había **devorado**.
+>escena desierto|hb.enojo@12|hb@26|jt.triste@44|🪙@56,20|🐪@72,66|hb.senala@88
+? ¿Cuántas cosas malas hicieron ese día? | Lo vendieron, mintieron y le rompieron el corazón a su **papá**. Una envidia chiquita creció mucho.
++ Sube y baja
+Mira la vida de José como una **montaña rusa**.
+>lineas =¿Cómo le iba? (de 0 a 10)|Túnica 8|Pozo 1|Un buen amo 6|Cárcel 1|Palacio 10
+? ¿En qué momentos estaba Dios con él? | En **todos**. También abajo.
+~3 El que explicaba sueños
+En Egipto, José sufrió mucho, pero siempre confió en **Dios**. Dios le dio el don de explicar los sueños, y el faraón lo nombró **gobernador**.
+>dialogo fa.duda[El faraón]: Soñé siete vacas gordas. Luego, siete flacas… ¡y se las **comieron**!|jg[José]: No lo sé yo: lo explica **Dios**. Vienen siete años de mucha comida. Y luego, siete de hambre.|fa.sorpresa[El faraón]: ¿Y qué hacemos?|jg.feliz[José]: Guardar.
+José guardó trigo durante **siete** años de buenas cosechas.
++m Ayúdale a guardar
+¿Cuánto hay que guardar para que alcance?
+>sim graneros
+~4 «Soy José»
+Llegó el **hambre** y los hermanos fueron a Egipto a comprar trigo. No reconocieron a José. Habían pasado más de **veinte** años.
+>escena egipto|jg.serio@24|hb.hinca@52|hb.hinca@68|hb.hinca@84
++ La prueba
+Él sí los reconoció. ¿Seguían siendo los mismos? Les puso una trampa: dijo que se quedaría con **Benjamín**, el más chico.
+>antes Hace veinte años: 😠 Vendieron a su hermano|🤥 Le mintieron a su papá|💰 Se repartieron el dinero || Ahora: 🙋🏽 «Yo me quedo en su lugar»|😢 «Mi papá se moriría»|🤝 No abandonan al chiquito
+? ¿Qué descubrió José? | Que habían **cambiado**.
++ El abrazo
+Él **lloró** y les dijo: «Soy José, su hermano. No tengan miedo; Dios lo permitió para salvar muchas vidas».
+>escena egipto|jg.arriba.feliz@30="Soy José, su hermano."|hb.sorpresa@52|hb.triste@68|jb.feliz@86
+Los abrazó y los **perdonó**.
++p Hilos torcidos
+Dios no quiso la maldad de los hermanos. Pero ni con ella pudieron **estropearle** el plan.
+>flujo 😠 Lo venden a Egipto|⛓️ Conoce la cárcel|👑 Conoce al faraón|🌾 Guarda trigo|👨‍👩‍👦 Salva a su familia
++ Detective de cuentos
+>pista ¿Qué frase prueba que José de verdad los perdonó?|Era gobernador.|No lo reconocieron.|Guardó trigo.|+«No tengan miedo».||Podía meterlos a la cárcel. En vez de eso, los **calmó** él.
++ Lee con la luz
+>karaoke 60,85,100|Llegó el hambre y los hermanos fueron a Egipto a comprar trigo. / No reconocieron a José. / Él lloró y les dijo: Soy José, su hermano. No tengan miedo. / Los abrazó y los perdonó.
++m A ella sí, a mí no
+>decide 📱 A tu hermana le compraron tenis nuevos. A ti no.|+🗣️ Le digo a mi mamá, tranquilo, cómo me siento = Bien. La envidia dicha en voz alta se hace **chiquita**.|-🙊 Me aguanto y le escondo uno = Así empezó lo del pozo.|-😏 «Están bien feos» = Le quitaste la alegría, y tú sigues sin **tenis**.
++h Uno de cada cinco
+>prueba 🍪 diez galletas, 🫙 un frasco, 📅 cinco días|Cada día te tocan dos galletas.|De cada **cinco**, guarda una en el frasco.|El último día, ¡abre el granero!|Compártelas con quien no tiene.||¿Cuántas guardaste?||**Dos**, la quinta parte de diez. Parecen poquitas… hasta que alguien las necesita.
+:v 😒 envidia = tristeza porque a otro le va bien; 🧥 túnica = vestido largo; 👑 gobernador = el que manda en un lugar; 🌾 cosecha = lo que se recoge del campo
+
+#3l4
++ Antes de leer
+Fíjate en la **ropa**. ¿Es de ahora o de hace tiempo? ¿Qué trabajo tienen estos niños?
+>escena campo|fl@26|ff@46|fj@64|🐑@80,36|🐑@92,32
+~1 Tres primos
+En **1917**, en Fátima, Portugal, tres niños cuidaban ovejas: Lucía, de diez años, y sus primos Francisco y Jacinta, de nueve y siete.
+>mundo z:-112,14,14,60|+🏠@-99;19=México|+🕊️@-8.7;39.6!a=Fátima
++ ¿Cómo era cada uno?
+>tarjetas [fl] Lucía: la mayor, la que hablaba con la Señora|[ff] Francisco: callado, tocaba su flauta. Veía, pero no oía|[fj] Jacinta: bailaba, y cargaba a los corderitos
+~2 La Señora de la encina
+El 13 de mayo vieron sobre una **encina** a una Señora más brillante que el sol. Era la **Virgen María**. Les pidió que rezaran el **rosario** todos los días por la paz del mundo.
+>escena campo|fl.reza@20|ff.sorpresa@36|fj.arriba.feliz@52|🌳@78,50|vf.reza@78,112,44
+? ¿Por qué justo por la **paz**? | Porque medio mundo estaba en guerra: la Primera Guerra Mundial. En Portugal, muchos papás no volvían.
+~3 Nadie les cree
+Los niños **obedecieron**. Rezaban, ofrecían pequeños sacrificios y no se quejaban cuando algunas personas se **burlaban** de ellos o no les creían.
+>dialogo mb.enojo[Su mamá]: Lucía, di que es mentira y se acaba todo esto.|fl.triste[Lucía]: No puedo, mamá. **Sí** la vi.
+? ¿Era más fácil decir «inventé todo»? | Mucho más. Los habrían dejado en paz. Prefirieron la **verdad**.
++ ¿Y el 13 de agosto?
+Ese día no llegaron. El administrador de la ciudad se los llevó y los **encerró** con los presos, para que confesaran que era mentira.
+>escena celda|hb.sorpresa@16|hb.reza@32|fl.reza@52|ff.reza@68|fj.senala@84
+Jacinta pidió que colgaran su **medallita** en la pared. Se hincaron. Y los presos rezaron el Rosario con ellos. La Virgen los esperó: la vieron el día **19**.
++ Cada vez más gente
+>barras =¿Cuántos fueron? (más o menos)|Mayo 3|Junio 50|Julio 4000|Septiembre 25000|Octubre 70000
+~4 El sol
+La Virgen se apareció **seis** veces, el día 13 de cada mes. En la última, el 13 de octubre, miles de personas vieron el sol girar y moverse en el cielo: el «**milagro del sol**».
+>sim tres fatima
++o Al sol, nunca
+Al sol **nunca** se le mira de frente. Quema los ojos en segundos… y ni siquiera duele: por eso es tan peligroso. Lo de Fátima fue un milagro. No lo intentes tú.
+>sino =Sí/Nunca|🕶️ Ver tu sombra|🌅 Dibujar el atardecer|📺 Ver un video del sol||👀 Mirarlo de frente|🔭 Verlo con binoculares|📱 Verlo con la cámara
++ Un testigo
+Avelino de Almeida era periodista. No creía. Un día antes se había burlado de Fátima en su periódico. Fue… y escribió lo que **vio**.
+>sino =Antes/Después|📰 Se burlaba|🙄 «Es un cuento»|🎩 Fue a ver el ridículo||😮 «El sol tembló»|📰 Lo publicó|😠 Sus amigos se enojaron con él
+? ¿Por qué ayuda que lo cuente **él**? | Porque no tenía ganas de creer. Es un testigo que no iba a exagerar a favor.
++ ¿Qué fue de ellos?
+>tiempo 1919 [ff] Francisco: muere de la gripe española|1920 [fj] Jacinta: también enferma, y ofrece todo por los demás|2005 👵🏼 Lucía: monja, muere a los 97 años|2017 ⭐ Santos: el papa Francisco los canoniza, cien años después
+Hoy Francisco y Jacinta son **santos**.
++ Detective de cuentos
+>pista ¿Qué frase prueba que no lo hacían para que los quisieran?|Cuidaban ovejas.|La Señora brillaba.|+Algunas personas se burlaban de ellos.|Eran tres primos.||Si querían aplausos, escogieron muy mal. Les tocaron **burlas**… y siguieron.
++ Lee con la luz
+>karaoke 60,85,100|El 13 de mayo vieron sobre una encina a una Señora más brillante que el sol. / Era la Virgen María. / Les pidió que rezaran el rosario todos los días por la paz del mundo. / Los niños obedecieron.
++m Se ríen de mí
+>decide 🙏🏽 Te persignas antes de comer. En la mesa, dos se ríen.|+😌 Me persigno igual, sin pelear = Como Jacinta: ni se escondió ni se enojó.|-🙈 Ya no lo hago, qué pena = Se entiende. Mañana puedes volver a empezar, aunque sea **chiquito**.|-😤 «¡Se van a ir al infierno!» = Eso no lo decides tú. Los pastorcitos **rezaban** por los que se burlaban.
++h Una decena por la paz
+>prueba 📿 diez cuentas o frijoles pintados, 🧵 un hilo, 🗺️ un mapa del mundo|Ensarta las diez cuentas y hazles un nudo.|Escoge un país que esté en guerra.|Reza un **Padrenuestro** y diez Avemarías por los niños de ahí.|Mañana, otro país.||¿Sirve de algo?||La Virgen se lo pidió a tres niños, no a tres generales. Para ella, lo que tú rezas **cuenta**.
+:v 🌳 encina = árbol que da bellotas; 🎁 sacrificio = algo que me cuesta y ofrezco por amor; 👀 testigo = quien vio lo que pasó
+
+#3l5
++ Antes de leer
+Unos se quejaban de Jesús: «¡**Come** con pecadores!». Él no se defendió. Les contó un **cuento**.
+>escena israel|je@30|hb.feliz@50|mb.feliz@64|vb.enojo@88
+? Mientras lees, piensa de quién está hablando de verdad. | ¿De un muchacho? ¿De un papá? ¿De ti?
+~1 «Dame lo mío»
+Un padre tenía **dos** hijos. El menor le pidió su parte de la **herencia**, se fue a un país lejano y gastó todo su dinero en fiestas y caprichos.
+>dialogo hm.serio[El menor]: Papá, dame lo que me toca.|vb.triste[El papá]: Eso se da cuando uno se **muere**, hijo.|hm.enojo[El menor]: Pues dámelo ya.
+? ¿Qué le estaba diciendo, sin decirlo? | «Quiero tus cosas. A **ti**, no». Y el papá se las dio.
++ El dinero y los amigos
+>tabla 📅 Mes|💰 Dinero|🥳 Amigos||enero|1000 monedas|20||marzo|400 monedas|12||mayo|50 monedas|3||junio|**0**|**0**
+? ¿Qué les pasó a los amigos? | Eran amigos de las **monedas**.
+~2 Entre los cerdos
+Cuando ya no tenía nada, hubo **hambre** en aquel país. Tuvo que trabajar cuidando cerdos, y deseaba comer lo que comían los animales. Nadie le daba nada.
+>escena granja|hp.sentado.triste@30|🐖@56,46|🐖@74,40|🐖@90,46
++s ¿Por qué cerdos?
+Para un judío, el cerdo era un animal **impuro**: ni tocarlo. Los que oían a Jesús pensaron: «No se puede caer más **bajo**».
+~3 Se acordó
+Entonces pensó: «En casa de mi padre los trabajadores tienen pan de sobra. Volveré y le diré: Padre, **pequé** contra Dios y contra ti». Y emprendió el camino.
+>flujo 🤔 Piensa: «¿qué hice?»|😢 Le duele|🧍🏽 Se levanta|👣 Camina a casa|🗣️ Lo dice con su boca
+? ¿A qué se parecen esos cinco pasos? | A una **Confesión** bien hecha.
+~4 El que corrió
+Su padre lo vio **de lejos**, corrió, lo abrazó y lo besó.
+>sim tres regreso
+Mandó traer el mejor vestido, un anillo y sandalias, e hizo una gran fiesta: «Mi hijo estaba **perdido** y lo hemos encontrado».
++ Tres regalos que hablan
+>tarjetas 👘 El vestido: «Te devuelvo tu lugar»|💍 El anillo: servía para firmar. «Confío en ti»|👡 Las sandalias: los esclavos iban descalzos. «Eres mi **hijo**»
+El muchacho traía preparado: «Trátame como a un trabajador». El papá no lo dejó **terminar**.
++ El otro hijo
+El mayor venía del campo. Oyó la música y se **enojó**. No quiso entrar.
+>dialogo hb.enojo[El mayor]: Yo siempre te obedecí. ¡Y nunca me diste ni un **cabrito**!|vb[El papá]: Hijo, tú siempre estás conmigo. Todo lo mío es **tuyo**.|vb.feliz[El papá]: Pero tu hermano estaba muerto y volvió a vivir. ¿Cómo no alegrarnos?
+? ¿Entró a la fiesta? | Jesús **no** lo dice. Te deja a ti el final.
++ ¿Quién lo diría?
+>clasifica =El menor/El mayor/El papá|«Dame lo que me toca»=1|«Siempre te obedecí»=2|«Tráiganle un anillo»=3|«No merezco ser tu hijo»=1|«Yo no entro»=2|«Todo lo mío es tuyo»=3
++ Dilo como te toque
+>dado «Papá, pequé contra Dios y contra ti»|😢 arrepentido|😤 obligado|🤫 casi sin voz|🙄 de mala gana|😭 llorando|🤖 como robot
+? ¿Con cuáles se nota que sí le **duele**? | Decir la frase es fácil. Lo que Dios oye es el **corazón**.
++ Detective de cuentos
+>pista ¿Qué frase prueba que el papá lo esperaba cada día?|Tenía dos hijos.|Le dio la herencia.|+Lo vio cuando estaba lejos.|Hizo una fiesta.||Para verlo de **lejos**, había que estar mirando el camino.
++p ¿Quién es quién?
+>parejas =¿De quién hablaba Jesús?|[vb] El papá=Dios|[hp] El hijo menor=Quien peca y vuelve|[hb] El hijo mayor=Quien obedece sin alegría|🎉 La fiesta=La alegría del Cielo
++ Lee con la luz
+>karaoke 60,85,100|Volveré y le diré: Padre, pequé contra Dios y contra ti. / Su padre lo vio de lejos, corrió, lo abrazó y lo besó. / Mi hijo estaba perdido y lo hemos encontrado.
++m Escondido en el baño
+>decide 🏺 Rompiste el florero de la abuela. Nadie te vio. Llevas media hora encerrado.|+🚪 Salgo y se lo digo = Tres pasos, y del otro lado hay un **abrazo**. Y quizá una escoba.|-🐈 Le echo la culpa al gato = Ahora ya son dos cosas que esconder.|-🙈 No salgo hasta que se les olvide = Son los **cerdos**: cada minuto estás peor.
++h El camino de regreso
+>prueba 📄 una cartulina, 🖍️ colores, ✂️ cinco huellas de papel|Dibuja la casa en una esquina y tú en la otra.|Escribe un paso en cada huella: **pienso, me duele, me levanto, camino, lo digo**.|Pégalas hasta la puerta.|Dibuja quién sale corriendo.||¿Quién dio más pasos?||Tú caminaste. Pero Él **corrió**.
+:v 💰 herencia = lo que los papás dejan a sus hijos; 🎈 capricho = antojo que no hace falta; 😢 arrepentirse = sentir dolor por lo que hice mal
+
+#3l6
++ Antes de leer
+¿Para qué **ahorras** tú? ¿Y si alguien lo necesitara más?
+>escena recamara|s.feliz@34|[cochinito]@60,40
+~1 Ya casi
+**Sofía** ahorraba en una alcancía con forma de cochinito. Quería comprarse una **muñeca** que había visto en la tienda. Ya casi completaba el dinero.
+>lineas =Pesos en el cochinito|Semana 1 20|4 65|8 120|12 180
+? La muñeca cuesta **200** pesos. ¿Cuánto le falta? | **20** pesos. ¡Una semana más!
+~2 El agua se llevó todo
+Llegó la **Cuaresma**. En la parroquia, el padre Andrés contó que muchas familias del pueblo vecino lo habían perdido todo por una **inundación**. Necesitaban comida y cobijas.
+>escena templo|pm.triste@30="Duermen en el suelo de la escuela."|s.sorpresa@62|ma.serio@82
++ Una palabra a la vez
+El padre dijo «lo perdieron todo». ¿Qué es **todo**? Cierra los ojos y mira:
+>tarjetas 🛏️ La cama donde dormían|👟 Los zapatos de mañana|📒 El cuaderno de la escuela|🧸 También la muñeca
+~3 La noche del cochinito
+Esa noche, Sofía miró su **alcancía** largo rato. Recordó que en Cuaresma Jesús nos invita a rezar, ayunar y dar **limosna**.
+>escena alcoba|s.piensa.triste@34|[cochinito]@60,40
+Le **dolía** un poco, pero decidió dar sus ahorros.
++ Dos lados de la balanza
+>sino =La muñeca/Las cobijas|⏳ Doce semanas de espera|😍 La soñé tantas noches|🎀 Es mía||🥶 Hace frío hoy|👧🏽 Hay una niña como yo|🙏🏽 Jesús me lo pide bajito
+? ¿Era **pecado** comprarse la muñeca? | No. El dinero era suyo. Por eso fue un **regalo**, y no una obligación.
+~4 El domingo
+Entregó su cochinito en la **colecta**.
+>escena templo|s.carga@34|[cochinito]@50,34|pm.feliz@68
+>formula 🐷 180 pesos ÷ 🛏️ 90 cada cobija = 👧🏽👦🏽 **2** cobijas
+Esa noche, dos niños más durmieron **calientitos**.
++ Llegó una carta
+Semanas después, una niña del pueblo vecino le mandó un dibujo con una **carta**.
+>texto 💌 Una carta para Sofía|Gracias por las cobijas; ya no tenemos frío.|Mi hermanito dice que la suya es la más suave. Te dibujé mi casa nueva. Todavía le falta el techo.|_Tu amiga, Rosita_
+Sofía sintió una **alegría** más grande que cualquier muñeca.
++ ¿Cómo se fue sintiendo?
+>parejas =¿Qué sentía?|🐷 Ya casi junta todo=Ilusión|⛪ Oye al padre Andrés=Tristeza|🌙 Mira su cochinito=Duda|🎁 Lo entrega=Le cuesta, pero va|💌 Lee la carta=Alegría
++ Pon en orden los cuadros
+>historia =¿Cómo fue?||recamara|s.feliz@34|[cochinito]@62,44::Ahorra para una muñeca.||templo|pm@34|s.triste@68::Oye lo de la inundación.||alcoba|s.piensa@36|[cochinito]@62,44::Lo piensa toda la noche.||casa|s.feliz@40|💌@66,44::Recibe una carta.
++ Detective de cuentos
+>pista ¿Qué frase dice que no le salió fácil?|Tenía forma de cochinito.|Llegó la Cuaresma.|+Le dolía un poco.|El domingo fue a Misa.||Dar lo que te sobra no duele. Lo de Sofía sí. Por eso **valió** tanto.
++ Lee con la luz
+>karaoke 60,85,100|Esa noche, Sofía miró su alcancía largo rato. / Le dolía un poco, pero decidió dar sus ahorros. / Gracias por las cobijas; ya no tenemos frío. / Sofía sintió una alegría más grande que cualquier muñeca.
++ Cámbiale algo
+Un buen lector también **juega** con el cuento.
+>tarjetas 🐷 ¿Y si daba solo la mitad?|📭 ¿Y si la carta nunca llegaba?|🎀 ¿Y si una tía le regala la muñeca?
+? Si la carta no llega, ¿valió menos lo que hizo? | No. Dios la vio el **domingo**, antes de cualquier carta.
++m Tu cochinito
+>decide 🎮 Juntaste para un videojuego. A un compañero se le quemó la casa.|+💛 Doy una parte y espero un poco más por el juego = No tienes que darlo todo. Tienes que dar con **amor**.|-🤐 No digo nada, para que nadie me pida = Nadie te iba a obligar. Pero ya lo **sabes**.|-📸 Doy diez pesos y lo publico = ¿Fue para él, o para los «me gusta»?
++h Dibuja una carta
+>prueba 📄 papel, 🖍️ colores, ✉️ un sobre, 👩🏽 un adulto|Piensa en alguien que ayudó a tu familia.|Escribe **qué** hizo y cómo te sentiste.|Haz un dibujo.|Mándala, o llévala tú.||¿Para qué escribirla?||Sofía no necesitaba la carta para hacer el bien. Pero ¡cómo le **alegró** el corazón! Dar las gracias también es dar.
+:v 🐷 alcancía = donde se guardan monedas; 🌊 inundación = cuando el agua tapa calles y casas; 🧺 colecta = lo que se junta para ayudar; 🎁 limosna = lo que se da al que lo necesita

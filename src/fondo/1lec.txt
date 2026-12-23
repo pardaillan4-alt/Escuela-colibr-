@@ -1,0 +1,204 @@
+// Cuentos de 1.º: historia ilustrada, viñetas para ordenar, detective de pistas, palabras que faltan y lectura con la luz
+#1l1
++ Antes de leer
+Mira el dibujo. ¿Quién sale? ¿Qué crees que va a pasar?
+>escena prado|[colibri]@34,64,76|[flortriste]@68,78
+? ¿Qué puede hacer un pajarito tan **chiquito**? | ¡Vamos a ver! Fíjate si adivinaste.
+~1 El jardín
+Un **colibrí** vivía en un jardín. Era pequeño y verde. ¡Zum! Volaba muy rápido de flor en flor.
+>escena prado|🌻@12,54|[colibri]@44,58,92|🌷@66,48|🌼@86,42
+~2 Una flor triste
+Un día vio una flor **triste**. Tenía la cabeza baja. No tenía agua.
+>escena prado|[colibri]@30,54,72="¿Qué te pasa?"|[flortriste]@70,78="Tengo sed."
++ Gota por gota
+El colibrí buscó **rocío** en las hojas. Llevó una gotita en el pico. Luego otra. Y otra. ¡Una y otra vez!
+>escena prado|🌿@14,50|💧@16,16,48|[colibri]@42,56,84|💧@56,16,96|[flortriste]@76,74
+? ¿Cuántos viajes hizo? | El cuento no lo dice. ¡**Imagínalo** tú! Yo creo que fueron más de veinte.
+~3 Al día siguiente
+Salió el sol. ¡Y la flor abrió sus pétalos **rojos**!
+>escena prado|☀️@86,40,140|[florroja]@34,96="¡Gracias, amigo!"|[colibri]@68,58,80
+El colibrí dio **gracias a Dios** por el jardín.
++ Pon en orden los cuadros
+>historia =¿Cómo fue el cuento?||prado|🌻@20,50|[colibri]@60,60,80::El colibrí vuela en el jardín.||prado|[colibri]@30,46,90|[flortriste]@66,84::Ve una flor sin agua.||prado|[colibri]@30,60,80|💧@52,24,80|[flortriste]@76,70::Le lleva gotas de rocío.||prado|☀️@84,40,130|[florroja]@44,110::La flor abre sus pétalos rojos.
++ Detective de cuentos
+>pista ¿Por qué estaba triste la flor?|El colibrí era pequeño y verde.|Un día vio una flor triste.|+No tenía agua.|Volaba muy rápido.||Las flores beben por la raíz. Sin agua, se doblan.
++ ¿Cómo se siente?
+>clasifica =😊 Contento/😟 Triste|La flor sin agua=2|La flor con agua=1|El colibrí al ver abrirse la flor=1|El colibrí al ver la flor caída=2
++ ¿Qué palabra falta?
+>huecos El colibrí llevó gotas de [rocío] en su [pico]. / La flor abrió sus [pétalos] rojos.|zapatos|sombrero
++ Lee con la luz
+>karaoke 20,30,45|Un colibrí vivía en un jardín. / Era pequeño y verde. / Volaba muy rápido de flor en flor. / Un día vio una flor triste. / No tenía agua.
++m ¿Y tú?
+>decide 🪴 La planta del salón está toda caída. Nadie se ha dado cuenta.|+💧 Le echo tantita agua y le aviso a la maestra = Eres el **colibrí** de tu salón.|-🙈 No es mi planta = La flor tampoco era del colibrí.|-🌊 Le vacío la cubeta = ¡Se ahoga! Mejor gota por gota.
++h Un colibrí con tu mano
+>prueba 🖐🏽 tu mano, 🎨 pintura verde, 📄 una hoja, 🖍️ colores|Pinta tu mano de verde y estámpala en la hoja.|El pulgar es la **cabeza**: ponle un ojo y un pico largo.|Los otros dedos son las **plumas**.|Dibújale una flor roja enfrente.||¿Por qué el pico es tan largo?||Para llegar al fondo de la flor. Ahí está el **néctar**, que es agua dulce. Con un pico corto se quedaría con hambre.
+:v 💧 rocío = gotitas que amanecen en las hojas; 🌺 pétalo = cada hojita de color de una flor; 🐦 pico = la boca de los pájaros
+
+#1l2
++ Antes de leer
+>escena campo|vb@26|[ark]@68,120
+Un barco… ¡en medio del **campo**! ¿Para qué será?
+~1 Toc, toc, toc
+**Noé** era un hombre bueno. Amaba a Dios. Dios le dijo: «Haz un barco muy grande». Noé **obedeció**.
+>escena campo|hb@12="¿Un barco aquí?"|vb.senala@44="Dios me lo pidió."|[ark]@80,100
+No había mar. No había río. Y Noé, toc, toc, toc.
+~2 De dos en dos
+Subió su familia. Y subieron los animales, de **dos en dos**. Ovejas, leones, aves… ¡y muchos más!
+>escena campo|🐑@8,38|🐑@19,38|🦁@33,46|🦁@47,46|🕊️@34,28,90|🕊️@47,28,96|[ark]@80,110
++ ¿Quién habla?
+>parejas =¡Qué ruido hay en el arca!|🐑 La oveja=¡Beee!|🦁 El león=¡Groar!|🕊️ La paloma=¡Cucurrucú!|🐸 La rana=¡Croac!|🐍 La víbora=¡Tssss!
+~3 Llueve y llueve
+Llovió muchos días. El agua subió. El arca **flotó**. Afuera, truenos. Adentro, todos juntitos. Dios los **cuidaba**.
+>escena tempestad|[ark]@50,122
++m Mueve los días
+Pasa el dedo. ¿Qué día empieza a flotar? ¿Cuándo regresa la paloma?
+>sim tres arcanoe
+~4 La rama y el arcoíris
+Salió el **sol**. Una paloma trajo una ramita de olivo. ¡Ya había tierra! Y en el cielo, un **arcoíris**. Era la promesa de Dios.
+>escena campo|[rainbow]@50,150,50|[ark]@22,84|🕊️@52,36,74|🌿@60,22,66|vb.arriba@80
++ Pon en orden los cuadros
+>historia =¿Qué pasó primero?||campo|vb@28|🔨@44,34|[ark]@74,110::Noé hace el arca.||campo|🐘@16,56|🐘@36,56|[ark]@74,110::Suben los animales.||tempestad|[ark]@50,130::Llueve muchos días.||campo|[rainbow]@50,140,56|[ark]@50,84::Sale el arcoíris.
++ Detective de cuentos
+>pista ¿Cómo supo Noé que ya había tierra?|Llovió muchos días.|El arca flotó sobre el agua.|+Una paloma trajo una rama de olivo.|Dios cuidaba a todos.||Si hay ramas, hay árboles. ¡Y los árboles viven en la tierra!
++ Dilo como te toque
+>dado «¡Suban todos, de dos en dos!»|😡 enojado|😴 con sueño|🤫 en secreto|😄 muy feliz|🤖 como robot|🦁 como león
++ Lee con la luz
+>karaoke 20,30,45|Noé subió al arca con su familia. / Subieron animales de dos en dos. / Llovió muchos días. / El arca flotó sobre el agua. / Al fin salió el sol.
++p ¿Por qué un arcoíris?
+Porque Dios hizo una **promesa** y le puso firma en el cielo. Cada vez que salga uno, acuérdate: Dios cumple.
++h Un arca de cartón
+>prueba 📦 una caja de zapatos, ✂️ tijeras, 🖍️ colores, 👩🏽 un adulto|Decora la caja como barco.|Dibuja animales… ¡de dos en dos! Recórtalos.|Mételos en el arca mientras los **cuentas**.|Cuenta el cuento con tu arca.||¿Cuántos animales son si metes 5 parejas?||¡Diez! 2, 4, 6, 8, 10. Noé se sabía bien la cuenta de **dos en dos**.
+:v 🚢 arca = el barco grande de Noé; 🌿 olivo = árbol que da aceitunas; 🤝 promesa = decir que harás algo, y hacerlo
+
+#1l3
++ Antes de leer
+>escena prado|jb@30,94|🧺@44,34|je@70
+Un niño, una canasta y **Jesús**. ¿Qué traerá en la canasta?
+~1 Se hizo tarde
+Mucha gente escuchaba a **Jesús** junto al lago. Hablaba tan bonito que nadie se quería ir. Se hizo tarde. ¡Todos tenían **hambre**!
+>escena prado|je.senala@50|mb.sentado@12|hb.sentado@28|vb.sentado@72|jb.sentado@88,90
++ ¡Grrr!
+Así hacían las panzas. ¿Cuántos eran? Más de **cinco mil**. Los amigos de Jesús se asustaron.
+>dialogo hb.duda[Felipe]: ¿De dónde sacamos pan para tantos?|je[Jesús]: ¿Qué tienen?|hb.duda[Andrés]: Aquí hay un niño… pero trae bien poquito.
+~2 Cinco panes y dos peces
+Un niño tenía **cinco** panes y **dos** peces. No era mucho. Era su comida. Y se la dio a Jesús.
+>escena prado|jb.carga@14,94="Es todo lo que tengo."|🫓@34,26|🫓@44,26|🫓@54,26|🫓@64,26|🫓@74,26|🐟@84,26|🐟@94,26
+? ¿Se quedó sin comer? | No. ¡Espérate a ver lo que **sigue**!
+~3 Alcanzó para todos
+Jesús dio **gracias** a Dios. Partió el pan. Lo repartió. Y había más. ¡Y más! ¡Comieron **todos**!
+>escena prado|je.arriba@50|🫓@32,28,60|🫓@68,28,60|hb.feliz@12|mb.feliz@28|jb.feliz@72,94|vb.feliz@88
++ ¿Y las sobras?
+Sobraron doce canastas. ¡Cuéntalas!
+>picto =Lo que sobró|🧺 Canastas 12
++ Pon en orden los cuadros
+>historia =¿Cómo fue?||prado|je.senala@50|mb.sentado@18|hb.sentado@82::La gente escucha a Jesús. Tiene hambre.||prado|jb.carga@34,96|🫓@50,30|🐟@64,30|je@82::Un niño da sus panes y sus peces.||prado|je.arriba@50|🫓@30,30,70|🫓@70,30,70::Jesús da gracias a Dios.||prado|🧺@16,40|🧺@36,40|🧺@56,40|🧺@76,40|jb.arriba.feliz@90,90::Todos comen, y sobra.
++ Detective de cuentos
+>pista ¿Qué hizo Jesús antes de repartir?|Se hizo tarde.|Un niño tenía cinco panes.|+Dio gracias a Dios.|Sobraron doce canastas.||Tú también puedes: antes de comer, da las gracias.
++ ¿Qué palabra falta?
+>huecos Un niño tenía [cinco] panes y [dos] peces. / Comieron todos y sobraron [doce] canastas.|cien|uno
++ Lee con la luz
+>karaoke 20,30,45|Mucha gente escuchaba a Jesús junto al lago. / Un niño tenía cinco panes y dos peces. / Se los dio a Jesús. / ¡Comieron todos!
++m En el recreo
+>decide 🥪 Tu amiga olvidó su lonche. Tú traes una torta.|+✂️ La parto a la mitad = Dos medias tortas y dos amigas **contentas**. ¡Se siente más rica!|-🙈 Me volteo para que no me vea = Tu torta sabe raro cuando alguien te mira con hambre.|-😋 Me la como rápido = Tú quedaste lleno. Ella no. El niño del cuento lo hizo **al revés**.
++h Parte la tortilla
+>prueba 🫓 una tortilla, 🖐🏽 tus manos limpias, 🍽️ un plato|Pártela a la mitad. ¿Cuántos pedazos tienes?|Pon los dos juntos y pártelos otra vez.|Otra vez. Y otra. Cuenta.||¿Alcanza para toda tu familia?||2, 4, 8, 16… Hay más pedazos, pero cada vez más **chiquitos**. El pan de Jesús no se hizo chiquito: todos quedaron llenos. ¡Eso solo lo hace **Dios**!
+:v 🧺 canasta = cesto para cargar comida; 🎁 generoso = que comparte lo suyo; ✨ milagro = algo maravilloso que hace Dios
+
+#1l4
++ Antes de leer
+>escena medieval|[lobo]@28,84|fr@72
+¡Un **lobo**! Y un hombre que no corre. ¿Quién será?
+~1 El pueblo con miedo
+En un pueblo de Italia había un lobo **feroz**. Se comía las gallinas. Se comía las ovejas. La gente tenía miedo y ya no salía de su casa.
+>escena medieval|[lobo]@24,90|mb.sorpresa@66|hb.sorpresa@84
+? ¿Por qué hacía eso el lobo? | Piensa. ¿Qué le pasa a tu panza a mediodía? ¡Tenía **hambre**!
+~2 «Hermano lobo»
+**San Francisco** fue a buscarlo. Sin palo y sin piedras. El lobo abrió la boca. ¡Qué dientotes! Francisco le hizo la señal de la cruz.
+>escena bosque|fr@28="Hermano lobo, no hagas daño."|[lobomanso]@74,84
+El lobo cerró la boca. Bajó la **cabeza**. Y se echó a sus pies.
++ Dilo como te toque
+>dado «Hermano lobo, no hagas daño»|🥰 con cariño|😡 enojado|😨 con miedo|🤫 en secreto|👵🏽 como abuelita|🐺 como lobo
+? ¿Cuál voz usó san Francisco? | La del **cariño**. Las otras habrían asustado al lobo.
++ El trato
+>sino =🐺 El lobo promete/🏘️ El pueblo promete|No morder a nadie|No robar gallinas||Darle comida cada día|No tirarle piedras
+¿Y cómo firmó el lobo? ¡Le dio la **pata**!
+~3 Amigos
+El pueblo le dio comida cada día. El lobo entraba a las casas como un perro grandote. Ya no atacó a nadie. ¡Se hicieron **amigos**!
+>escena medieval|hb.feliz@18|[lobomanso]@48,76|🍖@66,28|mb.feliz@84
++ Pon en orden los cuadros
+>historia =¿Cómo fue?||medieval|[lobo]@28,88|mb.sorpresa@76::Un lobo asusta al pueblo.||bosque|fr@30|[lobo]@74,88::San Francisco lo va a buscar.||medieval|fr.senala@24|[lobomanso]@54,74|hb@82::Hacen un trato.||medieval|[lobomanso]@34,78|🍖@54,28|mb.feliz@78::El lobo come y todos son amigos.
++ Detective de cuentos
+>pista ¿Cómo sabemos que el lobo entendió?|En un pueblo había un lobo feroz.|San Francisco fue a buscarlo.|+El lobo bajó la cabeza.|La gente tenía miedo.||Cuando un perro agacha la cabeza, está diciendo: «ya, no quiero pelear».
++ Lee con la luz
+>karaoke 20,30,45|En un pueblo había un lobo feroz. / San Francisco fue a buscarlo. / Le dijo: Hermano lobo, no hagas daño. / El lobo bajó la cabeza. / ¡Se hicieron amigos!
++m El niño que empuja
+>decide 😠 Hay un niño nuevo. En el recreo empuja a todos. Nadie quiere jugar con él.|+⚽ «¿Quieres jugar? Pero sin empujar» = Hiciste un **trato**, como san Francisco. Avísale también a tu maestra.|-👊🏽 Lo empujo más fuerte = Ahora hay **dos** lobos en el patio.|-🏃🏽 Corro cada vez que lo veo = Está bien cuidarte. Pero él sigue solo. Cuéntaselo a un adulto.
++h El trato de mi casa
+>prueba 📄 una hoja, 🖍️ dos colores, 👧🏽 tu hermano o un amigo, 🎨 pintura para el dedo|Piensen en algo por lo que siempre pelean.|Con un color, dibuja lo que **tú** prometes.|Con el otro, lo que promete el otro.|Firmen con su huella.||¿Funcionó?||Si se rompe, no lo tiren: **platiquen** otra vez. El lobo vivió dos años en paz con el pueblo. Cuando murió, todos lloraron.
+:v 🐺 feroz = muy bravo; 🕊️ paz = cuando nadie quiere pelear; 🤝 trato = lo que dos prometen cumplir
+
+#1l5
++ Antes de leer
+>escena casa|ab.sentado@66|l.feliz@32
+Una niña y una **abuelita**. ¿A qué irá la niña a su casa?
+~1 Los domingos
+**Lupita** visita a su abuela los domingos. La abuela camina despacito. Ve poco. Pero oye los pasos y sonríe.
+>escena casa|l.corre@24="¡Ya llegué, abue!"|ab.arriba@70="¡Mi niña!"
+~2 El cuento
+Lupita le lee un **cuento**. Lee despacio, con el dedo en el renglón. Si se atora, la abuela le ayuda.
+>escena casa|l.sentado@34|[book]@48,34,24|ab.sentado@68
+? ¿Cómo le ayuda, si ve poco? | ¡Se sabe el cuento de **memoria**! Ella se lo leía a Lupita cuando era bebé.
++ Manos que ayudan
+Luego Lupita le ayuda en la casa.
+>flujo 📖 Lee un cuento|🪴 Riega las plantas|🍽️ Pone la mesa|📿 Reza con su abuela
+~3 La bendición
+Antes de irse, rezan juntas un misterio del **rosario**. La abuela le hace una crucecita en la frente.
+>escena casa|ab@38="Dios te bendiga, mi niña."|l.reza.feliz@66
++ Pon en orden los cuadros
+>historia =¿Qué hace Lupita?||casa|l.corre@30|ab@72::Llega corriendo el domingo.||casa|l.sentado@36|[book]@50,34,24|ab.sentado@70::Le lee un cuento.||casa|l@34|🪴@54,56|💧@50,18,70::Riega las plantas.||casa|l.reza@38|ab.reza@64|[rosary]@51,26,60::Rezan juntas.
++ Detective de cuentos
+>pista ¿Cómo sabemos que la abuela quiere mucho a Lupita?|La abuela camina despacio.|Lupita riega las plantas.|+Le hace una crucecita en la frente.|Lupita lee con el dedo.||El cuento no dice «la quiere mucho». Tú lo **descubriste**.
++ ¿Qué palabra falta?
+>huecos Lupita visita a su [abuela] los [domingos]. / Le lee un [cuento] y riega las [plantas].|lunes|lobo
++ Lee con la luz
+>karaoke 20,30,45|Lupita visita a su abuela los domingos. / Lupita le lee un cuento. / Luego le ayuda a regar sus plantas. / Antes de irse, rezan juntas.
++h Los ojos de la abuela
+>prueba 📄 papel encerado, 📖 un cuento, 👩🏽 un adulto|Pon el papel delante de tus ojos, **sin** pegarlo a tu cara.|Trata de leer el cuento.|Trata de servir un vaso de agua, con ayuda.|Quítalo.||¿Qué sentiste?||Así ven algunos abuelos. No es que no quieran leer: es que ven **borroso**. Ahora ya sabes para qué sirven tus ojos: ¡para prestárselos!
++m La abuela repite
+>decide 👵🏽 Tu abuelita te cuenta la misma historia por tercera vez.|+😊 La oigo y le pregunto algo nuevo = «Abue, ¿y de qué color era el perro?». Y apareció un **pedazo** que nadie sabía.|-🙄 «¡Ya me la sabes contar!» = Se quedó calladita. Tenía ganas de **platicar**.|-📱 Digo «ajá» viendo el celular = Tus orejas estaban. Tú no.
+:v 📿 misterio = una parte del rosario; 🙏🏽 bendición = pedirle a Dios que cuide a alguien; 🧠 de memoria = sin tener que leerlo
+
+#1l6
++ Antes de leer
+>escena israel|jo@20|vm@40|jb.feliz@60,96|[church]@86,60
+Tres se van de viaje. ¿Regresarán los **tres** juntos?
+~1 Vamos a la fiesta
+Cuando **Jesús** tenía doce años, fue con María y José a Jerusalén. Caminaron varios días. Iban cantando con sus primos y sus vecinos.
+>escena israel|jo@22|vm@42|jb.feliz@60,96|mb@80
+~2 ¿Dónde está Jesús?
+Al regresar, ¡Jesús no estaba! María preguntó a los primos. José preguntó a los vecinos. Nadie lo había **visto**.
+>escena israel|vm.triste@24="¿Has visto a Jesús?"|jo.duda@44|mb.duda@80="No, no viene aquí."
++ Uno, dos, tres
+Regresaron corriendo a Jerusalén. Buscaron un día. Buscaron dos. Buscaron **tres**.
+>flujo 🌙 Primer día: camino de regreso|🌙 Segundo día: calle por calle|☀️ Tercer día: ¡el **templo**!
+? ¿Cómo se sentían? | Como tu mamá cuando no te encuentra en la tienda: con el corazón **apretado**.
+~3 En la casa de su Padre
+Lo encontraron en el **templo**, hablando de Dios con los maestros. Hacía preguntas. ¡Y los maestros se quedaban con la boca abierta!
+>escena atrio|vb.sorpresa@16|jb.senala@44,96|vb.piensa@66|vm.feliz@86
++ ¿Cómo era ese templo?
+>sim tres templo
++ De regreso a Nazaret
+Jesús volvió a casa. Y **obedecía** a sus papás. Barría el taller, traía agua, rezaba con ellos.
+>dialogo vm[María]: Hijo, te buscábamos muy preocupados.|jb[Jesús]: ¿No sabían que tenía que estar en la casa de mi **Padre**?
+María lo guardó todo en su corazón, y lo pensaba despacito.
++ Pon en orden los cuadros
+>historia =¿Cómo fue?||israel|jo@26|vm@48|jb.feliz@70,96::Van a la fiesta a Jerusalén.||israel|vm.triste@34|jo.duda@62::¡Jesús no está!||atrio|jb.senala@38,96|vb.piensa@70::Lo hallan en el templo.||casa|jb.carga@34,96|jo.feliz@66::Regresa y obedece a sus papás.
++ Detective de cuentos
+>pista ¿Cómo se sentían María y José?|Jesús tenía doce años.|+Lo buscaron tres días, muy preocupados.|Lo encontraron en el templo.|Hablaba con los maestros.||«Preocupados» es la palabra **pista**.
++ Lee con la luz
+>karaoke 20,30,45|Jesús tenía doce años. / Fue con María y José a Jerusalén. / Lo buscaron tres días. / Lo encontraron en el templo. / Jesús obedecía a sus papás.
++m ¿Y si tú te pierdes?
+>decide 🛒 Estás en el mercado. Volteas… y no ves a tu mamá.|+🧍🏽 Me quedo ahí y le digo a una señora con niños o a un policía = ¡Muy bien! Diles tu nombre **completo** y el de tu mamá.|-🏃🏽 Corro por todos lados = Así es más difícil que te encuentre. Si te pierdes, **quieto**.|-🚗 Me voy con un señor que dice conocerla = ¡No! Nunca te vayas con nadie. Quédate donde hay **mucha** gente.
++h Apréndetelo de memoria
+>prueba 📞 el teléfono de tu mamá o tu papá, 🎵 una canción que te sepas, 📅 tres días|Pídele a tu mamá su número.|Cántalo con el tonito de tu canción.|Repítelo antes de dormir.|Al tercer día, díselo sin ver.||¿Para qué cantarlo?||Porque lo que se canta no se **olvida**. María y José no tenían teléfono. ¡Tú sí!
+:v 🏛️ templo = la casa de Dios; 😟 preocupado = con miedo de que algo malo pase; 👂🏽 obedecer = hacer caso con cariño

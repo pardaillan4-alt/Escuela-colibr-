@@ -26,6 +26,18 @@ const LABS=[
  ["tres escondite","🕯️","La casa de los escondites",["Toca la puerta. ¿Dónde se metió el padre?","¿Qué cosas desaparecen del cuarto de arriba?"]],
  ["tres pueblohospital","🛖","El pueblo-hospital de don Vasco",["¿Qué se hacía en cada taller?","¿Quién comía de los graneros?"]],
  ["tres sanpedro","🇻🇦","La plaza de San Pedro",["¿Desde dónde saluda el Papa?","Busca la chimenea del humo blanco."]]]],
+["📚 Los cuentos por dentro","com",[
+ ["tres oveja","🐑","Encuentra a la oveja",["¿En cuántos lugares se esconde?","Son 99 + 1. ¿Por qué salió por una sola?"]],
+ ["tres david","🪨","David y Goliat",["¿Cuántas piedras necesitaste?","¿Hacia dónde sale la piedra cuando la sueltas?"]],
+ ["cuerda","🎪","Juanito en la cuerda floja",["¿Dónde tiene que estar el punto para no caerse?","¿Cuánto cobraba por la función?"]],
+ ["graneros","🌾","Los graneros de José",["¿Cuánto hay que guardar para que alcance justo?","¿Qué pasa si no guardas nada?"]],
+ ["tres fatima","🌞","El milagro del sol",["¿Cómo estaba el suelo antes? ¿Y después?","¿Por qué tú no debes mirar el sol?"]],
+ ["tres regreso","👣","El hijo que volvió a casa",["¿Quién está en la azotea?","¿Quién no quiso entrar a la fiesta?"]],
+ ["tres plato","🐭","Los tres en el mismo plato",["Llama primero al ratón. ¿Cambia algo?","¿Qué hizo fray Martín para que no pelearan?"]],
+ ["tres paricutin","🌋","El volcán del maizal",["¿Cuánto midió en una semana?","¿Qué quedó de pie cuando llegó la lava?"]],
+ ["tres foso","🦁","Daniel y los leones",["¿Quién durmió y quién no?","¿Quién le cerró la boca a los leones?"]],
+ ["tres molokai","🏝️","La isla de Molokái",["¿Por cuántos lados hay mar?","¿Cuántas curvas tiene la vereda?"]],
+ ["tres malta","⛵","Naufragio en Malta",["¿Cuántos días duró la tormenta?","¿Cuántos llegaron vivos a la playa?"]]]],
 ["🕊️ Camino a los sacramentos","sac",[
  ["ventana","🪟","La ventana del alma",["Ensúciala y límpiala con el dedo.","¿Qué hace el sol cuando la ventana está cerrada?"]],
  ["cuartos","🔦","La casa de los diez cuartos",["Enciende los diez. ¿Cuál te costó más?","¿A quién le pides la luz?"]],

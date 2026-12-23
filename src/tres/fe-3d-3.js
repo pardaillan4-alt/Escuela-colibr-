@@ -1,14 +1,14 @@
 /* ========= La fe en 3D (3): el camino a los sacramentos =========
    confesionario (la Confesión paso a paso), sagrario (sagrario, copón y custodia), velas (el barco de los siete dones),
    frutos (el árbol de los doce frutos), cenaculo (Pentecostés), doscolumnas (el sueño de san Juan Bosco) */
-(()=>{
-/* ---------- piezas que se repiten ---------- */
 /* casco de barco que mira hacia +x: largo l, ancho w, alto h, color c, filo b */
-const casco=(k,l,w,h,c,b)=>{const n=20,m=10,V=[],I=[],an=u=>w/2*Math.pow(Math.sin(Math.PI*Math.min(1,.09+u*.88)),.55),al=u=>h*(.52+.48*Math.pow(Math.abs(u-.52)*1.9,2.2)),fo=u=>-h*.48+h*.38*Math.pow(Math.abs(u-.48)*2,3);
+const t3casco=(k,l,w,h,c,b)=>{const n=20,m=10,V=[],I=[],an=u=>w/2*Math.pow(Math.sin(Math.PI*Math.min(1,.09+u*.88)),.55),al=u=>h*(.52+.48*Math.pow(Math.abs(u-.52)*1.9,2.2)),fo=u=>-h*.48+h*.38*Math.pow(Math.abs(u-.48)*2,3);
  for(let i=0;i<=n;i++){const u=i/n,x=(u-.5)*l,W=an(u),H=al(u),f=fo(u);for(let j=0;j<=m;j++){const t=j/m*2-1,s=Math.sign(t)*Math.pow(Math.abs(t),.55);V.push(x,f+(H-f)*Math.pow(Math.abs(t),1.9),s*W)}}
  for(let i=0;i<n;i++)for(let j=0;j<m;j++){const a=i*(m+1)+j,z=a+m+1;I.push(a,z,a+1,z,z+1,a+1)}for(const e of[0,n])for(let j=1;j<m;j++)I.push(e*(m+1),e*(m+1)+j,e*(m+1)+j+1);k.m("d",()=>k.libre(V,I,c));
  for(const s of[-1,1])for(const[d,g]of[[.03,.075],[.3,.045]]){const P=[];for(let i=0;i<=n;i++){const u=i/n,H=al(u),f=fo(u),y=H-d*h*.5,t=Math.pow(Math.max(.02,(y-f)/(H-f)),1/1.9);P.push([(u-.5)*l,y,s*(an(u)*Math.pow(t,.55)+.02)])}k.tubo(P,g,b,false,36)}
  /* cubierta */const D=[],E=[],y=h*.34;for(let i=1;i<n;i++){const u=i/n;D.push((u-.5)*l,y,-an(u)*.92,(u-.5)*l,y,an(u)*.92)}for(let i=0;i<n-2;i++){const a=i*2;E.push(a,a+1,a+2,a+1,a+3,a+2)}k.m("d",()=>k.libre(D,E,"#d9ae72"));return{an,al,y}};
+(()=>{const casco=t3casco;
+/* ---------- piezas que se repiten ---------- */
 /* tela inflada que se puede enrollar (regresa la malla; su origen está en la verga) */
 const tela=(q,padre,w,h,svg,x,y,z,ry,l=.34)=>{const T=q.T,G=new T.PlaneGeometry(w,h,14,12),P=G.attributes.position;for(let i=0;i<P.count;i++){const a=P.getX(i)/w*2,b=P.getY(i)/h*2;P.setZ(i,l*(1-a*a)*(1-b*b*.75))}G.translate(0,-h/2,0);G.computeVertexNormals();const m=new T.Mesh(G,new T.MeshLambertMaterial({map:t3tex(T,256,Math.round(256*h/w),svg,q),side:T.DoubleSide}));m.position.set(x,y,z);m.rotation.y=ry;m.castShadow=true;padre.add(m);return m};
 const lona=(c,e,w,h)=>`<svg xmlns="http://www.w3.org/2000/svg" width="256" height="${Math.round(256*h/w)}" viewBox="0 0 ${w*100} ${h*100}"><rect width="${w*100}" height="${h*100}" fill="${c}"/>${[1,2,3,4].map(i=>`<path d="M${w*20*i} 0V${h*100}" stroke="#fff" stroke-opacity=".4" stroke-width="3"/>`).join("")}<circle cx="${w*50}" cy="${h*50}" r="${h*36}" fill="#fff" opacity=".9"/>${iluG(e,w*50-h*27,h*23,h*54)}</svg>`;

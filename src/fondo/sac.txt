@@ -34,7 +34,7 @@ Las dices en Misa, en el «Yo confieso». ¿Te habías fijado?
 La **omisión** es la que más se nos escapa: lo bueno que pude hacer… y no hice.
 +c Dos hombres fueron a rezar
 Es un cuento de Jesús. Está en san Lucas, capítulo 18.
->escena templo|hb.arriba@28="Gracias, Dios, porque yo no soy como los demás."|jb.triste@76="Ten piedad de mí, que soy un pecador."
+>escena atrio|hb.arriba@28="Gracias, Dios, porque yo no soy como los demás."|jb.triste@76="Ten piedad de mí, que soy un pecador."
 ? ¿Cuál regresó a su casa en paz? | El de atrás, el que no se atrevía ni a levantar los ojos. El otro sí hizo un examen… el del **vecino**.
 +o Lo que otros te hacen no es pecado tuyo
 Si alguien te pega, te humilla o te toca donde no debe, **tú no pecaste**. No lo pongas en tu lista: ponlo en tu boca. Cuéntaselo hoy a alguien que te cuide, y si no te hace caso, a otro.
