@@ -423,6 +423,9 @@ Escribe el tuyo con esas tres palabras.
 + Hay Alguien que no cambia
 Nosotros vivimos entre ayer, hoy y mañana. Pero la Biblia dice:
 >cita Jesucristo es el mismo ayer, hoy y siempre. | Hebreos 13, 8
++m La máquina del tiempo
+Mueve el tiempo: ¿qué le pasa a la palabra?
+>sim conjuga jugar
 :v ⏪ pasado = lo que ya ocurrió; 📍 presente = lo que ocurre ahora; ⏩ futuro = lo que ocurrirá; 📔 diario = cuaderno donde escribes tus días
 #2e8
 =1
@@ -478,6 +481,9 @@ Lee el primero en voz alta. ¿Te quedaste sin aire?
 Un **párrafo** es una familia de oraciones que hablan de lo mismo. Termina en punto y aparte.
 >leer Las chinampas|Las chinampas son huertos sobre el agua. En ellas crecen flores, lechugas y maíz.|Las inventaron hace siglos los pueblos del Valle de México. Usaban lodo, ramas y raíces.|Hoy todavía hay chinampas en Xochimilco. Puedes visitarlas en trajinera.
 ¿Cuántos párrafos tiene? **Tres**. Cada uno habla de algo distinto.
++m Salva a los niños
+Una coma puede cambiarlo **todo**. Tócala:
+>sim coma
 :v ⏸️ coma = pausa chiquita; 🔴 punto = termina una idea; 📄 párrafo = grupo de oraciones sobre lo mismo
 #2e31
 =1

@@ -54,6 +54,12 @@ const LABS=[
  ["viaje morelos","🎖️","Las campañas de Morelos",["¿Cuántos días resistió en Cuautla?","¿Dónde leyó los Sentimientos de la Nación?"]],
  ["viaje trigarante","🇲🇽","Las Tres Garantías",["¿Cuáles eran las tres?","¿Cuántos años pasaron desde el grito?"]],
  ["viaje juarez","🐴","La carroza de Juárez",["¿Hasta dónde llegó sin salir del país?","¿Cuántos años tardó en volver a la capital?"]]]],
+["Lengua","esp",[
+ ["acento","🗣️","¿Dónde va la tilde?",["Encuentra tres esdrújulas seguidas.","Di tu nombre: ¿cuál es su sílaba fuerte?"]],
+ ["conjuga","⏳","La máquina del tiempo de los verbos",["Pon «jugar» en presente: ¿qué le pasa a la raíz?","¿Qué cambia entre «canté» y «cantaba»?"]],
+ ["coma","✏️","Una coma cambia todo",["Salva a los niños de ser la comida.","¿Dónde pones la coma para perdonar al preso?"]],
+ ["versos","📏","Medir versos",["Consigue que todos los versos midan ocho.","Escribe uno tuyo y cuéntalo con los dedos."]],
+ ["versos rima","🎵","Buscar la rima",["Encuentra una rima consonante para tu nombre.","¿Riman «pan» y «mar»?"]]]],
 ["Arte, fe y lenguas","rel",[
  ["vitral","🌸","Pinta un vitral",["Pinta una ventana donde el azul se vea en medio del piso.","¿A qué hora se estira más la luz?"]],
  ["arcos","⛪","¿Por qué no se caen las catedrales?",["¿Hasta qué altura aguanta el arco redondo solo?","Construye la más alta posible."]],

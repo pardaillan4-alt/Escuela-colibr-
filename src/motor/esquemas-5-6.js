@@ -143,3 +143,28 @@ EQ.cochevirtudes={t:"El coche de las cuatro virtudes",h:262,s:()=>{const ru=(x,y
  /* freno */p("M140 176l-10 12h16z","#d2383f","#8a1f28",2)+p("M144 160L136 178","","#22324a",3)},
  p:[[128,70,130,120,"Prudencia: el volante","decide a dónde ir y por qué camino"],[60,62,30,88,"Justicia: las señales","respeta el lugar y el derecho de los demás"],[78,112,66,152,"Fortaleza: el motor","te empuja cuesta arriba, aunque canse"],[172,232,140,184,"Templanza: el freno","dice «basta» a tiempo"],[300,122,294,152,"Gracia: la gasolina","sin la ayuda de Dios, el coche no llega lejos"]]};
 })();
+
+/* ===== Español 5.º y 6.º: recibo, conceptual, guion ===== */
+(()=>{const{p,c,e,r,g,t,L,fondo,flecha,mv}=EQH,{fla,bri}=mv,K="#22324a";
+EQ.recibo={t:"Un recibo de luz",h:336,s:()=>fondo(336,"#eef3f8","#dbe5ef")+r(62,12,236,312,8,"#fff","#8a94a3",3)+r(62,12,236,40,8,"#1d8c5c","",0)+r(62,38,236,14,0,"#1d8c5c","",0)+p("M84 20l-10 17h9l-4 12 13-18h-9l5-11z","#ffd84a","#a8821a",1.8)+t(104,38,"LUZ DEL VALLE",15,"#fff","start")+
+ t(74,72,"Rosa Pérez Luna",12.5,K,"start")+t(74,88,"Calle Jacaranda 14",11,"#5a6b82","start")+r(212,60,76,34,6,"#eaf6ef","#1d8c5c",2)+t(250,74,"No. de servicio",8.5,"#1d6b48")+t(250,88,"0471 2290",11,K)+
+ r(74,102,212,26,5,"#f3f6fa","#b9c5d3",1.6)+t(82,119,"Periodo: 1 mar a 30 abr",11.500,K,"start")+
+ /* consumo */t(74,148,"Lectura actual",11,"#5a6b82","start")+t(284,148,"8 412",12,K,"end")+t(74,166,"Lectura anterior",11,"#5a6b82","start")+t(284,166,"8 232",12,K,"end")+p("M74 173H284","","#b9c5d3",1.600)+t(74,188,"Consumo",12,K,"start")+t(284,188,"180 kWh",12.5,"#c95f0e","end")+
+ /* gráfica */L(6,i=>{const h=[30,34,26,38,44,36][i];return r(82+i*20,246-h,13,h,2,i===5?"#c95f0e":"#8fb8dc")})+p("M76 246H206","","#8a94a3",2)+t(140,260,"últimos bimestres",9.5,"#5a6b82")+
+ /* total */r(214,202,74,46,7,"#fff3e2","#c95f0e",2.6)+t(251,217,"Total a pagar",9.5,"#a3480a")+t(251,238,"$350",20,"#c95f0e")+
+ r(74,270,214,22,5,"#fdeaea","#d2383f",2)+t(181,285,"Fecha límite de pago: 15 de mayo",11,"#b02a33")+L(38,i=>r(78+i*5.4,298,i%3?1.8:3.2,18,0,"#22324a")),
+ p:[[30,72,68,69,"Titular","a nombre de quién está"],[332,72,290,76,"Número de servicio","como el nombre de tu medidor"],[30,116,74,115,"Periodo","los días que te están cobrando"],[332,176,291,184,"Consumo","cuánta luz se usó: la resta de las dos lecturas"],[30,228,80,226,"Historial","compara: ¿gastamos más que antes?"],[334,232,290,228,"Total","lo que hay que pagar"],[30,284,74,281,"Fecha límite","después de ese día, cortan el servicio"],[332,308,284,308,"Código","con él se paga en la tienda o el banco"]]};
+EQ.conceptual={t:"Un mapa conceptual por dentro",h:300,s:()=>{const ca=(x,y,w,s,k)=>r(x-w/2,y-15,w,30,9,k||"#fff","#2463c8",2.800)+t(x,y+5,s,13.500,k?"#fff":K),en=(x,y,s)=>r(x-s.length*3.5-6,y-9,s.length*7+12,18,9,"#fff3d6")+t(x,y+4.500,s,11.500,"#a3480a"),li=(a,b,x,y)=>p(`M${a} ${b}L${x} ${y}`,"","#7a8aa5",3);
+ return fondo(300,"#eef4ff","#e2ecfb")+li(180,46,180,78)+li(180,88,180,110)+p("M180 140L96 158M180 140L264 158","","#7a8aa5",3)+li(96,176,96,196)+li(264,176,264,196)+li(96,226,96,250)+li(264,226,264,250)+
+ ca(180,32,96,"La Tierra","#2463c8")+en(180,82,"realiza")+ca(180,124,122,"movimientos")+en(180,152,"que son")+ca(96,182,96,"rotación")+ca(264,182,104,"traslación")+en(96,214,"produce")+en(264,214,"produce")+ca(96,254,112,"día y noche","#1d8c5c")+ca(264,254,112,"las estaciones","#1d8c5c")},
+ p:[[52,28,132,32,"Concepto principal","lo más general va hasta arriba"],[312,84,208,82,"Palabra de enlace","casi siempre un verbo: explica la flecha"],[312,126,244,124,"Concepto","una o dos palabras en un recuadro"],[24,212,64,216,"Proposición","concepto + enlace + concepto: ¡se lee como oración!"],[180,284,152,258,"Lo particular","los detalles y ejemplos van abajo"]]};
+EQ.guion={t:"Una página de un guion de teatro",h:330,s:()=>{const li=(x,y,w,k)=>p(`M${x} ${y}h${w}`,"",k||"#8a8178",2.600,'stroke-dasharray="9 3 14 3 5 3"');
+ return fondo(330,"#efe6f6","#dccdea")+r(52,12,256,308,6,"#fffdf6","#a89a8a",3)+t(180,40,"EL GATO QUE SABÍA LEER",14.500,"#6f45c0")+t(180,60,"Primer acto · Escena 1",12.5,K)+
+ g("translate(0 0)",t(68,84,"(Una cocina de noche. Hay un libro abierto",10.8,"#8a5a28","start")+t(68,98,"sobre la mesa. Se oye un reloj).",10.8,"#8a5a28","start"))+
+ t(68,124,"LUPITA.",12.5,"#c62f3e","start")+t(122,124,"(En voz baja).",11,"#8a5a28","start")+t(200,124,"¿Quién dejó",12,K,"start")+t(68,140,"el libro abierto?",12,K,"start")+
+ t(68,164,"GATO.",12.5,"#1d6fb8","start")+t(108,164,"(Sin levantar la vista).",11,"#8a5a28","start")+t(68,180,"Shh. Voy en lo más emocionante.",12,K,"start")+
+ t(68,204,"LUPITA.",12.5,"#c62f3e","start")+t(122,204,"¡¿Tú… lees?!",12.5,K,"start")+
+ t(68,228,"GATO.",12.5,"#1d6fb8","start")+t(108,228,"(Se pone unos lentes).",11,"#8a5a28","start")+t(68,244,"¿Y tú por qué no?",12,K,"start")+
+ t(180,274,"(Se apaga la luz. TELÓN).",11.500,"#8a5a28")+p("M150 296q30 14 60 0","","#b9a88a",2)+t(180,312,"1",10,"#8a8178")},
+ p:[[26,38,72,38,"Título","llama la atención"],[334,60,254,57,"Acto y escena","cambia de escena cuando entra o sale alguien"],[334,94,268,92,"Acotación de lugar","dice cómo es el escenario"],[26,122,61,120,"Personaje","en mayúsculas, para saber quién habla"],[334,156,240,161,"Acotación de gesto","no se dice: se hace"],[334,182,266,177,"Parlamento","lo que sí se dice en voz alta"],[334,208,206,201,"Signos","te dicen la emoción"],[26,276,102,271,"Telón","fin de la escena"]]};
+})();

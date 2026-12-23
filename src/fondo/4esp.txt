@@ -50,6 +50,9 @@ No te burles de quien los diga. Así hablaban nuestros bisabuelos, y venía de m
 El copretérito (_caminaba_) pinta la costumbre. El pretérito (_encontró_) trae la **noticia**. Un buen cuento usa los dos.
 +p ¿Por qué el futuro casi no se oye?
 Porque hablando decimos «**voy a** comer» en lugar de «comeré». Las dos están bien. La primera es de platicar. La segunda suena a promesa: «Yo **estaré** con ustedes todos los días», dijo Jesús. ¿Verdad que pesa más?
++m La máquina del tiempo
+Escoge un verbo y mueve el tiempo. ¿Qué parte **nunca** cambia?
+>sim conjuga
 +h El dado de los verbos
 >prueba 🎲 un dado, 📄 papelitos con infinitivos, ⏱️ un reloj|1: yo. 2: tú. 3: ella. 4: nosotros. 5: ustedes. 6: ellos.|Saca un verbo. Tira el dado: te dice **quién**.|Tira otra vez: 1 y 2, hoy; 3 y 4, ayer; 5 y 6, mañana.|Haz una oración en menos de cinco segundos.||«Saltar, ustedes, ayer»: «¡Ustedes **saltaron** la cuerda!».||Al principio piensas en la regla. Después de veinte tiros, la boca lo dice **sola**.
 :v 🌳 infinitivo = el nombre del verbo: cantar, comer, vivir; 🔁 copretérito = pasado de costumbre; ⚡ pretérito = pasado que ya terminó; 😈 irregular = que no sigue la regla
@@ -198,6 +201,9 @@ La coma del **llamado** (el _vocativo_) es la que más se olvida. En la Misa la 
 ? «Cuando llegué todos dormían» | Cuando llegué**,** todos dormían.
 ? «Trajo limones naranjas y toronjas» | Trajo limones**,** naranjas y toronjas.
 ? «Luis el panadero canta bonito» | Luis**,** el panadero**,** canta bonito. Dos comas, como dos manos que sostienen la explicación.
++m Una coma cambia todo
+Toca un hueco para poner una coma. ¿Qué pasa con el dibujo?
+>sim coma
 +h Lee como robot, lee como actor
 >prueba 📖 un cuento, 🎤 un celular para grabar|Escoge un párrafo con muchos signos.|Léelo **sin** hacer caso de ninguno, de corrido.|Luego: coma, cuenta 1; punto y coma, cuenta 2; punto, cuenta 3.|Escucha las dos grabaciones.||¿En cuál se entiende?||Los signos son la **respiración** del que escribió. Al leerlos, le prestas tus pulmones.
 :v 📣 vocativo = palabra con la que llamo a alguien; ➖ raya = línea larga que abre un diálogo; ⏸️ pausa = silencio cortito; 📜 testamento = papel donde alguien dice a quién deja sus cosas
@@ -415,6 +421,9 @@ La comparación es prudente: «se parece». La metáfora es valiente: «**es**»
 ? «Tres tristes tigres tragaban trigo». | **Aliteración**.
 ? «Tu risa es una campana». | **Metáfora**.
 ? «Duermes más que un gato». | **Comparación**.
++m Cuenta como poeta
+Toca los **puentes** hasta que cada verso mida ocho:
+>sim versos
 +h Máquina de metáforas
 >prueba 📄 veinte papelitos, 🥣 dos tazones|En un tazón pon diez personas o cosas que quieres: mamá, mi perro, el recreo, mi casa…|En otro, diez cosas de la naturaleza: río, volcán, sol, semilla…|Saca uno de cada uno y únelos con «**es**»: «Mi casa es un volcán».|Escribe **por qué**: «Mi casa es un volcán: siempre está calientita y a veces explota».||¿Cuál te sorprendió?||Las mejores metáforas unen dos cosas **lejanas**. Junta cuatro… y ya tienes un poema.
 :v 🌕 metáfora = decir que una cosa es otra; 📢 hipérbole = exageración; 🔁 anáfora = repetir palabras al inicio; 🔗 sinalefa = unir dos vocales de palabras distintas en una sílaba

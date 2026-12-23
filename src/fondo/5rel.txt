@@ -609,7 +609,7 @@ En el desierto, el maná solo duraba **un** día. El que guardaba para mañana, 
 Y dice «**nuestro**»: si a mí me sobra y a ti te falta, esa oración me reclama.
 + La cuenta imposible
 Jesús contó la historia de un empleado que debía **diez mil talentos**. El rey le perdonó todo. Saliendo, el empleado agarró del cuello a uno que le debía cien monedas.
->compara Le perdonaron: 100 | No perdonó: 1
+>barras =¿Cuánto debía cada quien?|Él 100|Su amigo 1
 (¡Y la diferencia real era de **seiscientas mil** veces!). Eso hago cuando Dios me perdona todo y yo no suelto un empujón.
 +p ¿Perdonar es decir «no pasó nada»?
 **No**. Sí pasó, y dolió. Perdonar es no cobrarlo.

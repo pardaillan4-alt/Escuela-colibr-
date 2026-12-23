@@ -95,6 +95,9 @@ Hay verbos viejísimos que cambian mucho.
 ! ¿Qué **dijistes**? | ¿Qué **dijiste**? Nunca lleva _s_ al final.
 +p ¿Para qué sirven tantos pasados?
 Porque no es lo mismo decir «Jesús **curó** a un ciego», una vez, que «Jesús **curaba** a los enfermos», todos los días. Con una sola letra cambias la historia.
++m Viaja con un verbo
+Pon la misma acción ayer, hoy y mañana:
+>sim conjuga jugar
 +h De película
 >prueba 📷 una foto vieja de tu familia, 📄 una hoja, ✏️ lápiz|Escribe tres cosas de cómo **era** todo: «Hacía calor. Mi abuelo tenía bigote».|Escribe tres cosas que **pasaron**: «De repente se cayó el pastel».|Une todo en un párrafo.|Léelo a quien esté en la foto.||¿Te contó algo más?||¡Usaste los dos pasados sin equivocarte! Así escriben los novelistas.
 :v 📷 pretérito = pasado que ya terminó; 🎬 copretérito = pasado que duraba o se repetía; 🤪 irregular = que no sigue la regla; ⏳ tiempo verbal = cuándo pasa la acción
@@ -245,6 +248,9 @@ Cuando una **i** o una **u** fuerte está junto a _a_, _e_, _o_, siempre lleva t
 >silabas 👵 TÍ-a|☀️ DÍ-a|🌊 RÍ-o|🦉 BÚ-ho|📚 li-bre-RÍ-a
 +p ¿Y las mayúsculas?
 También llevan tilde: **ÁNGEL**, **MÉXICO**, **JOSÉ**. Mucha gente grande cree que no. ¡Ya sabes más que ellos!
++m Juega con la sílaba fuerte
+Di la palabra como si llamaras a alguien de lejos:
+>sim acento
 +h Cacería de tildes
 >prueba 📰 una página de revista, 🖍️ tres colores|Encierra diez palabras con tilde.|Las agudas, de rojo. Las graves, de azul. Las esdrújulas, de verde.|Escribe junto a cada una **por qué** la lleva.||¿Qué color ganó?||Casi siempre gana el **rojo**: hay muchísimas palabras en _-ción_ y verbos como _comió_, _cantó_, _salí_.
 :v 🟥 aguda = fuerte en la última sílaba; 🟦 grave = fuerte en la penúltima; 🟩 esdrújula = fuerte en la antepenúltima; ✂️ hiato = dos vocales juntas que se separan, como dí-a
@@ -863,6 +869,9 @@ En hebreo no buscaban que rimara el sonido. Decían la idea **dos** veces, con o
 Es el **Salmo 27**. ¡Es como caminar con dos pies!
 +p ¿Todos los poemas tienen que rimar?
 No. Hay poemas de **verso libre**. Lo que nunca puede faltar es que cada palabra esté **escogida**, como quien escoge una flor.
++m ¿Riman o no riman?
+Dilas en voz alta y escucha el **final**:
+>sim versos rima
 +h Poema con los ojos cerrados
 >prueba 🪟 una ventana abierta, ⏱️ dos minutos, 📄 papel|Cierra los ojos y escucha.|Escribe **cinco** cosas que oíste, una por renglón.|A cada una agrégale «como…».|Quita todas las palabras que sobren.|Ponle título.||¡Ya tienes un poema!||El poeta no inventa: **pone atención**. También es una manera de dar gracias.
 :v 🎵 verso = cada renglón de un poema; 🧱 estrofa = grupo de versos; 🎨 metáfora = decir que algo es otra cosa para que se vea mejor; 🔁 rima = eco al final de los versos
