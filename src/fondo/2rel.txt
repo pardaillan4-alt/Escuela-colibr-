@@ -69,6 +69,9 @@ Dios **nunca** quiso la muerte de Isaac. Años después, Él sí entregó a su p
 + La fe es dar la mano
 Cuando vas con papá en la calle de noche, no ves todo el camino. Pero vas **tranquilo**, porque él te lleva.
 >sino =Tener fe es…/Tener fe no es…|🤝 Confiar en Dios|🚶 Dar el primer paso|🙏 Hablarle aunque no lo vea||🔮 Adivinar el futuro|😴 No hacer nada y esperar|🎁 Que siempre me dé lo que quiero
++m Camina con Abraham
+Salió sin saber a dónde iba. Tú sí puedes seguirlo en el mapa:
+>sim viaje abraham
 +h Cuenta las estrellas
 >prueba 🌌 una noche despejada, 👨‍👩‍👧 tu familia|Salgan y apaguen las luces.|Traten de contar las estrellas.|Cuando se cansen, di: «Así de grande es la familia de Dios, y yo soy parte de ella».|Recen por alguien que no conoce a Jesús.||¡Es imposible contarlas todas!||Dios cumple sus promesas, aunque a veces tardemos en verlo.
 :v 🙏 fe = confiar en Dios y creer lo que dice; 🤝 promesa = algo que Dios asegura que hará; 👨‍👩‍👧‍👦 descendencia = hijos, nietos y todos los que siguen; ⛺ patriarca = papá de una gran familia de fe
@@ -147,6 +150,9 @@ Dios quería vivir en medio de su pueblo. Como ellos viajaban, ¡su casa tambié
 Ahí adentro guardaban el **Arca**, donde Dios se hacía presente.
 >esquema arca
 Hoy Jesús está realmente en el **Sagrario** de tu parroquia. ¡Es mucho más que el Arca!
++m Sigue el camino
+Del mar a la tierra prometida. Toca «Seguir»:
+>sim viaje exodo
 +h Mi arca de gratitud
 >prueba 📦 una cajita, 🎨 pintura o papel dorado|Decora la caja como el Arca.|Escribe en papelitos cosas que Dios te ha dado.|Guárdalos adentro.|Cuando estés triste, ábrela y léelos.||¡Está llena de regalos de Dios!||El pueblo se quejaba porque **olvidaba**. Recordar nos ayuda a confiar.
 :v 🤝 alianza = pacto de amor entre Dios y su pueblo; ⛺ tabernáculo = tienda donde estaba Dios; 🐂 ídolo = algo que se adora en lugar de Dios; 🐦 codorniz = ave parecida a una gallinita

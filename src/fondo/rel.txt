@@ -377,6 +377,9 @@ Fíjate qué increíble: el Hijo de Dios, que hizo las estrellas, **obedecía** 
 + Crecía por todos lados
 El Evangelio dice que Jesús crecía «en estatura, en sabiduría y en gracia». Tú también tienes que crecer en las tres:
 >tarjetas 📏 Estatura: como bien y duermo|📖 Sabiduría: estudio y pregunto|❤️ Gracia: rezo y hago el bien
++m El mapa de Jesús niño
+¿Cuánto caminó la Sagrada Familia? Toca «Seguir»:
+>sim viaje jesus
 :v 🏛️ Templo de Jerusalén = la casa de oración más importante del pueblo de Jesús; 🪚 carpintero = quien trabaja la madera; 🏡 vida oculta = los años tranquilos de Jesús en Nazaret
 #r7
 =1
@@ -539,6 +542,9 @@ Los vitrales, las flores, las velas y las pinturas no son por presumir. Son para
 + Visitar a Jesús
 No hace falta que haya Misa para entrar. Si pasas frente a un templo abierto, puedes hacerle una **visita** de un minuto.
 >dialogo l: ¿Y qué le digo?|ab: Lo que le dirías a un amigo: «Hola, Jesús. Pasé a saludarte. Hoy me fue bien en la escuela».
++m Un vitral hecho por ti
+Escoge un color y toca los vidrios. ¡Mira la luz en el piso!
+>sim vitral paloma
 :v 🏮 Sagrario = cajita preciosa donde se guarda a Jesús Eucaristía; 📖 ambón = lugar desde donde se lee la Palabra de Dios; 🧎 genuflexión = doblar la rodilla hasta el piso para adorar a Dios
 #r29
 =1

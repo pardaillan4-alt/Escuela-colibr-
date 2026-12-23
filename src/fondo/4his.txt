@@ -270,6 +270,9 @@ Está en la **Biblia**, en el libro del Éxodo. ¡Moisés inventó la organizaci
 ? Una ciudad con palacio, mercado y ejército. | **Estado**.
 ? Seis aldeas de primos que se juntan para sus fiestas. | **Tribu**.
 ? Un señor recibe maíz de diez aldeas y lo guarda para la sequía. | **Jefatura**.
++m De África a nuestra casa
+Tardaron miles y miles de años. ¡Y todo a **pie**!
+>sim viaje primeros 2
 +h Pinta como hace diez mil años
 >prueba 🟤 tierra de tres colores, 🪨 carbón apagado, 🥚 una yema o un poco de pegamento, 📄 cartón café, 🖌️ tus dedos|Muele la tierra hasta que quede polvo.|Mézclala con el pegamento: ya es pintura.|Pinta una **cacería**, con muchas personas y un animal enorme.|Sopla polvo alrededor de tu mano para dejar su silueta.||¿Qué quisiste contar?||En las cuevas de **Baja California Sur** hay pinturas así, más altas que una persona. No sabían escribir, pero querían decir: «Aquí estuve».
 :v 🏃 nómada = que no vive en un solo lugar; 🏡 sedentario = que vive en un lugar fijo; 👥 banda = grupo pequeño de familias; 💰 impuesto = lo que todos dan para los gastos de todos
@@ -297,6 +300,9 @@ La más grande del mundo en volumen está en **Cholula**. Parece un cerro. Hasta
 Muchos pueblos hacían **sacrificios humanos**. Tenían miedo de que el Sol se apagara si no le daban sangre. Los historiadores lo han comprobado: encontraron los huesos.
 >sino =Lo que admiramos/Lo que estaba mal|⭐ Su astronomía|🌽 El maíz|🎨 Su arte|🔢 El cero de los mayas||💔 Matar personas|⛓️ Hacer esclavos|⚔️ Guerras para tener cautivos
 Los frailes les trajeron una noticia que lo cambió todo: Dios **no pide sangre**. Él mismo dio la suya, en la cruz, por todos. Ya nadie tenía que morir.
++m Del Caribe a Tenochtitlan
+Así se encontraron dos mundos. Fíjate en quiénes se **unieron** a Cortés:
+>sim viaje cortes
 +h Tus dos ruedas
 >prueba 📄 cartulina, ✂️ tijeras, 📎 dos broches, 🖍️ colores|Haz una rueda de **8** espacios y otra de **6**.|Ponle un color al espacio número 1 de cada una.|Colócalas tocándose, con los dos números 1 juntos.|Gíralas un espacio cada vez y cuenta.||¿Cuántos pasos para que los dos «1» se junten otra vez?||**24**. Es el primer número que está en las dos tablas, la del 8 y la del 6. ¡Los mayas y los mexicas hacían esa cuenta con 365 y 260!
 :v 🌎 Mesoamérica = región de los grandes pueblos del maíz; 🏜️ Aridoamérica = la región seca del norte; 📅 Fuego Nuevo = fiesta de cada 52 años; 🌋 volumen = todo el espacio que ocupa algo
@@ -326,6 +332,9 @@ Algunos libros dicen que fueron trescientos años de tinieblas. Otros, que fue u
 ? La fuente de mi calle no tiene agua. | Al **ayuntamiento**.
 ? Quiero vender listones de China. | A los **portales** o al mercado.
 ? ¿Por qué el palacio y la catedral están en la misma plaza? | Porque en esa época la fe y el gobierno iban **juntos** en todo.
++m La Nao de China
+¿Por qué hay seda china en un convento de Puebla? Sigue el barco:
+>sim viaje nao
 +h Un día en 1650
 >prueba 📄 papel remojado en café para que se vea viejo, 🖋️ pluma|Escoge quién eres: una niña de la plaza, un minero, un fraile, una vendedora.|Escribe **una carta** a alguien que vive lejos.|Cuenta qué comes, qué oyes y qué te preocupa.|Dóblala y séllala con una gota de cera (con un adulto).||¿Qué fue lo que más trabajo te costó imaginar?||Para entender el pasado no basta la fecha. Hay que ponerse en los **zapatos** de alguien.
 :v 👑 virrey = quien gobernaba en nombre del rey; ⚖️ audiencia = tribunal de jueces; 🏛️ ayuntamiento = gobierno de la ciudad; 🌎 mestizaje = mezcla de pueblos y culturas
@@ -390,6 +399,9 @@ En las cruces de atrio no está el cuerpo de Jesús. Están las pistas. ¿Qué s
 ? Tres dados | Los soldados se **sortearon** su túnica.
 ? Una escalera | Para **bajarlo** de la cruz.
 ? Treinta monedas | Lo que cobró **Judas**.
++m Los Doce, a pie
+Descalzos y pobres. ¿Qué palabra repetía la gente al verlos?
+>sim viaje frailes
 +h Tu mini retablo
 >prueba 📦 una caja de cerillos o de zapatos, 🟡 papel dorado o pintura, 🍝 pasta de sopa, 🧴 pegamento, 🖼️ una estampita|Pega la pasta de sopa en la orilla, como adornos.|Píntalo todo de dorado.|Haz dos columnas con espagueti trenzado o papel torcido.|Pon tu estampita en el centro.||¿Verdad que un pedazo de sopa ya parece **oro**?||Ese es el secreto del barroco: con paciencia, lo humilde se vuelve precioso. Ponlo donde rece tu familia.
 :v ✨ barroco = estilo lleno de adornos y movimiento; 🖼️ retablo = pared tallada y dorada detrás del altar; 📖 evangelizar = anunciar a Jesús; ⛪ atrio = patio grande frente al templo
@@ -422,6 +434,15 @@ Al pasar por el santuario de **Atotonilco**, Hidalgo tomó una imagen de la Virg
 +o No era tan sencillo
 ! Todos los españoles eran **malos** y todos los de aquí, buenos. | Hubo españoles insurgentes, como Xavier Mina, y mexicanos que pelearon por el rey.
 ! Fue una guerra **bonita**. | Hubo matanzas de los dos lados. Antes de morir, a Hidalgo le dolía tanta sangre.
++m Tres caminos a la libertad
+Primero **Hidalgo**. Después **Morelos**, que lo organizó mejor.
+>sim viaje hidalgo
++m El segundo: Morelos
+Con menos hombres y más **orden**. Mira cuántas veces cambia de rumbo:
+>sim viaje morelos
++m Y el final: 1821
+Once años después del grito, dos enemigos se dan la mano:
+>sim viaje trigarante
 +h Dominó de la historia
 >prueba 🧱 diez cajas de cerillos o fichas de dominó, 📄 papelitos, 🩹 cinta|Escribe en cada papel una causa y pégala en una ficha.|En la última escribe: «**Independencia**».|Páralas en fila y empuja la primera.|Ahora quita dos de en medio y vuelve a empujar.||¿Llegó hasta el final?||Si falta una causa, quizá la historia habría sido otra. Los hechos casi nunca tienen **una sola** razón.
 :v 🎯 causa = lo que hace que algo pase; ➡️ consecuencia = lo que pasa después; 🤫 conspiración = plan secreto entre varios; ⚔️ insurgente = quien luchaba por la independencia

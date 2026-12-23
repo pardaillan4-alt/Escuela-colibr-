@@ -181,6 +181,9 @@ Marcos dice «pasto verde». ¡Entonces era primavera! Son detalles de alguien q
 **Mateo** se hacía rico cobrando de más. Todos lo odiaban. Un día Jesús pasó frente a su mesa.
 >escena israel|je.senala@26"Sígueme"|hb.sorpresa@62=Mateo|🪙@78,24
 Se levantó y lo dejó **todo**. Solo se llevó una cosa: su habilidad para escribir. ¡Y con ella hizo un Evangelio!
++m Por los caminos de Jesús
+Los cuatro Evangelios pasan por estos lugares. Encuentra **Caná** y **Emaús**:
+>sim viaje jesus 2
 +h Mi versión de la historia
 >prueba 👨‍👩‍👧 tu familia, 📄 hojas, ✏️ lápices|Escojan algo que vivieron juntos: un viaje o un cumpleaños.|Cada uno escribe **solo** cinco renglones.|Léanlos en voz alta.|Subrayen en qué coinciden.||¿Qué contó otro que tú habías olvidado?||Lo importante es igual en todos. Los detalles cambian. Así son los Evangelios.
 :v 📖 evangelio = buena noticia; ✍️ evangelista = cada uno de los que lo escribieron; 👀 testigo = quien lo vio con sus propios ojos; 🪙 publicano = cobrador de impuestos
@@ -297,6 +300,9 @@ Esa misma noche el carcelero les lavó las heridas, les dio de cenar y se **baut
 En la Biblia hay **trece** cartas con su nombre. Cada domingo se lee un pedacito en la Misa.
 >doc ✉️ Así empieza una carta de san Pablo|De: Pablo, apóstol de Jesucristo|Para: los que viven en Corinto|Saludo: gracia y paz de Dios|Mensaje: el amor es paciente y servicial. No tiene envidia, no presume.|Despedida: los abrazo a todos
 ¿Qué pasaría si donde dice «**amor**» pones tu nombre? «Lucía es paciente. Lucía no tiene envidia…». ¿Suena cierto?
++m Viaja con san Pablo
+Escoge un viaje. ¿En cuál hubo un naufragio?
+>sim viaje pablo
 +h Escribe como Pablo
 >prueba ✉️ un sobre, 📄 papel, ✏️ pluma|Piensa en alguien que esté lejos o triste.|Escribe quién eres y para quién es.|Deséale la **paz** de Jesús.|Dile algo bueno que has visto en él.|Mándala o entrégala tú mismo.||¿Qué cara puso?||Una carta escrita con cariño se guarda años. ¡Las de Pablo se guardaron **dos mil**!
 :v ✉️ epístola = carta de un apóstol; 🔄 conversión = darse la vuelta hacia Dios; ⛵ naufragio = cuando un barco se hunde; 🌍 gentil = quien no era judío
@@ -383,6 +389,9 @@ En unos pocos años, cerca de **ocho millones** de indígenas pidieron el Bautis
 Abrió el camino de México a **Zacatecas**. Se hizo rico, lo regaló todo y a los 72 años entró de fraile. Es beato, y su cuerpo está en Puebla.
 + ¿Quiénes nos trajeron la fe?
 >lista ⛵ Franciscanos: los primeros, en 1524|📚 Dominicos: grandes maestros y defensores|🏛️ Agustinos: hicieron conventos enormes|🐎 Jesuitas: escuelas y misiones en el norte|[re] Religiosas: hospitales, escuelas de niñas… ¡y dulces!
++m A pie desde el mar
+Doce frailes caminaron de la costa a la capital. Acompáñalos:
+>sim viaje frailes
 +h Un Padre Nuestro en dibujos
 >prueba 📄 una tira larga de papel, 🖍️ colores|Dobla la tira como acordeón.|Dibuja en cada pedazo una frase: un papá y una nube para «Padre nuestro que estás en el cielo».|Un pan para «danos hoy nuestro pan».|No escribas **ni una** letra.|Enséñaselo a alguien y que lo rece siguiendo los dibujos.||¿Lo pudo rezar?||Así aprendieron a rezar miles de niños indígenas hace quinientos años. ¡Hiciste un **catecismo** de verdad!
 :v 🌍 evangelizar = llevar la buena noticia de Jesús; ⛪ capilla abierta = altar al aire libre; 📖 catecismo = libro que explica la fe; 🎭 pastorela = obra de teatro sobre los pastores de Belén

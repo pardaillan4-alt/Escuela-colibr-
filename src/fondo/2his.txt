@@ -271,6 +271,9 @@ En 1524 llegaron doce franciscanos. Venían **caminando** desde Veracruz, con ro
 Es ser una **mezcla**. En México se mezcló casi todo: la sangre, la comida, las palabras y la música.
 >formula 🌽 Maíz + 🐖 Cerdo = 🌮 Tacos de carnitas
 >venn 🦅 Indígena: maíz; chile; copal||México: mole; mariachi; Día de Muertos||⛵ Español: trigo; guitarra; caballo
++m Doce frailes caminando
+Venían de muy lejos. ¡Síguelos!
+>sim viaje frailes
 +h Detective de la mezcla
 >prueba 🍲 tu comida de hoy, ✏️ una hoja|Escribe los ingredientes en dos columnas: «ya estaba aquí» y «vino de España».|Pista: maíz, frijol, chile, jitomate y cacao ya estaban.|Pista: arroz, trigo, cebolla, limón, res y pollo vinieron.||¡En tu plato están los dos mundos!||Cada comida mexicana cuenta la historia de nuestro mestizaje.
 :v ⛪ evangelizar = anunciar a Jesús; 🧬 mestizo = que tiene de las dos sangres; ⛵ virreinato = tiempo en que México dependía de España; 🙏 misionero = quien va lejos a hablar de Jesús
@@ -323,6 +326,9 @@ Unieron sus ejércitos y se llamaron **Trigarante**, por tres garantías:
 ¡Son los colores de nuestra **bandera**!
 + Los once años en una línea
 >tiempo 1810 🔔 Grito de Dolores|1811 😢 Muere Hidalgo; sigue Morelos|1815 😢 Muere Morelos; resiste Guerrero|1821 🎉 ¡México es libre!
++m Sigue a Hidalgo
+Del grito en Dolores… ¿hasta dónde llegó?
+>sim viaje hidalgo
 +h La campana de Dolores
 >prueba 🔔 una campanita o una olla y cuchara, 🇲🇽 una bandera|Uno es Josefa y manda el recado en secreto.|Otro corre a avisar.|Otro es Hidalgo y toca la campana.|Todos gritan: ¡Viva México!||¡Así empezó todo!||Representar la historia te ayuda a recordarla y a sentir lo que sintieron.
 :v 🔓 independencia = gobernarse uno mismo; 👑 virreinato = cuando mandaba el rey de España por medio de un virrey; ⚔️ insurgente = quien luchó por la independencia; 🎉 consumación = cuando algo se termina y se logra

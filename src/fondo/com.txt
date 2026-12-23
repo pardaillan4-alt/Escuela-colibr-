@@ -121,6 +121,9 @@ En la Biblia no hay ni una palabra dicha por san José. ¡Pero mira todo lo que 
 Por eso es patrono de los papás, de los trabajadores y de toda la Iglesia.
 + Mi casa, otra Nazaret
 >sino 🙏 Rezamos aunque sea un ratito|🙏 Decimos «por favor» y «gracias»|🧹 Todos ayudamos|💗 Nos pedimos perdón||😠 Gritarnos|📱 Cada quien con su pantalla en la mesa
++m El mapa de Jesús niño
+De Nazaret a Belén, a Egipto y de regreso. Toca «Seguir»:
+>sim viaje jesus
 :v 👨‍👩‍👧 Sagrada Familia = Jesús, María y José; 🪚 carpintero = quien trabaja con madera; 🌙 patrono = santo que protege a un grupo de personas
 #pc18
 =1
@@ -140,6 +143,9 @@ En la parábola del **sembrador**, la semilla es la Palabra de Dios y la tierra 
 >tabla 🌾 La semilla cayó en…|❤️ Es como quien…||🛤️ El camino duro|oye pero no pone atención||🪨 Las piedras|se emociona y luego se le olvida||🌵 Las espinas|tiene tantas cosas que ya no le hace caso a Dios||🌱 La tierra buena|escucha, entiende y lo hace
 +p ¿Los milagros eran para presumir?
 >dialogo s: Si yo pudiera hacer milagros, ¡haría aparecer pasteles!|pr: Jesús nunca hizo un milagro para lucirse ni para sí mismo.|s.duda: ¿Entonces para qué?|pr: Por amor. Y para que creyéramos que es Dios.
++m Los caminos de Jesús
+Encuentra el lugar del **primer milagro**:
+>sim viaje jesus 2
 :v 👑 Reino de Dios = donde se vive como Dios quiere; 🌾 parábola = cuento corto con una enseñanza; 🔄 convertirse = cambiar el corazón para seguir a Dios
 #pc3
 =1

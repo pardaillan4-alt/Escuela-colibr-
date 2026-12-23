@@ -241,6 +241,9 @@ Es la vela más grande de la iglesia. Se enciende la noche de **Pascua** y lleva
 Una mujer derramó un perfume carísimo a los pies de Jesús. Algunos dijeron: «¡Qué desperdicio!». Jesús la **defendió**: lo había hecho por amor.
 >escena casa|je.sentado@34|mb.hinca@54|🏺@66,30|hb.triste@82"¡Era carísimo!"
 Una iglesia bonita dice sin palabras: «Aquí vive alguien muy importante».
++m Pinta un vitral
+Las ventanas de colores cuentan historias. Escoge un color y toca un vidrio:
+>sim vitral cruz
 +h Guía por un día
 >prueba 📝 una lista: altar, ambón, sagrario, pila bautismal, confesionario, cirio|Vayan a la iglesia cuando no haya Misa.|Busca cada cosa de la lista.|Explícale a tu familia para qué sirve.|Al final, hagan una visita a Jesús.||¡Acabas de dar tu primera clase de catecismo!||Quien enseña, aprende dos veces.
 :v 📖 ambón = donde se lee la Palabra de Dios; 🏆 copón = donde se guardan las hostias; 🕯️ sagrario = la casita donde está Jesús Eucaristía; ⛪ presbiterio = la parte donde está el altar

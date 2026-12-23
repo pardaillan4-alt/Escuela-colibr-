@@ -333,6 +333,9 @@ En 1537 el papa **Pablo III** escribió a todos los cristianos: los indígenas s
 >flujo 😟 Hay abusos|✝️ Los frailes protestan|📜 El Papa escribe una carta|⚖️ El rey cambia las leyes|🤔 Muchos no obedecen… pero la verdad ya estaba dicha
 +p ¿Entonces quién era el bueno y quién el malo?
 La historia no es una película de buenos y malos. En los **dos** lados hubo gente cruel y gente noble. Tú naciste de los dos: no te toca odiar a nadie. Te toca contar la **verdad** completa.
++m Cruza el mar con Colón
+¿Cuánto tiempo pasaron sin ver tierra?
+>sim viaje colon
 +h Teléfono de traductores
 >prueba 👥 cuatro personas, 📄 un papel con un mensaje|El primero lee el mensaje en secreto.|Se lo dice al segundo con **otras** palabras.|El segundo al tercero, y el tercero al cuarto.|El último lo dice en voz alta.||¿Llegó igual?||Traducir es difícil: en cada paso algo puede cambiar. ¡Por eso Malintzin fue tan importante!
 :v 🗣️ intérprete = quien traduce lo que otros hablan; 🤝 aliado = quien lucha de tu lado; 💰 tributo = lo que un pueblo pagaba a otro más fuerte; ⚖️ encomendero = español al que le tocaba cuidar indígenas… y que muchas veces abusó
@@ -365,6 +368,9 @@ Traía seda, porcelana, canela y abanicos. En ese barco llegó también una niñ
 Ante Dios, **sí**. En la vida diaria, no: los puestos más importantes eran para los nacidos en España.
 >tabla 👤 ¿Quién era?||Peninsular: nacido en España||Criollo: hijo de españoles, nacido aquí||Mestizo: hijo de español e indígena||Indígena: de los pueblos que ya vivían aquí||Africano: traído a la fuerza como esclavo
 Esa injusticia fue guardando **enojo**. Trescientos años después, encendió la Independencia.
++m El barco de la seda
+Una vez al año, Acapulco olía a **canela**. Sigue a la Nao:
+>sim viaje nao
 +h Tu propia imprenta
 >prueba 🥔 media papa, 🎨 pintura, 📄 papel|Pide a un adulto que talle en la papa la primera letra de tu nombre.|¡Ojo! La letra debe quedar **al revés**.|Úntala de pintura con una esponja.|Apriétala contra el papel.|Imprime diez copias.||¡Salen todas iguales y rapidísimo!||Por eso la imprenta cambió el mundo: un libro podía llegar a miles de personas.
 :v 👑 virrey = quien gobernaba en nombre del rey; 🎨 barroco = arte con muchísimos adornos; 👶 criollo = hijo de españoles nacido en América; 🖨️ imprenta = máquina para hacer muchas copias
@@ -432,6 +438,9 @@ Gobernó tres años. Al final lo derrotaron y Juárez volvió a la capital.
 + ¡Llega el tren!
 En 1873 se inauguró el primer ferrocarril grande: de México a **Veracruz**. Antes, el viaje en carreta duraba más de una **semana**. En tren, ¡menos de un día!
 >esquema locomotora
++m El camino del cura Hidalgo
+En diez meses recorrió medio país:
+>sim viaje hidalgo
 +h ¿Cómo platican dos que piensan distinto?
 >prueba 👥 dos personas, ⏱️ un minuto para cada una|Escojan algo en que no estén de acuerdo.|Uno habla un minuto. El otro **solo** escucha.|El segundo repite lo que entendió.|Cambien.|Busquen una cosa en la que sí estén de acuerdo.||¿Encontraron algo en común?||Si los mexicanos de 1858 hubieran hecho esto, se habrían salvado muchas vidas.
 :v 🏛️ república = país donde se elige a quien gobierna; 📜 reforma = cambio importante en las leyes; ⚔️ intervención = cuando un país se mete en otro por la fuerza; 🚂 ferrocarril = tren
