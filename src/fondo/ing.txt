@@ -364,7 +364,7 @@ Gira hasta que salga una **correcta**. Mientras, ríete de las otras: [[The cow 
 ! [[The cow say moo.]] | [[The cow says moo.]] Con uno solo, la acción lleva s.
 ! [[chicken]] para el pollito | El pollito es [[chick]]. [[Chicken]] es el pollo grande… y también el de la sopa.
 + Story time
->cuento =A humble donkey||israel|🫏@44,62|hb@74::There is a little donkey.=Hay un burrito.||desierto|jo@24|🫏@50,62|vm@76::A donkey walks with Mary and Joseph to Bethlehem.=Un burro camina con María y José a Belén.||belen|vm.reza@34|bb@50,34|jo.reza@66|🫏@87,50::A donkey is near Baby Jesus.=Un burro está cerca del Niño Jesús.||israel|je.feliz@40|🫏@60,58|mb.arriba.feliz@84::Years later, Jesus enters Jerusalem on a donkey.=Años después, Jesús entra a Jerusalén en un burro.
+>cuento =A humble donkey||israel|🫏@44,62|hb@74::There is a little donkey.=Hay un burrito.||judea|jo@24|🫏@50,62|vm@76::A donkey walks with Mary and Joseph to Bethlehem.=Un burro camina con María y José a Belén.||belen|vm.reza@34|bb@50,34|jo.reza@66|🫏@87,50::A donkey is near Baby Jesus.=Un burro está cerca del Niño Jesús.||israel|je.feliz@40|🫏@60,58|mb.arriba.feliz@84::Years later, Jesus enters Jerusalem on a donkey.=Años después, Jesús entra a Jerusalén en un burro.
 +s La cruz del burro
 Muchos burros grises tienen en el lomo una raya oscura larga y otra que la cruza en los hombros: forman una **cruz**. Una leyenda cristiana dice que es un regalo, por haber llevado a Jesús.
 +h El doblaje
@@ -466,7 +466,7 @@ Es la oración al ángel de la guarda. ¡En inglés **rima**! Escucha cómo term
 >parejas =¿Qué palabra rima?|[[dear]]=[[here]]|[[side]]=[[guide]]|[[night]]=[[light]]|[[day]]=[[pray]]
 >tabla =Angel of God|En inglés|En español||[[Angel of God,]]|Ángel de Dios,||[[my guardian dear,]]|mi guardián querido,||[[ever this day]]|siempre, en este día,||[[be at my side,]]|quédate a mi lado,||[[to light and guard,]]|para alumbrarme y cuidarme,||[[to rule and guide.]]|para gobernarme y guiarme.
 + Story time
->cuento =The angel and the boy with a dog||israel|vb.senala@24|jb@52|🐶@72,42::Tobias has a long trip. He is afraid.=Tobías tiene que hacer un viaje largo. Tiene miedo.||desierto|jb@32|hb.saluda.feliz@66::A stranger says: I will go with you.=Un desconocido le dice: yo voy contigo.||arroyo|jb.sorpresa@30|🐟@52,66|hb.senala@74::At the river, a big fish jumps. The friend helps him.=En el río salta un pez enorme. El amigo le ayuda.||israel|vb.arriba.feliz@24|jb.feliz@48|an@76::At home, he says: I am Raphael, an angel of God.=Al volver, él dice: soy Rafael, un ángel de Dios.
+>cuento =The angel and the boy with a dog||israel|vb.senala@24|jb@52|🐶@72,42::Tobias has a long trip. He is afraid.=Tobías tiene que hacer un viaje largo. Tiene miedo.||judea|jb@32|hb.saluda.feliz@66::A stranger says: I will go with you.=Un desconocido le dice: yo voy contigo.||arroyo|jb.sorpresa@30|🐟@52,66|hb.senala@74::At the river, a big fish jumps. The friend helps him.=En el río salta un pez enorme. El amigo le ayuda.||israel|vb.arriba.feliz@24|jb.feliz@48|an@76::At home, he says: I am Raphael, an angel of God.=Al volver, él dice: soy Rafael, un ángel de Dios.
 Está en el libro de **Tobías**, en la Biblia. Y sí: ¡el perro también sale en la Biblia!
 +p ¿Por qué suena tan antiguo?
 Palabras como [[shall]], [[thy]] o [[art]] ya casi nadie las usa en la calle. Son del inglés de hace cuatrocientos años. La gente las conserva en las oraciones por cariño, como quien guarda el **rosario** de su bisabuela.
@@ -969,7 +969,7 @@ Toño se quedó con un gatito. Le puso [[Monday]], porque nació en lunes.
 ! [[behind of the door]] | [[behind the door]]
 ! [[next the box]] | [[next to the box]]
 +e Tres días buscando
->cuento =Where is Jesus?||desierto|vm.duda@34|jo.duda@54|hb@76::Mary and Joseph go home from Jerusalem. Where is Jesus?=María y José regresan de Jerusalén. ¿Dónde está Jesús?||israel|vm.triste@30|jo.senala@52|mb@76::He isn't with his uncles. He isn't with the neighbors.=No está con sus tíos. No está con los vecinos.||israel|vb@24|nj.senala@50,96|vb@76::After three days, they find him. He is in the Temple!=Después de tres días, lo encuentran. ¡Está en el Templo!||israel|vm.feliz@30|nj.feliz@50,96|jo.feliz@70::He goes home with them. He obeys them.=Regresa a casa con ellos. Los obedece.
+>cuento =Where is Jesus?||judea|vm.duda@34|jo.duda@54|hb@76::Mary and Joseph go home from Jerusalem. Where is Jesus?=María y José regresan de Jerusalén. ¿Dónde está Jesús?||israel|vm.triste@30|jo.senala@52|mb@76::He isn't with his uncles. He isn't with the neighbors.=No está con sus tíos. No está con los vecinos.||israel|vb@24|nj.senala@50,96|vb@76::After three days, they find him. He is in the Temple!=Después de tres días, lo encuentran. ¡Está en el Templo!||israel|vm.feliz@30|nj.feliz@50,96|jo.feliz@70::He goes home with them. He obeys them.=Regresa a casa con ellos. Los obedece.
 Jesús tenía doce años. Por eso, cuando no encuentres algo —o a alguien—, pídeles ayuda a María y a José. Ellos saben lo que es buscar con **angustia**… y encontrar.
 +s Expresiones que esconden preposiciones
 >tarjetas 🤒 [[under the weather]]: enfermito. Literal, «debajo del clima»|☁️ [[on cloud nine]]: felicísimo. Literal, «en la nube nueve»|🥵 [[in hot water]]: en problemas. Literal, «en agua caliente»
@@ -980,7 +980,7 @@ Jesús tenía doce años. Por eso, cuando no encuentres algo —o a alguien—, 
 #en16
 +c Una oración en tres idiomas
 El domingo hubo una Misa especial. Había peregrinos de muchos lados. Al llegar al Padrenuestro, el padre dijo: «Cada quien, en la lengua de su mamá».
->escena templo|pr.arriba@50|ek.reza@16|pk.reza@28|ab.reza@72|ao.reza@86
+>escena templo|pm.arriba@50|ek.reza@16|pk.reza@28|ab.reza@72|ao.reza@86
 Don Beto lo rezó en **náhuatl**. La abuelita, en español. Los Kelly, en inglés. Parecía que iba a ser un relajo… pero todos llegaron juntos al **amén**.
 =1
 =2
@@ -1025,7 +1025,7 @@ Emma hace la cuenta, se marea y se ríe: ¡miles y miles! Las cuentas están **g
 El Ave María tiene tres partes, y las tres son de personas distintas.
 >flujo 👼 [[Hail Mary, full of grace]]: el **ángel** Gabriel, en Nazaret|🤰 [[Blessed art thou among women]]: su prima **Isabel**, al recibirla|⛪ [[Holy Mary, pray for us]]: la **Iglesia**, o sea, nosotros
 +m Story time
->cuento =Two hellos for Mary||casa|an.saluda@28|vm.sorpresa@66::An angel comes to Mary. Hail, full of grace!=Un ángel llega con María. ¡Alégrate, llena de gracia!||israel|vm.feliz@50|🫏@72,56::Mary goes to help Elizabeth. It is a long way.=María va a ayudar a Isabel. El camino es largo.||israel|mb.arriba.feliz@34|vm.feliz@60::Elizabeth says: Blessed are you! The baby jumps in her womb.=Isabel dice: ¡Bendita eres! El bebé salta en su vientre.||recamara|l.reza@30|ek.reza@52|jk.reza@72,84::Today, we say the same words.=Hoy, nosotros decimos las mismas palabras.
+>cuento =Two hellos for Mary||hogar|an.saluda@28|vm.sorpresa@66::An angel comes to Mary. Hail, full of grace!=Un ángel llega con María. ¡Alégrate, llena de gracia!||israel|vm.feliz@50|🫏@72,56::Mary goes to help Elizabeth. It is a long way.=María va a ayudar a Isabel. El camino es largo.||israel|mb.arriba.feliz@34|vm.feliz@60::Elizabeth says: Blessed are you! The baby jumps in her womb.=Isabel dice: ¡Bendita eres! El bebé salta en su vientre.||recamara|l.reza@30|ek.reza@52|jk.reza@72,84::Today, we say the same words.=Hoy, nosotros decimos las mismas palabras.
 + Renglón por renglón
 >tabla =Hail Mary|En inglés|En español||[[Hail Mary, full of grace,]]|Dios te salve, María, llena eres de gracia,||[[the Lord is with thee.]]|el Señor es contigo.||[[Blessed art thou among women,]]|Bendita tú eres entre todas las mujeres,||[[and blessed is the fruit of thy womb, Jesus.]]|y bendito es el fruto de tu vientre, Jesús.||[[Holy Mary, Mother of God,]]|Santa María, Madre de Dios,||[[pray for us sinners,]]|ruega por nosotros, pecadores,||[[now and at the hour of our death. Amen.]]|ahora y en la hora de nuestra muerte. Amén.
 + ¿Qué quiere decir [[Hail]]?
@@ -1053,3 +1053,565 @@ Un rosario de cinco misterios lleva **cincuenta y tres** Avemarías: tres al emp
 +h Una decena bilingüe
 >prueba un rosario, tu familia|Escojan a alguien que necesite ayuda y ofrezcan la decena por esa persona.|Uno reza la primera mitad en inglés. Los demás contestan en español.|En la siguiente, cambien.||Al principio se atoran. En la quinta ya se oye bonito.||Dios y la Virgen entienden **todos** los idiomas. Sobre todo, el del cariño.
 :v ✨ [[grace]] = gracia; 🙌 [[blessed]] = bendita; 🍎 [[fruit]] = fruto; 📿 [[rosary]] = rosario; 🙏 [[pray for us]] = ruega por nosotros
+
+#in13
++c La casa al revés
+La señora Kelly los invita a pasar. Lucía da tres pasos… y se queda helada. ¡Es **su** casa! Pero al revés, como en un espejo.
+>escena recamara|l.sorpresa@28="[[It's my house!]]"|yk.feliz.senala@56="[[Come in!]]"|jk@80,84
+Donde Lucía tiene la cocina, los Kelly tienen la sala. Donde hay una puerta, hay una ventana. Mateo camina derechito al baño… y abre el clóset. Le cae encima un paraguas verde.
+=1
+=2
++m La casa en 3D
+>sim tres house rooms
+=3
++ Dos preguntas, dos respuestas
+Primero dices **quién**; luego, dónde.
+>vagones Grandma=la abuelita:q|is=está:v|in the garden=en el jardín:l
+>vagones Where=¿dónde?:p|is=está:v|the cat?=el gato:q
+>tabla =¿He, she o it?|Preguntas por…|Contestas||[[Where's Dad?]]|[[He's in the kitchen.]]||[[Where's Mom?]]|[[She's in the bedroom.]]||[[Where's the cat?]]|[[It's under the bed.]]||[[Where are the kids?]]|[[They're in the garden.]]
++m ¿Dónde se metió Monday?
+>charla recamara||jk@22|m@76||jk.triste: Where's Monday? I can't find her!=¿Dónde está Monday? ¡No la encuentro!||m.piensa: Is she in the kitchen?=¿Está en la cocina?||jk.triste: No, she isn't.=No, no está.||m.duda: Is she under your bed?=¿Está debajo de tu cama?||jk: No… wait. I hear something.=No… espera. Oigo algo.||m.feliz: She's in the washing machine! It's off, don't worry.=¡Está en la lavadora! Está apagada, no te preocupes.
++ ¿Qué se hace en cada cuarto?
+>parejas 🍳 [[kitchen]]=[[We cook]]|🛏️ [[bedroom]]=[[We sleep]]|🛁 [[bathroom]]=[[We wash our hands]]|🛋️ [[living room]]=[[We talk]]|🌷 [[garden]]=[[We play]]
++ ¿Cómo suena?
+>boca th|bathroom=baño|three=tres|bath=baño en tina
+En [[bathroom]], la lengua se asoma. Si dices «batrum», se quedó adentro.
++ Detective de lectura
+>pista en: Where is Grandpa?|It is six o'clock in the evening.|Mom is in the kitchen.|+Grandpa is with the tomatoes and the roses.|The children are in the living room.||Tomatoes and roses grow in the garden!
++o ¡Ojo!
+! [[Where is the my dad?]] | [[Where is my dad?]] Con [[my]] ya no va [[the]].
+! [[He's in kitchen.]] | [[He's in **the** kitchen.]]
+! [[The cat is on the garden.]] | [[The cat is **in** the garden.]]
++s House y home
+En inglés hay **dos** palabras. [[House]] es la casa de ladrillos. [[Home]] es donde te quieren.
+Por eso se dice [[Home, sweet home]]: «Hogar, dulce hogar». Puedes cambiar de [[house]] tres veces en la vida. El [[home]] se muda contigo.
+En la sala de los Kelly hay una repisa con una cruz de juncos, una vela y una foto de Grandma Rose: su [[prayer corner]]. «Cuando la pusimos —dice la señora Kelly—, esta [[house]] se volvió [[home]]».
++h Etiqueta tu casa
+>prueba papelitos, plumón, cinta|Escribe en inglés los nombres de **seis** cuartos u objetos y pégalos.|Durante una semana, cada vez que pases, dilo en voz alta.|El domingo, quítalos. ¿Los recuerdas todos?||Sin darte cuenta los repites veinte veces.||La memoria camina contigo por la casa.
+:v 🏡 [[home]] = hogar; 🛋️ [[living room]] = sala; 🪜 [[upstairs]] = arriba; 🔑 [[key]] = llave; 🧺 [[washing machine]] = lavadora
+
+#en20
++c El inventario de Jack
+Mrs. Kelly se asoma debajo de la cama de Jack y suspira. Saca una libreta. «Vamos a hacer un **inventario**», dice.
+>escena recamara|yk.piensa@24="[[There is a shoe…]]"|jk.feliz.arriba@60,84="[[There are two!]]"|👟@44,26,24
+Un zapato. Tres calcetines, todos distintos. Doce piedras. Una cuchara. Medio sándwich de… mejor no saber. Y el libro de la biblioteca que buscaban desde **octubre**.
+=1
+=2
+=3
++m ¿Qué hay en el cuarto?
+>sim tres house things
++ Uno o varios
+En español usamos una sola palabra: **hay**. El inglés necesita dos.
+>vagones There is=hay:e|one=una:d|lamp=lámpara:c
+>vagones There are=hay:e|three=tres:d|windows=ventanas:c
+>clasifica =[[There is…]]/[[There are…]]|💡 [[a lamp]]=1|🪑 [[four chairs]]=2|🚪 [[one door]]=1|📚 [[many books]]=2|👧🏽 [[two children]]=2=[[children]] ya es plural|🛏️ [[a bed]]=1
++ ¿Y para preguntar?
+La palabra se cambia de lugar, como siempre.
+>cruza There is a cat here. / Is there a cat here? / 1-2 2-1 3-3 4-4 5-5
+>tabla =Preguntas y respuestas|Pregunta|Sí|No||[[Is there a garden?]]|[[Yes, there is.]]|[[No, there isn't.]]||[[Are there any toys?]]|[[Yes, there are.]]|[[No, there aren't.]]
++m Adivina mi cuarto
+>charla salon||l@26|ek@74||ek.piensa: Is there a big window in your bedroom?=¿Hay una ventana grande en tu cuarto?||l.feliz: Yes, there is. I can see the church.=Sí. Veo la iglesia.||ek: Are there any pictures on the wall?=¿Hay cuadros en la pared?||l: Yes, there are three. One is Our Lady.=Sí, hay tres. Uno es de la Virgen.||ek.sorpresa: Is there a monster under your bed?=¿Hay un monstruo debajo de tu cama?||l.feliz: No, there isn't. My brother sleeps there!=No. ¡Ahí duerme mi hermano!
++m Un rincón para Dios
+>sim tres prayercorner
++ Arma la frase
+>arma There is a shoe under the bed.=Hay un zapato debajo de la cama.|There are twelve stones in the box.=Hay doce piedras en la caja.|Is there a lamp on the table?=¿Hay una lámpara en la mesa?
++ ¿Cómo suena?
+>oido chair=🪑 silla/share=🤝 compartir|sheep=🐑 oveja/ship=🚢 barco
++ Detective de lectura
+>pista en: Who lives in this room?|There is a small bed near the window.|There are blue walls and a red lamp.|+There are five dinosaurs on the pillow.|There is a book about space.||Five dinosaurs on the pillow! It is a child's room.
++o ¡Ojo!
+! [[Have a book on the table.]] | [[There is a book on the table.]] «Hay» no es [[have]].
+! [[There is three chairs.]] | [[There **are** three chairs.]]
+! [[Is a cat in the house?]] | [[Is **there** a cat in the house?]]
++e En el cuarto de arriba
+>cuento =The upper room||hogar|je@30|hb@58|jb@80::There is a big room upstairs.=Hay un cuarto grande arriba.||hogar|je.feliz@50|🍞@34,34,42|🍷@66,34,42::There is bread on the table. There is wine.=Hay pan en la mesa. Hay vino.||hogar|je@50|hb.reza@22|jb.reza@80::There are thirteen friends at the table.=Hay trece amigos en la mesa.||templo|pb.arriba@50|l.reza@24|m.reza@76::Today, at every Mass, there is a place for you.=Hoy, en cada Misa, hay un lugar para ti.
++s There, there
+Cuando un niño llora, las mamás de Irlanda lo abrazan y le dicen bajito: [[There, there…]] No quiere decir «ahí, ahí». Quiere decir: «Ya, ya. Aquí estoy».
++h Veo, cuento y escribo
+>prueba una libreta, un reloj|Entra a un cuarto de tu casa y ponte **un minuto** en el reloj.|Escribe todo lo que veas: [[There is…]], [[There are…]]|Cambia de cuarto y trata de ganar tu marca.||A la tercera ya no piensas en español.||La prisa, a veces, ayuda a no traducir.
+:v 🪨 [[stone]] = piedra; 🧦 [[sock]] = calcetín; 🖼️ [[wall]] = pared; 🥄 [[spoon]] = cuchara; 👇 [[under]] = debajo
+
+#en21
++c El viento tendió la ropa
+Las dos familias lavaron el mismo sábado. A media tarde se soltó un ventarrón. En un minuto, la ropa de los Kelly y la de Mateo volaba **junta** por el patio.
+>escena barda|ek.sorpresa@22="[[That's my shirt!]]"|👕@44,34,120|🧦@60,24,140|👖@72,34,104|t.feliz@84
+Al final hubo una montaña de ropa en medio. Y una sola pregunta para cada calcetín: [[Whose is this?]] ¿De quién es?
+=1
+=2
+=3
++ ¿De él o de ella?
+En español «su» sirve para todos. En inglés hay que decir **de quién**.
+>tarjetas 👦 El dueño es niño: [[his]]|👧 La dueña es niña: [[her]]|🐶 Es de un animal o de una cosa: [[its]]|👨‍👩‍👧 Es de ellos: [[their]]
+No importa si la cosa es grande, chica o muchas. Solo importa el **dueño**.
+>tabla =Fíjate en el dueño|Español|Inglés||el suéter de Lucía|[[her sweater]]||los suéteres de Lucía|[[her sweaters]]||la mamá de Mateo|[[his mother]]||la casa de los Kelly|[[their house]]
++m ¿De quién es la ropa?
+>sim tres clothes
++ Reparte la ropa
+>clasifica =[[his]]/[[her]]|🧢 la gorra de Jack=1|👗 el vestido de Emma=2|👔 la camisa del señor Kelly=1|🧦 los calcetines de Sofía=2|🧣 la bufanda de Mateo=1|👜 la bolsa de la señora Kelly=2
++m El calcetín sin dueño
+>charla barda||m@26|ek@74||m.duda: Whose is this sock? Is it your sock?=¿De quién es este calcetín? ¿Es tuyo?||ek: No, my socks are green.=No, mis calcetines son verdes.||m.piensa: Is it his sock?=¿Es de él?||ek.feliz: No, his socks have dinosaurs.=No, los suyos tienen dinosaurios.||m.idea: Maybe it's their dog's sock!=¡A lo mejor es de su perro!||ek.feliz: Lucky! Four socks, please!=¡Lucky! ¡Cuatro calcetines, por favor!
++ Cada quien lo suyo
+>vagones Her=su, de ella:e|name=nombre:c|is=es:v|Mary=María:q
+>vagones Their=su, de ellos:e|house=casa:c|is=es:v|green=verde:d
+>arma This is my brother.=Este es mi hermano.|His name is Mateo.=Se llama Mateo.|Our church is very old.=Nuestra iglesia es muy antigua.
++ ¿Cómo suena?
+>boca h|his=su, de él|her=su, de ella|house=casa
++o ¡Ojo!
+! [[Lucía and his mother]] | [[Lucía and **her** mother]]. La dueña es niña.
+! [[hers name]] | [[**her** name]]
+! [[it's tail]] | [[**its** tail]]: su cola. [[It's]] con apóstrofo es «es».
++s Our Father
+Jesús pudo enseñarnos a decir [[My Father]]. Escogió otra palabrita: [[**Our** Father]]. Con tres letras te dio millones de **hermanos**.
+La próxima vez que alguien te caiga gordo, piensa: es [[our]] Padre. De él también.
++ Detective de lectura
+>pista en: Whose bicycle is it?|There is a bicycle in the street.|It is red and very small.|+Its name is on the bell: JACK.|Emma's bicycle is blue.||The name is on the bell. It's his bicycle!
++h El museo de la familia
+>prueba cinco objetos de tu casa, papel|Pide prestado un objeto a cada persona de tu casa.|Ponles letrero: [[This is my grandmother's rosary. It's **her** rosary.]]|Invita a todos a recorrer el museo y léeles los letreros.||Vas a oír historias que no sabías.||Cada cosa tiene dueño, y cada dueño, una historia.
+:v ❓ [[whose]] = de quién; 🌬️ [[wind]] = viento; 🧺 [[laundry]] = ropa para lavar; 🏷️ [[owner]] = dueño; 🤝 [[ours]] = nuestro
+
+#in14
++c La palabra mágica de tres letras
+Emma lleva cuarenta minutos intentando andar en la bici de Toño. Se cae. Se sube. Se cae otra vez. Avienta el casco: [[I can't ride a bike!]]
+>escena llamada|gk.feliz@26="[[…yet.]]"|🚲@64,46|ek.triste@84="[[I can't!]]"
+Por el teléfono, desde Irlanda, se oye a Grandma Rose: «Te faltó una palabra, cariño». [[I can't ride a bike… **yet**.]] Todavía no. Emma se vuelve a poner el casco.
+=1
+=2
+=3
+=4
++m El muñeco hace lo que digas
+>sim tres accion can run,jump,swim,read,write,sing,dance,draw,cook,help
++ Pregunta por talentos
+>vagones Can=¿puedes?:a|you=tú:q|swim?=nadar:v
+>vagones I=yo:q|can't=no puedo:a|fly=volar:v
+>tarjetas 🙋 [[Can you swim?]]: ¿sabes nadar?|👍 [[Yes, I can.]]: sí sé|👎 [[No, I can't.]]: no sé|🌱 [[Not yet.]]: todavía no
++m ¿Me enseñas?
+>charla parque||t@26|ek@74||ek: Can you teach me?=¿Me puedes enseñar?||t.feliz: Of course! First, sit up straight.=¡Claro! Primero, siéntate derecha.||ek.duda: Like this?=¿Así?||t.senala: Yes. Now look at the tree, not at your feet.=Sí. Ahora ve al árbol, no a tus pies.||ek.sorpresa: I'm going! I'm going! Don't let go!=¡Voy! ¡Voy! ¡No me sueltes!||t.arriba.feliz: I'm not holding you! You can do it!=¡No te estoy agarrando! ¡Tú puedes!
++ ¿Cuál lleva qué?
+>memoria 🏃 run=correr|📖 read=leer|🎤 sing=cantar|🏊 swim=nadar|✍️ write=escribir|🍳 cook=cocinar
++ ¿Cómo suena?
+[[Can]] suena cortito, casi «ken». [[Can't]] suena largo y se corta de golpe.
+>oido can=👍 puedo/can't=👎 no puedo|cat=🐱 gato/cut=✂️ cortar
++ Un verbo que se hace con las manos
+>tabla =Verbos que se ven|En inglés|Se nota cuando…||[[help]]|cargas las bolsas de tu mamá||[[share]]|partes tu torta a la mitad||[[forgive]]|le vuelves a hablar||[[listen]]|dejas el celular y miras a los ojos
+Jesús lo dijo así: [[Love one another.]] «Ámense unos a otros». El amor es un **verbo**: se hace.
++o ¡Ojo!
+! [[I can to sing.]] | [[I can sing.]] Sin [[to]].
+! [[She can sings.]] | [[She can sing.]] [[Can]] no cambia a nadie.
+! [[You can help me?]] | [[Can you help me?]]
++e El hombre que no podía caminar
+>cuento =Four good friends||israel|hb.triste@30|jb@56|hb@80::A man can't walk. He has four good friends.=Un hombre no puede caminar. Tiene cuatro buenos amigos.||hogar|je@50|mb@20|vb@82::Jesus is in a house. They can't go in. Too many people!=Jesús está en una casa. No pueden entrar. ¡Demasiada gente!||israel|jb.arriba@24|hb.arriba@50|hb.arriba@76::They go up to the roof. They open a hole!=Se suben al techo. ¡Abren un hoyo!||hogar|je.saluda.feliz@34|hb.arriba.feliz@68::Jesus says: Your sins are forgiven. Get up and walk! And he can walk!=Jesús dice: Tus pecados están perdonados. ¡Levántate y camina! ¡Y puede caminar!
++s El que no podía y pudo
+Louis Braille se lastimó un ojo a los tres años, y a los cinco ya no veía nada. A los **quince** inventó un alfabeto de puntitos para leer con los dedos. Hoy, millones de personas ciegas dicen gracias a él: [[I can read]].
++h El frasco del «yet»
+>prueba un frasco, papelitos|Escribe tres cosas que todavía no te salen: [[I can't… **yet**.]]|Guárdalas en el frasco con la fecha.|Cada mes, sácalas. Cuando una ya te salga, escríbele encima: [[I can!]]||En tres meses casi siempre sale por lo menos una.||«Todavía no» es muy distinto de «no».
+:v 🌱 [[yet]] = todavía; 👩🏽‍🏫 [[teach]] = enseñar; 🪖 [[helmet]] = casco; 💪🏽 [[try]] = intentar; 🏅 [[practice]] = practicar
+
+#en19
++c Grandma Rose llama a la hora del relajo
+El teléfono suena justo cuando todo pasa al mismo tiempo. La pantalla se prende y aparece una viejita con lentes: [[Hello, my darlings! What are you doing?]]
+>escena llamada|gk.feliz@25="[[What are you doing?]]"|jk.arriba@62,84="[[I'm jumping!]]"|ek@86="[[I'm reading…]]"
+Emma lee. La señora Kelly cocina. Jack salta en el sillón, que está prohibido. Lucky se come un calcetín. Grandma Rose se ríe tanto que se le caen los **lentes**.
+=1
+=2
+=3
++m ¿Qué está haciendo?
+>sim tres accion ing read,write,eat,sleep,sing,dance,draw,pray,cook,play
++ La colita -ing
+Lo que está pasando **ahorita** lleva una colita: [[-ing]]. Es nuestro «-ando» y «-iendo».
+>fabrica =Ponle la colita|read>reading=leyendo=no:reading's,readding|run>running=corriendo=se dobla la n=no:runing,runeing|write>writing=escribiendo=se cae la e=no:writeing,writting|swim>swimming=nadando=se dobla la m=no:swiming,swimeing|play>playing=jugando=no:plaing,playying
++ Dos piezas, siempre juntas
+La colita sola no funciona. Necesita a su compañero: [[am]], [[is]] o [[are]].
+>vagones She=ella:q|is=está:a|singing=cantando:v
+>vagones What=¿qué?:p|are=estás:a|you=tú:q|doing?=haciendo:v
++ Siempre o ahorita
+>sino =Todos los días/Ahorita mismo|☀️ [[I play soccer on Saturdays.]]: es costumbre|🦷 [[I brush my teeth at night.]]: cada noche||⚽ [[I'm playing soccer!]]: ahora, en este momento|🪥 [[I'm brushing my teeth.]]: por eso no te contesto
++m Tierra llamando a Irlanda
+>charla llamada||gk@25|jk@76||gk.feliz: What are you doing, Jack?=¿Qué estás haciendo, Jack?||jk.feliz: I'm drawing you, Grandma!=¡Te estoy dibujando, abuela!||gk: And what is Emma doing?=¿Y qué está haciendo Emma?||jk: She's helping Mom.=Está ayudando a mamá.||gk.duda: Is Lucky sleeping?=¿Lucky está durmiendo?||jk.sorpresa: No! He's eating your letter!=¡No! ¡Se está comiendo tu carta!
++ ¿Cómo suena?
+El final de [[-ing]] se queda en la **nariz**. No digas «singuin» ni «sing-ga».
+>boca ng|singing=cantando|reading=leyendo|morning=mañana
++ Escríbela con letras
+>deletrea 📖 reading=leyendo|🎤 singing=cantando|😴 sleeping=durmiendo
++o ¡Ojo!
+! [[She singing.]] | [[She **is** singing.]] Le falta su compañero.
+! [[I'm play.]] | [[I'm play**ing**.]]
+! [[What you are doing?]] | [[What **are you** doing?]]
++s ¿Qué hora es allá?
+Cuando Emma sale de la escuela a las dos, para Grandma Rose ya son las **ocho** de la noche. Irlanda va seis horas adelante de la Ciudad de México en invierno.
+Por eso, a las nueve de la noche de aquí, cuando Emma dice «buenas noches», su abuela ya está **durmiendo** hace rato: [[Grandma is sleeping]].
++h Reportero en vivo
+>prueba un cepillo o una cuchara como micrófono|Párate en medio de tu casa y narra lo que **está pasando**: [[Good evening! My mom is cooking. My dog is sleeping.]]|Hazlo un minuto sin parar.|Pídele a alguien que te grabe.||Te vas a reír. Y te van a salir diez [[-ing]] seguidos.||Narrar la vida te obliga a **mirarla**.
+:v 📞 [[call]] = llamada; 👓 [[glasses]] = lentes; ⏳ [[now]] = ahora; 🛋️ [[couch]] = sillón; 📰 [[reporter]] = reportero
+
+#in15
++c La primera lluvia
+Es mayo. Llevan semanas de calor. A las cuatro, el cielo se pone morado, truena… y cae el **primer aguacero**. En la calle, todos corren a meterse.
+>escena lluvia|ek.arriba.feliz@34="[[It's raining!]]"|jk.arriba.feliz@56,84|l.duda@82|☔@82,58,104
+Todos menos dos. Emma y Jack salen al patio con los brazos abiertos. En Irlanda llueve casi la mitad de los días del año. ¡La **extrañaban**! Lucía los mira… deja el paraguas y sale a brincar charcos.
+=1
+=2
+=3
+=4
++m Tú mandas en el clima
+>sim tres weather
++ El it que no es nadie
+En español decimos «llueve» y ya. En inglés no puede faltar alguien al frente, aunque no sea nadie: [[**It**]].
+>vagones It's=está:v|cold=frío:d|today=hoy:t
+>vagones It=(nadie):q|is=está:a|raining=lloviendo:v
++ Del dibujo a la palabra
+De la cosa sale la descripción. Solo le crece una **y**.
+>fabrica =De la cosa al clima|sun>sunny=soleado=se dobla la n=no:suny,sunly|rain>rainy=lluvioso=no:rainny,rainly|cloud>cloudy=nublado=no:cloudly,claudy|wind>windy=ventoso=no:windly,winddy|snow>snowy=nevado=no:snowly,snowwy
++ ¿Qué te pones?
+>parejas ☀️ [[It's sunny.]]=[[Wear a hat.]]|🌧️ [[It's raining.]]=[[Take an umbrella.]]|❄️ [[It's cold.]]=[[Put on your coat.]]|🔥 [[It's hot.]]=[[Drink water.]]|🌬️ [[It's windy.]]=[[Let's fly a kite!]]
++m El reporte del tiempo
+>charla barda||l@26|ek@74||l: What's the weather like in Ireland?=¿Cómo es el clima en Irlanda?||ek.feliz: It's raining. Or it's going to rain.=Está lloviendo. O va a llover.||l.sorpresa: Every day?=¿Todos los días?||ek: Almost! But it isn't very cold.=¡Casi! Pero no hace mucho frío.||l.duda: Is it sunny sometimes?=¿A veces hay sol?||ek.feliz: Yes! And then everybody runs outside.=¡Sí! Y entonces todos salen corriendo.
++ ¿Cómo suena?
+>boca w|windy=con viento|weather=clima|wet=mojado
++ Los siete colores
+Cuando llueve y hay sol al mismo tiempo, busca el **arcoíris** del lado contrario al sol.
+>sim tres prisma
++ Detective de lectura
+>pista en: What's the weather like?|Mateo is walking to school.|He is wearing his boots.|+His umbrella is open and his backpack is wet.|He is singing a song.||The umbrella is open and the backpack is wet. It's raining!
++o ¡Ojo!
+! [[Is raining.]] | [[**It's** raining.]]
+! [[It makes hot.]] | [[**It's** hot.]]
+! [[How is the weather like?]] | [[**What's** the weather like?]]
++s Llueven gatos y perros
+Cuando cae un aguacero, en inglés dicen: [[It's raining cats and dogs!]] «¡Llueven gatos y perros!». En México llueve **a cántaros**, y a veces «caen sapos y culebras». Cada idioma se empapa a su manera.
+Y en Irlanda tienen palabras para muchos tipos de lluvia. A la suavecita, la que casi no se siente, le dicen [[a soft day]]: «un día suave». Y contestan: [[Thanks be to God!]]
++h La estación del tiempo
+>prueba cartulina, siete días|Haz una tabla con los días en inglés.|Cada mañana asómate y escribe: [[It's sunny]], [[It's cloudy and cold]]…|El domingo, cuenta: ¿qué clima **ganó**?||En mayo gana una cosa; en agosto, otra.||Así empezaron los que hoy predicen huracanes: mirando el cielo y apuntando.
+:v ⛈️ [[storm]] = tormenta; ⚡ [[lightning]] = relámpago; 🌈 [[rainbow]] = arcoíris; ☔ [[umbrella]] = paraguas; 💦 [[puddle]] = charco
+
+#en17
++c Las campanas que paran todo
+Son casi las doce. Emma y Mateo ayudan a don Beto en el jardín de la parroquia. De pronto: ¡tan, tan, tan! Don Beto suelta la pala y se quita el sombrero.
+>escena parroquia|🔔@50,30,130|ao.reza@26|ek.reza@50|m.reza@76
+«Es el **Ángelus** —le dice bajito a Emma—. Tres veces al día la campana nos recuerda que Dios se hizo hombre». Emma conoce esa campana. En su pueblo de Irlanda suena **igualita**. Hasta la dan en la televisión: [[Time for the Angelus!]]
+=1
+=2
+=3
++m Mueve las manecillas
+>sim clock
++ La carátula partida en dos
+Imagina el reloj partido a la mitad. Del lado derecho, los minutos **ya pasaron**: [[past]]. Del izquierdo, los minutos **faltan**: [[to]].
+>sino =[[past]]: ya pasaron/[[to]]: faltan|🕒 3:05 [[five past three]]|🕞 3:15 [[quarter past three]]|🕞 3:30 [[half past three]]||🕓 3:45 [[quarter to four]]: falta un cuarto para las cuatro|🕓 3:50 [[ten to four]]: faltan diez para las cuatro
+Fíjate: en el lado izquierdo ya nombras la hora que **viene**.
++ ¿Mañana, tarde o noche?
+>flujo 🌅 [[in the morning]]: del amanecer al mediodía|☀️ [[in the afternoon]]: del mediodía a las seis|🌆 [[in the evening]]: hasta que cenas|🌙 [[at night]]: cuando ya duermes
++m A que no la pones
+>sim clock juego
++m ¿A qué hora es la Misa?
+>charla parroquia||tz@26|m@74||tz: Excuse me. What time is Mass?=Disculpe. ¿A qué hora es la Misa?||m.piensa: On Sunday, it's at ten o'clock and at half past twelve.=El domingo es a las diez y a las doce y media.||tz.duda: And what time is it now?=¿Y qué hora es ahora?||m: It's quarter to ten.=Son cuarto para las diez.||tz.sorpresa: Then I have fifteen minutes!=¡Entonces tengo quince minutos!||m.feliz: Come early. The good seats go fast!=Llegue temprano. ¡Los buenos lugares se acaban rápido!
++ ¿Cómo suena?
+[[O'clock]] viene de [[of the clock]], «del reloj». De tanto decirlo rápido, se comieron letras.
+>boca f|five=cinco|half=mitad|fifteen=quince
++m La visita del ángel
+>sim tres annunciation
++ La oración del mediodía
+>tabla =The Angelus|En inglés|En español||[[The angel of the Lord declared unto Mary,]]|El ángel del Señor anunció a María,||[[and she conceived of the Holy Spirit.]]|y concibió por obra del Espíritu Santo.||[[Behold the handmaid of the Lord.]]|He aquí la esclava del Señor.||[[Be it done unto me according to thy word.]]|Hágase en mí según tu palabra.||[[And the Word was made flesh]]|Y el Verbo se hizo carne||[[and dwelt among us.]]|y habitó entre nosotros.
+Entre renglón y renglón se reza una [[Hail Mary]].
++o ¡Ojo!
+! [[What hour is it?]] | [[What **time** is it?]]
+! [[It's half past three o'clock.]] | [[It's half past three.]] [[O'clock]] es solo para la hora **en punto**.
+! [[in the night]] | [[**at** night]]
++s A.m. y p.m.
+Son letras en **latín**, y las usa todo el mundo. [[a.m.]] es _ante meridiem_, antes del mediodía. [[p.m.]] es _post meridiem_, después del mediodía. Cuando dices «las tres p.m.», ¡hablas como un romano!
++h Un día con Ángelus
+>prueba un reloj con alarma|Pon una alarma a las **doce** del día.|Cuando suene, para lo que estés haciendo. Una respiración. Reza.|Hazlo tres días seguidos.||Al tercero, miras el reloj **antes** de que suene.||Un minuto cambia la forma de las otras veintitrés horas.
+:v 🕛 [[noon]] = mediodía; ⏰ [[late]] = tarde; 🐓 [[early]] = temprano; ⌚ [[watch]] = reloj de pulsera; 🔔 [[bell]] = campana
+
+#en18
++c El gallo no tiene botón
+Los Kelly duermen en casa de don Beto, junto a la milpa. A las **cinco** de la mañana, todavía de noche, un gallo canta debajo de la ventana. Jack se levanta de un salto y lo persigue.
+>escena campo|jk.duda@22,84="[[Where's the button?]]"|🐓@46,46|ao.feliz@74="[[Good morning!]]"
+Está buscando dónde se **apaga**. Don Beto se ríe tanto que se le cae el sombrero. «Ese despertador, mijo, lo apaga el sol».
+=1
+=2
+=3
++m Un día completo
+>sim tres accion yo wake,getup,pray,shower,breakfast,teeth,school,homework,bed
++ Cuatro palabras que ordenan
+Con ellas, un montón de cosas se vuelve una **historia**.
+>tarjetas 1️⃣ [[First]]: primero|➡️ [[Then]]: luego|⏭️ [[After that]]: después de eso|🏁 [[Finally]]: al final
+[[First, I wake up. Then, I pray. After that, I have breakfast. Finally, I go to school.]]
++m Ponla en orden
+>ordena =My morning|⏰ [[I wake up]]|🙏🏽 [[I pray]]|🚿 [[I take a shower]]|🥣 [[I have breakfast]]|🪥 [[I brush my teeth]]|🏫 [[I go to school]]
++ Tres palabritas del tiempo
+En español casi todo es «en» o «a». El inglés reparte el trabajo.
+>tabla =¿At, in u on?|Palabra|Va con…|Ejemplo||[[at]]|la hora exacta|[[at seven, at night]]||[[in]]|ratos largos|[[in the morning, in May]]||[[on]]|días|[[on Monday]]
+>clasifica =[[at]]/[[in]]/[[on]]|🕖 [[seven o'clock]]=1|📅 [[Sunday]]=3|🌅 [[the morning]]=2|🌙 [[night]]=1|🎂 [[my birthday]]=3|🌸 [[April]]=2
++m El día de don Beto
+>charla campo||ek@26|ao@74||ek: What time do you get up?=¿A qué hora se levanta?||ao.feliz: At five, with the rooster.=A las cinco, con el gallo.||ek.sorpresa: Every day? On Sunday, too?=¿Todos los días? ¿El domingo también?||ao: On Sunday I go to Mass first.=El domingo primero voy a Misa.||ek.piensa: And when do you rest?=¿Y cuándo descansa?||ao.feliz: In the afternoon, under that tree!=En la tarde, ¡debajo de ese árbol!
++ Have no siempre es «tener»
+>parejas 🥣 [[have breakfast]]=desayunar|🍲 [[have lunch]]=comer|🌮 [[have dinner]]=cenar|🎉 [[have fun]]=divertirse
++ ¿Cómo suena?
+>boca uh|up=arriba|lunch=comida|brush=cepillar
++ Detective de lectura
+>pista en: Is it a school day?|It is seven o'clock in the morning.|Jack is in bed with a comic.|+His uniform is in the closet and the school is closed.|His sister is asleep.||The school is closed. It is not a school day!
++o ¡Ojo!
+! [[I brush me the teeth.]] | [[I brush **my** teeth.]]
+! [[I go to the school at eight.]] | [[I go **to school** at eight.]] Cuando vas a estudiar, sin [[the]].
+! [[I have breakfast at the morning.]] | [[I have breakfast **in** the morning.]]
++e La campana del monasterio
+>cuento =Pray and work||noche|🔔@50,40,120|gu@74::The bell rings. It is dark. The monks get up.=Suena la campana. Está oscuro. Los monjes se levantan.||templo|gu.reza@34|gu.reza@66::First, they pray and sing.=Primero, rezan y cantan.||campo|gu.senala@30|🧀@50,34|🐄@74,60::Then, they work. They make bread and cheese.=Luego trabajan. Hacen pan y queso.||biblioteca|gu.feliz@40|📖@58,34,60::After that, they read. Finally, they rest.=Después, leen. Al final, descansan.
+San Benito lo resumió en dos palabras: **ora et labora**, reza y trabaja. Todavía hoy, miles de monjes viven con ese horario.
++s El minuto heroico
+¿Sabes cuál es la batalla más difícil del día? La **primera**: salir de la cama. San Josemaría le decía «el minuto heroico». Suena el despertador, y en vez de «cinco minutitos más», arriba, y a darle el día a Dios: [[I offer you my day.]]
++h Cuatro cuadros
+>prueba una hoja doblada en cuatro, colores|Escribe en cada cuadro: [[First]], [[Then]], [[After that]], [[Finally]].|Dibuja lo que haces en la mañana y ponle su frase en inglés.|Pégala junto a tu cama y léela al levantarte.||En una semana ya la dices sin verla.||Una rutina es un camino que ya no tienes que **decidir** cada día.
+:v 🐓 [[rooster]] = gallo; ⏰ [[alarm clock]] = despertador; 🪥 [[toothpaste]] = pasta de dientes; 🛌 [[asleep]] = dormido; 🔁 [[every day]] = todos los días
+
+#in16
++c [[I'm fine]]
+—[[How are you?]] —pregunta Lucía.
+—[[I'm fine]] —contesta Emma. Pero trae los ojos rojos.
+>escena barda|ek.triste@34="[[I'm fine…]]"|l.duda@64
+Hoy es cumpleaños de Grandma Rose, y está a más de **ocho mil** kilómetros. Lucía no le cree el [[fine]]. Tampoco la regaña. Se sienta a un lado, sin decir nada. Al ratito, Emma habla: [[I miss her.]] «La extraño».
+=1
+=2
+=3
+=4
++m Haz la cara
+>sim tres accion soy happy,sad,angry,scared,tired,excited,calm,hungry
++ El porqué
+Decir **qué** sientes es bueno. Decir **por qué** es mejor: la otra persona ya sabe cómo ayudarte.
+>vagones I=yo:q|feel=me siento:v|sad=triste:d|because=porque:e|I miss Grandma=extraño a la abuela:c
++ ¿Mucho o poquito?
+>escala poquito>muchísimo|🙂 [[a little happy]]|😊 [[happy]]|😄 [[very happy]]|🤩 [[so, so happy!]]
+Funciona con todos: [[a little tired]], [[very tired]], [[so tired]].
++ Los disfraces
+A veces un sentimiento se pone la ropa de otro. Fíjate.
+>sino =Lo que se oye/Lo que hay debajo|😠 [[Leave me alone!]]: déjame en paz|🙄 [[I don't care.]]: no me importa|😶 [[I'm fine.]]: estoy bien||😢 [[I'm sad.]]: estoy triste|🥺 [[Please, stay with me.]]: quédate conmigo|😨 [[I'm scared.]]: tengo miedo
++m Una amiga que se sienta
+>charla barda||l@30|ek@70||l: What's wrong?=¿Qué tienes?||ek.triste: It's my grandma's birthday. I miss her.=Es cumpleaños de mi abuela. La extraño.||l.piensa: Do you want to talk, or do you want to play?=¿Quieres platicar o quieres jugar?||ek: Can we just sit here?=¿Nos podemos quedar aquí sentadas?||l.feliz: Of course.=Claro.||ek.feliz: Thank you. I feel better now.=Gracias. Ya me siento mejor.
++ ¿Qué le dices?
+>decide 😢 Un compañero está llorando en el recreo|+[[What's wrong? I'm here.]] = «¿Qué tienes? Aquí estoy». No resuelves nada… y ayudas muchísimo.|-[[Don't cry!]] = «¡No llores!». Lo dices con cariño, pero él oye: «guárdatelo».|[[Do you want to play with us?]] = También sirve. Espera un poco a que se le pase el nudo de la garganta.
++ Tres palabras valientes
+Hay cosas que **no** se guardan. Si alguien te hace sentir miedo, vergüenza o asco, no es tu culpa y no es un secreto. Busca a un adulto de tu confianza y dile:
+>vagones I=yo:q|need=necesito:v|help=ayuda:c
+Y si el primero no te hace caso, dile a otro.
++m Canta
+>sim canta feel
++ ¿Cómo suena?
+>boca ae|happy=feliz|sad=triste|angry=enojado
++ Detective de lectura
+>pista en: How does Toño feel?|It is late and it is raining.|Toño is at the window.|+He looks at the clock again and again. His dad isn't home.|There is soup on the table.||He looks at the clock again and again: he is worried.
++o ¡Ojo!
+! [[I have scared.]] | [[I **am** scared.]] En inglés no **tienes** miedo: lo **eres** un ratito.
+! [[I'm exciting!]] | [[I'm excit**ed**!]] [[Exciting]] es la película; [[excited]], tú.
+! [[I feel me sad.]] | [[I feel sad.]]
++s El versículo más corto
+En las Biblias en inglés, el versículo más corto tiene dos palabras: [[Jesus wept.]] «Jesús lloró». Estaba frente a la tumba de su amigo **Lázaro**. Sabía que lo iba a resucitar… y de todos modos lloró. Si un día estás triste, no le tienes que explicar nada. Él ya estuvo ahí.
++h La pregunta de la cena
+>prueba tu familia, la hora de cenar|En la cena, cada quien dice una frase: [[Today I feel… because…]]|Los demás solo **escuchan**. Prohibido dar consejos.|Háganlo tres noches seguidas.||La tercera noche salen cosas que nadie se había contado.||A los sentimientos les pasa como a las plantas: necesitan que alguien los **vea**.
+:v 💔 [[to miss]] = extrañar; 😟 [[worried]] = preocupado; 😳 [[embarrassed]] = apenado; 🤗 [[hug]] = abrazo; 😌 [[better]] = mejor
+
+#in17
++c El pan tostado de Jack
+Jack quiso hacerse un pan tostado… y le dio **cinco** vueltas a la perilla. En dos minutos, la cocina de los Kelly estaba llena de humo. Emma sacó a su hermano al patio. Lucía, desde la barda, ya tenía el teléfono en la mano: 9-1-1.
+>escena calle|🚒@24,84|bo.feliz@52="[[Is everybody OK?]]"|jk.sorpresa@80,84
+Llegaron en seis minutos. No hubo incendio, solo un pan negro como carbón. El bombero le puso su casco a Jack y le dijo: [[Never cook alone. Deal?]] ¿Trato hecho?
+=1
+=2
+=3
++m Los que ayudan
+>sim tres jobs
+=4
++ La s que trabaja
+Cuando hablas de **él** o de **ella**, el verbo se pone una **s**. Es como su uniforme.
+>fabrica =Ponle el uniforme|help>helps=ayuda=no:helpes,help's|teach>teaches=enseña=termina en ch: lleva es=no:teachs,teachies|carry>carries=carga=la y se vuelve i=no:carrys,carryes|bake>bakes=hornea=no:bakies,bakess|fix>fixes=arregla=termina en x: lleva es=no:fixs,fixies
++ ¿Quién hace qué?
+>parejas 🥖 [[a baker]]=[[bakes bread]]|👩🏽‍🏫 [[a teacher]]=[[teaches children]]|🚒 [[a firefighter]]=[[puts out fires]]|🌽 [[a farmer]]=[[grows food]]|⛪ [[a priest]]=[[celebrates Mass]]
++ Los que nadie ve
+Hay personas que te ayudan todos los días y no te sabes ni su nombre.
+>tarjetas 🗑️ [[garbage collector]]: se lleva la basura|🧹 [[street sweeper]]: barre la calle|🚌 [[bus driver]]: maneja el camión|📦 [[mail carrier]]: trae el correo
+La próxima vez, dile: [[Thank you for your work!]]
++m Una llamada de verdad
+>charla calle||l@26|po@74||po: 911. What's your emergency?=911. ¿Cuál es su emergencia?||l: There is smoke in my neighbor's kitchen.=Hay humo en la cocina de mi vecina.||po: What's your address?=¿Cuál es su dirección?||l: Fifteen Orange Street.=Calle Naranjo 15.||po: Are you safe?=¿Estás a salvo?||l: Yes. We are all outside.=Sí. Todos estamos afuera.||po.feliz: Good job! Stay there. Help is coming.=¡Bien hecho! Quédense ahí. Ya va la ayuda.
++ ¿A qué número?
+Apréndete el tuyo. Y tu **dirección** completa.
+>tabla =Emergency numbers|País|Número||🇲🇽 [[Mexico]]|911||🇺🇸 [[United States]]|911||🇮🇪 [[Ireland]]|112 o 999
+Solo se marca cuando hay un **peligro** de verdad. Mientras alguien juega, otro puede estar esperando la ambulancia.
++ ¿Cómo suena?
+>boca f|farmer=campesino|fire=fuego|safe=a salvo
++ Detective de lectura
+>pista en: Who is she?|She wears a white uniform.|She works at night, too.|+She takes your temperature and brings your medicine.|She smiles when you are sad.||She brings your medicine and takes care of you. She is a nurse!
++o ¡Ojo!
+! [[She help people.]] | [[She help**s** people.]]
+! [[He is firefighter.]] | [[He is **a** firefighter.]]
+! [[The police is here.]] | [[The police **are** here.]] En inglés, la policía son **muchos**.
++s Cada oficio, su amigo en el cielo
+>tabla =Patron saints|Oficio|Patrono||🚒 [[firefighters]]|san Florián||🩺 [[doctors]]|san Lucas||🌽 [[farmers]]|san Isidro Labrador||👩🏽‍🏫 [[teachers]]|san Juan Bautista de La Salle||🪚 [[carpenters]]|san José||👮🏽 [[police officers]]|san Miguel Arcángel
+¿Y el de los cocineros? **San Lorenzo**. Cuentan que ni en el martirio perdió el buen humor.
++h Gracias, con nombre
+>prueba una tarjeta, colores|Escoge a alguien que ayude en tu calle y averigua cómo se **llama**.|Hazle una tarjeta: [[Thank you, Don Chava! You keep our street clean.]]|Entrégasela tú, con un adulto.||Mira su cara. Eso no se enseña en ningún libro.||Dar las gracias también es un **trabajo**.
+:v 💨 [[smoke]] = humo; 🔥 [[to put out]] = apagar; 🏠 [[address]] = dirección; ⛑️ [[helmet]] = casco; 🆘 [[emergency]] = emergencia
+
+#en24
++c Se busca dinosaurio
+La maestra pregunta: [[What do you want to be?]] Mateo: [[a doctor]]. Sofía: [[an astronaut]]. Toño: [[a farmer]], como su abuelo. Jack fue de visita, y también levanta la mano.
+>escena salon|mt.feliz@16|m.arriba@40|s.arriba@60|jk.arriba.feliz@84,84="[[A dinosaur!]]"
+Nadie se ríe. La maestra apunta «dinosaurio» y le hace **otra** pregunta: «¿Y a quién vas a ayudar?». Jack lo piensa muy en serio: [[Small dinosaurs.]]
+=1
+=2
+=3
++ ¿A o an?
+Antes de una palabra que empieza con sonido de vocal, [[a]] se pone una **n** para no tropezarse. Dilo rápido: _a apple_… ¿ves? [[An apple]].
+>clasifica =[[a]]/[[an]]|🧑🏽‍⚕️ [[doctor]]=1|🧑🏽‍🚀 [[astronaut]]=2|🎨 [[artist]]=2|👩🏽‍🏫 [[teacher]]=1|⚙️ [[engineer]]=2|🧑🏽‍🍳 [[cook]]=1
++ Lo que soy y lo que quiero ser
+>vagones My dad=mi papá:q|is=es:v|an=un:e|engineer=ingeniero:c
+>vagones I=yo:q|want to be=quiero ser:v|a=un:e|pilot=piloto:c
++ La fábrica de oficios
+Al verbo le crece [[-er]] y se vuelve **persona**.
+>fabrica =Del verbo a la persona|teach>teacher=maestro=no:teachor,teachist|bake>baker=panadero=no:bakeer,bakor|sing>singer=cantante=no:singor,singger|write>writer=escritor=no:writeer,writter|drive>driver=chofer=no:driveer,drivor
++m El oficio de José
+Jesús pasó casi **treinta** años en un taller.
+>sim tres nazareth
++m ¿Qué hace tu papá?
+>charla parque||m@26|pk@74||m: What do you do, Mr. Kelly?=¿A qué se dedica, señor Kelly?||pk: I'm an engineer. I build bridges.=Soy ingeniero. Construyo puentes.||m.sorpresa: Real bridges?=¿Puentes de verdad?||pk.feliz: Yes! That's why we came to Mexico.=¡Sí! Por eso vinimos a México.||m.piensa: Is it difficult?=¿Es difícil?||pk: Yes. But one day, people will cross it.=Sí. Pero un día la gente lo va a cruzar.
++ Más que un trabajo
+Un trabajo es lo que **haces**. Una vocación es para **quién** vives. Dios sueña una para ti.
+>tarjetas 💍 [[husband and wife]]: esposos y papás|⛪ [[priest]]: sacerdote|🙏🏽 [[nun, monk]]: religiosa, monje|💗 [[single, for others]]: soltero, para los demás
+No hay prisa. Por ahora basta con preguntarle, de vez en cuando: [[Lord, what do you want for me?]]
++ ¿Cómo suena?
+>boca er|teacher=maestra|farmer=campesino|nurse=enfermera
++ Detective de lectura
+>pista en: What does Mr. López do?|He gets up at three o'clock in the morning.|His hands are white.|+His shop smells of warm bread.|At ten o'clock, everything is sold.||His shop smells of warm bread. He is a baker!
++o ¡Ojo!
+! [[My mom is nurse.]] | [[My mom is **a** nurse.]]
+! [[I want be a pilot.]] | [[I want **to** be a pilot.]]
+! [[In what do you work?]] | [[What do you **do**?]] Así, cortita.
++e El campesino que llegaba tarde
+>cuento =Saint Isidore, the farmer||templo|ca.reza@50::Every morning, Isidore prays first. Then, he goes to the field.=Cada mañana, Isidro reza primero. Luego va al campo.||campo|co.enojo.senala@28|ca@70::His boss is angry. You are always late!=Su patrón está enojado. ¡Siempre llegas tarde!||trigal|co.sorpresa@16|an@50|🐂@66,60|ca@86::One day, the boss looks. An angel is working with Isidore!=Un día, el patrón se asoma. ¡Un ángel trabaja con Isidro!||medieval|ca.feliz@30|🍲@48,34|mb.feliz@64|jb.feliz@84::Isidore is poor, but he always shares his dinner.=Isidro es pobre, pero siempre comparte su cena.
+Lo cuenta una tradición muy querida de **Madrid**. Su fiesta es el 15 de mayo.
++s Apellidos que fueron oficios
+Hace siglos, a la gente la conocían por su trabajo. Muchos oficios se volvieron apellido.
+>tabla =Family names|Inglés|Quiere decir|En español hay…||[[Smith]]|herrero|Herrera||[[Miller]]|molinero|Molina||[[Shepherd]]|pastor|Pastor||[[Taylor]]|sastre|Sastre
+[[Baker]], [[Cook]], [[Carpenter]]… ¿Y el tuyo, de dónde vendrá?
++h El reportero de oficios
+>prueba una libreta, tres adultos|Pregúntales: [[What do you do?]] y [[Do you like your job?]]|Pregunta también: «¿A quién ayudas con tu trabajo?».|Escribe tres frases: [[My aunt is a nurse. She helps sick people.]]||Vas a oír respuestas que ni ellos habían pensado.||Todo trabajo bien hecho **le sirve** a alguien.
+:v 🌉 [[bridge]] = puente; 🏗️ [[to build]] = construir; 💼 [[job]] = trabajo; 👔 [[boss]] = jefe; 🛎️ [[calling]] = vocación, llamado
+
+#en22
++c Una sopa muy limpia
+Es el cumpleaños del señor Kelly y todos van a un restaurante. Jack quiere pedir él solito. Se acomoda, levanta la barbilla y dice, muy serio: [[Soap, please!]]
+>escena restaurante|ck.sorpresa@16="[[Soap?]]"|jk.feliz@40,84="[[Soap, please!]]"|pk.sorpresa@66|ek.feliz@88
+[[Soap]] es **jabón**. La mesera, que sabe inglés, no pierde la compostura: [[Tomato soap or chicken soap?]] Se ríen todos. Y a Jack le trajeron la mejor [[soup]] de su vida.
+=1
+=2
+=3
++m La mesa está puesta
+>sim tres menu
++ De orden a favor
+Las dos se entienden. Pero una suena a rey enojado, y la otra a persona **amable**.
+>sino =Suena a orden/Suena a favor|😤 [[I want water.]]|😤 [[Give me the menu.]]|😤 [[More bread!]]||😊 [[I'd like some water, please.]]|😊 [[Can I see the menu, please?]]|😊 [[Can I have some more bread, please?]]
+>vagones I'd like=quisiera:v|some soup=sopa:c|please=por favor:e
++ ¿Uno o un poco?
+Lo que se cuenta lleva [[a]]. Lo que se sirve o se echa lleva [[some]].
+>clasifica =[[a / an]]/[[some]]|💧 [[water]]=2|🍴 [[fork]]=1|🍚 [[rice]]=2|🍎 [[apple]]=1|🍲 [[soup]]=2|🥤 [[straw]]=1
++m La máquina de pedir
+>frases Can I have=¿Me da;I'd like=Quisiera / some soup,=sopa,;a salad,=una ensalada,;the chicken,=el pollo,;some juice,=jugo,;the bill,=la cuenta, / please.=por favor.
++m ¿Listos para ordenar?
+>charla restaurante||ck@22|m@72||ck.feliz: Good evening! Are you ready to order?=¡Buenas noches! ¿Listos para ordenar?||m: Yes. I'd like the chicken, please.=Sí. Quisiera el pollo, por favor.||ck: With rice or with salad?=¿Con arroz o con ensalada?||m.piensa: With rice. And some water, please.=Con arroz. Y agua, por favor.||ck: Anything else?=¿Algo más?||m.feliz: Yes! A birthday cake for Mr. Kelly. It's a secret!=¡Sí! Un pastel de cumpleaños para el señor Kelly. ¡Es secreto!
++ La propina
+En México, si te atendieron bien, se acostumbra dejar más o menos el **diez por ciento**. En inglés: [[a tip]]. Si la cuenta es de 240 pesos:
+>formula 240 + 24 = 264
+Las meseras y los meseros caminan kilómetros cada día. La propina dice: «Te vi. Gracias».
++ ¿Cómo suena?
+>oido soup=🍲 sopa/soap=🧼 jabón|cup=☕ taza/cap=🧢 gorra
++ Detective de lectura
+>pista en: Does Emma like her food?|Emma has a big bowl of soup.|The soup is green and a little spicy.|+Her bowl is empty now, and she asks for more.|Jack is looking at the dessert menu.||Her bowl is empty, and she wants more. She loves it!
++o ¡Ojo!
+! [[I like a soup, please.]] | [[I**'d** like some soup, please.]] Sin la **'d** dices «me gusta».
+! [[The count, please.]] | [[The **bill**, please.]]
+! Tronar los dedos | [[Excuse me!]] y la mano arriba, poquito.
++e La cena de Emaús
+>cuento =Dinner in Emmaus||judea|hb.triste@36|jb.triste@60::Two friends walk home. They are very sad.=Dos amigos caminan a su casa. Están muy tristes.||judea|je@24|hb@50|jb@72::A man walks with them. He talks about the Bible.=Un hombre camina con ellos. Les habla de la Biblia.||hogar|je.arriba@50|🍞@50,26,150|hb@24|jb@78::At dinner, he takes the bread. He blesses it and he breaks it.=En la cena, toma el pan. Lo bendice y lo parte.||hogar|hb.arriba.feliz@34|jb.arriba.feliz@66|🍞@50,36::It's Jesus! He is alive!=¡Es Jesús! ¡Está vivo!
+Lo reconocieron **al partir el pan**. Lo mismo hacemos en cada Misa.
++s Compañero, con pan
+La palabra inglesa [[companion]] y la española «compañero» son primas. Las dos vienen del latín _cum panis_: **con pan**. Un compañero es alguien con quien partes el pan. Por eso una comida, cada quien viendo su pantalla, no es lo mismo.
++h Restaurante en casa
+>prueba papel, colores, una servilleta en el brazo|Escribe el [[menu]] de la cena en inglés, con precios chistosos.|Recibe a tu familia: [[Good evening! Are you ready to order?]]|Sirve, recoge… y entrega [[the bill]]: «Pague con tres abrazos».||Descubres cuánto trabajo hay detrás de una cena.||Servir la mesa fue lo que hizo **Jesús** el Jueves Santo.
+:v 🧼 [[soap]] = jabón; 🥣 [[bowl]] = plato hondo; 🌶️ [[spicy]] = picante; 💵 [[tip]] = propina; 🤵🏽 [[waiter]] = mesero
+
+#en23
++c La Misa en la que todos entendieron
+El padre Brendan, de Irlanda, está de visita. El domingo celebra Misa **en inglés** en la parroquia. Mateo está nervioso: no se sabe las respuestas.
+>escena templo|pm.saluda@50="[[The Lord be with you.]]"|ek.feliz@16="[[And with your spirit.]]"|m.duda@32|l@70|ab.reza@86
+Pero a los cinco minutos se da cuenta de algo. No entiende todas las palabras… y sabe **exactamente** en qué parte van. La señal de la cruz. Las lecturas. La campanita. La abuelita, que no habla nada de inglés, la siguió completa.
+=1
+=2
+=3
++m Mi parroquia, en inglés
+>sim tres parish
++ ¿Qué se contesta?
+>parejas [[The Lord be with you.]]=[[And with your spirit.]]|[[Lift up your hearts.]]=[[We lift them up to the Lord.]]|[[The word of the Lord.]]=[[Thanks be to God.]]|[[The Body of Christ.]]=[[Amen.]]
++m Dios habla
+>sim tres mass 2
++ ¿De pie, sentado o de rodillas?
+>clasifica =[[stand]]/[[sit]]/[[kneel]]|📜 [[Gospel]]=1=es Jesús quien habla|📖 [[First reading]]=2|🍞 [[This is my Body]]=3|🗣️ [[Homily]]=2|🙏🏽 [[Our Father]]=1|🍷 [[The chalice of my Blood]]=3
++m El momento más grande
+>sim tres mass 3
++ Grábate contestando
+>sim graba And with your spirit.=Y con tu espíritu.|Lord, have mercy.=Señor, ten piedad.|Thanks be to God.=Demos gracias a Dios.|Glory to you, O Lord.=Gloria a ti, Señor.
++m Después de Misa
+>charla parroquia||pr@28|m@72||pr.feliz: Did you like the Mass?=¿Te gustó la Misa?||m.feliz: Yes, Father! I didn't know all the words…=¡Sí, padre! No me sabía todas las palabras…||pr: But you knew the prayers.=Pero te sabías las oraciones.||m.piensa: How is that possible?=¿Cómo es posible?||pr.senala: The Mass is the same everywhere.=La Misa es la misma en todas partes.||m.feliz: Then I have a home in every country!=¡Entonces tengo casa en todos los países!
++ Gloria, de memoria
+>karaoke en: 40,70|Glory be to the Father, / and to the Son, / and to the Holy Spirit. / As it was in the beginning, / is now, / and ever shall be, / world without end. / Amen.
++ ¿Cómo suena?
+>boca th|thanks=gracias|with=con|faith=fe
++ Detective de lectura
+>pista en: What part of the Mass is it?|Everybody is very quiet.|The altar boy has a little bell.|+The priest lifts up the bread. It is Jesus now.|Mateo is on his knees.||It is the consecration, the most important moment!
++o ¡Ojo!
+! [[I went to the mess.]] | [[I went to **Mass**.]] [[Mess]] es un tiradero.
+! [[Prist]], cortito | [[Priest]], con i **larga**.
+! [[Amen]] entre dientes | Es tu **firma**. Que se oiga.
++s ¿Por qué se llama Misa?
+Al final, en latín, el padre decía: _Ite, missa est_. «Vayan, son enviados». De ese _missa_ salió **Misa**, y también [[Mass]]. Y de la misma familia salieron **misión** y **misionero**. ¡La Misa se llama como su última frase! Porque al salir es cuando empieza.
++h Tres respuestas
+>prueba tres tarjetas, el domingo|Escribe tres respuestas en inglés y apréndetelas durante la semana.|En Misa, contesta en español con todos… y por dentro, en inglés.|En la comida, enséñale una a tu familia.||Cuando dices lo mismo en dos idiomas, te fijas en lo que **significa**.||Más de mil millones de personas contestan contigo.
+:v 📖 [[reading]] = lectura; 🔔 [[altar boy]] = monaguillo; 🕊️ [[peace]] = paz; 🙇🏽 [[to kneel]] = arrodillarse; 🍷 [[chalice]] = cáliz
+
+#in18
++c La frase atorada
+Emma le rompió a Sofía su lápiz de la suerte. Fue sin querer. Le pidió perdón, y Sofía le dijo que sí… con cara de no. En Misa, al llegar al Padrenuestro, Sofía reza bajito con las palabras que le enseñó Emma: [[…as we forgive…]] Y se queda **callada**.
+>escena templo|s.triste.reza@34="[[…as we forgive…]]"|ek.triste.reza@66
+No puede seguir. Esa parte no le sale. En el saludo de la paz, se voltea y le da la mano, ahora sí de verdad: [[I forgive you.]] Y termina la oración.
+=1
+=2
+=3
+=4
++m Los siete escalones
+>sim tres ourfather
++ La segunda mitad: nosotros
+>tabla =Our Father|En inglés|En español||[[Give us this day our daily bread,]]|Danos hoy nuestro pan de cada día.||[[and forgive us our trespasses,]]|Perdona nuestras ofensas,||[[as we forgive those who trespass against us;]]|como también nosotros perdonamos a los que nos ofenden;||[[and lead us not into temptation,]]|no nos dejes caer en la tentación||[[but deliver us from evil. Amen.]]|y líbranos del mal. Amén.
++ Un letrero en la barda
+En las casas y los ranchos de Estados Unidos hay letreros que dicen [[NO TRESPASSING]]: «Prohibido el paso».
+>escena granja|🚧@54,64|jk.duda@76,84="[[NO TRESPASSING?]]"|🐕@24,46
+[[Trespass]] es meterte en terreno ajeno. Eso es ofender a alguien: pisar donde no debías. [[Forgive us our trespasses]]: «Perdona que hayamos **pisado** lo que no era nuestro».
++ Solo el pan de hoy
+Fíjate: no pedimos pan para todo el año. [[This day]]: **hoy**. Así aprendemos a confiar. Mañana volveremos a pedir, y Él volverá a estar. Y hay otro Pan de cada día: la **Eucaristía**.
++ Perdonar no es…
+>sino =Perdonar es…/Perdonar no es…|🎁 soltar el coraje|🤝 desearle el bien|🙏🏽 rezar por él|🔁 a veces, hacerlo varias veces||🙈 hacer como que no pasó|🤐 quedarte callado si te lastiman|🧠 olvidar a la fuerza|🚪 dejar que lo sigan haciendo
+Si alguien te hace **daño**, perdonar no quiere decir aguantar. Díselo a un adulto que te cuide.
++ ¿Qué palabra falta?
+>huecos en: Give us this [day] our daily [bread], and [forgive] us our trespasses, as we forgive those who trespass [against] us; and lead us not into [temptation], but deliver us from [evil].|year|cake
++ Grábate
+>sim graba Give us this day our daily bread,=Danos hoy nuestro pan de cada día,|and forgive us our trespasses,=perdona nuestras ofensas,|as we forgive those who trespass against us;=como también nosotros perdonamos a los que nos ofenden;|and lead us not into temptation,=no nos dejes caer en la tentación|but deliver us from evil. Amen.=y líbranos del mal. Amén.
+=5
++ Completo, con la luz
+>karaoke en: 40,70|Our Father, who art in heaven, / hallowed be thy name; / thy kingdom come, thy will be done / on earth as it is in heaven. / Give us this day our daily bread, / and forgive us our trespasses, / as we forgive those who trespass against us; / and lead us not into temptation, / but deliver us from evil. / Amen.
++m El lápiz de la suerte
+>charla parroquia||s@28|ek@72||ek.triste: I'm really sorry about your pencil.=De verdad siento lo de tu lápiz.||s: I was angry. I'm not angry now.=Estaba enojada. Ya no.||ek.sorpresa: Really?=¿De veras?||s.feliz: Really. It's only a pencil. You are my friend.=De veras. Es solo un lápiz. Tú eres mi amiga.||ek.feliz: Look! I have a gift for you.=¡Mira! Tengo un regalo para ti.||s.sorpresa.feliz: A lucky pencil from Ireland!=¡Un lápiz de la suerte de Irlanda!
++ ¿Cómo suena?
+>boca d|bread=pan|God=Dios|forgive and forget=perdona y olvida
++o ¡Ojo!
+! [[Give us today our day bread]] | [[our **daily** bread]]: de cada día.
+! [[lead us]] como «ledus» | «liid as»: **guíanos**.
+! Rezarlo pensando en otra cosa | Mejor uno despacio que diez en automático.
++s La palabra que nadie traduce
+[[Amen]] se dice **igual** en inglés, en español, en polaco, en coreano y en náhuatl. Viene del hebreo, la lengua del pueblo de Jesús, y quiere decir «firme», «seguro», «así es». De la misma raíz sale la palabra hebrea para **fe**. Cuando dices [[Amen]], pones los pies en una roca.
++h Un renglón que cuesta
+>prueba papel, lápiz, cinco minutos de silencio|Escribe en grande: [[as we forgive]].|Piensa en **alguien**. No escribas su nombre: Dios ya sabe.|Reza un Padrenuestro por esa persona. Uno solo.||Tal vez no sientas nada especial. Está bien: perdonar se decide antes de sentirse.||Mañana, otro. Así se afloja un nudo.
+:v 🍞 [[daily]] = de cada día; 🚧 [[to trespass]] = ofender, meterse; 🧲 [[temptation]] = tentación; 🛡️ [[to deliver]] = librar; 😈 [[evil]] = mal

@@ -57,7 +57,7 @@ Alemania, 1944. **Betsie y Corrie** son hermanas. Están presas por haber escond
 =4
 +c Los que le sostuvieron los brazos
 Es una batalla muy antigua (Éxodo 17). Mientras **Moisés** reza con las manos en alto, su pueblo va ganando. Se cansa, las baja… y van perdiendo.
->escena desierto|hb@30|vb.arriba@50|hb@70
+>escena judea|hb@30|vb.arriba@50|hb@70
 ? ¿Qué hicieron Aarón y Hur? | Lo sentaron en una piedra y le **sostuvieron** los brazos, uno de cada lado, hasta que se metió el Sol. Eso haces tú cuando rezas por alguien.
 +p ¿Y si no me lo da?
 >tarjetas ✅ A veces dice «sí»|⏳ A veces, «**todavía** no»|🎁 A veces, «tengo algo mejor»

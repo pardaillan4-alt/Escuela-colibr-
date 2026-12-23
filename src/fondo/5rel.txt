@@ -33,7 +33,7 @@ Cada evangelista empieza **distinto**, y de ahí salió su símbolo.
 ~1 El vestido más humilde
 Imagina a un rey que se enamora de una pastora. Si llega con corona, ella dirá que sí… por miedo. Entonces se viste de pastor, vive como ella y le habla de corazón a corazón.
 Dios hizo **más**: no se disfrazó. Se hizo hombre de verdad.
->escena casa|an.saluda@28="Alégrate, María"|vm.reza@70
+>escena hogar|an.saluda@28="Alégrate, María"|vm.reza@70
 ~2 No es mitad y mitad
 >antes No es así: 🌓 50 % Dios y 50 % hombre|🎭 Dios disfrazado|🦸 Un hombre con superpoderes || Es así: ✨ **Todo** Dios|👶 **Todo** hombre|1️⃣ Una sola Persona
 + Búscalo en el Evangelio
@@ -280,7 +280,7 @@ Cuando un papá se va de viaje, está lejos. Jesús, no. Al subir al cielo dejó
 Los ángeles les dijeron: «¿Qué hacen ahí parados mirando al cielo?». ¡Había mucho que **hacer**!
 ~2 Nueve días de espera
 Regresaron a Jerusalén a rezar con **María**. De ahí vienen las **novenas**: nueve días pidiendo juntos.
->escena casa|vm.reza@50|hb.reza@24|jb.reza@76
+>escena hogar|vm.reza@50|hb.reza@24|jb.reza@76
 Y al décimo… viento y fuego.
 + Siete regalos en una sola caja
 El Espíritu Santo trae **siete dones**. Cada uno sirve para algo:

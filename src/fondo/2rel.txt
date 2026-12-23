@@ -521,7 +521,7 @@ María Magdalena llegó llorando, muy tempranito. Y la piedra ya **no** tapaba l
 =1
 + Nueve días de oración
 Desde la Ascensión hasta Pentecostés pasaron **nueve** días. ¡Fue la primera **novena** de la historia! Y ahí estaba María.
->escena casa|hb.reza@12|vb.reza@28|vm.reza@48=María|jb.reza@66|mb.reza@80|hb.reza@93
+>escena hogar|hb.reza@12|vb.reza@28|vm.reza@48=María|jb.reza@66|mb.reza@80|hb.reza@93
 =2
 + Antes y después
 >antes Antes: 🚪 Puertas cerradas|😨 Miedo|🤐 Callados || Después: 📣 Predican en la plaza|🔥 Valientes|💃 ¡Tan alegres que creían que estaban borrachos!

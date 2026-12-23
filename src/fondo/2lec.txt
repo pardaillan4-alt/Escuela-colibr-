@@ -5,17 +5,17 @@ Un maestro de la ley quiso **poner a prueba** a Jesús. Le hizo una pregunta. Je
 >dialogo hb.piensa[El maestro]: Dice la ley: ama a tu prójimo. Pero… ¿y **quién** es mi prójimo?|je[Jesús]: Un hombre bajaba de Jerusalén a Jericó…
 ~1 El camino de las cuevas
 Un hombre caminaba por un camino **solitario**. Era pura bajada, entre piedras y cuevas. Unos ladrones le robaron, lo golpearon y lo dejaron tirado, muy herido.
->escena desierto|🪨@14,44|hb.sentado.triste@48|🪨@84,56
+>escena judea|🪨@14,44|hb.sentado.triste@48|🪨@84,56
 ? ¿Qué crees que pensaba, ahí tirado? | «Que pase alguien. Por favor, que pase **alguien**».
 ~2 Dos que pasaron de largo
 Pasó un **sacerdote** del Templo. Lo vio y siguió de largo. Después pasó otro hombre importante. Lo vio… y también se siguió.
->escena desierto|vb@14|hb.sentado.triste@46|vb.serio@80
+>escena judea|vb@14|hb.sentado.triste@46|vb.serio@80
 + ¿Por qué no se pararon?
 El cuento no lo dice. Un buen lector se lo **imagina**. ¿Cuál crees que fue?
 >tarjetas ⏰ Llevaban **prisa**|😨 Les dio miedo: ¿y si regresan los ladrones?|🙄 «Que lo ayude otro»|🩸 No querían ensuciarse
 ~3 El que nadie esperaba
 Entonces llegó un **samaritano**. Era de otro pueblo. ¡Los de su pueblo y los de Jerusalén ni se hablaban! Pero él sintió **compasión**. Le curó las heridas con aceite y vino, y lo subió a su burro.
->escena desierto|hb.sentado@34|jb.carga@54|🫏@80,72
+>escena judea|hb.sentado@34|jb.carga@54|🫏@80,72
 + ¿Qué es compasión?
 >formula 👀 Lo veo + 💓 Me duele + ✋🏽 Hago algo = 💛 **Compasión**
 Los otros dos también lo **vieron**. Les faltó lo demás.

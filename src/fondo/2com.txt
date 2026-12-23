@@ -60,7 +60,7 @@ El pastor cuenta: noventa y siete, noventa y ocho, noventa y nueve… ¡**falta 
 ? ¿No era mejor quedarse con las 99? | Para un contador, a lo mejor. Pero para quien **ama**, cada una es única. Así te quiere Dios: por tu nombre.
 + Una moneda en lo oscuro
 Las casas de aquel tiempo casi no tenían ventanas. La mujer prende una lámpara y barre con cuidado cada rincón.
->escena casa|mb.senala@34"¡Aquí está!"|🪔@50,34,60|🪙@62,26|🧹@78,64
+>escena hogar|mb.senala@34"¡Aquí está!"|🪔@50,34,60|🪙@62,26|🧹@78,64
 La moneda no podía gritar «¡estoy aquí!». A veces nosotros tampoco nos damos cuenta de que estamos perdidos, y Dios ya nos anda **buscando**.
 =2
 + El camino del hijo
@@ -275,7 +275,7 @@ Es la vela más grande de la iglesia. Se enciende la noche de **Pascua** y lleva
 >esquema cirio
 +p ¿Por qué todo es tan bonito?
 Una mujer derramó un perfume carísimo a los pies de Jesús. Algunos dijeron: «¡Qué desperdicio!». Jesús la **defendió**: lo había hecho por amor.
->escena casa|je.sentado@34|mb.hinca@54|🏺@66,30|hb.triste@82"¡Era carísimo!"
+>escena hogar|je.sentado@34|mb.hinca@54|🏺@66,30|hb.triste@82"¡Era carísimo!"
 Una iglesia bonita dice sin palabras: «Aquí vive alguien muy importante».
 +m Pinta un vitral
 Las ventanas de colores cuentan historias. Escoge un color y toca un vidrio:
@@ -414,7 +414,7 @@ Un muchacho de las computadoras, un alpinista, un pastorcito… ¿Qué tenían e
 =1
 + «¿Qué es esto?»
 El pueblo tenía hambre en el desierto. Una mañana el suelo amaneció cubierto de algo blanco, como escarcha. «¿**Man hu**?», preguntaron. En hebreo es «¿qué es esto?». ¡Y así se le quedó: **maná**!
->escena desierto|mb.senala@28"¿Qué es esto?"|jb.carga@48|⚪@60,12|⚪@66,12|⚪@72,12|⚪@80,12|hb@90
+>escena judea|mb.senala@28"¿Qué es esto?"|jb.carga@48|⚪@60,12|⚪@66,12|⚪@72,12|⚪@80,12|hb@90
 >tabla 🌾 El maná|🍞 La Eucaristía||Bajó del cielo|Jesús bajó del Cielo||Les dio fuerza para el camino|Me da fuerza para vivir||Los que lo comieron murieron|Quien lo come vivirá para siempre
 + El cordero que salvó
 >tabla 🐑 El cordero de Egipto|✝️ Jesús||No tenía ningún defecto|No tenía ningún pecado||Su sangre en la puerta los salvó|Su sangre en la cruz nos salva||Lo comieron en familia|Lo recibimos en la Comunión
@@ -472,7 +472,7 @@ La diferencia es sencilla: con la fe confío en **Dios**. Con la superstición c
 =3
 + El Ángelus: tres campanadas
 A las doce suenan las campanas. En el campo, la gente dejaba el azadón y se quitaba el sombrero. Recordaban el **sí** de María.
->escena casa|an.saluda@30"Alégrate, María."|vm.reza@66"Hágase en mí según tu palabra."
+>escena hogar|an.saluda@30"Alégrate, María."|vm.reza@66"Hágase en mí según tu palabra."
 ? ¿Cuánto dura el Ángelus? | Como un minuto. Son tres frases, tres avemarías y una oración. ¡Puedes rezarlo antes de comer!
 + Mi ofrecimiento
 Todavía con los ojos medio cerrados, dile:

@@ -2,7 +2,7 @@
    >sim tres creacion · >sim tres sinai · >sim tres jonas · >sim tres sembrador · >sim tres rosario
    Un cuento en pasos: m3pasos({ctr:…}) pone el botón «Sigue», el letrero y el texto. */
 /* botón único que avanza: P=[[letrero,texto],…]; f(i) mueve el dibujo */
-const m3sig=(q,U,P,f)=>{q.i=-1;U.seg("b",()=>{q.quieto();q.i=(q.i+1)%P.length;const i=q.i,fin=i===P.length-1;q.cab=P[i][0];q.te=0;f(i);fin?SND.win():SND.tap();U.$('[data-g="b"]').innerHTML=`<button type="button" data-k="s">${ilText(fin?"🔁 Desde el principio":"▶️ Sigue")}</button>`;U.t(P[i][1],1);q.sucio()})};
+const m3sig=(q,U,P,f)=>{q.i=-1;U.seg("b",()=>{q.quieto();q.i=(q.i+1)%P.length;const i=q.i,fin=i===P.length-1;q.cab=P[i][0];q.te=0;f(i);fin?SND.win():SND.tap();U.$('[data-g="b"]').innerHTML=`<button type="button" data-k="s">${ilText(fin?(q.ing?"🔁 Start again":"🔁 Desde el principio"):q.ing?"▶️ Next":"▶️ Sigue")}</button>`;U.t(P[i][1],1);q.sucio()})};
 /* monte de piedra, irregular (no parece pirámide): centro, radio, altura, color, semilla */
 const m3mon=(k,x,z,r,h,c,s=1)=>{const Z=t3azar(Math.round(s*17+r*31)+3),V=[0,h,0],I=[],n=12,m=5;for(let j=1;j<=m;j++){const u=j/m;for(let i=0;i<n;i++){const a=(i+(j%2)*.5)/n*6.283,R=r*u*(.84+.32*Z()),y=j===m?-.12:h*Math.pow(1-u*.97,1.25)*(.72+.5*Z());V.push(Math.cos(a)*R,y,Math.sin(a)*R)}}for(let i=0;i<n;i++)I.push(0,1+(i+1)%n,1+i);for(let j=0;j<m-1;j++)for(let i=0;i<n;i++){const a=1+j*n+i,b=1+j*n+(i+1)%n,c0=a+n,d=b+n;j%2?I.push(a,b,c0,b,d,c0):I.push(a,b,d,a,d,c0)}k.con({x,z},k=>k.m("d",k=>k.libre(V,I,c)));return k};
 const M3SG=()=>simSeg("b",[["s","▶️ Empieza"]],"",1),m3let2=(x,q,W,c)=>{if(q.cab)m3cab(x,W,[[q.cab,c||"#1b2a49"]],27,20)};

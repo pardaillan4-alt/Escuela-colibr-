@@ -108,7 +108,7 @@ Jacob tenía **doce** hijos, pero quería mucho a José y le regaló una **túni
 El sueño venía de Dios. Pero José, a los diecisiete años, todavía no sabía **cuándo** callarse.
 ~2 El pozo
 Un día, los hermanos **vendieron** a José a unos comerciantes que iban a Egipto. A su papá le dijeron que una fiera lo había **devorado**.
->escena desierto|hb.enojo@12|hb@26|jt.triste@44|🪙@56,20|🐪@72,66|hb.senala@88
+>escena judea|hb.enojo@12|hb@26|jt.triste@44|🪙@56,20|🐪@72,66|hb.senala@88
 ? ¿Cuántas cosas malas hicieron ese día? | Lo vendieron, mintieron y le rompieron el corazón a su **papá**. Una envidia chiquita creció mucho.
 + Sube y baja
 Mira la vida de José como una **montaña rusa**.

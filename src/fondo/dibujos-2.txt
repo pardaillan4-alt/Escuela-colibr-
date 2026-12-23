@@ -33,7 +33,7 @@
 2r13 José en Egipto >antes Lo vendieron: 🧥 Su túnica|🐪 Se lo llevan|⛓️ Preso || Dios lo levantó: 👑 Gobierna Egipto|🌾 Da de comer a todos
 2r13 La escalera de Jacob >escena noche|hb.dormido@22=Jacob|an@50,58,26|an@66,58,58|an@82,58,90
 2r3 Las plagas y la Pascua >escena casa|hb@22|mb@38|jb@54|🐑@70,40|🍞@84,30
-2r14 El becerro de oro >escena desierto|hb.arriba@18|mb.arriba@34|🐂@54,56|vb.triste@80=Moisés
+2r14 El becerro de oro >escena judea|hb.arriba@18|mb.arriba@34|🐂@54,56|vb.triste@80=Moisés
 2r15 La Tierra Prometida >escena israel|🧱@20,50|🧱@34,30|🧱@44,20|hb.saluda@62=Josué|🎺@74,36,40|hb@86
 2r15 Habla, Señor >escena noche|jb.reza@36"Habla, Señor, que tu siervo escucha."
 2r16 El Templo de Jerusalén >escena israel|ry.senala@20=Salomón|🏛️@60,116

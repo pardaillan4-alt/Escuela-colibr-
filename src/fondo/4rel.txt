@@ -188,7 +188,7 @@ Síguele la pista a **José**, del pozo al palacio.
 #4r7
 ~1 El Nombre
 Moisés cuidaba ovejas cuando vio una zarza ardiendo que no se quemaba. Una voz le dijo: «Quítate las sandalias: es tierra **santa**».
->escena desierto|hb.hinca@24|🔥@62,70|🐑@86,40
+>escena judea|hb.hinca@24|🔥@62,70|🐑@86,40
 Moisés le preguntó cómo se llamaba. Contestó: «**Yo soy el que soy**». Es decir: Yo no empecé ni me acabo. Yo estoy.
 Los judíos respetaban tanto ese Nombre que ni lo pronunciaban. Imagina la cara de todos cuando Jesús dijo: «Antes de que Abraham naciera, **Yo soy**».
 ~2 De esclavos a libres
