@@ -139,7 +139,7 @@ Porque la comida no aparece sola. Detrás de un plato hay muchas manos… y las 
 >flujo ☀️ Dios da el sol y la lluvia|🧑‍🌾 El campesino siembra|🚚 Alguien la lleva|👩‍🍳 Alguien la cocina|🙏 Yo doy gracias
 +m Ponle a cada grupo lo suyo
 Llega la comida, una cosa a la vez. ¿En qué parte del plato **va**?
->sim tres plato
+>sim tres platobien
 +h Arma el arcoíris
 >prueba 🖍️ colores, 📄 una hoja con tu plato dibujado|Durante un día, pinta en el plato el color de cada verdura y fruta que comas.|Al final cuenta los colores.||Entre más colores, mejor.||Cada color trae vitaminas distintas: el naranja de la zanahoria no es igual al verde de la espinaca.
 :v 🌾 cereales = maíz, trigo, arroz, avena; 🫘 leguminosas = semillas en vaina, como frijol y lenteja; 🥔 tubérculos = se comen y crecen bajo la tierra, como la papa; 🌽 nixtamal = maíz cocido con cal

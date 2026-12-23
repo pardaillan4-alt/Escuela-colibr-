@@ -64,6 +64,9 @@ Hay otras maneras:
 Entre el norte y el este está el **noreste**. ¡Así son ocho direcciones!
 >mx =Ocho rumbos de México|bc=Noroeste|chh=Norte|nl=Noreste|oax=Sur|yuc=Sureste
 Desde el centro del país, ¿para dónde está Yucatán? Hacia el **sureste**.
++m Dale órdenes al robot
+Norte, sur, este, oeste. Llévalo a la **meta** sin perderte.
+>sim tres robot cardinal
 +o Errores que se cuelan
 ! El norte es para arriba, hacia el cielo. | En el **mapa** el norte se dibuja arriba. En la calle, el norte está hacia el frente, atrás o a un lado.
 ! El Sol sale por el oeste. | Sale por el **este**. El oeste es donde se **oculta**.
@@ -87,6 +90,9 @@ Porque ¡no cabría en ninguna mesa! Se hace **chiquito**, pero todo por igual. 
 + Sigue las instrucciones
 Este es el camino de la casa a la iglesia. Sale de la casa, camina **dos** cuadras al este y **una** al norte.
 >plano 1,1=🏠|3,1=🌳|3,2=⛪
++m Sube en globo
+De frente ves paredes. Desde arriba ves **figuras**. Ahí nace un plano.
+>sim tres plano
 +h El mapa del tesoro
 >prueba 📄 una hoja, 🖍️ colores, 🎁 un tesoro|Esconde algo en tu casa.|Dibuja un plano visto desde arriba: puertas, camas, mesa.|Marca el norte y pon una X en el tesoro.|Dáselo a alguien y no digas nada.||Si lo encontró, ¡tu plano funciona!||Un mapa sirve cuando otra persona lo entiende sin que tú le expliques.
 :v 🗺️ mapa = dibujo de un lugar visto desde arriba; 📐 plano = dibujo exacto de un lugar pequeño; 🔑 simbología = cuadro que explica los símbolos; 📏 escala = cuánto se achicó el dibujo
@@ -107,6 +113,9 @@ Por eso hay edificios antiguos que se van **hundiendo**: el suelo es blandito.
 +p ¿Todo cambio de las personas es malo?
 ¡No! Un puente une pueblos; una presa guarda agua; un huerto da de comer. Dios nos dio inteligencia para **mejorar** la tierra, no para acabársela.
 >dialogo t: ¿Entonces sí podemos cortar árboles?|ao: Sí, los que haga falta. Pero por cada uno que corto, siembro **tres**.
++m ¿Qué cambió y qué se quedó?
+Mueve el tiempo despacio. Busca **una** cosa que siga ahí en las cuatro épocas.
+>sim tres paisaje
 +h Antes y ahora
 >prueba 📷 una foto vieja de tu pueblo o colonia, 👵 una persona mayor|Busca una foto antigua o pregunta cómo era.|Ve al mismo lugar y dibújalo hoy.|Haz una lista: ¿qué cambió?, ¿qué sigue igual?||Seguro que la iglesia o la plaza siguen ahí.||Los lugares también tienen historia, igual que las personas.
 :v 🏞️ paisaje = lo que se ve en un lugar; 🌱 reforestar = sembrar árboles donde ya no hay; 🪓 talar = cortar árboles; 🏗️ transformar = cambiar algo
@@ -126,6 +135,9 @@ Dios hizo la tierra para **todos**, no para unos cuantos. Si una fábrica ensuci
 + Un pueblo que cuidó su bosque
 En **San Juan Nuevo**, Michoacán, la gente que perdió su pueblo por el volcán Paricutín trabaja junta: cortan solo algunos árboles, siembran muchos más y viven del bosque sin acabárselo.
 >ciclo =🌲 Bosque para siempre|🪓 Cortar pocos|🪑 Hacer muebles|💰 Vender|🌱 Sembrar más
++m De la tierra a tu casa
+El trigo, el cacao, la lana: todo eso son **recursos** que alguien cuidó.
+>sim tres origen
 +h El reto del agua
 >prueba 🪣 una cubeta, 🚿 tu regadera, ⏱️ un reloj|Pon la cubeta bajo la regadera mientras sale el agua fría.|¿Cuánta se junta antes de que salga caliente?|Úsala para el baño o las plantas.|Mide tu baño: ¿puedes hacerlo en cinco minutos?||¡Una cubeta llena que se iba al drenaje!||Los ahorros chiquitos, todos los días, se vuelven enormes.
 :v 🎁 recurso = algo útil que da la naturaleza; 🏺 producto = lo que se hace con el recurso; 💧 desperdiciar = usar de más sin necesidad; 🤲 responsabilidad = cuidar lo que me toca
@@ -173,6 +185,9 @@ El problema: ¿y si el otro no quiere lo que tú traes? Por eso se inventó el *
 Cuando los españoles lo vieron, se quedaron con la boca abierta. Había miles de personas, y cada producto tenía su calle.
 >tarjetas 🌽 Maíz y frijol|🦜 Plumas de colores|🏺 Loza|🌿 Hierbas medicinales|🧵 Mantas de algodón|⚖️ Jueces que cuidaban que nadie hiciera trampa
 * La palabra **tianguis** viene del náhuatl _tianquiztli_. ¡Llevamos cientos de años poniéndolos!
++m ¡Pásele, marchanta!
+Es día de tianguis. Toca cada verdura y **aprende** algo de ella.
+>sim tres stand veg es
 +h El tianguis de mi casa
 >prueba 🥔 verduras y juguetes, 🏷️ papelitos con precio, 🫘 frijoles como dinero|Pongan dos puestos.|Cada quien recibe 20 frijoles.|Compren, vendan y den cambio.|Luego jueguen sin frijoles, solo con trueque.||¿Con cuál fue más fácil?||El dinero hace más fácil comprar, pero ser **honesto** es lo que hace que la gente regrese.
 :v 🧺 tianguis = mercado que se pone un día y se quita; 🔄 trueque = cambiar una cosa por otra; 🫘 cacao = semilla del chocolate, antes usada como dinero; ⚖️ justo = lo correcto para los dos
@@ -193,6 +208,9 @@ La gente construye con lo que tiene **cerca** y según el clima.
 + Diferentes, pero una sola familia
 Aunque comamos y hablemos distinto, tenemos la misma bandera, la misma historia y la misma **Madre** del cielo.
 >venn 🌵 Norte: polka; burritos||Los dos: la Virgen de Guadalupe; el maíz; la bandera||🌴 Sur: jarana; tamal en hoja de plátano
++m Tres Méxicos de tres colores
+Toca cualquier lugar y se levanta su **región** completa.
+>sim tres mexico regiones
 +h Tres platos, tres regiones
 >prueba 🍽️ tres platos, 🖍️ colores|Dibuja en cada plato una comida de cada región.|Pregunta a tu familia cuál han probado.|Este mes cocinen una que no conozcan.||¡México se puede recorrer con la boca!||Lo que se come en cada lugar depende de lo que ahí se da.
 :v 🗺️ región = parte de un país con cosas parecidas; 🌡️ clima = cómo es el tiempo casi siempre en un lugar; 🌵 desierto = lugar con muy poca lluvia; 🌴 selva = lugar caliente con muchísimos árboles
@@ -280,6 +298,9 @@ Es ser una **mezcla**. En México se mezcló casi todo: la sangre, la comida, la
 +m Doce frailes caminando
 Venían de muy lejos. ¡Síguelos!
 >sim viaje frailes
++m La casa de los frailes
+Aquí aprendieron juntos a leer, a cantar, a sembrar… y a **rezar**.
+>sim tres mision
 +h Detective de la mezcla
 >prueba 🍲 tu comida de hoy, ✏️ una hoja|Escribe los ingredientes en dos columnas: «ya estaba aquí» y «vino de España».|Pista: maíz, frijol, chile, jitomate y cacao ya estaban.|Pista: arroz, trigo, cebolla, limón, res y pollo vinieron.||¡En tu plato están los dos mundos!||Cada comida mexicana cuenta la historia de nuestro mestizaje.
 :v ⛪ evangelizar = anunciar a Jesús; 🧬 mestizo = que tiene de las dos sangres; ⛵ virreinato = tiempo en que México dependía de España; 🙏 misionero = quien va lejos a hablar de Jesús
@@ -338,6 +359,9 @@ Unieron sus ejércitos y se llamaron **Trigarante**, por tres garantías:
 +m Sigue a Hidalgo
 Del grito en Dolores… ¿hasta dónde llegó?
 >sim viaje hidalgo
++m La madrugada del 16
+Sigue los pasos, uno por uno. ¿Cuántos años pasaron entre la **primera** campanada y la libertad?
+>sim tres campana
 +h La campana de Dolores
 >prueba 🔔 una campanita o una olla y cuchara, 🇲🇽 una bandera|Uno es Josefa y manda el recado en secreto.|Otro corre a avisar.|Otro es Hidalgo y toca la campana.|Todos gritan: ¡Viva México!||¡Así empezó todo!||Representar la historia te ayuda a recordarla y a sentir lo que sintieron.
 :v 🔓 independencia = gobernarse uno mismo; 👑 virreinato = cuando mandaba el rey de España por medio de un virrey; ⚔️ insurgente = quien luchó por la independencia; 🎉 consumación = cuando algo se termina y se logra
@@ -382,6 +406,9 @@ En 1867, por fin, los franceses se fueron.
 >flujo 🐑 Pastor|🚶 Camina hasta Oaxaca|📚 Aprende español y estudia|⚖️ Abogado|🏛️ Presidente
 +p ¿Para qué nos paramos derechos en los honores?
 La bandera es una tela, pero **representa** a tu familia, tu tierra y a quienes dieron la vida por ella. Respetarla es darles las gracias.
++m Una bandera con cuatro caras
+Cambia el año y mira cómo cambia. ¿Qué tienen **en común** las tres últimas?
+>sim tres bandera
 +h Calendario patrio
 >prueba 📅 un calendario, 🖍️ colores|Marca con un dibujo cada fecha de esta lección.|Agrega las de tu familia y las de la Iglesia: tu santo, tu bautizo.|El día que llegue, cuéntale a alguien qué pasó.||¡Casi cada mes tiene algo que recordar!||Recordar juntos nos hace sentir una sola familia.
 :v 📜 constitución = la ley más importante de un país; 🎖️ batalla = pelea entre dos ejércitos; 🎓 cadete = alumno de un colegio militar; 🇲🇽 patria = la tierra donde nacimos y su gente
@@ -404,6 +431,9 @@ Las **adelitas** o soldaderas iban en los trenes con sus familias. Cocinaban, cu
 + Una guerra no se le desea a nadie
 Las cosas se pueden cambiar **hablando**, votando y ayudando. La violencia siempre deja heridas.
 >cita Bienaventurados los que trabajan por la paz, porque serán llamados hijos de Dios | Mateo 5, 9
++m La Revolución iba en tren
+Los caballos iban adentro; los soldados y las soldaderas, en el **techo**. Conoce la máquina que los llevaba.
+>sim tres locomotora
 +h Un corrido
 >prueba 🎵 papel y lápiz|Los corridos eran las «noticias cantadas» de la Revolución.|Escribe uno de cuatro renglones sobre algo que pasó en tu casa.|Haz que rimen el 2 y el 4.|¡Cántalo!||«Año de dos mil y tantos, / muy presente tengo yo, / que en la cocina de casa / el perro se nos perdió.»||Como muchos no sabían leer, las canciones llevaban las noticias de pueblo en pueblo.
 :v ⚔️ revolución = cambio muy grande en un país; 🌾 hacienda = finca enorme con un solo dueño; 🗳️ elecciones = cuando la gente vota; 🎵 corrido = canción que cuenta una historia
@@ -427,6 +457,9 @@ Peregrinar es **caminar con el corazón**.
 + Una tradición antigua
 Jesús también peregrinó. A los doce años fue con María y José hasta **Jerusalén**, varios días a pie, para la Pascua.
 >region =De Nazaret a Jerusalén|santa|>nazaret,jerusalen=la peregrinación de Jesús
++m Lo que hay detrás de la piñata
+En muchas fiestas del santo patrono hay una. ¿Sabías que es un **catecismo** de papel?
+>sim tres pinata
 +h Peregrina sin salir de casa
 >prueba 🕯️ una vela con un adulto, 🖼️ una imagen de la Virgen, 🎶 un canto|Pon la imagen en un extremo de la casa.|Salgan de la puerta, en fila, cantando.|En cada cuarto deténganse y recen por alguien.|Al llegar, dejen una flor.||¡Hicieron una peregrinación!||Lo importante no es la distancia, sino caminar **hacia Dios**.
 :v 🎉 patrono = santo que cuida un pueblo o un oficio; 🚶 procesión = caminar juntos rezando; ⛪ santuario = iglesia a donde muchos van a rezar; 🎒 peregrino = quien camina a un lugar santo

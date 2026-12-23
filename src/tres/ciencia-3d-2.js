@@ -1,5 +1,5 @@
 /* ========= Ciencias en 3D, parte 2: el cuerpo y los seres vivos =========
-   >sim tres plato | plato cinco
+   >sim tres platobien | platobien cinco
    >sim tres digestion | digestion fondo
    >sim tres pulmones
    >sim tres ciclo mariposa|rana|gallina|frijol
@@ -19,7 +19,7 @@ const m3cuerpo=(k,o={})=>{const T=k.T,g=new T.Group();g.scale.setScalar(o.s||1);
  G5=[["🥬 Verduras y frutas","#6cc04a",180,"La **mitad** del plato: vitaminas, agua y fibra."],["🌾 Granos y cereales","#ffd23a",79,"Energía. Mejor si son **enteros**."],["🫘 Leguminosas","#c8743a",54,"Proteína, hierro y fibra. Más espacio que la carne."],["🍗 Origen animal","#e2543a",29,"Proteína. Con **poquito** alcanza."],["🥑 Grasas buenas","#9fb84a",18,"Un chorrito: para el cerebro y la piel."]],
  AL=[["apple","La manzana",0,0],["carrot","La zanahoria",0,0],["tomato","El jitomate",0,0],["watermelon","La sandía",0,0],["nopales","Los nopales",0,0],["lettuce","La lechuga",0,0],["orange","La naranja",0,0],["banana","El plátano",0,0],["tortilla","Las tortillas",1,1],["pan","El pan",1,1],["arroz","El arroz",1,1],["frijoles","Los frijoles",2,2],["lentejas","Las lentejas",2,2],["huevo","El huevo",2,3],["pescado","El pescado",2,3],["pollo","El pollo",2,3],["queso","El queso",2,3],["aguacate","El aguacate",null,4],["cacahuate","Los cacahuates",null,4],["aceite","El aceite de oliva",null,4]];
  const cin=a=>/cinco/.test(String(a||""));
- T3.plato={n:"El Plato del Bien Comer",alto:345,cielo:["#fdeccb","#fffaf0"],gira:0,R:5,amin:18,amax:84,cam:[10.200,0,47,[0,.1,.55]],s:a=>`Plato del Bien Comer en tres dimensiones, con ${cin(a)?"cinco":"tres"} grupos. Pon cada alimento en su grupo.`,t:"Un plato completo tiene de **todos** los grupos. Toca «Sirve» y acomoda lo que llega.",
+ T3.platobien={n:"El Plato del Bien Comer",alto:345,cielo:["#fdeccb","#fffaf0"],gira:0,R:5,amin:18,amax:84,cam:[10.200,0,47,[0,.1,.55]],s:a=>`Plato del Bien Comer en tres dimensiones, con ${cin(a)?"cinco":"tres"} grupos. Pon cada alimento en su grupo.`,t:"Un plato completo tiene de **todos** los grupos. Toca «Sirve» y acomoda lo que llega.",
  ctr:a=>m3gr(simSeg("g",(cin(a)?G5:G3).map((g,i)=>[i,g[0]]),""),cin(a)?"t3p":"")+simSeg("r",[["r","🍽️ Sirve"]],"",1),
  arma(k,q,a){const G=q.G=cin(a)?G5:G3;q.c5=cin(a);k.caja(9.400,.2,7,"#e9a06a",0,-.4,.4);for(let i=0;i<9;i++)for(let j=0;j<7;j++)if((i+j)%2)k.caja(1.044,.012,1,"#fff3e0",-4.180+i*1.044,-.2,-2.600+j);k.torno([[0,-.18],[1.700,-.18],[2.250,-.02],[2.420,.06],[2.440,.1],[2.300,.08],[2.020,0],[0,0]],"#ffffff",0,0,0,60);let an=q.c5?-90:-60;q.S=[];G.forEach((g,i)=>{const w=g[2]*T3G,a0=an*T3G;k.con({y:.005},k=>{const S=new k.T.Shape();S.moveTo(0,0);S.lineTo(1.970*Math.cos(a0+.018),1.970*Math.sin(a0+.018));S.absarc(0,0,1.970,a0+.018,a0+w-.018,false);S.closePath();k.con({rx:-Math.PI/2},k=>k.extr(S,.05,g[1],0,0,.025))});q.S.push([a0,w]);an+=g[2]});q.C=[];q.n=0},
  listo(q,U){q.U=U;const KK=t3kit(q.T,q.raiz,q),G=q.G,I=q.c5?3:2;let cola=[],act=null,fa=0,HU=G.map(()=>0);

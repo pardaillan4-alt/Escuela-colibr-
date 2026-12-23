@@ -18,7 +18,7 @@ Sopa, guisado con verdura, frijoles, tortilla y agua de fruta. Cinco cosas en la
 ? Quesadilla de flor de calabaza, frijoles y agua de limón | ¡**Completo**! Y riquísimo.
 +m Un plato completo y equilibrado
 Sirve ocho alimentos en sus **cinco** grupos. Fíjate cuánto espacio le toca a cada uno.
->sim tres plato cinco
+>sim tres platobien cinco
 +o «Light», «natural», «integral»…
 ! Dice «con fruta natural», entonces es sano | Busca cuánta. A veces es el **2 %**.
 ! Es «light», puedo tomar tres | «Light» quiere decir que tiene menos **que el otro**, no que tenga poco.

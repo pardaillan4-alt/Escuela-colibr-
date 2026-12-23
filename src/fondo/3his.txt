@@ -21,6 +21,9 @@ Porque depende de cuánto se encoge la realidad. Mientras **más** se encoge, m�
 + La ficha de mi entidad
 Así se presenta una entidad. Haz tú la de la **tuya** con ayuda de tus papás.
 >doc 📍 Querétaro|Capital: Santiago de Querétaro|Municipios: 18|Colinda con: cinco estados|¿Tiene mar?: no|A su gente se le dice: queretanos|Es famoso por: su acueducto y su queso
++m Tu entidad es una pieza
+Tócala y mira a sus **vecinos**. Luego juega a «¿Dónde está…?» diez veces seguidas.
+>sim tres mexico
 +h El mapa del tesoro… de mi estado
 >prueba 📄 papel delgado, 🗺️ un mapa de México, 🖍️ colores|Pon el papel sobre el mapa y calca tu entidad.|Marca con una estrella la capital.|Marca con un corazón el lugar donde vives.|Escribe alrededor los nombres de tus vecinos.|Tápalo y trata de decirlos de memoria.||¿Cuántos vecinos recordaste?||Al calcar, tu mano aprende la forma y tu memoria la guarda mejor.
 :v 📍 entidad federativa = cada uno de los 31 estados y la Ciudad de México; 🏘️ municipio = pedazo de un estado con su propio gobierno; 🤝 colindar = estar pegado a otro; ⭐ capital = ciudad donde está el gobierno
@@ -79,6 +82,9 @@ Un truco: el **tiempo** te dice qué ropa ponerte hoy. El **clima**, qué ropa t
 ? Un pueblo está muy alto, lejos del mar. ¿Será cálido y lluvioso? | No. Lo más probable es que sea **frío** o templado.
 + El clima manda en la casa y en la comida
 >tabla 🏠 Casa|🍲 Comida||🌴 Cálido húmedo: techo de palma y ventanas grandes|pescado, plátano, coco||🌵 Seco: paredes gruesas de adobe|carne asada, trigo, queso||🌳 Templado: de ladrillo o piedra|maíz, frijol, nopales||🏔️ Frío: techo inclinado, de madera|sopas calientes, papas, trucha
++m Las montañas mandan
+El agua baja de las sierras al mar. Sigue el **Bravo** y el **Usumacinta** con el dedo.
+>sim tres mexico relieve
 +h Adivina adónde voy
 >prueba 📄 cuatro papelitos, ✏️ lápiz|Escribe en cada papel un clima: cálido, seco, templado y frío.|Saca uno sin que lo vean.|Haz como que empacas tu maleta: «Llevo gorra, agua y mangas largas…».|Que tu familia adivine a qué clima vas.||Cambien de turno.||La ropa, la casa y la comida son pistas del clima de un lugar.
 :v 🌊 costa = orilla donde se juntan tierra y mar; 🕳️ cenote = pozo natural de agua, en una cueva sin techo; 🌡️ clima = cómo se porta el tiempo en un lugar durante años; 🧭 ecuador = línea imaginaria a la mitad de la Tierra
@@ -133,6 +139,9 @@ En la escuela nueva, una niña le guardó un lugar. Eso fue lo que más le ayud�
 El rey Herodes quería matar al niño **Jesús**. José se levantó de noche, tomó al Niño y a su madre, y se fueron a **Egipto**. Vivieron como extranjeros.
 >escena noche|jo.senala@30=José|vm@52=María|🫏@72,56
 Por eso la Iglesia nos pide recibir al que llega de lejos como recibiríamos a **Jesús**.
++m Mucha gente, muchos servicios
+Donde vive más gente hace falta más de todo. **Quita** uno y mira qué le pasa al barrio.
+>sim tres servicios
 +o Cuidado con estas ideas
 ! La gente que migra es floja. | Al contrario: se va porque quiere **trabajar**.
 ! El que habla distinto es menos. | Todos los acentos valen. Cada uno cuenta de dónde vienes.
@@ -163,6 +172,9 @@ Y si la ciudad parara, el campo se quedaría sin tractores, medicinas y ropa. **
 + Los tres trabajos de un país
 >tarjetas 🌾 Sacar de la tierra: sembrar, pescar, criar animales|🏭 Transformar: hacer pan, ropa, coches|🤝 Servir: curar, enseñar, vender, transportar
 ? Un panadero, ¿en cuál va? | En **transformar**: convierte la harina en pan.
++m De la milpa al edificio
+El mismo valle fue campo y luego ciudad. ¿Qué se **ganó**? ¿Qué se perdió?
+>sim tres paisaje
 +h Un día sin el campo
 >prueba 📄 una hoja, ✏️ lápiz|Haz una lista de todo lo que comiste y te pusiste hoy.|Tacha lo que viene del campo. ¡Fíjate en el algodón, la leche y el huevo!|Mira qué quedó sin tachar.||¿Qué te quedaba para desayunar?||Casi todo lo que comes y mucho de lo que te vistes empezó en un surco o en un corral.
 :v 🌾 rural = del campo; 🏙️ urbano = de la ciudad; 🏭 industria = trabajo de transformar materiales en cosas; 🤝 servicio = trabajo que ayuda a otros, como curar o enseñar
@@ -193,6 +205,9 @@ En septiembre de 2017 un sismo muy fuerte tiró edificios. Entre los rescatistas
 En su vida ayudó a encontrar a **doce** personas vivas. Y miles de vecinos hicieron filas para pasar cubetas y repartir comida.
 +p ¿Dios manda los temblores para castigarnos?
 **No**. La Tierra se mueve porque así funciona por dentro. Dios está con los que sufren… y con cada persona que corre a **ayudar**. Podemos rezarle: «Señor, cuídanos», y también preparar la mochila.
++m Tres edificios y una sacudida
+La prevención se construye **antes**. Prueba en roca y luego en el fondo de un lago.
+>sim tres sismo
 +h Simulacro en casa
 >prueba ⏱️ un reloj, 👨‍👩‍👧 toda la familia|Decidan juntos dos lugares seguros dentro de la casa.|Decidan dónde se verán afuera.|Alguien grita «¡Alerta!» y empieza a contar.|Todos van a su lugar **sin** correr.|Revisen qué estorbaba el paso.||¿Cuántos segundos tardaron? Repítanlo cada mes.||El cuerpo recuerda lo que practica. En un susto de verdad, lo hará solo.
 :v 🌍 sismo = movimiento de la tierra, temblor; 🧯 prevenir = prepararse antes; 🚪 evacuar = salir en orden de un lugar peligroso; 📢 protección civil = personas que nos ayudan en emergencias
@@ -217,6 +232,9 @@ Porque nadie las cuenta. Una tradición vive solo si alguien la **enseña** y al
 + La fiesta tiene un corazón
 En una fiesta patronal hay cohetes, comida y música. Pero lo **primero** es la Misa. Sin ella, sería como un cumpleaños sin el festejado.
 >escena pueblo|ma@20|pa@34|pr@50|l@66|t.arriba@80"¡Viva san Miguel!"
++m El altar, pieza por pieza
+México le reza a sus difuntos con flores, luz y pan. Pon cada cosa y aprende su **porqué**.
+>sim tres ofrenda
 +h Papel picado
 >prueba 📄 papel de China de colores, ✂️ tijeras|Dobla el papel a la mitad tres veces.|Corta triángulos, medias lunas y gotas en los dobleces.|Haz picos en la orilla de abajo.|Ábrelo con mucho cuidado.|Cuélgalo de un hilo.||¡El dibujo se repite solo!||Cada doblez hace un espejo. Con tres dobleces, un corte se vuelve **ocho**.
 :v 💃 danza = baile con historia y sentido; ⛪ santo patrono = santo que cuida a un pueblo; 🏺 artesanía = objeto hecho a mano con arte; 🎁 tradición = lo que se pasa de padres a hijos
@@ -247,6 +265,9 @@ Gracias a los **arqueólogos**. Son detectives que excavan con brochitas.
 +m Teotihuacan, pintada de rojo
 Hoy la ves gris. Toca «Hace 1 500 **años**» y espera la sorpresa.
 >sim tres teotihuacan
++m ¿Cómo hicieron eso?
+Sin metal, sin ruedas y sin animales de carga. Mira los **cuatro** pasos.
+>sim tres olmeca
 +h Mueve una montaña
 >prueba 📚 tres libros pesados, ✏️ seis lápices redondos, 🧵 una cuerda|Amarra los libros y jálalos por la mesa.|Ahora pon los lápices debajo, acostados.|Jala otra vez.|Cuando salga un lápiz por atrás, ponlo adelante.||¡Casi se mueven solos!||Al **rodar** hay menos fricción que al arrastrar. Quizá así movieron las cabezas.
 :v 🗿 colosal = enorme, gigantesco; 🔍 arqueólogo = quien estudia el pasado buscando objetos bajo la tierra; 🛣️ calzada = avenida ancha; 🏛️ gobernante = el que manda en un pueblo
@@ -386,6 +407,9 @@ Esa injusticia fue guardando **enojo**. Trescientos años después, encendió la
 +m El barco de la seda
 Una vez al año, Acapulco olía a **canela**. Sigue a la Nao:
 >sim viaje nao
++m Una catedral de 240 años
+Empezaron los abuelos de los abuelos y la terminaron otros. Gírala y busca **estilos** distintos.
+>sim tres catedral
 +h Tu propia imprenta
 >prueba 🥔 media papa, 🎨 pintura, 📄 papel|Pide a un adulto que talle en la papa la primera letra de tu nombre.|¡Ojo! La letra debe quedar **al revés**.|Úntala de pintura con una esponja.|Apriétala contra el papel.|Imprime diez copias.||¡Salen todas iguales y rapidísimo!||Por eso la imprenta cambió el mundo: un libro podía llegar a miles de personas.
 :v 👑 virrey = quien gobernaba en nombre del rey; 🎨 barroco = arte con muchísimos adornos; 👶 criollo = hijo de españoles nacido en América; 🖨️ imprenta = máquina para hacer muchas copias
@@ -418,6 +442,9 @@ También llevó vacas, trigo y árboles frutales a los pueblos de Sonora.
 +p ¿Por qué aprendieron tantas lenguas?
 Porque nadie abre su corazón a quien no lo **escucha**. Pedro de Gante tardó tres años en aprender náhuatl. Enseñaba el catecismo con **dibujos** y con canto.
 ? ¿Cómo le hablarías de Jesús a alguien que no habla español? | Con una sonrisa, ayudándolo, con dibujos… y aprendiendo su idioma.
++m Atrio, posas y capilla abierta
+La **capilla abierta** casi no se conocía en otro lado. ¿Por qué la necesitaron aquí?
+>sim tres mision
 +h Mi oficio de hoy
 >prueba 👵 alguien de tu familia que sepa hacer algo, ⏰ una hora|Pregunta: ¿me enseñas lo que sabes hacer?|Puede ser coser un botón, amasar, lijar o injertar una planta.|Hazlo tú, aunque salga chueco.|Dale las gracias.||¡Ya sabes un oficio nuevo!||Enseñar un oficio es un regalo que **dura toda la vida**. Eso lo sabía Tata Vasco.
 :v ✝️ misionero = quien va lejos a anunciar a Jesús; 🔨 oficio = trabajo que se hace con las manos y con saber; 🐴 arriero = quien lleva cargas en mulas; 🗺️ península = tierra rodeada de mar por casi todos lados
@@ -554,6 +581,9 @@ Lastima algo que tardó mil años en llegar a ti. Y no se puede comprar otra.
 Alguien te enseñó a persignarte. A esa persona se lo enseñó alguien más… y así hasta los **apóstoles**. La fe es una herencia de casi dos mil años.
 >flujo ✝️ Jesús se la dio a los apóstoles|⛵ Los misioneros la trajeron a México|👵 Tu bisabuela la cuidó|👩 Tu mamá te la dio|👧 ¿A quién se la darás tú?
 Es la única herencia que **no se acaba** cuando la repartes. ¡Crece!
++m Patrimonio que es de todos
+Chichén Itzá la hicieron los mayas. Hoy nos toca cuidarla a **todos**: es patrimonio de la humanidad.
+>sim tres chichen
 +h Museo en la sala
 >prueba 🏺 cinco objetos viejos de tu familia, 📄 tarjetas, ✏️ lápiz|Pregunta la historia de cada objeto.|Escribe su tarjeta: qué es, de quién fue y qué año.|Acomódalos en una mesa.|Invita a tu familia y sé el **guía**.||¡Que nadie toque sin permiso!||Un objeto sin historia es una cosa vieja. Con su historia, es un **tesoro**.
 :v 💎 patrimonio = herencia que hay que cuidar; 🖌️ restaurar = reparar con cuidado para que quede como era; 🌎 humanidad = todas las personas del mundo; 🎶 inmaterial = que no se puede tocar

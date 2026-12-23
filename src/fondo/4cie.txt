@@ -107,7 +107,7 @@ Comer no es echarle gasolina a un coche. En la mesa se **platica**, se perdona y
 >lista 🙏 Bendecimos los alimentos|📵 Sin celular|👂 Escuchamos cómo les fue a los demás|🍽️ Servimos lo que sí nos vamos a comer
 +m El plato nuevo, en tus manos
 Cinco grupos. La **mitad** es verde. ¿Dónde quedó el aguacate?
->sim tres plato cinco
+>sim tres platobien cinco
 +h El plato de papel
 >prueba 🍽️ un plato de papel, 📏 regla, 🖍️ colores, 📰 recortes o dibujos|Divídelo a la **mitad**: ahí van verduras y frutas.|La otra mitad pártela en cuatro pedazos, de mayor a menor.|Llénalo con comida que **sí** hay en tu casa.|Compáralo con lo que comieron hoy.||¿Qué parte quedó más vacía?||A casi todas las familias les falta la mitad verde. No se arregla en un día: agreguen **una** verdura más esta semana.
 :v 🫘 leguminosa = semilla que crece en vaina; 🌾 cereal = grano como maíz, trigo, arroz y avena; 🥑 grasa saludable = la que ayuda al cerebro y al corazón; ⚖️ proporción = cuánto de cada cosa

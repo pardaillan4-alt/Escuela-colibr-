@@ -68,6 +68,9 @@ No. Sirven para que cada pueblo se gobierne y se cuide. La Iglesia enseña dos c
 + Los vecinos de México
 >region ame|z:-119,11,-78,38|@-103,24=MÉXICO|@-104,35=ESTADOS UNIDOS|*-90.5;15.4!b=Guatemala|*-88.6;17.2!d=Belice
 ? ¿Con cuál compartimos la frontera más larga? | Con Estados Unidos: **3 152** kilómetros.
++m 32 entidades
+División política quiere decir esto: quién gobierna **cada pedazo**. Encuéntralas todas.
+>sim tres mexico
 +h Funda un país
 >prueba 📄 cartulina, 🖍️ colores, 👥 dos amigos o hermanos, 🏳️ imaginación|Dibuja el mapa de tu país: dos fronteras naturales y una trazada.|Ponle nombre, bandera, capital y tres leyes.|Tu vecino hace el suyo. ¡Pónganlos juntos! ¿Quién se queda con el **río**?|Escriban un tratado y fírmenlo.||¿Se pelearon por el río?||¡Casi siempre! Así son las discusiones de verdad entre países. Las fronteras más felices son las que se dibujan **platicando**.
 :v 🏞️ frontera = límite entre dos países; 🤝 tratado = acuerdo escrito entre países; 🏛️ soberanía = derecho de un país a gobernarse; 🍩 enclave = territorio rodeado por otro país
@@ -115,6 +118,9 @@ El Amazonas suelta tanta agua que, a cien kilómetros de la costa, el mar todav�
 La **fosa de las Marianas**, en el Pacífico, baja casi 11 000 metros. Si pusieras ahí el Everest, le faltarían dos kilómetros para asomarse. Y ahí abajo, sin luz, ¡hay **vida**!
 +c Dos en la punta del mundo
 29 de mayo de 1953. **Edmund Hillary**, criador de abejas, y **Tenzing Norgay**, sherpa de Nepal, llegaron a la cima del Everest. Les preguntaron mil veces quién pisó primero. Durante años contestaron lo mismo: «Llegamos **juntos**». Hillary enterró en la nieve una crucecita.
++m El relieve que tienes en casa
+México es una buena muestra: cordilleras, volcanes, altiplano, ríos y **península**.
+>sim tres mexico relieve
 +h Cordillera de cobija
 >prueba 🛏️ dos toallas o cobijas, 📚 un libro, 💧 un rociador, 🧂 harina|Extiende la toalla en la mesa. Empuja las orillas hacia el centro, despacio.|¿Qué se formó? Esas son montañas de **pliegue**.|En el patio, haz un cerro de tierra con harina encima (nieve).|Rocía agua en la punta y sigue el camino que hace.||¿Por dónde se fue el agua?||Buscó siempre lo más **bajo** y fue juntando ramitas hasta hacer un solo río. Hiciste una **cuenca**. Todos los ríos del mundo nacen así: de muchos hilitos que se encuentran.
 :v ⛰️ cordillera = cadena de montañas; 🏜️ meseta = llanura en lo alto; 🌊 cuenca = terreno cuya agua va al mismo río; 🕳️ fosa = lo más hondo del océano
@@ -137,6 +143,9 @@ Una tarde fría en Veracruz no cambia su clima.
 Porque a los 30 grados de latitud, en todo el mundo, el aire **baja** seco y no deja formar nubes. Ahí están los grandes desiertos: Sonora, Sahara, Arabia. ¡Míralos en el globo: hacen una franja!
 +c San Antonio en el desierto
 En Egipto, hacia el año 270, un joven rico llamado **Antonio** oyó en Misa: «Vende lo que tienes y sígueme». Se fue al desierto. Todos pensaron que se moriría. Vivió **105** años, y miles lo siguieron. Decía que el desierto le quitó el ruido.
++m Clima, plantas y animales
+Cambia de ecosistema y fíjate en el **suelo**, en las plantas y en quién vive ahí.
+>sim tres habitat desierto
 +h Mi estación del tiempo
 >prueba 🌡️ un termómetro, 🫙 un frasco con regla pegada, 🎏 una tira de papel, 📅 un mes|Cuelga el termómetro a la **sombra**. Mide a la misma hora diario.|Deja el frasco afuera: son los milímetros de lluvia.|La tira te dice de dónde viene el viento.|Al final, haz tu propia gráfica: barras azules y línea roja.||¿Se parece a la de tu ciudad?||Un mes no basta para saber el **clima**: los científicos usan **treinta** años de datos. Pero todos empezaron con un frasco en la ventana.
 :v 🌦️ tiempo atmosférico = cómo está el cielo hoy; 📅 clima = cómo es casi siempre; 🐪 adaptación = lo que ayuda a vivir en un lugar; 🌾 sabana = pradera cálida con pocos árboles
@@ -185,6 +194,9 @@ En 1799 llegó a Londres la piel de un animal con pico de pato, cola de castor y
 ? Veo pasar cebras y a lo lejos una montaña con nieve | **África**: el Kilimanjaro.
 ? Son las doce de la noche y hay Sol | El norte de **Europa**, en junio.
 ? Voy en bicicleta entre arrozales y templos | **Asia**.
++m Una parada en África
+Las pirámides de Egipto tienen unos **4 500 años**. Míralas por fuera y por dentro.
+>sim tres egipto
 +h Cuatro cenas, cuatro mundos
 >prueba 🎲 un dado, 📖 un atlas, 🍽️ tu cocina, 👨‍👩‍👧 tu familia|Cada viernes tira el dado: 1 y 2 Europa, 3 Asia, 4 África, 5 Oceanía, 6 ¡tú escoges!|Elijan un país y busquen su bandera, su saludo y un santo.|Cocinen algo sencillo de ahí.|Recen un Padrenuestro por ese país.||¿Cuál país no conocías?||Cuando ya comiste algo de un lugar, sabes decir «hola» y rezaste por su gente, deja de ser un color en el mapa. Empieza a ser de los **tuyos**.
 :v 🏜️ Sahara = el desierto caliente más grande; 🧩 península = tierra rodeada de agua menos por un lado; 🦘 marsupial = animal que lleva a su cría en una bolsa; 🤝 unión = países que deciden trabajar juntos
@@ -210,6 +222,9 @@ Una piedra en tu cajón no dice nada. En su lugar cuenta una historia.
 + El patrimonio de tu cuadra
 No tiene que salir en la lista de la UNESCO. La campana de tu parroquia, el kiosco, la receta de tu bisabuela…
 >flujo 👀 Lo **descubro**|📷 Lo registro|🗣️ Lo cuento|🛠️ Lo cuido
++m Patrimonio de la humanidad
+El **Partenón**, en Atenas, está en la lista de la UNESCO. Gíralo.
+>sim tres partenon
 +h La lista de mi colonia
 >prueba 📓 libreta, 📷 cámara, 🚶🏽 un paseo, 👵 un vecino antiguo|Busca **cinco** cosas que no deberían perderse: un árbol, un oficio, una fachada, una fiesta, una receta.|Pregunta: ¿desde cuándo?, ¿quién lo cuida?|Haz una placa de cartón para una: «**Patrimonio** de la calle ___».|Pide permiso y pégala.||¿Qué dijo la gente?||Lo que tiene nombre y placa, la gente lo empieza a **ver**. Muchas cosas se pierden no por maldad, sino porque nadie dijo a tiempo: «Esto vale».
 :v 🏛️ patrimonio = herencia que se recibe y se cuida; 🌍 UNESCO = organización que protege la cultura y la educación; 🗿 zona arqueológica = lugar con restos antiguos; 🎭 inmaterial = que no se puede tocar, como una canción
@@ -281,6 +296,9 @@ La tierra **bebe** la lluvia. El cemento, no. El agua corre, junta basura y tapa
 >parejas =¿Qué hizo cada una?|🚡 Medellín=Un **teleférico** para los barrios de los cerros|🚲 Ámsterdam=Más bicicletas que habitantes|🌳 Singapur=Edificios cubiertos de árboles|🚌 Curitiba=Un carril solo para camiones|🏺 Oaxaca=Calles solo para **caminar** en el centro
 +c La ciudad de Dios
 Cuando los bárbaros saquearon Roma, todos dijeron: «Se acabó el mundo». San **Agustín** escribió un libro enorme: hay dos ciudades mezcladas en la misma calle. Una la construye el egoísmo. La otra, el **amor**. ¿Cómo sabes en cuál vives? Fíjate en qué construyes tú.
++m Cómo nace una ciudad
+Primero un río, luego un camino, luego un **tren**… y un día, tráfico.
+>sim tres paisaje
 +h Rediseña tu esquina
 >prueba 📷 una foto o dibujo de tu esquina, 📄 papel albanene o blanco, 🖍️ colores|¿Qué le falta? ¿Sombra, una banca, un paso de peatones?|Pregunta a un anciano y a alguien con carriola qué les **estorba**.|Dibuja encima cómo podría quedar.|Manda tu propuesta a la alcaldía… ¡o empieza con una maceta!||¿Qué pidió la gente?||Casi nunca piden cosas caras: una **banca**, una luz, un árbol. Las ciudades buenas no las hacen los que tienen dinero, sino los que miran.
 :v 🏙️ metrópoli = ciudad enorme unida a otras; 🚇 transporte público = el que comparte toda la gente; 🌳 área verde = parque o jardín; 🧱 traza = el dibujo de las calles
@@ -330,6 +348,9 @@ El petróleo se formó hace millones de años con plantitas y animalitos del mar
 Porque tener no es lo mismo que **aprovechar** bien, ni que repartir con justicia. Japón casi no tiene petróleo ni minas, y es rico: su tesoro es que su gente **estudió** y se organizó. La persona vale más que el subsuelo.
 +c El trabajo de un carpintero
 Durante siglos, los ricos presumían no trabajar: eso era de esclavos. Hasta que Dios escogió para su Hijo un **taller**. San Juan Pablo II escribió que el trabajo no solo hace cosas: hace **mejor** a la persona. Y por eso nadie debe tratar al trabajador como una máquina.
++m Tres pasos hasta tu mesa
+Alguien lo sacó de la naturaleza, alguien lo **transformó** y alguien te lo vendió.
+>sim tres origen
 +h La fábrica de un minuto
 >prueba 📄 hojas usadas, ⏱️ reloj, 👥 cuatro personas|Primera ronda: cada quien hace **aviones** completos durante dos minutos. Cuenten.|Segunda ronda: en **cadena**; uno dobla la punta, otro las alas…|Cuenten otra vez.|¿Quién se aburrió?||¿Cuál produjo más?||La cadena, casi siempre. Así se llenó el mundo de cosas baratas. Pero el que solo dobló puntas nunca vio **volar** su avión. ¿Qué se ganó? ¿Qué se perdió?
 :v 🌽 materia prima = lo que viene de la naturaleza; 🏭 industria = transformar materiales en productos; ♻️ renovable = que se repone; 🛒 servicio = trabajo que ayuda sin fabricar una cosa
@@ -357,6 +378,9 @@ No. Pecado es que me **estorbe** el pobre. San Basilio decía: «El pan que guar
 >decide 👟 Dos pares de tenis iguales. Unos cuestan 200. Otros, 280, y dicen «comercio justo».|+🤝 Los de 280: alguien cobró lo que debía = Pagaste **toda** la cuenta, no solo la tuya.|🤔 Los de 200, porque no me alcanza = Es honesto. Cuídalos el **doble** de tiempo: también eso es justo.|-🛍️ Los de 200… y otros más, ¡qué baratos! = Baratos para ti. ¿Quién puso lo que falta?
 +c El café con nombre
 En Oaxaca, los campesinos vendían su café a un intermediario que pagaba muy poco. En 1983, con ayuda de un sacerdote, **Francisco van der Hoff**, se juntaron: la **UCIRI**. Vendieron directo a Europa con un sello: «comercio justo». Hoy ese sello está en miles de productos de todo el mundo. ¡Nació en la sierra de **Oaxaca**!
++m Rápido, barato o mucho
+El avión gana en tiempo. Pero un tren lleva lo que **cien** camiones. Compara.
+>sim tres viaje3d
 +h El mercado de los países
 >prueba 📄 papel, ✂️ tijeras, 📏 regla, 🖍️ colores, 👥 tres equipos|El equipo A tiene todas las hojas. El B, tijeras y regla. El C, solo colores.|Todos deben fabricar **diez** banderas iguales.|Negocien, cambien, compren… sin arrebatar.|A los quince minutos, cuenten.||¿Quién ganó? ¿Quién se enojó?||Casi siempre gana el de las **tijeras**: la tecnología. El de los colores se frustra. Bienvenido al comercio internacional. ¿Qué regla pondrías para que fuera más justo?
 :v 📦 contenedor = caja de metal para transportar; ⚖️ comercio justo = pagar lo que de verdad vale el trabajo; 📏 PIB = todo lo que produce un país en un año; 🌡️ calidad de vida = qué tan bien vive la gente
@@ -383,6 +407,9 @@ De ahí nació la cultura de protección civil que hoy te enseñan.
 +p ¿Y yo qué puedo contra algo tan grande?
 Tú solo no puedes arreglar el mundo. **Nadie** te lo pide. Te toca tu pedacito, y hacerlo bien.
 >sino =Me toca/No me toca|🚿 Cerrar la llave|🥡 Llevar mi topper|🌱 Cuidar un árbol|🗣️ Contagiar a mi familia||😰 Cargar yo solo con todo el planeta|😡 Enojarme con todos|😴 Rendirme
++m Cinco fugas en una casa
+El problema del agua es enorme, pero también empieza en una **llave** que gotea.
+>sim tres fuga
 +h La mochila de los quince minutos
 >prueba 🎒 una mochila, 👨‍👩‍👧 toda la familia, ⏱️ reloj, 📋 una lista|Junten: agua, comida enlatada, linterna, pilas, radio, silbato, botiquín, copias de documentos en una bolsa.|Agreguen lo que necesita **el más débil**: pañales, medicinas del abuelo, un juguete.|Acuerden dos puntos de reunión: uno cerca y uno lejos.|Hagan un **simulacro** de noche.||¿En cuántos minutos salieron?||La primera vez es un relajo: nadie encuentra los zapatos. A la tercera, dos minutos. La diferencia entre el miedo y el pánico es haber **practicado**.
 :v 🌡️ cambio climático = calentamiento de la Tierra por los gases que soltamos; ⚠️ riesgo = posibilidad de un daño; 🛡️ prevención = prepararse antes; 🎒 simulacro = ensayo de una emergencia

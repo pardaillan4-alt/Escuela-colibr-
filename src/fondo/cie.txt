@@ -173,7 +173,7 @@ En la noche pasaste muchas horas sin comer. Si sales sin desayunar, tu cerebro s
 >sino =Me da fuerza/Me deja con hambre|🥚 Huevo con frijoles|🍌 Fruta|🥛 Leche||🍪 Solo galletas|🥤 Solo refresco
 +m Arma el plato
 Acomoda cada alimento con su grupo. Al final, un plato completo tiene de los **tres**.
->sim tres plato
+>sim tres platobien
 :v 🥕 vitaminas = lo que tienen las frutas y verduras para no enfermarnos; ⚡ energía = la fuerza para moverte y pensar; 🌾 cereales = maíz, arroz, trigo y avena; 🫘 leguminosas = frijol, lenteja, haba y garbanzo
 #c5
 =1

@@ -125,7 +125,7 @@ Hace miles de años era difícil encontrar comida. Lo dulce, como la fruta, daba
 No eres débil si se te antoja. Solo hay que aprender a decir «**hoy no**».
 +m Sirve un plato completo
 Cada alimento tiene su lugar. ¿Dónde pones el **queso**? ¿Y los nopales?
->sim tres plato
+>sim tres platobien
 +h La mancha que delata
 >prueba 📄 una bolsa de papel café, 🥜 cacahuate, 🥔 papitas, 🍎 manzana, 🥕 zanahoria|Corta la bolsa en cuadros y escribe el nombre de cada alimento.|Frota cada uno en su cuadro.|Espera 20 minutos a que se sequen.|Mira los cuadros a contraluz.||Unos se secaron y otros dejaron una **mancha transparente**.||Esa mancha es grasa. La del cacahuate es de las buenas. ¿Cuál dejó la más grande?
 + Nadie come solo

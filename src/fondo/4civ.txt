@@ -47,6 +47,9 @@ Sentir no es pecado. En su peor noche, Jesús **buscó** a sus amigos y **rezó*
 A veces la tristeza o el miedo se quedan muchos días. No es debilidad. Es como una gripa que necesita doctor.
 >sino =Es normal/Pido ayuda|😢 Estoy triste porque perdimos el juego|😨 Me da miedo la oscuridad||📅 Llevo muchos días triste y no sé por qué|🍽️ Ya no quiero jugar ni comer|😞 Pienso cosas que me asustan
 Díselo a tus papás con estas palabras: «Me siento mal **por dentro** y no se me quita». No tienes que explicarlo perfecto.
++m Reconoce la ola
+Una emoción intensa sube, llega hasta arriba y **baja**. Identifica cuál es antes de actuar.
+>sim tres verbos emo angry,scared,sad,excited,calm
 +h El ancla 5-4-3-2-1
 >prueba 👀 tus ojos, ✋ tus manos, 👂 tus oídos, 👃 tu nariz, 👅 tu lengua|Di **5** cosas que ves.|Toca **4** cosas y di cómo se sienten.|Escucha **3** sonidos.|Busca **2** olores.|Nota **1** sabor en tu boca.||¿Ya estás más tranquilo?||Los nervios viven en el «¿y si…?», que es el **futuro**. Tus sentidos solo saben del **ahora**. Apréndetelo hoy, para tenerlo listo el día que lo necesites.
 :v 🚨 autorregularse = manejar lo que siento para actuar bien; 😤 frustración = lo que siento cuando algo no me sale; 😒 celos = miedo de que quieran más a otro; 🏷️ nombrar = decir qué emoción es
@@ -186,6 +189,9 @@ Y lo mejor de todo: **su nombre**.
 A veces el vulnerable vive al lado: un viejito al que nadie visita. No le falta comida. Le falta **platicar**.
 >tarjetas ⏱️ Diez minutos de visita|🎲 Un juego de dominó|📰 Leerle el periódico|🛒 Traerle el pan|📞 Una llamada los domingos
 Pide permiso a tus papás y vayan juntos.
++m Cinco arreglos, cinco puertas
+Cada cambio le abre la escuela a **alguien** distinto. ¿A quién ayuda cada uno?
+>sim tres rampa
 +h Tu nombre en Braille
 >prueba 📄 cartulina, 📎 un clavo o punzón sin filo, 🧽 una toalla doblada, 🔤 el alfabeto Braille (búscalo con un adulto)|Pon la cartulina sobre la toalla.|Busca los puntos de cada letra de tu nombre.|Escríbelo **de derecha a izquierda** y al revés, porque se lee por el otro lado.|Voltéala y léelo con los ojos **cerrados**.||¿Pudiste sentir cada letra?||Fíjate en los botones del elevador y en las cajas de medicina: ¡ahí está! Ahora ya sabes para **quién** es.
 :v ♿ discapacidad = cuando el cuerpo funciona distinto y hay barreras; ⠃ Braille = escritura de puntos que se lee con los dedos; 🤝 incluir = hacer lugar para que todos participen; 🛡️ vulnerable = que puede ser lastimado con facilidad
@@ -291,6 +297,9 @@ En lo mío decido yo, con mis papás. En lo de todos, decidimos **todos**. Ni un
 + El dinero público no es de «nadie»
 Sale de los impuestos: también del jabón y los tenis que compra tu familia. Por eso tenemos derecho a preguntar **en qué se gastó**. En México hay una ley que obliga al gobierno a contestar.
 ? Un parque costó $900 000 y solo tiene dos bancas. | Algo **no cuadra**. Un ciudadano puede pedir las facturas.
++m Participar no es ganar
+A veces gana lo tuyo y a veces no. Vota tres veces y ve **cómo te sientes** cada vez.
+>sim tres urna
 +h Una mejora en tu cuadra
 >prueba 📓 libreta, 🧑 un adulto, 🚶 tu calle|Caminen y apunten **tres** cosas que afectan a todos.|Voten en familia: ¿cuál es la más urgente **y** posible?|Escriban una petición como la del ejemplo.|Llévenla a quien le toca.|Y mientras contestan, hagan **algo** ustedes mismos.||¿Les hicieron caso?||Si no, insistan. Casi nada importante se logró a la **primera** carta.
 :v 🗳️ participar = tomar parte en lo que es de todos; 📋 petición = carta que pide algo a una autoridad; 🏛️ interés común = lo que le importa a todos; 🔍 transparencia = que el gobierno muestre sus cuentas
@@ -314,6 +323,9 @@ México es una **federación**: muchos estados unidos. Por eso hay tres niveles,
 Casi siempre. San Pablo pide **respetar** y rezar por los gobernantes. Jesús pagó impuestos. Pero hay un límite:
 >cita Hay que obedecer a Dios antes que a los hombres. | Hechos 5, 29
 Si una autoridad ordena hacer algo **malo**, no se le obedece en eso. Así hicieron los mártires, sin odiar a nadie.
++m ¿Quién se encarga?
+El municipio se ocupa de casi todo esto. **Quita** uno y piensa a quién le reclamarías.
+>sim tres servicios
 +o Ideas equivocadas
 ! La democracia es que gane el que yo quiero. | Es aceptar el resultado, aunque **pierda** el mío, si la votación fue limpia.
 ! El presidente puede hacer lo que quiera. | No. Para eso hay leyes y otros **dos** poderes.

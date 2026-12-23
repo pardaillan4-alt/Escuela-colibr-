@@ -20,6 +20,9 @@ En el suelo no hay ninguna raya. Las fronteras las decidieron las **personas**, 
 ? Estoy casi rodeado por Puebla. | **Tlaxcala**.
 ? Toco a Guatemala y al océano Pacífico. | **Chiapas**.
 ? De las 32 entidades, ¿cuántas tienen mar? | **17**. Las otras 15 no.
++m Límites, capital y vecinos
+Encuentra tu entidad y di qué tiene al **norte**, al sur, al este y al oeste.
+>sim tres mexico
 +h Tu propio rompecabezas
 >prueba 🗺️ un mapa de México con división política, 📦 cartón de cereal, ✂️ tijeras, 🧴 pegamento|Pega el mapa en el cartón y espera a que seque.|Recorta los estados (los del centro, júntalos de tres en tres).|Revuelve y arma. ¡Mide el tiempo!|Hazlo otra vez mañana.||¿En cuánto bajaste?||Al armarlo, tus manos aprenden **quién va junto a quién**. Es más fácil que memorizar una lista.
 :v 🤝 colindar = tener frontera con; 🧩 entidad = cada una de las 32 partes de México; 🏞️ límite natural = frontera que sigue un río o una sierra; 🗺️ territorio = la tierra que le toca a un lugar
@@ -48,6 +51,9 @@ Un mapa no solo sirve para llegar. Sirve para **pensar**.
 Arriba de ti, a 20 000 kilómetros, dan vueltas unos **30 satélites**. Cada uno grita la hora todo el tiempo.
 >flujo 🛰️ Cuatro satélites mandan la hora|📱 Tu celular mide cuánto tardó cada mensaje|📏 Calcula a qué distancia está cada uno|📍 Donde se cruzan las distancias… ¡ahí estás!
 Se llama **GPS**. Se equivoca por unos cuantos metros nada más.
++m Del paisaje al croquis
+Sube la barra hasta que las casas se vuelvan cuadros. Luego contesta **solo** con el plano.
+>sim tres plano
 +h Croquis con pasos
 >prueba 📄 papel, ✏️ lápiz, 👟 tus pies, 🧑 un adulto|Escoge un destino cerca de tu casa.|Camina con un adulto y cuenta los **pasos** de cada cuadra.|Dibuja: 1 cm por cada 50 pasos.|Marca tres cosas fáciles de ver y el norte.|Dáselo a alguien que no conozca el lugar.||¿Llegó sin preguntarte?||Si se perdió, tu croquis tiene un **hueco**. Pregúntale dónde dudó y agrégalo ahí.
 :v 🗺️ croquis = dibujo sencillo para ubicarse; ⭐ Estrella Polar = la que marca el norte; 🛰️ GPS = sistema de satélites que dice dónde estás; 🌹 rosa de los vientos = dibujo con los puntos cardinales
@@ -71,6 +77,9 @@ Los totonacas de **Papantla** cultivaban la vainilla. Los españoles se la lleva
 + El trabajo también cambia con el lugar
 >sino =Mucha agua/Poca agua|🐟 Pescan|🍌 Siembran plátano y cacao|🛶 Se mueven en lancha||🐄 Crían ganado|🌾 Siembran trigo con riego|⛏️ Sacan cobre y plata
 Ningún trabajo es más importante. El que siembra trigo en Sonora come plátano de Tabasco, y al revés. Nos **necesitamos**.
++m Un país arrugado
+Sierras, volcanes, desierto, selva y una península plana. Por eso México tiene **tantas** regiones.
+>sim tres mexico relieve
 +o No confundas «distinto» con «atrasado»
 ! Las casas de palma son de gente **atrasada**. | Una casa maya aguanta huracanes, está fresca sin ventilador y no deja basura. ¡Los arquitectos la estudian!
 ! Todos los del norte son así, todos los del sur son **asá**. | En cada lugar hay de todo. El paisaje influye, pero no te hace.
@@ -97,6 +106,9 @@ Entonces salió la **gente**. Miles de desconocidos hicieron cadenas de manos pa
 + El semáforo del volcán
 El **Popocatépetl** está despierto. Los científicos lo escuchan día y noche, como un doctor con estetoscopio, y avisan con colores:
 >tabla 🚦 Color|📢 Quiere decir|🧍 ¿Qué hago?||🟢 verde|tranquilo|vida normal||🟡 amarillo|echa humo y ceniza|estar atento; no subir||🔴 rojo|peligro|salir por la ruta marcada
++m Lo que decide un edificio
+No es solo la magnitud: cuenta el **suelo** y cómo está construido. Compruébalo.
+>sim tres sismo
 +o Rumores que asustan
 ! Va a temblar el **martes** a las 3. | Nadie en el mundo puede saber el día y la hora. Si te llega ese mensaje, es **falso**. No lo reenvíes.
 ! La alerta es para salir **corriendo** siempre. | Sal si estás cerca de la puerta y en planta baja. Si no, ve a la zona segura.
@@ -188,6 +200,9 @@ Una pirámide ya no se usa. Pero una catedral de cuatrocientos años sigue **viv
 ? La receta del mole de tu abuela | **Inmaterial**. ¡Apúntala!
 ? Las cabezas olmecas | **Arqueológico**.
 ? El arrecife de Cozumel | **Natural**.
++m Fe labrada en piedra
+Patrimonio cultural y de fe al mismo tiempo. La **Catedral** de México tiene de los dos.
+>sim tres catedral
 +h El tesoro que nadie ha apuntado
 >prueba 🎤 el celular de un adulto para grabar, 📓 libreta, 👵 la persona más grande de tu familia|Pídele que te cuente o te enseñe **una** cosa que ya casi nadie sabe: un guiso, un juego, una oración, un dicho.|Grábala o escríbela paso a paso.|Hazla tú con ella.|Guárdala donde tus hijos la encuentren.||Acabas de **salvar** un pedacito de patrimonio.||Los edificios se arreglan con piedra. Lo inmaterial solo vive si alguien lo **repite**.
 :v 🏛️ patrimonio = lo valioso que heredamos entre todos; 💃 inmaterial = que no se puede tocar; 🏺 arqueológico = de los pueblos antiguos; 🖌️ restaurar = arreglar sin cambiar lo original
@@ -242,6 +257,9 @@ Sí. El Catecismo lo enseña dentro del **cuarto** mandamiento: «Honra a tu pad
 ? Gana la selección. | ¡Festejar! Pero sin romper nada.
 ? Un amigo de otro país habla diferente. | Preguntarle cómo se dice y **enseñarle** cómo decimos aquí.
 ? Encuentro una bandera en la basura. | Recogerla con respeto.
++m Un símbolo que nos junta
+La bandera no es solo tela. Mira de dónde vienen sus **colores**.
+>sim tres bandera
 +h El árbol de mi patria
 >prueba 📄 cartulina, 🖍️ colores|Dibuja un árbol grande.|En las **raíces** escribe lo que tu patria te dio.|En el **tronco**, tu nombre y el de tu familia.|En las **ramas**, lo que tú le vas a dar: estudiar, no tirar basura, ayudar.|Cuélgalo antes del 24 de febrero.||¿Tienes más raíces que ramas?||Es normal: tienes pocos años. La vida es para que las **ramas** crezcan.
 :v 👥 nación = gente que comparte historia y cultura; ❤️ patria = la tierra que amamos como nuestra; 🏛️ Estado = la nación organizada con leyes y gobierno; 🚩 izar = subir la bandera por el asta
@@ -273,6 +291,9 @@ Está en la **Biblia**, en el libro del Éxodo. ¡Moisés inventó la organizaci
 +m De África a nuestra casa
 Tardaron miles y miles de años. ¡Y todo a **pie**!
 >sim viaje primeros 2
++m Alrededor de un mamut
+Cazar juntos obligó a **organizarse**: quién vigila, quién espera, quién reparte.
+>sim tres mamut
 +h Pinta como hace diez mil años
 >prueba 🟤 tierra de tres colores, 🪨 carbón apagado, 🥚 una yema o un poco de pegamento, 📄 cartón café, 🖌️ tus dedos|Muele la tierra hasta que quede polvo.|Mézclala con el pegamento: ya es pintura.|Pinta una **cacería**, con muchas personas y un animal enorme.|Sopla polvo alrededor de tu mano para dejar su silueta.||¿Qué quisiste contar?||En las cuevas de **Baja California Sur** hay pinturas así, más altas que una persona. No sabían escribir, pero querían decir: «Aquí estuve».
 :v 🏃 nómada = que no vive en un solo lugar; 🏡 sedentario = que vive en un lugar fijo; 👥 banda = grupo pequeño de familias; 💰 impuesto = lo que todos dan para los gastos de todos
@@ -306,6 +327,9 @@ Así se encontraron dos mundos. Fíjate en quiénes se **unieron** a Cortés:
 +m Camina por la Calzada de los Muertos
 Compara la ciudad de **hoy** con la de hace mil quinientos años.
 >sim tres teotihuacan
++m La cultura madre
+Antes de Teotihuacan y de los mayas estuvieron los **olmecas**. Mira cómo hacían sus cabezas.
+>sim tres olmeca
 +h Tus dos ruedas
 >prueba 📄 cartulina, ✂️ tijeras, 📎 dos broches, 🖍️ colores|Haz una rueda de **8** espacios y otra de **6**.|Ponle un color al espacio número 1 de cada una.|Colócalas tocándose, con los dos números 1 juntos.|Gíralas un espacio cada vez y cuenta.||¿Cuántos pasos para que los dos «1» se junten otra vez?||**24**. Es el primer número que está en las dos tablas, la del 8 y la del 6. ¡Los mayas y los mexicas hacían esa cuenta con 365 y 260!
 :v 🌎 Mesoamérica = región de los grandes pueblos del maíz; 🏜️ Aridoamérica = la región seca del norte; 📅 Fuego Nuevo = fiesta de cada 52 años; 🌋 volumen = todo el espacio que ocupa algo
@@ -405,6 +429,9 @@ En las cruces de atrio no está el cuerpo de Jesús. Están las pistas. ¿Qué s
 +m Los Doce, a pie
 Descalzos y pobres. ¿Qué palabra repetía la gente al verlos?
 >sim viaje frailes
++m Un convento por dentro
+Arquitectura de Europa, manos **indígenas**. A esa mezcla la llaman arte tequitqui.
+>sim tres mision
 +h Tu mini retablo
 >prueba 📦 una caja de cerillos o de zapatos, 🟡 papel dorado o pintura, 🍝 pasta de sopa, 🧴 pegamento, 🖼️ una estampita|Pega la pasta de sopa en la orilla, como adornos.|Píntalo todo de dorado.|Haz dos columnas con espagueti trenzado o papel torcido.|Pon tu estampita en el centro.||¿Verdad que un pedazo de sopa ya parece **oro**?||Ese es el secreto del barroco: con paciencia, lo humilde se vuelve precioso. Ponlo donde rece tu familia.
 :v ✨ barroco = estilo lleno de adornos y movimiento; 🖼️ retablo = pared tallada y dorada detrás del altar; 📖 evangelizar = anunciar a Jesús; ⛪ atrio = patio grande frente al templo
@@ -434,6 +461,9 @@ Al pasar por el santuario de **Atotonilco**, Hidalgo tomó una imagen de la Virg
 ? Napoleón invade España. | **Causa**.
 ? Nace el Imperio Mexicano, en 1821. | **Consecuencia**.
 ? Los criollos no pueden ser virreyes. | **Causa**.
++m Cuando se acabó el tiempo
+Descubrieron la conspiración y hubo que **adelantar** todo. Así empezó.
+>sim tres campana
 +o No era tan sencillo
 ! Todos los españoles eran **malos** y todos los de aquí, buenos. | Hubo españoles insurgentes, como Xavier Mina, y mexicanos que pelearon por el rey.
 ! Fue una guerra **bonita**. | Hubo matanzas de los dos lados. Antes de morir, a Hidalgo le dolía tanta sangre.
@@ -476,6 +506,9 @@ La Iglesia enseña que la violencia es lo **último**, cuando ya se intentó tod
 ? ¿Quién fue **Carmen Serdán**? | Con sus hermanos escondía armas en su casa de Puebla. La policía los descubrió el 18 de noviembre: ahí se dispararon los primeros tiros.
 ? ¿Quién fue **Petra Herrera**? | Se vistió de hombre para pelear. Cuando vieron que era la mejor, se quitó el sombrero y mostró sus trenzas. Llegó a coronela.
 ? ¿Quién fue **Hermila Galindo**? | Pidió que las mujeres votaran. Se logró hasta **1953**.
++m Vías, vapor y balazos
+El ferrocarril decidió batallas: quien tenía el **tren**, llegaba primero.
+>sim tres locomotora
 +h El periódico del 21 de noviembre
 >prueba 📰 una hoja grande, ✏️ lápiz, 🖍️ colores|Imagina que es el 21 de noviembre de 1910. Ponle nombre a tu **periódico**.|Escribe el titular en letras grandes.|Cuenta la noticia: qué, quién, cuándo, dónde y por qué.|Entrevista a dos personas que piensen **distinto**: un hacendado y un peón.|Dibuja la «foto».||¿A cuál le diste más espacio?||Un buen periodista escucha a **los dos**, aunque uno le caiga mejor. Un buen historiador, también.
 :v 🗳️ sufragio = voto; 🔁 reelección = volver a ser elegido; 🌾 peón = trabajador de una hacienda; 📜 Constitución = la ley más importante de un país

@@ -17,6 +17,9 @@ De tu familia recibiste más que un apellido: te dieron la vida, el nombre, el i
 + Cuando alguien falta
 A veces alguien de la familia ya murió o vive lejos. Duele, y está bien llorar. Podemos rezar por él, ver sus fotos y contar sus historias. El amor no se acaba.
 >dialogo s.triste: Extraño a mi abuelito.|ma: Yo también. ¿Rezamos por él? Desde el cielo él también pide por nosotros.|s: Sí. Y luego me cuentas de cuando te enseñó a andar en bici.
++m La casa por dentro
+Cada cuarto sirve para algo, y en todos se **quiere** a alguien. ¿Dónde se junta más tu familia?
+>sim tres house rooms es
 +h Entrevista a tu abuelito o abuelita
 >prueba 📓 cuaderno, ✏️ lápiz|Pregúntale: ¿cómo se llamaban tus papás?, ¿dónde naciste?, ¿a qué jugabas?|Escribe o dibuja sus respuestas.|Haz el árbol de tu familia con lo que aprendiste.||Descubres nombres e historias que no conocías.||Nadie sabe tanto de tu familia como tus abuelos. Lo que ellos cuentan es historia de verdad.
 :v 🌳 árbol genealógico = dibujo de toda mi familia, desde los abuelos; 👨‍👩‍👧 parientes = personas de la misma familia; 🏷️ apellido = la parte del nombre que me da mi familia
@@ -38,6 +41,9 @@ Una **línea del tiempo** es un camino donde pones lo que ha pasado en tu vida, 
 Tú no te acuerdas de cuando naciste. ¿Cómo sabes que fue verdad? Porque quedaron **huellas**: son las pruebas que usa un historiador.
 >tarjetas 📷 Fotos|📄 Acta de nacimiento|👶 Tu ropita de bebé|🗣️ Lo que cuentan tus papás|⛪ Tu fe de bautismo|🎁 Un juguete viejo
 La **historia** es eso mismo, pero de todo un pueblo.
++m Un día completo
+Gira las manecillas. Lo que ya hiciste es **antes**; lo que falta, **después**.
+>sim tres reloj dia
 +h Tu caja de recuerdos
 >prueba 📦 una caja de zapatos, 📷 una foto, 🖍️ colores|Decora la caja con tu nombre.|Guarda algo de cuando eras bebé, un dibujo de hoy y una carta para ti cuando seas grande.|Escribe la fecha en la tapa y guárdala.||Dentro de unos años la abres y te sorprendes.||Las cosas guardan la memoria. Así los museos guardan la historia de México.
 :v ⏪ pasado = lo que ya ocurrió; 📍 presente = lo que está ocurriendo; ⏩ futuro = lo que va a ocurrir; 📜 historia = lo que sabemos de las personas que vivieron antes
@@ -56,6 +62,9 @@ Las cosas cambian porque alguien tiene un problema y busca una solución. A eso 
 =3
 + El teléfono a través del tiempo
 >tiempo Hace 150 años 📜 Se mandaban cartas: tardaban días o semanas|Hace 100 años ☎️ Teléfono de pared: solo unas casas tenían|Hace 50 años 📞 Teléfono de disco: conectado con un cable|Hace 30 años 📱 Primeros celulares: grandes como un ladrillo|Hoy 📲 Celular con cámara e internet: cabe en la bolsa
++m Diez días o una hora
+De México a Veracruz, **antes** y **ahora**. Haz que salgan todos juntos y ve quién llega.
+>sim tres viaje3d
 +h El museo de mi casa
 >prueba 🏺 tres objetos viejos de tu casa, 📄 papelitos, ✏️ lápiz|Pide permiso y junta cosas antiguas: una foto, una plancha vieja, un radio.|Haz un letrero para cada una: qué es, de quién era y para qué servía.|Invita a tu familia a la visita guiada.||Tu familia empieza a contar historias que no sabías.||Los objetos antiguos despiertan recuerdos. Para eso existen los museos.
 :v 💡 inventar = crear algo nuevo para resolver un problema; 🏺 antiguo = de hace mucho tiempo; 🔥 fogón = lugar donde se cocina con leña
@@ -95,6 +104,9 @@ Antes casi no había juguetes de plástico. Los hacían los **artesanos** o los 
 Jugar no es perder el tiempo. Jugando aprendes cosas muy importantes:
 >mapa =🎲 Jugando aprendo a…|⏳ Esperar mi turno|📏 Respetar las reglas|🤝 Hacer amigos|🙂 Saber perder: y felicitar al que ganó
 >dialogo t.triste: ¡Perdí otra vez! Ya no juego.|pa: Perder también es parte del juego. ¿Te divertiste?|t: Pues… sí.|pa: ¡Entonces ganaste algo! Mañana jugamos la revancha.
++m A girar
+Un trompo de madera no usa pilas y ha durado **miles** de años. Lánzalo.
+>sim tres trompo
 +h Haz un balero
 >prueba 🥤 un vaso de plástico, 🧵 un cordón, 📄 papel aluminio, ✏️ un palito|Haz una bolita con el aluminio y amárrala a una punta del cordón.|Amarra la otra punta al vaso, por un hoyito en el fondo.|Lanza la bolita hacia arriba y atrápala con el vaso.||Al principio fallas mucho; luego la atrapas casi siempre.||Tus ojos y tu mano aprenden a trabajar juntos. Entre más practicas, mejor lo hacen.
 :v 🪀 tradicional = que se pasa de los abuelos a los nietos; 🧑‍🎨 artesano = persona que hace cosas bonitas a mano; 🎲 regla = lo que todos acuerdan para jugar parejo
@@ -138,6 +150,10 @@ Tu cuerpo tiene dos lados. Con la mano **derecha** haces la Señal de la Cruz. L
 + Sigue el camino
 Para llegar a un lugar das instrucciones en orden:
 >flujo 🏠 Sal de tu casa|⬆️ Camina derecho dos cuadras|➡️ Da vuelta a la derecha: en la farmacia|⛪ La iglesia está enfrente del parque
++m Juega con el gato
+Se sube, se mete, se esconde. Di **dónde está** antes de que te lo diga la voz.
+>sim tres donde
+La derecha y la izquierda cambian si te volteas. Arriba y abajo, no.
 +h El tesoro escondido
 >prueba 🎁 un dulce o juguete, 📄 papel, ✏️ lápiz|Esconde el tesoro en tu casa.|Escribe o dibuja tres pistas con: arriba, abajo, detrás, junto a, derecha.|Dáselas a alguien para que lo busque.||Si las pistas son claras, lo encuentra rápido.||Con las palabras correctas, la otra persona puede ver en su mente el lugar.
 :v 📍 ubicar = decir dónde está algo; ↔️ enfrente = al otro lado, cara a cara; 🧭 dirección = hacia dónde hay que ir
@@ -159,6 +175,9 @@ Desde arriba no se ven las paredes: solo el **techo**. Por eso una casa es un cu
 En un croquis usamos **símbolos**: dibujitos sencillos que quieren decir algo.
 >pares ✝️ Cruz=⛪ iglesia|🌳 Árbol=🏞️ parque|➕ Cruz roja=🏥 hospital|📖 Libro=🏫 escuela
 ? ¿Qué hago si me pierdo? | Me quedo donde estoy. Busco a un policía, a una mamá con niños o a alguien que atienda una tienda, y le digo mi nombre completo y el teléfono de mis papás. ¡Apréndetelo de memoria!
++m Un paseo por el pueblo
+Toca cada lugar. ¿Cuáles hay en **tu** comunidad?
+>sim tres town es
 :v 🏘️ comunidad = personas que viven en un mismo lugar y se ayudan; 🗺️ croquis = dibujo sencillo de un lugar visto desde arriba; 🔣 símbolo = dibujito que quiere decir algo
 #h11
 =1
@@ -199,6 +218,9 @@ Mientras duermes, hay personas despiertas cuidándote. ¡Reza por ellas!
 + San José, el carpintero
 Jesús también trabajó con sus manos. Aprendió el oficio de carpintero con san José. Por eso ningún trabajo honrado es menos que otro.
 ! Un doctor vale más que un barrendero. | Los dos valen lo mismo. Sin el barrendero, la calle estaría sucia y nos enfermaríamos todos.
++m ¿Y si un día no van?
+Quita la luz, el agua o el camión de la basura. Así se entiende cuánto hace **cada** trabajador.
+>sim tres servicios
 :v 🔨 oficio = trabajo que se aprende practicando; 🥖 bienes = cosas que se fabrican o se siembran; 🤝 servicio = trabajo que ayuda a los demás
 #h16
 =1
@@ -218,6 +240,9 @@ A veces cambia la **naturaleza**: un río crece, un volcán hace erupción. A ve
 + Cuidar mientras construimos
 Necesitamos casas y escuelas, pero también árboles y ríos limpios. Hay que construir **sin destruir**.
 >antes Sin cuidar: 🪵 Cortar todos los árboles|🌊 Echar basura al río || Cuidando: 🌳 Dejar parques y sembrar|💧 Limpiar el agua
++m Mil años en cuatro pasos
+El río y los cerros siempre estuvieron. Lo demás lo **construyó** la gente.
+>sim tres paisaje
 :v 🏞️ paisaje = todo lo que se ve en un lugar; ⛰️ natural = que no lo hicieron las personas; 🏗️ construido = que lo hicieron las personas
 #h17
 =1
@@ -235,6 +260,9 @@ En muchos pueblos de México, un día todos los vecinos se juntan a trabajar gra
 Es una tradición muy antigua, de los pueblos indígenas.
 + Lo que sí puedo hacer yo
 >lista 🗑️ Guardo mi basura: hasta encontrar un bote|💧 Aviso si hay una fuga|🐕 Recojo lo de mi perro|👋 Saludo a los vecinos|👵 Ayudo a una persona mayor a cruzar
++m Una calle limpia
+Cuidar la comunidad empieza por algo así de sencillo: que cada cosa caiga en su **bote**.
+>sim tres basura
 +h Mi buena obra de la semana
 >prueba 🧤 guantes, 🛍️ una bolsa|Con tu familia, elige un lugar cercano: la banqueta, un jardín, la entrada de la capilla.|Recojan la basura con guantes durante quince minutos.|Laven sus manos al terminar.||El lugar se ve distinto, ¡y a lo mejor alguien más se anima!||El ejemplo contagia. Es más fácil cuidar un lugar limpio que uno sucio.
 :v 🏛️ público = que es de todos; 🤝 tequio = trabajo gratis de los vecinos por su comunidad; 🌟 ejemplo = lo que haces y otros pueden imitar
@@ -259,6 +287,9 @@ Hay tres cosas que representan a todo el país. Se llaman **símbolos patrios** 
 +m ¿Dónde está México en el mundo?
 Gira el globo con tu dedo. México está pintado de **rojo**.
 >sim globo
++m Las 32 piezas
+Levanta el estado donde vives. Luego busca el de tus **abuelos**.
+>sim tres mexico
 :v 🗺️ entidad = cada uno de los 32 pedazos de México; ⭐ capital = la ciudad donde está el gobierno; 🇲🇽 símbolos patrios = bandera, escudo e himno
 #h7
 =1
@@ -301,6 +332,9 @@ La guerra fue muy triste y muchos murieron. Por eso debemos arreglar los problem
 +p ¿Para qué recordamos lo que pasó hace tanto?
 >dialogo t.duda: ¿Y a mí qué me importa lo que pasó hace 200 años?|mt: ¿Te gusta poder estudiar, viajar y decir lo que piensas?|t: ¡Sí!|mt: Pues alguien luchó para que tú pudieras. Recordar es dar las gracias, y también aprender a no repetir los errores.
 ! La Independencia y la Revolución fueron lo mismo. | Fueron distintas: la **Independencia** empezó en 1810, para dejar de depender de España. La **Revolución** empezó en 1910, para tener justicia dentro de México.
++m La campana que despertó a un país
+Tócala tú. Eso hizo el cura **Hidalgo** aquella madrugada.
+>sim tres campana
 :v 🔔 independencia = no depender de otro país; ⚖️ justicia = dar a cada quien lo que le toca; 🎖️ héroe = persona valiente que ayuda a los demás
 #h9
 =1
@@ -321,6 +355,9 @@ Los frailes la usaban para enseñar la fe. ¡La próxima vez que le pegues, acu�
 Las tradiciones son como una **cadena**: tus bisabuelos se las pasaron a tus abuelos, ellos a tus papás y tus papás a ti. Si alguien la suelta, se pierde.
 >flujo 👵 Bisabuelos|👴 Abuelos|👩 Papás|🧒 ¡Tú!
 ? ¿Es lo mismo Día de Muertos que Halloween? | No. Halloween viene de otro país y juega a dar miedo. En Día de Muertos recordamos con amor a nuestros difuntos y rezamos por ellos.
++m Siete picos y un palo
+Los misioneros usaban la piñata para **explicar**. Cada pico es un pecado. ¡Dale!
+>sim tres pinata
 :v 💀 ofrenda = mesa adornada para recordar a los difuntos; 🌼 cempasúchil = flor anaranjada de Día de Muertos; 🪅 posada = fiesta que recuerda a María y José buscando dónde quedarse
 #h18
 =1
@@ -382,6 +419,10 @@ El cuerpo muere, pero el **alma** no. Va al encuentro de Dios, que la ama muchí
 Los santos no nacieron perfectos. Fueron niños que jugaban, se enojaban y pedían perdón. Se hicieron santos **amando mucho** en cosas pequeñas.
 >pares 🎨 San Juan Pablo II=⚽ era portero de futbol|🌹 Santa Teresita=🙂 sonreía a quien le caía mal|💻 San Carlo Acutis=🖥️ usaba la computadora para hablar de Jesús
 ! El Día de Muertos es para asustarse. | Es para **recordar con cariño** y rezar. No hay nada que temer: Jesús venció a la muerte.
++m Un altar con sentido
+La cruz va primero. Lo demás **acompaña** nuestra oración por los que ya murieron.
+>sim tres ofrenda
+¿De quién te acuerdas? Pregunta en tu casa y ponle nombre a una vela.
 :v 😇 santo = persona que ya está en el cielo con Dios; 🕯️ difunto = persona que ya murió; 💀 cempasúchil = flor de color naranja que adorna la ofrenda; ✨ alma = lo que hay en ti que vive para siempre
 #h10
 =1

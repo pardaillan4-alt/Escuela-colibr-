@@ -71,6 +71,9 @@ Porque la alarma del cerebro le quita el micrófono a la parte que razona. Es ú
 ! ¡Eres un tramposo! | No me gustó cómo quedó el juego. ¿Repasamos las reglas?
 +c El santo que nació enojón
 **San Francisco de Sales** tenía un carácter de cerillo. Él mismo contaba que tardó **veinte años** en aprender a hablar con dulzura. Cuentan que, debajo de su escritorio, la madera estaba **rasguñada**: de ahí se agarraba para no gritar. Terminó siendo tan amable que hasta sus enemigos querían platicar con él. Decía: «Se cazan más moscas con una cucharada de **miel** que con cien barriles de vinagre».
++m Primero, ponerle nombre
+Con seis palabras no alcanza para lo que sientes, pero es un buen **comienzo**.
+>sim tres verbos emo angry,sad,scared,tired,excited,calm
 +h El frasco del remolino
 >prueba 🫙 frasco con tapa, 💧 agua tibia, ✨ diamantina, 🧴 pegamento transparente|Llena el frasco con agua y dos cucharadas de pegamento. Agrega diamantina. Cierra muy bien.|Agítalo: así está tu cabeza cuando te enojas. ¿Se ve al otro lado?|Ponlo en la mesa y respira hasta que **todo** se asiente.|Guárdalo donde lo vea la familia.||¿Cuánto tardó en aclararse?||Uno o dos minutos: lo mismo que tu enojo. La diamantina no **desapareció**; se asentó. Ahora sí se puede ver a la otra persona a través del vidrio.
 :v 💬 emoción = lo que sientes ante algo que pasa; 🌋 autorregulación = calmarte tú mismo; 😤 frustración = cuando algo no sale como querías; 👂🏽 empatía = ponerse en el lugar del otro
@@ -344,6 +347,9 @@ Los cardenales se encierran con llave: _cum clave_, de ahí **cónclave**. Escri
 +p ¿La mayoría siempre tiene razón?
 No. Treinta niños pueden votar que dos más dos son cinco, y siguen siendo **cuatro**. La mayoría decide quién gobierna, no qué es verdad ni quién vale más. Una vez, una multitud votó a gritos: «¡Suelten a **Barrabás**!».
 Por eso hay leyes que cuidan a los pocos de los muchos.
++m La urna transparente
+¿Por qué es de plástico **claro**? Para que todos vean que empezó vacía.
+>sim tres urna
 +h Elecciones en casa
 >prueba 📦 una caja con ranura, 📄 papelitos, 🖊️ crayón, 👨‍👩‍👧‍👦 familia y vecinos|Cargo: «encargado de los **domingos**» por un mes. Dos candidatos.|Un minuto de campaña cada uno. Se vale prometer; no se vale **atacar**.|Voto secreto detrás de una cortina. Cuenten frente a todos y firmen el acta.|A la semana: ¿cumplió lo que prometió?||¿Qué hizo el que perdió?||Eso es lo más difícil de la democracia: **perder** bien. Felicitar, ayudar y vigilar. Un país se rompe más veces por malos perdedores que por malos ganadores.
 :v 🗳️ democracia = gobierno donde el pueblo elige; 🤫 sufragio = voto; 🔢 mayoría = más de la mitad; 📢 rendir cuentas = explicar lo que hiciste con lo que te confiaron
@@ -371,6 +377,9 @@ Un día le preguntaron a **Pedro** si su maestro pagaba el impuesto del Templo. 
 >clasifica =💚 Lo cuida/💸 Nos cuesta a todos|Rayar el camión=2|Avisar que hay una fuga=1|Llevarse el foco del parque=2|Regresar el libro a la biblioteca=1|Tirar basura en la coladera=2|Pagar aunque nadie me vigile=1
 +p ¿Y si se lo roban?
 Robar dinero público es quitarle la medicina a un niño que ni conoces. Es pecado **grave** y delito. ¿Qué se hace? No dejar de pagar: **vigilar**. Cualquier persona puede preguntarle al gobierno, gratis, en qué gastó. Se llama derecho a la información.
++m A dónde van los impuestos
+Cada vez que compras algo pagas un poco. Mira qué se **sostiene** con eso.
+>sim tres servicios
 +h El caso de los tickets
 >prueba 🧾 diez tickets, 🧮 calculadora, 📝 papel, 👩🏽 mamá o papá|Junta los tickets de una semana.|Busca el renglón «IVA» en cada uno.|Súmalos.|Multiplica por 52 semanas.||¿Cuánto aporta tu familia al año, solo de IVA?||¡Miles de pesos! Ya lo sabes: cuando alguien diga «al cabo que es del gobierno», puedes contestar con tu **número** exacto.
 :v 🧾 IVA = impuesto que se paga al comprar; 🏛️ servicio público = lo que se hace con el dinero de todos; 📊 presupuesto = plan de en qué se gasta; 🔍 transparencia = dejar que todos vean las cuentas
@@ -394,6 +403,9 @@ Alemania, 2007. A **Félix Finkbeiner**, de **nueve** años, le dejaron una tare
 Había cinco mil personas con hambre. Un **niño** traía cinco panes y dos peces. Andrés dijo lo que decimos todos: «¿Qué es eso para tanta gente?». Era poquísimo. Jesús lo tomó… y **alcanzó**. A Dios no le hace falta que traigas mucho. Le hace falta que lo sueltes.
 +m Nadie me hizo caso
 >decide 🙋🏽 Propusiste separar la basura en tu edificio. En la junta, los adultos siguieron platicando de otra cosa.|-😤 ¡Nunca me escuchan! No vuelvo a decir nada = Entonces **ganó** la basura.|+📊 La próxima llevo fotos, números y dos bolsas de muestra = Con pruebas en la mano, hasta el más serio **voltea**.|🌱 Empiezo yo solo en mi piso = Excelente. Lo que se ve funcionar se contagia.
++m Cinco acciones concretas
+Participar también es esto: ver una fuga y **no** seguirte de largo.
+>sim tres fuga
 +h Un sábado, un cambio
 >prueba 📋 el plan de seis casillas, 👥 tres amigos, 📷 cámara, 📅 un sábado|Escojan **un** problema chico: una banca rota, una pared rayada, un vecino solo.|Llenen las seis casillas.|Foto de **antes**. Háganlo. Foto de **después**.|Al mes, regresen a ver.||¿Seguía bien al mes?||Si se echó a perder, faltó la casilla **quién lo cuida**. Cambiar las cosas toma un sábado. Mantenerlas toma muchos lunes. Los que cambian el mundo son los de los lunes.
 :v 🙋🏽 participar = tomar parte, no solo mirar; 📋 plan de acción = pasos para resolver algo; 📊 evaluar = medir si funcionó; 🏘️ comunidad = los que comparten un lugar
@@ -422,6 +434,9 @@ Son criaturas de Dios: les debemos **aprecio**. No valen lo mismo que una person
 +p ¿De quién es la culpa: del que tira o del que vende?
 De los dos… y también del que no pone botes. San Juan Pablo II lo llamó **conversión ecológica**: cambiar por dentro para vivir con menos y agradecer más.
 >flujo 🙅🏽 **Rechazo** lo que no necesito|📉 Reduzco|🔁 Reúso|🛠️ Reparo|♻️ Y al final, reciclo
++m Todo está conectado
+El papa Francisco lo escribió en _Laudato si’_: en la creación **nada** está suelto. Quita uno y lo verás.
+>sim tres cadena
 +h Una semana en una bolsa
 >prueba 🛍️ tres bolsas, ⚖️ una báscula, 🧤 guantes, 📅 siete días|Separa **toda** la basura de tu casa: orgánica, reciclable y lo demás.|Pésala cada día y anota.|Al séptimo, ponlas juntas y míralas.|Escojan **una** cosa que pueden dejar de tirar.||¿Cuál pesó más?||Casi siempre la orgánica: ¡comida! Esa ni siquiera es basura: es **tierra** que todavía no lo sabe. Con una composta, tu bolsa baja a la mitad.
 :v 🍌 orgánico = que viene de un ser vivo y se pudre; 🌱 composta = tierra buena hecha de restos; 💧 agua virtual = la que se usó para hacer algo; 🌍 casa común = el planeta que compartimos

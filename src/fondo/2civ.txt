@@ -45,6 +45,9 @@ Beto le tiró la torre a Lucía. ¿Qué hace Lucía?
 + Con Jesús también se habla de esto
 Jesús también se puso triste, se enojó y lloró. Puedes contarle **todo** lo que sientes.
 >cita Echen en Él todas sus preocupaciones, porque Él cuida de ustedes | 1 Pedro 5, 7
++m Emociones que aprietan
+Enojo, tristeza, miedo, cansancio. ¿Qué hace el **cuerpo** con cada una?
+>sim tres verbos emo angry,sad,scared,tired,calm
 +h El frasco de la calma
 >prueba 🫙 un frasco con tapa, 💧 agua tibia, ✨ brillantina, 🧴 un chorrito de pegamento transparente|Echa el agua, el pegamento y la brillantina.|Pide que cierren muy bien la tapa.|Cuando estés enojado, agítalo.|Míralo sin hablar hasta que todo baje al fondo.||Cuando la brillantina ya bajó, tú también estás más tranquilo.||La brillantina revuelta es como tu mente enojada: solo necesita **un ratito quieta** para ver claro.
 :v 😊 emoción = lo que siento por dentro; 🌬️ autorregularse = calmarse y escoger qué hacer; 🚦 semáforo = alto, pienso, actúo; 😔 arrepentirse = sentir dolor por lo que hice mal
@@ -181,6 +184,9 @@ No. La lástima ve de **arriba** hacia abajo. La amistad ve de **frente**. Hay p
 + Santa Lupita y los enfermos
 **Santa María Guadalupe García Zavala**, la «Madre Lupita», de Jalisco, cuidaba a los enfermos de rodillas en el suelo, para verlos a los ojos. Los trataba como si fueran Jesús.
 >escena consultorio|re@34"¿Cómo amaneció, don José?"|ao.sentado@66
++m ¿Quién le puso el escalón?
+A Diego no lo detiene su silla: lo detiene un **escalón**. Arregla la entrada.
+>sim tres rampa
 +h Un día con otros sentidos
 >prueba 🙈 una venda, 🥄 cosas de tu casa|Con los ojos vendados, trata de servirte un vaso de agua, con ayuda.|Reconoce tres objetos con las manos.|Quítate la venda y platica: ¿qué fue lo más difícil?, ¿qué te ayudó?||Te diste cuenta de sonidos y texturas que nunca notas.||Ponerte en el lugar de otro te enseña a ayudar **bien**.
 :v ♿ discapacidad = dificultad para ver, oír, moverse o aprender; 🤝 incluir = hacer que todos participen; 🚧 barrera = lo que impide el paso; 🤟 lengua de señas = idioma que se habla con las manos
@@ -248,6 +254,9 @@ Se respeta lo que decidió la mayoría. Pero la mayoría también debe **respeta
 Faltaba uno de los Doce. Propusieron a dos hombres buenos, **rezaron** juntos y salió elegido **Matías**.
 >flujo 🗣️ Proponen|🙏 Rezan|✅ Eligen|🤝 Todos lo aceptan
 Antes de decidir algo importante, ¡reza también tú!
++m Votar en secreto
+Once votos, tres opciones y una sola tarde. Vota y luego **cuenten** juntos.
+>sim tres urna
 +h La asamblea de mi casa
 >prueba 📝 papelitos, 📦 una caja|Propongan tres ideas para el domingo.|Cada quien dice por qué le gusta la suya, un minuto.|Voten en secreto, doblando el papelito.|Cuenten en voz alta y hagan lo que ganó.||¿Se sintió justo?||El voto es **secreto** para que nadie te presione.
 :v 🗳️ votar = escoger con un voto; 👥 mayoría = el grupo más grande; 🤝 acuerdo = lo que todos aceptan; 🗣️ asamblea = reunión para decidir juntos
@@ -270,6 +279,9 @@ Jesús dijo: «El que quiera ser el primero, que sea el **servidor** de todos».
 Junto a cada **derecho** hay un **deber**: tienes derecho a estudiar y el deber de esforzarte.
 + Los Diez Mandamientos
 Hace más de tres mil años, Dios le dio a Moisés **diez reglas** para ser felices. Muchas leyes del mundo se parecen a ellas: no matar, no robar, no mentir.
++m Cuando nadie te ve
+¿Respetas el semáforo aunque no venga nadie? La ley te **cuida** también cuando estás solo.
+>sim tres semaforo
 +h Mi casa tiene constitución
 >prueba 📜 una hoja grande, ✏️ plumones|Reúne a tu familia.|Escriban cinco reglas que **ayuden** a todos. Que empiecen con lo que **sí** se hace: «Tocamos antes de entrar».|Fírmenla todos, también los papás.|Pónganla donde se vea.||¡Es más fácil cumplir una regla que tú ayudaste a hacer!||Las leyes justas buscan el bien de **todos**, no solo de unos.
 :v ⚖️ ley = regla para todo un país; 👮 autoridad = quien cuida y guía a un grupo; ✅ derecho = lo que me corresponde; 📌 deber = lo que me toca hacer
@@ -319,6 +331,9 @@ Avanza gateando, tapa tu nariz con un trapo mojado y **no** te escondas debajo d
 +p ¿Por qué un desconocido en internet puede ser peligroso?
 Porque **no ves** quién está del otro lado. Puede decir que es un niño y ser un adulto que miente.
 >dialogo m: «Hola, tengo 8 años. ¿Me mandas tu foto?»|s.duda: Mmm… no lo conozco. Se lo voy a enseñar a mi mamá.|ma: ¡Muy bien, hija! Eso se bloquea.
++m Encuéntralos antes
+Un accidente se ve venir, si te **fijas**. Hay seis en esta cocina.
+>sim tres peligros
 +h Simulacro en casa
 >prueba ⏱️ un reloj, 🏠 toda la familia|Dibujen un plano de la casa y marquen la salida.|Escojan un punto de reunión afuera.|Griten «¡Está temblando!» y salgan sin correr, gritar ni empujar.|Tomen el tiempo.||Repítanlo hasta salir en menos de un minuto.||Cuando el cuerpo ya sabe el camino, el miedo no te detiene.
 :v ⚠️ prevenir = evitar que algo malo pase; 🚨 emergencia = algo grave que necesita ayuda rápida; 🏃 evacuar = salir de un lugar en orden; 🔒 privado = que no se comparte
@@ -344,6 +359,9 @@ Lo que pagas es el **servicio** de traerla. Pero el agua es un regalo de Dios pa
 Dios la escogió para cosas muy grandes:
 >flujo 🌍 El Espíritu volaba sobre las aguas|🌈 Noé y el diluvio|🌊 El pueblo cruza el Mar Rojo|✝️ Jesús se bautiza en el Jordán|👶 Tu Bautismo
 Cuando te persignas con agua bendita, recuerda que **eres hijo de Dios**.
++m El tinaco se vacía
+Cada gota viajó muchísimo para llegar a tu casa. **No la tires**.
+>sim tres fuga
 +h Caza la fuga
 >prueba 🥛 un vaso, ⏱️ un reloj, 🚰 una llave que gotee|Pon el vaso bajo la gota.|Mide cuánto tarda en llenarse.|Multiplica: ¿cuántos vasos serían en un día?|Avísale a un adulto para que la arregle.||Una gota por segundo puede sumar hasta **veinte litros** al día.||Lo pequeño, si no para nunca, se vuelve enorme. ¡También con las cosas buenas!
 :v 🚰 potable = agua que se puede beber; 💧 fuga = lugar por donde se escapa el agua; 🕳️ drenaje = tubos que se llevan el agua sucia; 🏞️ escasez = cuando no alcanza

@@ -19,6 +19,9 @@ Se llamaba **Miguel Fernández Félix**. En la guerra vivió escondido, solo, en
 La primera Constitución mexicana empieza así: «En el nombre de Dios Todopoderoso, autor y supremo legislador de la sociedad».
 + Entonces, ¿ya eran libres?
 >decide 🌽 Eres un campesino indígena en 1824. Ya no hay rey. ¿Qué cambió para ti?|+📜 En la ley, soy igual que todos = Sí: se acabaron las **castas**. Es un paso enorme.|-🎉 ¡Todo! Ya soy rico = No. La tierra sigue siendo de los mismos.|🤷🏽 Nada: sigo trabajando igual = Casi. La ley cambió en un día; la vida tarda **generaciones**.
++m Un país que estrena bandera
+Entre 1821 y 1823 México cambió de **imperio** a república. Se nota en la bandera.
+>sim tres bandera
 +h El primer gabinete
 >prueba 👨‍👩‍👧 tu familia, 🫘 treinta frijoles, 🥣 seis platitos, 📄 papel|Los frijoles son **todo** el dinero de México en 1822.|Etiqueten platos: ejército, caminos, escuelas, minas, deudas, hospitales.|Cada plato necesita **diez**. Repartan.|Cada quien defiende un plato. ¿Se pusieron de acuerdo?||¿Qué plato se quedó vacío?||Hacían falta sesenta y había treinta. Así, exactamente, gobernó el primer presidente. Antes de criticar una decisión, pregunta con cuántos **frijoles** contaba.
 :v 👑 imperio = gobierno de un emperador; 📜 constitución = la ley más importante de un país; 🗳️ república = gobierno que elige la gente; 🚢 destierro = castigo de salir del país
@@ -159,6 +162,9 @@ Algunos hacían **testamento** antes de subir. Y los asaltantes, a veces, pedía
 Nadie tenía reloj. ¿Para qué? Todos oían el mismo.
 +p ¿Por qué nuestro himno habla de guerra?
 Porque se escribió en **1853**, cuando apenas habían pasado seis años de la invasión. A **Francisco González Bocanegra**, su novia lo encerró en un cuarto hasta que terminara el poema. Tardó cuatro horas y pasó las hojas por debajo de la puerta. La música es del catalán **Jaime Nunó**.
++m Viajar era una aventura
+En diligencia, cuatro días de brincos entre México y Veracruz. Compara con los **otros** transportes.
+>sim tres viaje3d
 +h Una noche de 1850
 >prueba 🕯️ velas o lámparas de mano, 🧑 un adulto, 📚 un cuento, 🎲 un juego de mesa|Al atardecer, apaguen **todas** las luces y las pantallas.|Cenen con velas (siempre con un adulto cerca).|Cada quien cuenta una historia, canta o recita algo.|A las nueve, a dormir.||¿Qué extrañaste? ¿Qué te gustó?||La noche era **larguísima**. Por eso la gente se sabía cientos de cuentos, canciones y oraciones. No era que tuvieran mejor memoria: tenían más silencio.
 :v 🎩 tertulia = reunión para platicar, leer y oír música; 🕯️ sereno = vigilante de la noche; 🔔 Ángelus = oración a la Virgen al mediodía; 🐴 posta = lugar donde se cambiaban los caballos
@@ -179,6 +185,9 @@ Septiembre de 1910: cien años de la Independencia. Hubo un mes de bailes, el **
 Díaz no quitó las leyes contra la Iglesia: simplemente no las **aplicaba**. Los obispos pudieron abrir escuelas, asilos y seminarios. En 1891 el papa **León XIII** escribió _Rerum novarum_: el obrero no es una máquina, merece un salario que alcance para su familia. En México, los católicos hicieron congresos para pedir justamente eso.
 + La balanza
 >decide ⚖️ Te toca escribir el libro de historia. ¿Qué pones de Porfirio Díaz?|-😇 Solo los trenes y los teatros = Bonito… y **falso**. ¿Y los que los construyeron?|-😈 Solo las injusticias = También mientes a medias. Los trenes sí llegaron.|+📚 Las dos cosas, con números = Eso es hacer **historia**. Que el lector piense.
++m El monstruo de hierro
+En 1876 había unos 600 kilómetros de vías; en 1910, más de **19 mil**. Conoce la máquina.
+>sim tres locomotora
 +h El museo de los dos salones
 >prueba 📦 dos cajas, 🖍️ dibujos o recortes, 🏷️ etiquetas|En una caja arma el **progreso**: tren, foco, teléfono, teatro.|En la otra, el **precio**: peón, tienda de raya, obrero niño, periodista preso.|Haz una etiqueta para cada objeto.|Invita a tu familia a ver primero una… y luego la otra.||¿Cambió su opinión?||Seguro. El que visita solo un salón sale engañado. Siempre que alguien te enseñe una maravilla, pregunta: ¿dónde está el **otro salón**?
 :v 🎩 dictadura = una persona manda sin que nadie la pueda quitar; 🐎 rurales = policía del campo en tiempos de Díaz; 🏦 inversión = dinero que se pone para producir; 🔁 reelección = volver a elegir al mismo
@@ -353,6 +362,9 @@ En **1993** le quitaron tres ceros a todo:
 +p ¿Estamos mejor o peor?
 >tabla 📊|1960|hoy||vida promedio|57 años|75 años||de cada 100 bebés, mueren…|casi 10|1||terminan la secundaria|muy pocos|la mayoría||familias que cenan juntas|casi todas|menos
 Los tres primeros los mide el gobierno. El último lo puedes **arreglar** tú.
++m Un barrio con todo
+Agua, luz, basura, salud. ¿Cuál falla más **donde tú vives**?
+>sim tres servicios
 +h Entrevista a un testigo
 >prueba 🎙️ grabadora o teléfono, 👴 alguien de más de sesenta, 📝 cinco preguntas|Pregunta: ¿qué comían?, ¿a qué jugaban?, ¿cuánto costaba un refresco?|Pídele que te cuente **un** día completo.|Pregunta: ¿qué extrañas?, ¿qué **no** extrañas nada?|Guarda la grabación con fecha.||¿Qué te sorprendió?||Los libros cuentan lo que hicieron los presidentes. Tu abuela sabe a qué **olía** la cocina. Cuando ella no esté, esa grabación valdrá más que cualquier libro.
 :v 📉 devaluación = cuando la moneda vale menos; 🤝 libre comercio = vender entre países sin impuestos de entrada; 🌐 globalización = el mundo cada vez más conectado; 🏙️ contemporáneo = de nuestro tiempo
@@ -377,6 +389,9 @@ Un solo partido había gobernado **setenta y un** años. Desde 2000 han gobernad
 Entonces lo **respetas**, lo vigilas, lo criticas con la verdad y esperas la siguiente elección. Eso es la democracia: nadie gana para siempre y nadie pierde para siempre. La Iglesia pide además **rezar** por los que gobiernan… sean del partido que sean.
 +c El puño se hereda
 Cuando tembló otra vez, **también** un 19 de septiembre, en 2017, los muchachos que salieron a cargar piedras no habían nacido en 1985. Nadie les enseñó. Pero levantaron el **puño** para pedir silencio, igual que sus papás. Un país también se hereda en los gestos.
++m 1985 y 2017, el mismo día
+Los dos sismos fueron un **19 de septiembre**. Descubre por qué el centro de la capital tiembla más.
+>sim tres sismo
 +h El simulacro del puño
 >prueba 👨‍👩‍👧 tu familia, 🔔 una alarma, ⏱️ reloj, 🧸 un «perdido»|Escondan un teléfono sonando **bajito**.|Todos hablan y buscan al mismo tiempo. Midan cuánto tardan.|Escóndanlo de nuevo. Ahora, cuando alguien levante el **puño**, silencio total.|Midan otra vez.||¿Cuánto bajó el tiempo?||Muchísimo. Para encontrar a alguien, a veces no hay que correr más, sino **callarse** todos juntos. Sirve para los derrumbes… y para las discusiones.
 :v 🕯️ represión = usar la fuerza para callar; 🦺 topo = rescatista que entra a los escombros; 🔄 alternancia = que gobierne otro partido; 🗳️ INE = institución que organiza las elecciones

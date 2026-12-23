@@ -17,6 +17,9 @@ Ese valor que nadie te puede quitar se llama **dignidad**.
 ¿Para qué te dio Dios lo que sabes hacer? No para presumir: para servir.
 >pares 🎤 Si canto bien=⛪ canto en Misa|💪 Si soy fuerte=🛍️ cargo las bolsas de mamá|➕ Si sé sumar=🤝 le explico a un compañero|😂 Si soy chistoso=😊 alegro al que está triste
 ! Soy mejor que mi hermano porque corro más. | Corro más, y él dibuja mejor. Ninguno vale más: somos distintos.
++m Nadie más tiene esta cara
+Toca cada parte y luego mírate en el espejo. Dios no hizo **otra** igual.
+>sim tres face es
 +h El frasco de lo bueno
 >prueba 🫙 un frasco, 📄 papelitos, ✏️ lápiz|Cada noche escribe algo que hiciste bien o que aprendiste.|Pide a tu familia que también escriba algo bueno que vio en ti.|Mete los papelitos al frasco. Un día que estés triste, ábrelo y léelos.||Descubres que tienes muchas cosas buenas que se te olvidan.||Nos acordamos más de los errores que de los aciertos. Escribirlos ayuda a verlos.
 :v ⭐ único = que no hay otro igual; 💎 dignidad = lo mucho que vale toda persona, siempre; 🎁 talento = algo que se te da bien y puedes hacer crecer
@@ -41,6 +44,9 @@ El enojo no llega de golpe: va subiendo. Si te das cuenta **abajo**, es fácil c
 ~4 Ayudar a otros
 >flujo 👀 Me fijo: está solo y con la cabeza agachada|🗣️ Pregunto: «¿Estás bien?»|👂 Escucho: sin reírme ni interrumpir|🤗 Acompaño: «¿Quieres jugar conmigo?»|👩 Aviso a un adulto: si es algo grave
 A veces no hace falta decir nada: basta con **sentarte a su lado**.
++m ¿Qué estoy sintiendo?
+Mira su cara y su cuerpo. Ponerle **nombre** a lo que sientes ya te ayuda.
+>sim tres verbos emo happy,sad,angry,scared,excited,calm
 +h Respira como un globo
 >prueba 🪑 una silla|Siéntate derecho y pon una mano en tu panza.|Toma aire por la nariz contando hasta cuatro: tu panza se infla como globo.|Suelta el aire por la boca contando hasta cuatro.|Repítelo cinco veces.||Sientes el cuerpo más flojito y tranquilo.||Cuando respiras despacio, tu corazón se calma y tu cerebro vuelve a pensar con claridad.
 +m Respira y cálmate
@@ -89,6 +95,9 @@ Las familias se hacen fuertes con cosas sencillas que se repiten:
 + La Sagrada Familia
 Jesús quiso nacer y crecer en una familia. María cocinaba y lavaba, José trabajaba la madera y Jesús los obedecía. Tu casa también puede parecerse a la de **Nazaret**.
 >tabla 🏡 En Nazaret|🏠 En mi casa||La mamá: María preparaba el pan|mamá nos cuida||El papá: José trabajaba la madera|papá trabaja por nosotros||Los hijos: Jesús obedecía y ayudaba|¡me toca a mí!
++m Donde vive el amor
+Una casa no es las paredes. Toca los cuartos y cuenta qué hacen **juntos** en cada uno.
+>sim tres house rooms es
 :v 👨‍👩‍👧 matrimonio = la unión para siempre de un hombre y una mujer que se aman; 🤝 ceder = dejar que el otro vaya primero; 🏡 hogar = la casa donde vive una familia que se quiere
 #v10
 =1
@@ -204,6 +213,9 @@ Todo lo que haces tiene una **consecuencia**. No es para humillarte, sino para q
 + Diez reglas para ser feliz
 Dios también nos dio reglas: los **Diez Mandamientos**. No son para fastidiarnos: son como las barandillas de un puente, para que no nos caigamos.
 >antes Los tres primeros: ❤️ Amar a Dios sobre todo|🙏 Respetar su nombre|⛪ Santificar el domingo || Los otros siete: 👨‍👩‍👧 Honrar a papá y mamá|🕊️ No hacer daño a nadie|🤲 No robar|🗣️ No mentir
++m Una regla que salva
+El semáforo no es para molestar: es para que **todos** lleguen. ¿Cuándo cruza Lucía?
+>sim tres semaforo
 :v 📋 regla = lo que se debe hacer para convivir bien; 🤝 acuerdo = regla que decidimos entre todos; ➡️ consecuencia = lo que pasa después de lo que hago
 #v13
 ~1 Compartir
@@ -262,6 +274,9 @@ Los animales no son personas, pero **sienten** dolor, hambre y miedo. Dios nos l
 + San Francisco, amigo de la creación
 San Francisco de Asís llamaba «hermano» al Sol y «hermana» al agua, porque todos tenemos al mismo **Creador**. No adoraba a la naturaleza: le daba gracias a Dios por ella.
 >escena campo|re.arriba@24=San Francisco|🐦@44,18,64|🐦@56,16,54|🐇@50,26|🐺@70,40|🌻@90,34
++m Cierra la llave
+El agua es un regalo de Dios. Encuentra las **cinco** fugas antes de que se vacíe el tinaco.
+>sim tres fuga
 :v 🌍 casa común = la Tierra, donde vivimos todos; ♻️ reciclar = hacer algo nuevo con lo que ya se usó; 🌱 creación = todo lo que Dios hizo
 #v7
 ~1 Mis datos importantes
@@ -285,6 +300,9 @@ Una **emergencia** es cuando alguien corre peligro ahora mismo.
 >sino =Sí llamo al 911/No es para el 911|🔥 Hay un incendio|🤕 Alguien no despierta|🚗 Hubo un choque||🧸 Perdí mi juguete|😠 Mi hermano me molesta|😂 Quiero hacer una broma
 >flujo 📞 Marco 9-1-1|🗣️ Digo qué pasa: «Mi abuelito se cayó y no despierta»|📍 Digo dónde estoy: calle y número|👂 No cuelgo: hago lo que me digan
 Si llamas de broma, otra persona que sí está en peligro puede quedarse sin ayuda.
++m Seis cosas que pueden lastimar
+Búscalas en la cocina. Si ves una en tu casa, no la arregles solo: **avisa**.
+>sim tres peligros
 :v 🧍 desconocido = persona que mi familia no conoce; 🚨 emergencia = cuando alguien corre peligro ahora mismo; 🛡️ adulto de confianza = mamá, papá, abuelos, maestra: quien me cuida de verdad
 #v15
 =1
@@ -323,4 +341,7 @@ Dicen que a **Francisco González Bocanegra** le daba pena participar en el conc
 >flujo 🧍 Me pongo de pie: derechito|🧢 Me quito la gorra|✋ Saludo: mano derecha en el pecho, extendida, con la palma hacia abajo|🎶 Canto con respeto: sin jugar ni platicar
 +p ¿Por qué respetamos una tela de colores?
 Porque no es solo tela: representa a **todas** las personas de México, las que vivieron antes, las que viven hoy y las que vendrán. Respetarla es respetarlas.
++m La bandera ondea
+Cámbiale el año. Desde 1810 México ha tenido **varias** banderas.
+>sim tres bandera
 :v 🇲🇽 símbolo patrio = algo que representa a todo un país; 🦅 escudo = dibujo que identifica a una nación; 🎶 himno = canción solemne de un país
