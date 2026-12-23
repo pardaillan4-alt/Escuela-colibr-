@@ -558,3 +558,11 @@ button.lh-pg svg{width:16px;height:16px}
 @media(prefers-reduced-motion:reduce){.dao>span{transition:none}}
 .gd-pista .gd-t .il{vertical-align:-6px}
 .sim-g.bicid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px;width:100%;max-width:330px;margin:0 auto}.sim-g.bicid button{min-height:54px;padding:6px 0!important;justify-content:center;width:100%}.sim-g.bicid button svg{width:32px;height:32px}
+
+/* Educación Física: posturas y rutina con el muñeco en 3D */
+.ejf{display:block;margin:0;padding:0;border:0;background:none}.ejf canvas{display:block;width:100%;height:auto;aspect-ratio:1}
+.gd-ejps .ejpg{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px}.ejp{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 8px 11px;border-radius:18px;background:linear-gradient(var(--ks),var(--card));border:2.5px solid var(--k);text-align:center}.ejp .ejf{width:min(100%,150px)}.ejp b{font-size:1.02rem;line-height:1.15;color:var(--ink)}.ejp i{font-style:normal;font-size:.95rem;line-height:1.3;color:var(--ink)}
+.routine .rlist li{padding:4px 12px 4px 6px}.routine .rlist .ejf{width:62px;height:62px;flex:none;border-radius:14px;background:var(--card);overflow:hidden}
+.rt .rt-dots{display:flex;gap:6px;justify-content:center;margin:2px 40px 8px}.rt-dots i{flex:1;max-width:44px;height:8px;border-radius:6px;background:var(--ef-s)}.rt-dots i.ya{background:var(--ef)}.rt-dots i.on{background:#ffc93c}
+.rt-esc{position:relative}.rt-esc .rt-3d{margin:0}.rt-esc .rt-time{position:absolute;top:8px;right:8px;width:92px;height:92px;margin:0;box-shadow:0 3px 10px rgba(0,0,0,.18)}.rt-esc .rt-time::before{inset:8px}.rt-esc .rt-time b{font-size:2.1rem}.rt-esc .rt-time span{font-size:.7rem;line-height:1}.rt.pre .rt-time{background:#ffc93c}.rt.pre .rt-time b{color:#9a5b00}.rt.fin .rt-time b{color:#d2383f}.rt h2{margin:10px 0 2px}.rt .note{margin:2px 0 10px}
+.rt-done .sim-t{display:none}.rt-done h2{margin:14px 0 6px}.rt h2{margin-top:14px}
