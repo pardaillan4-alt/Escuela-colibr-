@@ -22,9 +22,11 @@ let VOZTOK=0,VOZU=[],VOZVIVA=0;
    todas juntas. Se guardan las partes en VOZU para que Chrome no las borre a medio camino, y si el celular nunca avisa
    que terminó una parte, se sigue con la otra cuando ya no está hablando. */
 try{const _c=speechSynthesis.cancel.bind(speechSynthesis);speechSynthesis.cancel=function(){VOZTOK++;return _c()}}catch(e){}
-function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozElegida(pref),ps=vozPartes(t);VOZU=[];if(!ps.length)return;VOZVIVA=tok;let i=0,wd=0;
- const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length){if(VOZVIVA===tok)VOZVIVA=0;if(tok===VOZTOK)try{vozMarca("")}catch(e){}return}const f=ps[i++],u=new SpeechSynthesisUtterance(f);VOZU.push(u);
-  if(v){u.voice=v;u.lang=v.lang}else u.lang=pref==="es"?"es-MX":"en-US";u.rate=rate;u.pitch=1;
+/* Dos idiomas en la misma lectura: cada tramo con su voz. o={pitch: tono, fin: qué hacer al terminar} */
+function vozTramos(t,pref){const out=[];String(t).split(/(\u2063[^\u2064]*\u2064?)/).forEach(x=>{if(!x)return;const en=x[0]===EN0,s=x.replace(/[\u2063\u2064]/g,"");if(/[\p{L}\p{N}]/u.test(s))vozPartes(s).forEach(f=>out.push([f,en?"en":pref]))});return out}
+function vozCola(t,pref,rate,o){o=o||{};speechSynthesis.cancel();const tok=++VOZTOK,VO={},vz=p=>p in VO?VO[p]:(VO[p]=vozElegida(p)),ps=vozTramos(t,pref);VOZU=[];if(!ps.length){if(o.fin)o.fin();return}VOZVIVA=tok;let i=0,wd=0;
+ const next=()=>{clearInterval(wd);if(tok!==VOZTOK||i>=ps.length){if(VOZVIVA===tok)VOZVIVA=0;if(tok===VOZTOK){try{vozMarca("")}catch(e){}if(o.fin){const z=o.fin;o.fin=null;z()}}return}const[f,pf]=ps[i++],v=vz(pf),u=new SpeechSynthesisUtterance(f);VOZU.push(u);
+  if(v){u.voice=v;u.lang=v.lang}else u.lang=pf==="es"?"es-MX":"en-US";u.rate=pf===pref?rate:ES_IOS?.92:.84;u.pitch=o.pitch||1;
   let gone=false;const go=()=>{if(gone)return;gone=true;clearInterval(wd);if(tok===VOZTOK)setTimeout(next,40)};
   u.onend=go;u.onerror=e=>{if(e&&(e.error==="interrupted"||e.error==="canceled"))return;go()};
   const t0=Date.now();let quiet=0;
@@ -32,7 +34,9 @@ function vozCola(t,pref,rate){speechSynthesis.cancel();const tok=++VOZTOK,v=vozE
   speechSynthesis.speak(u);try{vozMarca(f)}catch(e){}};
  next()}
 say=function(t,force){if(!force&&!S.voice)return;try{vozCola(clean(t),"es",ES_IOS?1:.92)}catch(e){}};
-if(typeof sayEn==="function")sayEn=function(t){try{vozCola(t,"en",ES_IOS?.9:.8)}catch(e){}};
+if(typeof sayEn==="function")sayEn=function(t,o){try{vozCola(t,"en",o&&o.rate||(ES_IOS?.9:.8),o)}catch(e){}};
+/* lo que está en inglés no pasa por los arreglos del español (guiones, signos de cuentas…) */
+{const _cl=clean;clean=function(t){t=strip(t);if(t.indexOf(EN0)<0)return _cl(t);return t.split(/(\u2063[^\u2064]*\u2064)/).map(x=>x[0]===EN0?x:" "+_cl(x)+" ").join("").replace(/ {2,}/g," ").trim()}}
 /* ajuste en la Zona de papás */
 function vozPanel(){try{loadVoices()}catch(e){}const vs=vocesDe("es"),cur=vozElegida("es");
  return`<section class="panel"><h2>🗣️ Voz de la app</h2>${vs.length?`<label class="voz-l">Voz en español: <select id="optvozname"><option value="">Automática (la más natural${cur?": "+esc(cur.name):""})</option>${vs.map(v=>`<option value="${esc(vozId(v))}"${S.voiceName===vozId(v)||S.voiceName===v.name&&!vs.some(w=>vozId(w)===S.voiceName)&&vs.find(w=>w.name===v.name)===v?" selected":""}>${esc(v.name)} · ${esc(v.lang)}${vozCalidad(v)}</option>`).join("")}</select></label><p class="note">Este dispositivo le da a la app ${vs.length} ${vs.length===1?"voz":"voces"} en español. ${ES_IOS?"En iPad y iPhone, Apple solo deja que las páginas web usen algunas voces: las de Siri nunca aparecen, y si abriste la escuelita desde el icono de la pantalla de inicio pueden salir menos que en Safari.":""}</p><div class="row"><button class="btn ghost" data-act="vozprobar">▶️ Probar la voz</button></div>`:`<p class="note">Este dispositivo todavía no muestra voces en español.</p>`}

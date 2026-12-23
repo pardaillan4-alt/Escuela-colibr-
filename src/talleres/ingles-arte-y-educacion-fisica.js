@@ -30,8 +30,8 @@ Object.assign(ACT,{sayen:v=>sayEn(v),rstart:(v,b)=>routineStart(b),rpause:()=>{i
 function EL(id,t,words,extra,fe,info){const pages=[];const chunks=[];for(let i=0;i<words.length;i+=6)chunks.push(words.slice(i,i+6));
  chunks.forEach((c,k)=>pages.push(P(k?"Más palabras":t,k?"Toca cada tarjeta para escuchar cómo se dice.":"Toca cada tarjeta para escuchar cómo se dice en inglés. Repite en voz alta.",{t:"en",x:c})));
  (extra||[]).forEach(p=>pages.push(p));if(info)pages.push(info);if(fe)pages.push(fe);
- const ex=[],W=words.slice();shuf(W).slice(0,4).forEach(([en,es])=>ex.push(C(`¿Qué significa «${en}»?`,[es,...shuf(words.filter(w=>w[1]!==es)).slice(0,2).map(w=>w[1])])));
- shuf(W).slice(0,4).forEach(([en,es])=>ex.push(C("Escucha y elige la palabra que oíste.",[en,...shuf(words.filter(w=>w[0]!==en)).slice(0,2).map(w=>w[0])],{t:"listen",w:en},`Se escribe «${en}» y significa «${es}».`)));
+ const ex=[],W=words.slice();shuf(W).slice(0,4).forEach(([en,es])=>ex.push(C(`¿Qué significa «${enM(en)}»?`,[es,...shuf(words.filter(w=>w[1]!==es)).slice(0,2).map(w=>w[1])])));
+ shuf(W).slice(0,4).forEach(([en,es])=>ex.push(C("Escucha y elige la palabra que oíste.",[en,...shuf(words.filter(w=>w[0]!==en)).slice(0,2).map(w=>w[0])],{t:"listen",w:en},`Se escribe «${enM(en)}» y significa «${es}».`)));
  shuf(W).slice(0,2).forEach(([en,es])=>ex.push(C(`¿Cómo se dice «${es}» en inglés?`,[en,...shuf(words.filter(w=>w[0]!==en)).slice(0,2).map(w=>w[0])])));
  return L(id,t,pages,ex)}
 const SIGN="In the name of the Father,<br>and of the Son,<br>and of the Holy Spirit. Amen.";

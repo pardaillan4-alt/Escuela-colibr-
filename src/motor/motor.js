@@ -6,6 +6,8 @@ const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const strip=s=>String(s==null?"":s).replace(/<br\s*\/?>/gi,". ").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+/* Marcas invisibles: lo que va entre EN0 y EN1 lo dice la voz en inglés (en los textos se escribe [[Hello]]) */
+const EN0="\u2063",EN1="\u2064",enM=t=>EN0+t+EN1;
 
 /* ========= Constructores de contenido ========= */
 const KEY="escuelita-colibri-v1";

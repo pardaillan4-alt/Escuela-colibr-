@@ -101,7 +101,7 @@ function t3escena(el,o,arg){el.classList.add("tres");const W=360,H=o.alto||330,V
  const p2=[];q.pinta=()=>{su=true;if(q.vivo)pinta()};
  /* para las pruebas: pone la cámara en su lugar y pinta un cuadro; adelanta la animación unos segundos */
  q.fijo=()=>{g=mG;a=mA;r=mR;c=[...mC];intro=1;q._oc=0;mov=false;pinta()};q.adelanta=s=>{for(let i=0;i<s*20;i++){q.t+=.05;o.mueve&&o.mueve(q.t,.05,q)}};
- const elige=(i,u)=>{q.sel=i;U.set("t3p",i);const p=P[i];if(!p){q.casa();return}const z=p[5]||{};toc=true;q.camara(z.r||cam0[0]*.74,z.g==null?(Math.hypot(p[0],p[2])>.4?Math.atan2(p[0]-c[0],p[2]-c[2])/T3G:null):z.g,z.a==null?null:z.a,z.c||[cam0[3][0]+(p[0]-cam0[3][0])*.55,cam0[3][1]+(p[1]-cam0[3][1])*.55,cam0[3][2]+(p[2]-cam0[3][2])*.55]);U.t(`**${p[3]}**: ${p[4]}`,u);if(o.alEscoger)o.alEscoger(i,q)};q.elige=elige;
+ const elige=(i,u)=>{q.sel=i;U.set("t3p",i);const p=P[i];if(!p){q.casa();return}const z=p[5]||{};toc=true;q.camara(z.r||cam0[0]*.74,z.g==null?(Math.hypot(p[0],p[2])>.4?Math.atan2(p[0]-c[0],p[2]-c[2])/T3G:null):z.g,z.a==null?null:z.a,z.c||[cam0[3][0]+(p[0]-cam0[3][0])*.55,cam0[3][1]+(p[1]-cam0[3][1])*.55,cam0[3][2]+(p[2]-cam0[3][2])*.55]);U.t(`**${z.en?"[["+p[3]+"]]":p[3]}**: ${p[4]}`,u);if(o.alEscoger)o.alEscoger(i,q)};q.elige=elige;
  if(P.length)U.seg("t3p",(k,b)=>{const i=+k;if(q.sel===i){q.sel=-1;U.set("t3p","-");q.casa();U.t(V(o.t),1)}else elige(i,1)});
  /* girar con el dedo; hacia arriba y abajo se sigue moviendo la página */
  let d0=null;const XY=e=>{const b=cv.getBoundingClientRect();return[(e.clientX-b.left)/b.width*W,(e.clientY-b.top)/b.height*H]};

@@ -7,17 +7,17 @@ function ENL(id,t,words,g,dlg,fe,qs){
  if(fe)extra.push(F(fe[0],fe[1],fe[2]||{t:"emo",x:"🙏"}));
  l.learn.push(...extra);ENW[id]=words.concat(dlg||[]);
  const W=words,pk=(arr,k,not)=>shuf(arr.filter(x=>x!==not)).slice(0,k);
- const t0=pk(W,4).map(([en,es])=>[`¿Qué significa «${en}»?`,es,...pk(W,2,W.find(w=>w[0]===en)).map(w=>w[1])]);
+ const t0=pk(W,4).map(([en,es])=>[`¿Qué significa «${enM(en)}»?`,es,...pk(W,2,W.find(w=>w[0]===en)).map(w=>w[1])]);
  const t1=pk(W,3).map(([en,es])=>[`¿Cómo se dice «${es}» en inglés?`,en,...pk(W,2,W.find(w=>w[0]===en)).map(w=>w[0])]);
- const D=dlg||[],t2=pk(D,2).map(([en,es])=>[`¿Qué significa «${en}»?`,es,...pk(D.length>2?D:W,2,D.find(w=>w[0]===en)).map(w=>w[1])]).filter(q=>q.length===4&&new Set(q.slice(1)).size===3);
+ const D=dlg||[],t2=pk(D,2).map(([en,es])=>[`¿Qué significa «${enM(en)}»?`,es,...pk(D.length>2?D:W,2,D.find(w=>w[0]===en)).map(w=>w[1])]).filter(q=>q.length===4&&new Set(q.slice(1)).size===3);
  (qs||[]).forEach((q,i)=>(i%2?t2:t1).push(q));if(t2.length<2)t2.push(...t0.slice(0,2));
  QB[id]=[t0.filter(q=>new Set(q.slice(1)).size===3),t1.filter(q=>new Set(q.slice(1)).size===3),t2];
  l.lv=[[["enw",6,id],["qb",3,id+":0"]],[["enw",5,id],["qb",4,id+":1"]],[["qb",4,id+":2"],["enw",5,id]]];
  return l}
 G.enw=id=>{const W=ENW[id]||[];const w=pick(W),k=rnd(0,2),oth=(f)=>shuf(W.filter(x=>x!==w)).slice(0,2).map(f);
- if(k===0)return C(`¿Qué significa «${w[0]}»?`,uniq([w[1],...oth(x=>x[1])]),null,`«${w[0]}» = «${w[1]}».`);
- if(k===1)return C("Escucha y elige lo que oíste.",uniq([w[0],...oth(x=>x[0])]),{t:"listen",w:w[0]},`Se escribe «${w[0]}».`);
- return C(`¿Cómo se dice «${w[1]}» en inglés?`,uniq([w[0],...oth(x=>x[0])]),null,`Se dice «${w[0]}».`)};
+ if(k===0)return C(`¿Qué significa «${enM(w[0])}»?`,uniq([w[1],...oth(x=>x[1])]),null,`«${enM(w[0])}» = «${w[1]}».`);
+ if(k===1)return C("Escucha y elige lo que oíste.",uniq([w[0],...oth(x=>x[0])]),{t:"listen",w:w[0]},`Se escribe «${enM(w[0])}».`);
+ return C(`¿Cómo se dice «${w[1]}» en inglés?`,uniq([w[0],...oth(x=>x[0])]),null,`Se dice «${enM(w[0])}».`)};
 const ING={
 /* ---- Nivel 1 ---- */
 "en1":ENL("en1","Classroom: Stand up!",[["Stand up","Ponte de pie","🧍"],["Sit down","Siéntate","🪑"],["Listen","Escucha","👂"],["Look","Mira","👀"],["Open your book","Abre tu libro","📖"],["Close your book","Cierra tu libro","📕"],["Raise your hand","Levanta la mano","✋"],["Be quiet","Guarda silencio","🤫"]],["Commands: órdenes","Para dar instrucciones usamos el verbo solo, al inicio: <b>Stand up!</b> <b>Listen!</b> Con cortesía agregamos <b>please</b>.",["Verbo al inicio","Please = por favor"],["Open the door, please.","Sit down, please."]],[["Good morning, teacher!","¡Buenos días, maestra!"],["Good morning! Sit down, please.","¡Buenos días! Siéntense, por favor."],["Thank you, teacher.","Gracias, maestra."]],["Let us pray","En inglés, antes de empezar la clase podemos decir: <b>«Let us pray»</b> (Oremos) y hacer la señal de la cruz: <i>In the name of the Father…</i>",{t:"enpray",en:SIGN,es:"En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén."}],[["¿Qué orden significa «Levanta la mano»?","Raise your hand","Stand up","Be quiet"],["Para pedir con cortesía agregamos…","please","no","yes"]]),
@@ -116,9 +116,9 @@ Object.entries(X).forEach(([id,[g,dlg,qs,wx]])=>{const l=by[id];if(!l)return;
  const at=l.learn.findIndex(p=>p.fe);const add=[P(g[0],g[1],{t:"piz",r:g[2],e:g[3]}),P("Let's talk: diálogo","Toca cada frase para escucharla y repítela en voz alta.",{t:"en",x:dlg.map(([e,s])=>[e,s,"💬"])})];
  if(at<0)l.learn.push(...add);else l.learn.splice(at,0,...add);
  ENW[id]=W.concat(dlg);const pk=(a,k,n)=>shuf(a.filter(x=>x!==n)).slice(0,k),ok=q=>new Set(q.slice(1)).size===3;
- const t0=pk(W,4).map(w=>[`¿Qué significa «${w[0]}»?`,w[1],...pk(W,2,w).map(v=>v[1])]).filter(ok);
+ const t0=pk(W,4).map(w=>[`¿Qué significa «${enM(w[0])}»?`,w[1],...pk(W,2,w).map(v=>v[1])]).filter(ok);
  const t1=pk(W,3).map(w=>[`¿Cómo se dice «${w[1]}» en inglés?`,w[0],...pk(W,2,w).map(v=>v[0])]).filter(ok);
- const t2=pk(dlg,2).map(w=>[`¿Qué significa «${w[0]}»?`,w[1],...pk(dlg.length>2?dlg:W,2,w).map(v=>v[1])]).filter(ok);
+ const t2=pk(dlg,2).map(w=>[`¿Qué significa «${enM(w[0])}»?`,w[1],...pk(dlg.length>2?dlg:W,2,w).map(v=>v[1])]).filter(ok);
  t1.push(qs[0]);t2.push(qs[1]);if(t2.length<2)t2.push(...t0.slice(0,1));QB[id]=[t0,t1,t2];
  l.lv=[[["enw",6,id],["qb",3,id+":0"]],[["enw",5,id],["qb",4,id+":1"]],[["qb",4,id+":2"],["enw",5,id]]]});
 })();
