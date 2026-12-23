@@ -98,6 +98,9 @@ const LABS=[
  ["versos","📏","Medir versos",["Consigue que todos los versos midan ocho.","Escribe uno tuyo y cuéntalo con los dedos."]],
  ["versos rima","🎵","Buscar la rima",["Encuentra una rima consonante para tu nombre.","¿Riman «pan» y «mar»?"]]]],
 ["Arte, fe y lenguas","rel",[
+ ["misa","⛪","La Misa, momento por momento",["¿Cuántas veces nos ponemos de pie? ¿Y de rodillas?","Practica las respuestas antes del domingo."]],
+ ["anio","🟣","La rueda del año litúrgico",["¿De qué color será tu cumpleaños?","¿Cuándo cae la Pascua dentro de tres años?"]],
+ ["dosrostros","🖼️","Una cara, dos miradas",["Tapa media cara con el dedo. ¿Qué cambia?","¿Cuál lado te mira a ti?"]],
  ["vitral","🌸","Pinta un vitral",["Pinta una ventana donde el azul se vea en medio del piso.","¿A qué hora se estira más la luz?"]],
  ["arcos","⛪","¿Por qué no se caen las catedrales?",["¿Hasta qué altura aguanta el arco redondo solo?","Construye la más alta posible."]],
  ["alfabeto","🔤","Escribe con otras letras",["Escribe tu nombre en griego y cópialo en papel.","Manda un mensaje en Morse con palmadas."]],["alfabeto egipcio","🪲","Tu nombre en jeroglíficos",["¿Qué animal hay en tu nombre?","Hazlo de barro o de plastilina."]]]],
