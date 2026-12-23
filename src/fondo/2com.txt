@@ -19,6 +19,9 @@ Un letrero que dice «ALTO» no detiene a los coches: solo avisa. Un sacramento 
 + La gracia crece
 >ciclo =La gracia crece|🙏 Rezo|🤝 Hago el bien|🤲 Me confieso|🍞 Comulgo
 Cada vuelta la gracia crece un poco más. Por eso los santos nunca dijeron «ya con eso».
++m De la Cruz a ti
+El agua sale de la **Cruz** y llega a siete tazones.
+>sim tres fuente
 +h La esponja seca
 >prueba 🧽 una esponja seca, 💧 un plato con agua|Toca la esponja seca: ¿cómo se siente?|Ponla en el agua y espera un minuto.|Tócala otra vez y apriétala.||Se puso blandita y ¡da agua a todo lo que toca!||Un alma llena de gracia se vuelve suave y reparte bondad. Sin gracia, se pone dura.
 :v 🎁 gracia = la vida de Dios en mí, regalada; ✨ sacramento = señal que se ve y que da la gracia; 💔 pecado mortal = el pecado grave que corta mi amistad con Dios
@@ -35,6 +38,9 @@ Si tu cuarto está a oscuras no sabes qué recoger. Primero **prendes la luz**. 
 >lista ⏰ Mi tiempo: ¿lo gasté todo en pantallas?|📚 Mis talentos: ¿los usé o me dio flojera?|🧹 Mis cosas: ¿las cuidé?|👀 Mis ojos: ¿vi cosas que no debía ver?|🌳 La Creación: ¿tiré basura o lastimé animales?
 + No todo es pecado
 >tabla 🤷 Accidente|😈 Tentación|💔 Pecado||Qué pasó: fue sin querer|me dieron ganas de hacer algo malo|supe que estaba mal y quise hacerlo||Ejemplo: se me cayó el plato|pensé en pegarle, pero me aguanté|le pegué a propósito||¿Me confieso?: no hace falta|no: ¡gané!|sí
++m Prende la luz
+Cuatro cuartos: Dios, mi casa, los demás y yo. Un examen de **conciencia** se hace así, sin miedo.
+>sim tres casacorazon
 +o Algo muy importante
 Si alguien te hizo daño, te enseñó algo feo o te pidió guardar un secreto que te incomoda, **eso no es pecado tuyo**. Tú no tuviste la culpa. Cuéntaselo hoy mismo a tus papás o a un adulto de confianza.
 >escena casa|s.triste@36"Mamá, tengo que contarte algo."|ma@66"Te creo. Yo te cuido."
@@ -66,6 +72,9 @@ El padre lo vio **desde lejos**. Eso quiere decir que todos los días salía a m
 >tarjetas 👘 Ropa nueva: ya no se ve su pasado|💍 Un anillo: vuelve a ser de la familia|👡 Sandalias: es hijo; los esclavos iban descalzos|🎉 Un banquete: como el de la Eucaristía
 + ¿Y el hermano mayor?
 >dialogo jb.triste[El hermano mayor]: Yo siempre obedecí, y a mí nunca me hiciste fiesta.|vb[El padre]: Hijo, todo lo mío es tuyo. Pero tu hermano estaba perdido y lo encontramos.|m.duda: ¿Y entró a la fiesta?|mt: Jesús no lo dice. Quiere que **tú** contestes: ¿te alegras cuando perdonan a otro?
++m La búsqueda
+Ayúdale al pastor a **encontrarla**.
+>sim tres oveja
 :v 📖 parábola = cuento corto de Jesús que enseña algo grande; 💗 misericordia = corazón que se compadece y perdona; 💰 herencia = lo que los papás dejan a sus hijos
 #2pc10
 =1
@@ -79,6 +88,9 @@ Tú contestas **«Amén»** y te persignas. En ese instante es **Jesús** quien 
 =2
 + ¿Y si…?
 >tabla 🤔 ¿Y si…?|😌 Tranquilo||se me olvida un pecado|también queda perdonado; lo digo la próxima vez||me da pena|el padre ha oído de todo, y se alegra de que vengas||me pongo nervioso|le digo: «Padre, ayúdeme»||no me sé el acto de contrición|lo llevo escrito en un papelito
++m Ensayo general
+Conoce el lugar para que llegues **tranquilo**.
+>sim tres confesionario
 +o Callar un pecado a propósito
 Si te da vergüenza y **escondes** un pecado grave, es como ir al doctor y no decirle dónde te duele. Así no te puede curar. ¡Ánimo! Dilo primero, y el resto sale fácil.
 >antes Lo escondo: 🤐 Me quedo con el peso|😟 No tengo paz || Lo digo: 🕊️ Descanso|😊 Salgo feliz
@@ -109,6 +121,9 @@ No es una junta ni un espectáculo. En la Misa se hacen presentes la **Última C
 + Cinco minutos antes
 >antes Si llego corriendo: 😵 No sé en qué van|🥱 Estoy distraído || Si llego antes: 🙋 Saludo a Jesús|🙏 Le digo por quién ofrezco la Misa
 Haz la prueba este domingo: escoge a **una persona** y ofrece la Misa por ella.
++m Empieza la Misa
+Cinco momentos **antes** de sentarte.
+>sim tres misa 1
 :v 🦵 genuflexión = tocar el suelo con la rodilla derecha para adorar a Jesús; 🎶 procesión = caminar juntos hacia el altar; 🤲 colecta = oración que junta las peticiones de todos
 #2pc12
 =1
@@ -128,6 +143,9 @@ Si llegara a tu casa alguien muy importante, te levantarías. En el Evangelio es
 + Lo que sigue
 >flujo 🗣️ Homilía: el sacerdote nos explica|🙋 Credo: decimos juntos en qué creemos|🤲 Oración de los fieles: pedimos por todo el mundo
 ¿Oíste una palabra que no entendiste en la homilía? Guárdala y **pregúntala** al salir.
++m Los oídos abiertos
+¿Cuándo sentados y cuándo de **pie**?
+>sim tres misa 2
 +h Detective del Evangelio
 >prueba 📖 la Biblia o la hojita de la parroquia, 📓 una libreta|El sábado lean en casa el Evangelio del domingo.|Dibuja lo que te imaginaste.|En la Misa, escúchalo otra vez.|Al salir, di una frase que se te haya quedado.||La segunda vez descubres detalles nuevos.||La Palabra es como una semilla: si preparas la tierra, crece más.
 :v 🎶 salmo = oración cantada de la Biblia; 🗣️ homilía = explicación de las lecturas; 🎉 aleluya = «¡alaben a Dios!»; 🙋 Credo = resumen de lo que creemos
@@ -158,6 +176,9 @@ No. Murió **una sola vez**. En la Misa ese mismo amor se hace presente para que
 + Lo que contestamos
 >dialogo pm: Este es el Misterio de la fe.|m: Anunciamos tu muerte, proclamamos tu resurrección. ¡Ven, Señor Jesús!
 En una sola frase caben el **pasado**, el **presente** y el **futuro**: murió, vive y volverá.
++m El momento más grande
+Baja la **voz**. Aquí pasa lo más importante del mundo.
+>sim tres misa 3
 :v 🍞 consagración = cuando el pan y el vino se convierten en Jesús; 🎁 ofertorio = cuando presentamos los dones; 🧎 adorar = reconocer que Él es Dios
 #2pc14
 =1
@@ -181,6 +202,9 @@ Acabas de recibir a Jesús. No voltees a ver la ropa de los demás. ¡Está **co
 +p ¿Y si todavía no puedo comulgar?
 Tu deseo también le gusta a Jesús. En muchas parroquias los niños pasan con los **brazos cruzados** y el padre los bendice. Y puedes hacer una comunión espiritual: «Jesús, ven a mi corazón».
 >escena templo|pm.saluda@36"Dios te bendiga."|l.reza@62
++m Voy a recibirlo
+Fórmate con ellos. ¿Qué le vas a decir **ese** día?
+>sim tres misa 4
 :v 🕊️ paz de Cristo = el perdón que nos damos antes de comulgar; 🐑 Cordero de Dios = Jesús, que dio su vida por nosotros; 🙏 amén = «así es, lo creo»
 #2pc15
 =1
@@ -197,6 +221,9 @@ No hace falta un discurso. Se lleva así:
 >tabla 📍 Dónde|💛 Qué puedo hacer||🏠 En casa|obedecer a la primera, sin rezongar||🏫 En la escuela|jugar con el que está solo||⚽ En la cancha|no hacer trampa||🚌 En la calle|dar el asiento a una señora mayor
 + No salgas disparado
 >sino =Bien/Mejor no|⏳ Esperar a que salga el sacerdote|🙏 Dar gracias un momento|🌹 Saludar a la Virgen|👋 Saludar a los demás||🏃 Salir corriendo antes de la bendición|🗣️ Gritar dentro del templo|🏃‍♂️ Jugar en las bancas
++m ¡Vayan!
+La Misa termina, y empieza la **tuya**.
+>sim tres misa 5
 +h El reto de la semana
 >prueba 📄 seis papelitos, 🏺 un frasco|Escribe en cada uno una misión: «Hoy tiendo la cama de mi hermano».|Cada día, de lunes a sábado, saca uno.|El domingo llévale a Jesús lo que hiciste.||Tu Misa dura ¡toda la semana!||«Misa» viene de una palabra del latín que quiere decir **enviar**.
 :v 👣 misión = el encargo de llevar a Jesús; ✋ bendición = Dios nos dice y nos hace un bien; 📣 apóstol = «enviado»
@@ -222,6 +249,9 @@ El centurión daba órdenes y sus soldados obedecían. Entendió que a Jesús lo
 + Palabras que vienen de muy lejos
 >tabla 🌍 Idioma|💡 Quiere decir||Amén: hebreo|así es, lo creo||Aleluya: hebreo|alaben a Dios||Hosanna: hebreo|¡sálvanos! y ¡viva!||Kyrie eleison: griego|Señor, ten piedad||Misa: latín|envío
 ¡Jesús también dijo «amén» y «aleluya», con esas mismas palabras!
++m ¿Cómo me pongo?
+El cuerpo también reza. Toca la **pregunta** y contesta.
+>sim tres misa
 +h El juego del eco
 >prueba 👨‍👩‍👧 toda la familia|Uno es el sacerdote y dice una frase de la Misa.|El que conteste primero gana un punto.|Al terminar, cambien de papel.||Al domingo siguiente contestarás sin mirar la hojita.||Cuando te sabes las palabras, puedes pensar en **lo que dicen**.
 :v 🗣️ respuesta = lo que contesta el pueblo; 🎶 prefacio = la gran acción de gracias antes del Santo; 🛡️ centurión = jefe de cien soldados romanos
@@ -250,6 +280,9 @@ Una iglesia bonita dice sin palabras: «Aquí vive alguien muy importante».
 +m Pinta un vitral
 Las ventanas de colores cuentan historias. Escoge un color y toca un vidrio:
 >sim vitral cruz
++m ¿Cuál es el copón?
+Cáliz, patena, copón… se parecen. Aprende a **distinguirlos**.
+>sim tres altar
 +h Guía por un día
 >prueba 📝 una lista: altar, ambón, sagrario, pila bautismal, confesionario, cirio|Vayan a la iglesia cuando no haya Misa.|Busca cada cosa de la lista.|Explícale a tu familia para qué sirve.|Al final, hagan una visita a Jesús.||¡Acabas de dar tu primera clase de catecismo!||Quien enseña, aprende dos veces.
 :v 📖 ambón = donde se lee la Palabra de Dios; 🏆 copón = donde se guardan las hostias; 🕯️ sagrario = la casita donde está Jesús Eucaristía; ⛪ presbiterio = la parte donde está el altar
@@ -271,6 +304,9 @@ Se usa solo **dos domingos** al año: uno en Adviento y otro en Cuaresma. Quiere
 >flujo 🟣 Esperamos|🌸 ¡Un domingo de alegría!|🟣 Seguimos|⚪ ¡Llegó la fiesta!
 + Adivina el color
 >tabla 📅 El día|🎨 El color||🌹 Virgen de Guadalupe|⚪ blanco||🔥 Pentecostés|🔴 rojo||🌿 Un domingo de agosto|🟢 verde||✝️ Viernes Santo|🔴 rojo||🗡️ Un santo mártir|🔴 rojo||🎄 Navidad|⚪ blanco
++m En la sacristía
+Ayuda al padre a **vestirse**. Luego adivina el color del día.
+>sim tres vestiduras
 +h Mi termómetro de colores
 >prueba 📄 una tira de cartón, 🖍️ cinco colores, 📎 un clip|Divide la tira en cinco partes: verde, morado, blanco, rojo y rosa.|Pégala en el refrigerador.|Cada domingo, mira la casulla y mueve el clip.||En un año habrás recorrido toda la vida de Jesús.||Los colores son una manera de **rezar con los ojos**.
 :v 🤍 alba = túnica blanca; 🎗️ estola = banda que usan los sacerdotes; 🧥 casulla = la prenda de encima; 🎨 color litúrgico = el que toca según la fiesta
@@ -294,6 +330,9 @@ Pedro tampoco lo entendía todo. Pero **confiaba**.
 + Lo que pasó en Lanciano
 >tiempo Hacia el año 750 🙏 Un monje duda mientras celebra|Ese día ❤️ Ve carne y sangre en el altar|1971 🔬 Un médico lo estudia: es tejido del corazón|Hoy ⛪ La gente lo visita en Italia
 La fe no se apoya en ese milagro: se apoya en la **palabra de Jesús**. Los milagros son como un guiño de Dios.
++m Aquí está
+No es un recuerdo ni un símbolo: es **Él**.
+>sim tres sagrario
 :v ✝️ presencia real = Jesús está de verdad en la Eucaristía; 🍞 hostia consagrada = la que ya es el Cuerpo de Cristo; ✨ divinidad = que es Dios
 #2pc18
 =1
@@ -338,6 +377,9 @@ Eso también es **rezar**. Con un buen amigo no siempre hacen falta las palabras
 + Jesús sale a la calle
 En la fiesta de **Corpus Christi**, Jesús Eucaristía recorre las calles en procesión. En México, ese día se venden **mulitas** hechas con hojas de maíz.
 >escena pueblo|pb.carga@44|[host]@44,40,62|m.reza@20|l.reza@66|🫏@84,44
++m Frente a la custodia
+Entra, dobla la rodilla y **quédate** un ratito.
+>sim tres sagrario
 :v 🕯️ lámpara del Sagrario = avisa que Jesús está ahí; ☀️ custodia = donde se pone la Hostia para adorarla; 🎉 Corpus Christi = «Cuerpo de Cristo»; 🙏 comunión espiritual = decirle a Jesús que quiero recibirlo
 #2pc19
 =1
@@ -364,6 +406,9 @@ Mucha gente caminaba horas para comulgar una vez. ¿Y a nosotros nos da **flojer
 + El Papa que les abrió la puerta a los niños
 >antes Antes de 1910: ⏳ Esperaban hasta los 10, 12 o 14 años || Desde 1910: 🧒 Como a los 7, cuando ya saben a quién reciben
 Fue san **Pío X**. Gracias a él te estás preparando ahora.
++m Los que no podían vivir sin Él
+Un muchacho de las computadoras, un alpinista, un pastorcito… ¿Qué tenían en **común**?
+>sim tres retablo eucaristia
 :v 🗡️ mártir = quien da la vida por Jesús; 🔔 monaguillo = quien ayuda en el altar; 😇 patrono = santo que nos acompaña de manera especial
 #2pc20
 =1
@@ -386,6 +431,9 @@ El profeta Elías ya no podía más. Se acostó bajo un árbol. Un ángel lo des
 El niño pudo decir «no alcanza». Pero lo **entregó**. Con lo poquito que tú das, Jesús hace maravillas.
 + Emaús: la primera Misa del domingo
 >tabla 🚶 En Emaús|⛪ En la Misa||Jesús camina con ellos|Nos reunimos||Les explica la Biblia|Las lecturas y la homilía||Parte el pan|La Comunión||Corren a contarlo|«Pueden ir en paz»
++m Pan del cielo
+Más de mil doscientos años antes de la Última Cena, Dios ya daba **pan** en el desierto.
+>sim tres desierto
 :v 🌾 maná = el pan que Dios dio en el desierto; 🔮 anuncio = señal de algo que vendrá después; 🚪 Pascua = «paso» de la esclavitud a la libertad
 #2pc5
 =1
@@ -404,6 +452,9 @@ Son para ayudar al **corazón**.
 Un invierno, el soldado Martín encontró a un hombre temblando de frío. No traía dinero. Sacó su espada y… **partió su capa** en dos.
 >escena noche|so.carga@34"Toma la mitad."|vb.sentado@64
 Esa noche soñó con Jesús, que llevaba puesta su media capa. Hoy es **san Martín de Tours**.
++m Manos a la obra
+Siete necesidades. Siete maneras de tocar a **Jesús**.
+>sim tres obras
 +h Catorce papelitos
 >prueba 📄 catorce papelitos, 🏺 un frasco|Escribe una obra de misericordia en cada uno.|Cada mañana, la familia saca uno.|En la cena, cada quien cuenta cómo le fue.||En dos semanas habrán hecho ¡las catorce!||«Dichosos los misericordiosos, porque ellos recibirán misericordia».
 :v 💗 misericordia = ayudar al que sufre, de corazón; 🤲 corporal = del cuerpo; 💭 espiritual = del alma; 🎒 peregrino = quien viaja a un lugar santo
@@ -433,6 +484,9 @@ Desde ese momento, **todo** lo que hagas bien se convierte en oración. ¡Hasta 
 +p ¿Mi casa, una iglesia?
 Así la llamaron los primeros cristianos, que rezaban **en sus casas**. Y así la llama la Iglesia hoy.
 >tabla ⛪ La parroquia|🏠 Mi casa||Se reza|Rezamos juntos||Se lee la Palabra|Leemos la Biblia||Se perdona|Nos pedimos perdón||Hay una mesa|Comemos en familia
++m La primera iglesia doméstica
+Una casita en Nazaret. Ahí se rezaba, se trabajaba y se **perdonaba**.
+>sim tres nazaret
 +h El rincón de Dios
 >prueba ✝️ una cruz, 🌹 una imagen de la Virgen, 📖 una Biblia, 🕯️ una vela, 🌸 flores|Escojan un lugar tranquilo de la casa.|Pongan un mantel bonito.|Coloquen la cruz en medio.|Que un adulto prenda la vela y recen un Padre Nuestro.||Ya tienen adónde ir cuando estén tristes o contentos.||Un lugar especial le dice a toda la familia: «Aquí Dios es **importante**».
 =2

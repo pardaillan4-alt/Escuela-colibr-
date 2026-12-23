@@ -21,6 +21,10 @@ Dios creó cosas que podemos ver y tocar, y otras que **no se ven**: los ángele
 Dios le dijo al hombre que **cuidara** el jardín. No nos regaló el mundo para romperlo, sino para cuidarlo y compartirlo.
 >escena campo|m.senala@20"¡Gracias, Dios!"|l@34|🌳@62,60|🐇@76,26|🌻@88,40
 ? ¿Y a Dios quién lo creó? | Nadie. Dios no tuvo principio y no tendrá fin: siempre ha existido. Es difícil de imaginar, porque nosotros sí tuvimos un comienzo.
++m Siete días, uno por uno
+Al principio no había **nada**. Ve tocando los días y mira cómo aparece todo.
+>sim tres creacion
+¿Cuál día te hubiera gustado ver en vivo?
 :v ✨ crear = hacer algo de la nada; solo Dios puede; 👫 imagen de Dios = que nos parecemos a Él porque podemos pensar, elegir y amar; 😇 ángel = ser invisible creado por Dios
 #r2
 =1
@@ -42,6 +46,10 @@ Dios te quiere tanto que te dio un ángel solo para ti. No es un cuento ni un mu
 Rezar no es solo repetir palabras. Es platicar con alguien que te quiere. Puedes hacerlo donde sea:
 >flujo 🤫 Me quedo quietecito|✝️ Hago la Señal de la Cruz|❤️ Le digo: «Hola, Dios. Aquí estoy»|💬 Le cuento: lo bueno y lo malo del día|👂 Me callo un ratito: para escucharlo en mi corazón
 ! Dios me quiere solo cuando me porto bien. | Dios me quiere **siempre**. Cuando me porto mal se pone triste, como un papá, pero no deja de quererme.
++m Un papá mirando el camino
+Un muchacho se fue de su casa y gastó todo. ¿Qué hará su papá cuando lo vea volver?
+>sim tres regreso
+Así te espera **Dios**. Siempre.
 :v 🤗 Padre = así nos enseñó Jesús a llamar a Dios; 💪 todopoderoso = que puede hacerlo todo; 😇 ángel de la guarda = el ángel que Dios me dio para cuidarme
 #r11
 =1 >escena campo|🐦@18,26,70|🌳@20,60|👨‍👩‍👧@50,64|🐄@76,50|🦋@66,20,80|🌻@92,36
@@ -57,6 +65,9 @@ Imagina que haces un dibujo precioso para tu mejor amigo. Él lo toma, no dice n
 + Descubrir a Dios en un paseo
 >flujo 🚶 Salgo a caminar con mi familia|👀 Busco algo que me asombre: una hoja, una nube, un pájaro|🤫 Lo miro en silencio|🙏 Digo: «Gracias, Señor, por…»
 San Francisco hacía esto cada día. Compuso una canción famosa para alabar a Dios por el Sol, la Luna, el viento y el agua.
++m Lo que Dios escondió bajo el agua
+Dios hizo cosas preciosas donde casi **nadie** las ve. Toca cada animal y dile: «¡Gracias, Señor!».
+>sim tres habitat mar
 +h El rosario de los gracias
 >prueba 📿 un rosario o diez piedritas|Siéntate con tu familia.|Por turnos, cada quien toca una cuenta y dice «gracias, Dios, por…».|No se vale repetir.||¡Se acaban las diez y todavía se les ocurren más!||Cuando empezamos a buscar lo bueno, nos damos cuenta de todo lo que tenemos.
 :v 🌍 creación = todo lo que hizo Dios; 🎁 don = regalo que viene de Dios; 😮 asombro = sorpresa bonita ante algo grande o hermoso
@@ -76,6 +87,10 @@ Cuando naciste entraste a la familia de tus papás. Cuando te bautizaron entrast
 + Mis padrinos
 Los papás te escogieron **padrinos** para que ayuden a enseñarte la fe. No son solo para dar regalos: te dan buen ejemplo y rezan por ti.
 >dialogo s: ¿Quién es mi madrina?|ma: Tu tía Lupita. Ella te cargó junto a la pila y prometió ayudarte a conocer a Jesús.|s: ¡Le voy a llamar para que me cuente de ese día!
++m Así fue tu Bautismo
+Tú no te acuerdas porque eras muy chiquito. Pero pasó de **verdad**. Míralo paso a paso.
+>sim tres bautismo
+Pide que te enseñen una foto de ese día. ¿Quiénes fueron tus padrinos?
 +h Celebra tu otro cumpleaños
 >prueba 📷 fotos de tu bautizo, 🕯️ tu vela de bautizo|Pregunta a tus papás la fecha y la iglesia donde te bautizaron.|Apunta la fecha en el calendario.|Ese día, prendan la vela, vean las fotos y den gracias.||Tienes dos cumpleaños: el día que naciste y el día que naciste para Dios.||El Bautismo es un nuevo nacimiento. ¡Vale la pena celebrarlo!
 :v 💧 Bautismo = sacramento que nos hace hijos de Dios; 🫒 santo crisma = aceite perfumado que bendice el obispo; 👫 padrinos = quienes prometen ayudar a cuidar la fe del niño
@@ -100,6 +115,9 @@ Cuando dices «Padre, Hijo y Espíritu Santo» no hablas de tres dioses. Hay **u
 Es un **misterio**: algo tan grande que no cabe completo en nuestra cabeza.
 ? ¿Con qué se parece? | San Patricio usaba un trébol: tres hojitas y un solo trébol. Es una ayuda para imaginarlo, aunque Dios es mucho más.
 ! Me persigno rapidísimo para acabar. | La hago despacio y pensando en lo que digo. Es como abrazar a Dios.
++m Hazla con él
+Ponte de pie. Mano **derecha**. Sin prisa.
+>sim tres signcross es
 :v ✝️ persignarse = hacer tres crucecitas en la frente, la boca y el pecho; 🙏 amén = «así sea», «estoy de acuerdo»; ☘️ Trinidad = un solo Dios en tres Personas
 #r4
 =1
@@ -118,6 +136,9 @@ Es la única parte en la que **nosotros** prometemos algo. Le decimos a Dios: «
 La tentación es como una voz que dice: «Anda, nadie te ve». Le pedimos a Dios que nos dé fuerza para decir que **no**.
 >flujo 😈 Tentación: «Toma los dulces, nadie se entera»|🙏 «No nos dejes caer en la tentación»|💪 Dios me da fuerza|😊 Digo que no y me siento libre
 * El Padre Nuestro se reza en todos los idiomas del mundo. En náhuatl empieza: _Totahtzin_, que quiere decir «Padre nuestro».
++m Siete escalones al Cielo
+Cada frase del Padre Nuestro te **sube** un poquito. ¡Sube!
+>sim tres padrenuestro
 +h El Padre Nuestro con las manos
 >prueba 🙌 tus manos|En «Padre nuestro que estás en el cielo», levanta los brazos.|En «danos hoy nuestro pan», junta las manos como un plato.|En «perdona nuestras ofensas», ponlas en el corazón.|En «líbranos del mal», crúzalas como escudo.||Se te queda en la memoria, ¡y lo entiendes mejor!||El cuerpo también reza. Cuando te mueves, tu cerebro recuerda más.
 :v 🙏 santificar = decir y mostrar que algo es santo; 👑 Reino de Dios = donde se vive como Dios quiere, con amor; 😈 tentación = ganas de hacer algo que está mal
@@ -143,6 +164,10 @@ A todos nos pasa: empezamos a rezar y pensamos en el recreo. No te preocupes. Cu
 + Nuestro rincón de oración
 >escena casa|ma.reza@24|pa.reza@38|m.reza@52|l.reza@64|🕯️@80,34|🌹@90,30
 Escojan un lugar de la casa y pongan una cruz, una imagen de la Virgen y una flor. Ahí se reúnen a rezar juntos.
++m Arma tu rincón
+Un pedacito de tu casa, solo para **platicar** con Dios. ¿Qué le pones?
+>sim tres rincon
+Hoy mismo puedes armar uno de verdad con tu mamá o tu papá.
 :v 🙏 jaculatoria = oración cortita para decir en cualquier momento; 🍽️ bendecir = pedir a Dios que haga santo algo; 😍 alabar = decirle a Dios lo grande y bueno que es
 #r15
 =1
@@ -163,6 +188,9 @@ Con su desobediencia, Adán y Eva rompieron la amistad con Dios, y esa herida la
 Dios no los abandonó. Ese mismo día prometió que nacería alguien que vencería a la serpiente. ¿Quién? **Jesús**, el hijo de María.
 >antes Adán y Eva: 🍎 Dijeron «no» a Dios || Jesús y María: ✝️ Dijeron «sí» a Dios
 ! Un pecado chiquito no importa. | Todo pecado lastima. Pero ninguno es tan grande que Dios no lo pueda perdonar.
++m ¿Cómo se llama este?
+Dios le encargó a Adán ponerles **nombre** a los animales. ¡Imagínate! Toca cada uno. Si tú fueras Adán, ¿qué nombre le pondrías?
+>sim tres habitat selva
 :v 🐍 demonio = ángel que se rebeló contra Dios y quiere engañarnos; 💔 pecado = desobedecer a Dios a propósito; ✝️ Salvador = el que nos rescata: Jesús
 #r16
 =1
@@ -206,6 +234,9 @@ Abraham es nuestro **padre en la fe**. De su familia nació, muchos años despu�
 >flujo 👴 Abraham|👶 Isaac|👨 Jacob|✝️ Jesús
 La próxima noche despejada, mira el cielo y busca **tu** estrella.
 ! Dios tarda porque no me escucha. | Dios sí escucha. Abraham esperó 25 años. A veces Dios contesta «sí», a veces «no» y a veces «espera».
++m A que no las cuentas
+Abraham salió de su tienda y miró para arriba. Toca el cielo y ve prendiendo **estrellas**.
+>sim tres estrellas
 :v ⭐ fe = creerle y confiar en Dios; 🤝 promesa = algo que se va a cumplir; ⛺ tienda = casa de tela que se puede llevar a otro lado
 #r18
 ~1 La túnica de colores
@@ -224,6 +255,10 @@ Hasta la tierra de sus hermanos llegó el hambre. Fueron a Egipto a pedir comida
 Les dijo: «Ustedes quisieron hacerme mal, pero Dios lo convirtió en bien».
 +p ¿Qué hago cuando siento envidia?
 >flujo 🔍 Lo reconozco: «me dio envidia»|🙏 Se lo digo a Jesús|😊 Me alegro por el otro: «¡Qué bonito te quedó!»|🎁 Doy gracias: por lo que yo sí tengo
++m De la túnica al abrazo
+Es una historia larga, con pozo, faraón y vacas flacas. Síguela **completa**.
+>sim tres jose
+José pudo vengarse. ¿Qué hizo en lugar de eso?
 :v 😒 envidia = tristeza porque a otro le va bien; ⛓️ esclavo = persona a la que le quitaron su libertad; 🤗 reconciliarse = volver a ser amigos
 #r19
 =1
@@ -266,6 +301,9 @@ Con Dios, los gigantes se hacen chiquitos.
 David fue rey, tocaba el **arpa** y escribió oraciones hermosas: los **Salmos**. Los seguimos rezando en cada Misa.
 >cita El Señor es mi pastor, nada me falta | Salmo 23 (22)
 David también se equivocó, y muy feo. Pero supo **pedir perdón** con todo el corazón. De su familia nació Jesús, por eso le decían «Hijo de David».
++m Una honda y una piedra
+El gigante traía lanza, espada y casco. David traía a **Dios**.
+>sim tres david
 :v 🪨 honda = tira de cuero para lanzar piedras; 🎶 salmo = oración que se canta; 👑 ungir = poner aceite a alguien para una misión de Dios
 #r21
 ~1 Jonás huye de Dios
@@ -283,6 +321,9 @@ El pez lo dejó en la playa y Dios le volvió a decir: «Ve a Nínive». Esta ve
 + Jonás y Jesús
 >tabla 🐋 Jonás|✝️ Jesús||Estuvo tres días en: el pez|el sepulcro||Al tercer día: salió a la playa|resucitó||Llevó: un aviso a una ciudad|la salvación a todo el mundo
 ! Si ya desobedecí, Dios ya no me quiere. | Dios da **segundas oportunidades**. Lo importante es levantarse y volver a empezar.
++m ¡Glup!
+Sube al barco con Jonás. ¿Se puede uno **esconder** de Dios?
+>sim tres jonas
 :v 🗣️ profeta = persona que habla en nombre de Dios; 😢 arrepentirse = sentir dolor por lo que hice mal y querer cambiar; ❤️ misericordia = amor de Dios que perdona
 #r22
 ~1 Daniel reza tres veces al día
@@ -300,6 +341,9 @@ Lo sacaron y **no tenía ni un rasguño**. El rey ordenó que todos respetaran a
 + Yo también puedo ser valiente
 >sino 🙏 Rezar aunque otros se rían|✋ No reírme de chistes malos|🗣️ Decir la verdad aunque me cueste|⛪ Ir a Misa aunque haya partido||🙈 Esconder mi cruz|🤐 Callarme cuando se burlan de alguien
 ! Si soy amigo de Dios nunca me va a pasar nada malo. | A veces pasan cosas difíciles. Pero Dios **está conmigo** en medio de ellas, como estuvo con Daniel.
++m Una noche con leones
+Daniel no dejó de rezar, y lo echaron ahí. Mira qué pasó en la **noche**.
+>sim tres foso
 :v 🦁 foso = hoyo grande y profundo; 💪 fiel = que cumple y no abandona; 📜 ley = regla que todos deben cumplir
 #r5
 =1
@@ -323,6 +367,10 @@ Jesús convirtió el agua en vino: fue su **primer milagro**. María sigue hacie
 María es **una sola**. Tiene muchos nombres porque se ha aparecido en distintos lugares o porque recordamos distintos momentos de su vida.
 >tarjetas 🌹 Guadalupe: México|💧 Lourdes: Francia|☁️ Fátima: Portugal|🌊 Carmen: patrona de los marineros|🌙 Inmaculada: sin pecado|⛰️ Zapopan y San Juan de los Lagos: Jalisco
 ! Los católicos adoramos a la Virgen. | Adorar es **solo para Dios**. A María la queremos y la honramos como a nuestra Mamá del cielo, y ella nos lleva a Jesús.
++m El día que el Cielo hizo una pregunta
+Dios no la obligó. Le **preguntó**. Y todo el Cielo se quedó callado, esperando.
+>sim tres anunciacion
+¿Qué contestó María? Cuando te cueste obedecer, acuérdate de ella.
 :v 🤍 Inmaculada = que nunca tuvo pecado; 🙋 esclava del Señor = que quiere hacer todo lo que Dios le pida; 🌹 honrar = querer y respetar mucho
 #r6
 =1
@@ -392,6 +440,9 @@ El Evangelio dice que Jesús crecía «en estatura, en sabiduría y en gracia».
 +m El mapa de Jesús niño
 ¿Cuánto caminó la Sagrada Familia? Toca «Seguir»:
 >sim viaje jesus
++m Pasa, estás en su casa
+Aquí creció Jesús. Asómate a cada **rincón**.
+>sim tres nazaret
 :v 🏛️ Templo de Jerusalén = la casa de oración más importante del pueblo de Jesús; 🪚 carpintero = quien trabaja la madera; 🏡 vida oculta = los años tranquilos de Jesús en Nazaret
 #r7
 =1
@@ -415,6 +466,9 @@ Jesús contaba historias sencillas, con semillas, ovejas y monedas. Se llaman **
 + ¿Cómo se ama como Jesús?
 Amar no es solo sentir bonito. Es **hacer** algo bueno por el otro, aunque cueste.
 >sino =Decirlo/Hacerlo|💬 «Quiero mucho a mi mamá»||🧹 Recojo sin que me lo pida|🤗 Le doy un abrazo cuando está cansada|🙏 Rezo por ella
++m ¡La red no aguanta!
+Pescaron toda la noche y nada. Entonces **Jesús** se subió a la barca…
+>sim tres red
 :v 📖 parábola = historia sencilla con una enseñanza; ✨ milagro = algo maravilloso que solo Dios puede hacer; ⛵ apóstol = enviado, amigo de Jesús que lleva su mensaje
 #r25
 ~1 Una gran tormenta
@@ -459,6 +513,9 @@ Prometió regresar **cuatro veces** lo que había robado. Si le quitó una moned
 Pedir perdón está bien, pero falta algo: **reparar**, arreglar el daño.
 >pares 🧸 Rompí su juguete=🔧 lo compongo o le doy uno mío|🗣️ Dije una mentira de él=✅ aclaro la verdad|🍬 Tomé algo sin permiso=🤲 lo regreso
 ! Jesús solo quiere a los buenos. | Jesús busca a todos, sobre todo a los que se equivocaron. ¡A mí también me llama por mi nombre!
++m ¿Qué hace ese señor en el árbol?
+Zaqueo era chaparrito, y la gente no lo dejaba pasar. Pero él quería **ver** a Jesús.
+>sim tres zaqueo
 :v 💰 impuesto = dinero que se paga al gobierno; 🔧 reparar = arreglar el daño que causé; 🔄 convertirse = cambiar de vida para seguir a Jesús
 #r27
 =1
@@ -478,6 +535,9 @@ En ese tiempo todos usaban sandalias y los pies se llenaban de polvo. Lavarlos e
 El domingo gritaban «¡Hosanna!». El viernes, muchos gritaban «¡Crucifícalo!». Qué fácil es dejarse llevar por los demás.
 >antes Domingo: 🌿 «¡Hosanna!»|🎉 Todos lo reciben con palmas || Viernes: 😠 «¡Crucifícalo!»|😢 Casi todos lo dejan solo
 ? ¿Alguna vez hiciste algo malo solo porque todos lo hacían? | Jesús necesita amigos que lo quieran el domingo **y** el viernes: en las buenas y en las malas.
++m La mesa de los cinco días
+Dale vuelta a la mesa. Cada día de la Semana Santa tiene su **historia**.
+>sim tres semanasanta
 :v 🌿 hosanna = «¡sálvanos!», grito de alegría; ✝️ Viacrucis = oración que recorre el camino de Jesús a la cruz; 🕯️ cirio pascual = vela grande que representa a Jesús resucitado
 #r8
 =1
@@ -522,6 +582,9 @@ Jesús le dijo a Pedro: «Tú eres Pedro, y sobre esta **piedra** construiré mi
 + La Iglesia ayuda
 La Iglesia no solo reza: en todo el mundo cuida a la gente.
 >tarjetas 🏥 Hospitales|🏫 Escuelas|🧓 Asilos de ancianos|👶 Casas para niños|🍲 Comedores|⛺ Ayuda en los terremotos
++m Una iglesia hecha de personas
+Ve poniendo las piedras. Cada una tiene un **nombre**. ¿Habrá lugar para ti?
+>sim tres piedras
 :v ⛪ parroquia = la comunidad de católicos de un lugar, con su templo; 🔑 Papa = sucesor de san Pedro, padre de todos los católicos; 🙏 laico = bautizado que no es sacerdote ni religioso
 #r10
 =1
@@ -540,6 +603,9 @@ Su secreto: **razón, religión y cariño**.
 Los santos están vivos con Dios. Cuando les pides algo, ellos **rezan por ti**. Es como pedirle a un amigo que le hable a su Papá.
 >flujo 🧒 «San José, ayuda a mi papá a encontrar trabajo»|😇 San José se lo pide a Jesús|❤️ Jesús nos ayuda
 ? ¿Y yo puedo ser santo? | ¡Sí! Dios quiere que **todos** seamos santos. Se empieza hoy: con una sonrisa, una tarea bien hecha, un perdón.
++m La pared de los amigos
+Estos amigos ya están en el **Cielo** y piden por ti. Tócalos para conocerlos.
+>sim tres retablo
 :v 😇 santo = amigo de Dios que ya está en el cielo; 📯 arcángel = ángel con una misión muy importante; 🙏 interceder = pedir a Dios por alguien
 #r28
 =1
@@ -584,6 +650,9 @@ La Navidad siempre es el 25 de diciembre. Pero la **Pascua** se busca con la Lun
 >tiempo 8 de diciembre 🤍 Inmaculada Concepción: María nunca tuvo pecado|12 de diciembre 🌹 Guadalupe: nuestra madre de México|1 de enero 👶 María, Madre de Dios|25 de marzo 😇 La Anunciación: el ángel le habla a María|15 de agosto ☁️ La Asunción: sube al cielo en cuerpo y alma
 + ¿Cómo celebro una fiesta de Dios?
 >sino ⛪ Voy a Misa|🍽️ Comemos algo especial en familia|👗 Me pongo ropa bonita|🙏 Doy gracias||😴 Pensar que es un día cualquiera|🎁 Fijarme solo en los regalos
++m La rueda de las fiestas
+El año de la Iglesia da vueltas, como una rueda de la fortuna. ¿En qué **tiempo** estamos hoy?
+>sim tres anio
 :v 🔄 año litúrgico = el calendario de la Iglesia; 🔥 Pentecostés = cuando el Espíritu Santo bajó sobre los apóstoles; ☁️ Asunción = la Virgen sube al cielo en cuerpo y alma
 #r30
 =1
@@ -600,6 +669,9 @@ Ella llamaba a esto su **caminito**.
 Unos ladrones golpearon a un hombre y lo dejaron en el camino. Pasaron personas importantes… y siguieron de largo.
 >flujo 🚶 Pasa un sacerdote del Templo: lo ve y se cruza al otro lado|🚶 Pasa otro hombre importante: tampoco se detiene|🐴 Pasa un samaritano, que era de un pueblo enemigo: ¡se detiene!|🩹 Lo cura, lo sube a su burro y paga el mesón
 Jesús preguntó: «¿Cuál de los tres se portó como **prójimo**?». Y dijo: «Ve y haz tú lo mismo».
++m Siete que te necesitan
+En esta plaza hay siete personas que necesitan **algo**. Míralas bien y dale a cada una lo suyo.
+>sim tres obras
 +h Misión: siete días como Jesús
 >prueba 📅 una hoja con los siete días, ⭐ estrellitas|Cada mañana elige un acto de amor: ayudar, compartir, perdonar, escuchar, rezar por alguien, dar las gracias, consolar.|Hazlo sin decirle a nadie.|En la noche, pega una estrellita y cuéntaselo a Jesús.||Al final de la semana te sientes más contento, ¡y tu familia también!||Cuando amamos nos parecemos a Jesús, y para eso nos hizo Dios.
 :v 🥇 regla de oro = tratar a los demás como quiero que me traten; 🤝 prójimo = toda persona que está cerca de mí o me necesita; 🌹 caminito = hacer lo pequeño con mucho amor

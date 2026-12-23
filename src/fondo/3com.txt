@@ -20,6 +20,9 @@ Lo que no se vale es olvidar a Dios. Él siempre cabe.
 =3
 + La fiesta empieza el sábado
 >lista 👕 Dejo lista mi ropa|📖 Leemos juntos el Evangelio del domingo|🙏 Pienso por quién voy a ofrecer la Misa|😴 Me duermo temprano
++m El día séptimo
+Dios descansó. No porque estuviera cansado: para **enseñarnos**.
+>sim tres creacion
 +h La caja del domingo
 >prueba 📦 una caja de zapatos, 🎨 pinturas, 📄 papelitos|Decora la caja con un Sol enorme.|Escribe diez cosas bonitas para hacer en familia: volar un papalote, visitar a la abuela, ver fotos.|Cada domingo, después de Misa, saca **un** papelito.|¡Háganlo ese mismo día!||¿Cuál salió primero?||Las cosas bonitas no pasan solas. Hay que **guardarles** un lugar.
 :v ☀️ domingo = día del Señor; 🌅 resurrección = cuando Jesús volvió a la vida para siempre; 🛠️ afilar = hacer que algo corte mejor; ✝️ precepto = algo que la Iglesia nos pide para nuestro bien
@@ -45,6 +48,9 @@ Es normal. Son libros muy antiguos.
 Con una sola frase alcanza para todo el día.
 + Siete días para empezar
 >tabla 📅 Día|📖 Lee||Lunes|Marcos 10, 13-16: Jesús y los niños||Martes|Marcos 4, 35-41: la tormenta||Miércoles|Lucas 19, 1-10: Zaqueo||Jueves|Juan 6, 1-13: los cinco panes||Viernes|Lucas 23, 33-43: la cruz||Sábado|Lucas 1, 26-38: María dice sí||Domingo|el Evangelio de la Misa
++m ¿Qué libro abro hoy?
+Para la _lectio divina_, empieza por los **azules**: los Evangelios.
+>sim tres biblia
 +h Mi cuaderno de lectio
 >prueba 📓 un cuaderno bonito, ✏️ lápiz, 🖍️ colores, 📖 tu Biblia|Ponle nombre: «Cartas de Dios para mí».|Pide: «Espíritu Santo, ayúdame a entender».|Lee el pasaje del día.|Dibuja lo que más te gustó.|Escribe una frase y qué vas a hacer.||En un mes tendrás un libro **tuyo**.||Cuando lo abras de grande, vas a leer todo lo que Dios te dijo a los ocho o nueve años.
 :v 📖 lectio divina = leer la Biblia rezando; 🤔 pasaje = pedacito de la Biblia; 💌 meditar = pensar qué me dice a mí; 👣 nota = explicación que viene abajo de la página
@@ -70,6 +76,9 @@ Así pasa con el alma. Con una confesión al **mes**, todo es más fácil.
 ¡Porque eres el mismo! Los santos también repetían sus pecados. No es que la confesión no sirva. Mira:
 >dialogo m.triste[Mateo]: Padre, otra vez me peleé con mi hermano.|pc[El padre]: ¿Cuántas veces este mes?|m.duda[Mateo]: Tres.|pc[El padre]: ¿Y el mes pasado?|m.sorpresa[Mateo]: ¡Como **quince**!|pc[El padre]: ¿Ves? Dios sí está trabajando en ti.
 * San Juan Pablo II se confesaba cada **semana**. ¡Y era el Papa!
++m Antes de dormir
+Tres minutos. Cuatro cuartos. Un «**perdón**» y un «gracias».
+>sim tres casacorazon
 +h Dos frascos en el buró
 >prueba 🫙 dos frascos, 🫘 frijoles blancos y negros|Cada noche, por algo bueno que hiciste, echa un frijol **blanco**.|Por algo malo del que te arrepientes, un frijol **negro**.|El día que te confieses, vacía el frasco de los negros.|El de los blancos no lo vacíes nunca.||¿Cuál se llena más rápido?||Dios tira los negros y se le olvidan. Los blancos los **guarda** para siempre.
 :v 🔍 examen de conciencia = revisar mi día con Jesús; 🎯 propósito = algo concreto que voy a hacer; 🔁 frecuente = que se hace seguido; 😔 arrepentirse = que me duela haber hecho mal
@@ -100,6 +109,9 @@ Algún día te tocará leer en voz alta en la Misa. Practica así:
 No estás **leyendo**. Le estás prestando tu voz a Dios.
 + También se participa callado
 El que canta participa. El que carga a su bebé en la puerta también. El que está triste y solo puede mirar la cruz, **también**. Dios no toma lista: mira el corazón.
++m Desde mi banca
+¿Estás ahí nada más, o estás **participando**?
+>sim tres misa
 +h Director de coro
 >prueba 🎵 tres cantos de tu parroquia, 👨‍👩‍👧 tu familia|Apúntalos el domingo.|Entre semana, busquen la letra completa.|Cántenlos en el coche o lavando trastes.|El próximo domingo, ¡canten **fuerte**!||¿Volteó alguien a verlos?||San Agustín decía algo así: el que canta bien, reza **dos** veces.
 :v 🔔 monaguillo = niño que ayuda en el altar; 💨 incienso = resina que echa humo perfumado al quemarse; 📖 lector = quien proclama la Palabra; 🎶 participar = tomar parte, no solo mirar
@@ -125,6 +137,9 @@ No hay que hacer todo. Escojan **una** por mes.
 Muchas familias ponen el nacimiento completo desde el primer día. Prueben así:
 >flujo 🏚️ Semana 1: solo el establo vacío|🐂 Semana 2: los animales|👫 Semana 3: María y José vienen caminando por la sala|⭐ Semana 4: los pastores|👶 24 de diciembre en la noche: ¡el Niño!
 Así, cuando llega Jesús, de verdad **se nota**.
++m El año en tu casa
+Pega un círculo así en la cocina y mueve la flecha cada **tiempo**.
+>sim tres anio
 +h El rincón que cambia de color
 >prueba 🟣 telas o papel de colores, ✝️ una cruz, 🕯️ una vela|Escojan una repisa.|Pongan la tela del color del tiempo: morado, blanco, verde o rojo.|Encima, la cruz y la vela.|Agreguen un objeto: piñas en Adviento, piedras en Cuaresma, flores en Pascua.|Cámbienlo **cada vez** que cambie el tiempo.||¿Qué color toca hoy?||Los ojos también rezan. Al pasar por ahí, tu casa te **recuerda** qué estamos viviendo.
 :v 🎨 tradición = costumbre que pasa de padres a hijos; 🕯️ Candelaria = fiesta de la Presentación de Jesús; 🍞 capirotada = postre mexicano de Cuaresma; 💜 penitencia = sacrificio para pedir perdón
@@ -154,6 +169,9 @@ Porque ser cristiano a veces cuesta. Mira lo que les pasó a los apóstoles:
 Eran los **mismos** hombres. Lo que cambió fue quién vivía dentro de ellos.
 + Escoge bien a tu padrino
 >sino =Sí busca/No basta con|✝️ Que esté confirmado|⛪ Que vaya a Misa|🙏 Que rece por ti|💛 Que te diga la verdad||💰 Que dé buenos regalos|🎉 Que haga la fiesta|📸 Que salga bien en la foto
++m Que sople
+El Espíritu Santo es el **viento**. Tú pones las velas.
+>sim tres velas
 +h Siete días con el Espíritu Santo
 >prueba 📄 siete papelitos, 🫙 un frasco|Escribe un don en cada papel: sabiduría, entendimiento, consejo, fortaleza, ciencia, piedad y temor de Dios.|Cada mañana saca **uno**.|Di: «Ven, Espíritu Santo, y dame hoy tu don de…».|Fíjate en qué momento del día lo necesitaste.||¿Hubo algún día en que te cayó perfecto?||El Espíritu Santo no espera a tu Confirmación. ¡Ya vive en ti desde el **Bautismo**!
 :v 🫒 ungir = untar con aceite bendito; 💍 sello = marca que dice de quién es algo; 🌟 madurar = crecer por dentro; 🤝 padrino = quien te acompaña en la fe
@@ -182,6 +200,9 @@ Los animales feroces del sueño se volvieron **corderos**. Juanito tardó muchí
 + ¿Y si me equivoco de camino?
 Dios no te esconde las cosas para reírse de ti. Si te equivocas, hace como el **GPS**: no te regaña. Recalcula la ruta y te vuelve a llevar.
 >flujo 🧭 Voy por un camino|↩️ Me equivoco|🔄 Dios busca otra ruta|🏡 Llegamos juntos
++m Cuatro caminos
+Todos llevan al Cielo. ¿Cuál es el **tuyo**? No hay que contestar hoy.
+>sim tres caminos
 +h Entrevista vocacional
 >prueba 📓 una libreta, 👨‍👩‍👧 unos esposos, ✝️ un sacerdote o una religiosa|Pregunta: ¿cómo supo que ese era su camino?|¿Tuvo miedo?|¿Qué es lo más bonito?|¿Qué es lo más difícil?|Escribe lo que te digan.||¿En qué se parecieron las respuestas?||Casi todos te dirán que un día dejaron de preguntar «¿qué quiero yo?» y preguntaron «¿qué quieres **Tú**, Señor?».
 :v 📣 vocación = llamado de Dios; 🕊️ consagrado = apartado solo para Dios; 🧭 discernir = descubrir, rezando, lo que Dios quiere; 🔨 profesión = trabajo para el que uno se prepara
@@ -213,6 +234,9 @@ Y agregó: «Haz el bien a tus compañeros». ¡Nada de caras largas!
 +p ¿Los santos no eran aburridos?
 >tabla 😄 ¡Para nada!||San Felipe Neri: hacía bromas y bailaba en la calle||San Juan Bosco: era mago, trapecista y malabarista||Santa Teresa de Jesús: tocaba el pandero||San Carlo Acutis: hacía videos chistosos de sus perros||San Juan Pablo II: esquiaba y era portero de futbol
 Aburrido es estar pensando siempre en **uno mismo**.
++m Santos con tenis
+Ninguno llegó a **viejo**. Todos llegaron a santos.
+>sim tres retablo jovenes
 +h Mi santo compañero
 >prueba 📄 una tarjeta, 🖍️ colores, 📖 un libro de santos|Escoge a un santo joven que se parezca a ti en algo.|Dibújalo y escribe: su nombre, su edad y qué hizo.|Atrás escribe **una** cosa que vas a copiarle.|Guárdala en tu estuche.||Cuando algo te cueste trabajo, sácala.||Tener un santo amigo es como tener un **hermano mayor** que ya llegó a la meta y te echa porras.
 :v 📣 apóstol = enviado a anunciar a Jesús; 😇 canonizar = cuando el Papa declara santo a alguien; 🌹 caminito = hacer lo pequeño con mucho amor; ⛰️ lema = frase que guía tu vida
@@ -239,6 +263,9 @@ En la Última Cena, Jesús dijo algo que nadie se esperaba de Dios:
 + Un amigo de verdad no cabe en una pantalla
 >antes Con mensajes: 📱 «jajaja»|😐 …y nadie se está riendo || En persona: 😂 Una carcajada|🤗 Un abrazo|🤝 «Aquí estoy»
 Las pantallas sirven para **quedar** con los amigos. No para sustituirlos.
++m Ponte la armadura
+Afuera hay de todo, y en la pantalla también. San Pablo dice cómo **defenderse**.
+>sim tres armadura
 +h Una carta de amigo
 >prueba 📄 papel, ✏️ lápiz, 🙋 un amigo|Piensa en tu mejor amigo.|Escribe **tres** cosas buenas que tiene. Nada de «eres chido»: di por qué.|Termina con: «Gracias por ser mi amigo».|Dásela en la mano.||¿Qué hizo cuando la leyó?||Mucha gente nunca ha recibido una carta así. La va a guardar **años**.
 :v 🏹 lealtad = no abandonar a un amigo; 🎭 fingir = hacer como que eres otro; ⏳ templanza = usar las cosas sin que ellas te usen; 🤝 confiar = saber que no te va a fallar
@@ -295,6 +322,9 @@ No tienes que dar un sermón. Un misionero **enseña** primero con lo que hace.
 >cita Vayan por todo el mundo y anuncien la Buena Noticia. | Marcos 16, 15
 + El padre que se quedó con los enfermos
 **San Damián** pidió ir a una isla de Hawái donde abandonaban a los leprosos. Nadie quería tocarlos. Él les hizo casas, los curó y comió con ellos. Un domingo empezó su sermón: «**Nosotros**, los leprosos…». Se había contagiado. Se quedó hasta el final.
++m Llegar a otros
+Los misioneros aprendían la lengua, curaban y **enseñaban**.
+>sim tres mision
 +h La alcancía del mundo
 >prueba 🥫 una lata limpia, 🌍 un mapa pequeño, 🧴 pegamento, 🪙 monedas|Forra la lata con el mapa.|Ponla en la mesa del comedor.|Cada vez que alguien eche una moneda, recen un Ave María por un continente.|En **octubre**, el mes de las misiones, llévenla a la parroquia.||¿Cuánto juntaron?||Una moneda sola no hace nada. Millones de monedas chiquitas hacen **hospitales**.
 :v 🌍 misionero = quien va a llevar a Jesús a otros; 🤲 ofrecer = regalarle a Dios algo que me cuesta; 📿 rosario misionero = el que se reza por los cinco continentes; 🗺️ continente = pedazo enorme de tierra con muchos países
@@ -324,6 +354,9 @@ Los santos no son los que nunca se cayeron. Son los que **siempre** se levantaro
 + Tres Ave Marías
 San Juan Bosco les pedía a sus muchachos una cosa chiquita: **tres Ave Marías** cada noche, antes de dormir. Se tardan un minuto. Muchos de ellos, ya viejitos, seguían rezándolas.
 ? ¿Cuántas Ave Marías reza en un año quien dice tres cada noche? | 3 × 365 = **1,095**. ¡Un ramo enorme!
++m Que la puerta abra fácil
+Un plan de vida sirve para que lo bueno te salga casi **solo**. Eso son las virtudes.
+>sim tres bisagras
 +h Mi plan en la pared
 >prueba 📄 una cartulina, 🖍️ colores, ⭐ estrellitas|Haz tres columnas: «cada día», «cada semana» y «cada mes».|Escribe **una** cosa en cada una. ¡Solo una!|Dibuja 30 cuadritos y pon una estrella cada día que cumplas.|Al terminar el mes, agrega una cosa más.||¿Cuántas estrellas juntaste?||En un año tendrás un plan completo sin haberte **cansado**. Así se construyen las catedrales: piedra por piedra.
 :v 📋 plan de vida = metas chiquitas para estar cerca de Jesús; 🔁 constancia = no dejar de hacer algo bueno; ⛰️ meta = adonde quiero llegar; 🌙 examen = revisar mi día antes de dormir

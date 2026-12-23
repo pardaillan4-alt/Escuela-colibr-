@@ -23,6 +23,9 @@ Casi nadie entendía ya el hebreo ni el griego. **San Jerónimo** se fue a vivir
 >escena cueva|vb@36=San Jerónimo|📚@58,40|🕯️@70,30|🦁@86,40
 Decía algo que no hay que olvidar:
 >cita Desconocer las Escrituras es desconocer a Cristo. | San Jerónimo
++m ¿Dónde lo busco?
+Si buscas a David, no vayas a los Evangelios. Aprende a encontrar cada cosa en su **estante**.
+>sim tres biblia
 +h Carrera de citas
 >prueba 📖 una Biblia, 📄 papelitos, ⏱️ un reloj|Escribe en papelitos: Gn 1, 1. Sal 23, 1. Mt 5, 14. Lc 1, 30. Jn 3, 16.|Saca uno sin ver.|Busca la cita y léela en voz alta.|¿Cuánto tardaste? Apúntalo.|Inténtalo mañana otra vez.||¡Cada día eres más rápido!||Es como conocer una casa: al principio te pierdes, y luego encuentras todo hasta con los ojos cerrados.
 :v 📖 revelación = cuando Dios se da a conocer; 🗣️ tradición = la fe que pasa de los apóstoles hasta hoy; ⛪ magisterio = el Papa y los obispos cuando enseñan; 📍 versículo = cada pedacito numerado de un capítulo
@@ -48,6 +51,10 @@ Los judíos respetaban tanto el nombre «Yahvé» que **no** lo decían en voz a
 Moisés vio un arbusto que ardía sin quemarse. Una voz lo llamó.
 >dialogo hb[Moisés]: Si me preguntan tu nombre, ¿qué les digo?|di: **Yo soy** el que soy.|hb.sorpresa[Moisés]: …|di: He visto el dolor de mi pueblo. Ve, yo estaré contigo.
 Todo lo demás **empezó** un día: el Sol, tus papás, tú. Solo Dios puede decir simplemente «Yo soy».
++m El escudo antiguo
+Hace muchos siglos, los cristianos hicieron este dibujo para no equivocarse. Lee las barras: ¿dónde dice «**es**» y dónde «**no es**»?
+>sim tres trinidad
+No lo entendemos completo, y está bien: si cupiera en tu cabeza, no sería Dios.
 +o Preguntas tramposas
 ! ¿Puede Dios hacer un círculo cuadrado? | Eso no es una cosa: son **palabras** sin sentido. Dios puede hacer todo lo que de verdad es algo.
 ! ¿Puede Dios mentir? | No. Mentir no es un poder, es una **falla**. Y en Dios no hay fallas.
@@ -77,6 +84,9 @@ El verde no se había perdido. Estaba **escondido**.
 >dialogo ci[Un científico]: ¡Qué idea tan rara!|pr[Padre Lemaître]: Las cuentas lo dicen. Y las estrellas también.|ci.sorpresa[Un científico]: Años después… ¡tenía usted razón!
 + Más católicos que hicieron ciencia
 >tabla 🔬 ¿Qué hizo?||San Alberto Magno: estudió plantas, animales y minerales||Copérnico: dijo que la Tierra gira alrededor del Sol||Beato Nicolás Steno: explicó cómo se forman las capas de roca||Louis Pasteur: descubrió cómo matar microbios||José Antonio Alzate, sacerdote mexicano: hizo mapas y publicó una revista de ciencia hace 250 años
++m Con dos alas se vuela
+Prueba a volar con **una** sola. Luego, con las dos.
+>sim tres dosalas
 +h El universo en un globo
 >prueba 🎈 un globo, 🖊️ un plumón|Infla **poquito** el globo.|Dibuja seis puntitos: son galaxias.|Mide la distancia entre dos.|Ínflalo más y vuelve a medir.||¡Todas se alejan de todas!||Eso vio Lemaître: las galaxias no huyen. El **espacio** entre ellas se estira.
 :v 🧠 razón = la inteligencia que Dios nos dio para entender; 🧬 genética = ciencia que estudia lo que heredas; 🌌 galaxia = familia enorme de estrellas; 🔎 verdad = lo que las cosas son de veras
@@ -128,6 +138,9 @@ Por eso, si un niño católico tiene hambre en Haití, nos duele **a nosotros**.
 +p ¿Y las iglesias que no son católicas?
 Hay cristianos que se **separaron** hace siglos: ortodoxos y protestantes. Aman a Jesús y muchos están bautizados. Son nuestros hermanos. Jesús pidió que fuéramos **uno**, y por eso rezamos cada enero por la unidad.
 >cita Que todos sean uno. | Juan 17, 21
++m Piedras vivas
+San Pedro decía que somos **piedras vivas** de un edificio. Constrúyelo.
+>sim tres piedras
 +h La cadena de la fe
 >prueba 📄 tiras de papel de colores, 🧴 pegamento, ✏️ pluma|En una tira escribe tu nombre.|En la siguiente, quién te llevó a bautizar.|En otra, quién le enseñó a rezar a esa persona.|Sigue hasta donde sepas.|En la última escribe: **Jesús**.|Únelas como eslabones.||¿Cuántos eslabones llenaste? Los demás solo Dios los conoce.||Tú no eres el último eslabón. ¡Alguien va **después** de ti!
 :v 🏷️ nota = seña que ayuda a reconocer; 🔑 sucesor = el que sigue en el lugar de otro; ⛪ diócesis = parte de la Iglesia que cuida un obispo; 🤝 unidad = estar juntos de corazón
@@ -155,6 +168,9 @@ Cuando algo la hace especial la llamamos **advocación**: del Carmen, del Rosari
 La vida de María no fue de puro color de rosa. Por eso **entiende** a las mamás que sufren.
 >flujo 🗡️ Simeón le anuncia que sufrirá|🐫 Huye a Egipto de noche|😰 Se le pierde Jesús tres días|✝️ Lo ve cargar la cruz|💔 Está de pie junto a la cruz|🤲 Lo recibe en sus brazos|🪨 Lo deja en el sepulcro
 Y luego… ¡la alegría más **grande** de todas, el domingo!
++m Cinco encuentros en el cerro
+En México, la Virgen vino a buscar a **uno** de los más sencillos.
+>sim tres tepeyac
 +h Un ramo de tres flores
 >prueba 📄 papel de colores, 🌿 un palito o popote verde, ✏️ lápiz|Haz tres flores de papel.|En cada una escribe algo bueno que harás hoy.|Al cumplirla, ponla en el palito.|En la noche, llévaselas a una imagen de la Virgen.||¡Es un ramo que no se marchita!||A las mamás les gustan las flores. Pero les gusta **más** ver a sus hijos portarse bien.
 :v 📜 dogma = verdad de fe segurísima; ✨ inmaculada = sin ninguna mancha de pecado; ☁️ Asunción = cuando María fue llevada al Cielo; 🌹 advocación = nombre especial que le damos a María
@@ -184,6 +200,10 @@ Se levantó y lo dejó **todo**. Solo se llevó una cosa: su habilidad para escr
 +m Por los caminos de Jesús
 Los cuatro Evangelios pasan por estos lugares. Encuentra **Caná** y **Emaús**:
 >sim viaje jesus 2
++m El ángel, el león, el toro y el águila
+Están en los techos y púlpitos de muchísimas iglesias. ¿**Quién** es quién?
+>sim tres evangelistas
+La próxima vez que vayas a un templo antiguo, búscalos.
 +h Mi versión de la historia
 >prueba 👨‍👩‍👧 tu familia, 📄 hojas, ✏️ lápices|Escojan algo que vivieron juntos: un viaje o un cumpleaños.|Cada uno escribe **solo** cinco renglones.|Léanlos en voz alta.|Subrayen en qué coinciden.||¿Qué contó otro que tú habías olvidado?||Lo importante es igual en todos. Los detalles cambian. Así son los Evangelios.
 :v 📖 evangelio = buena noticia; ✍️ evangelista = cada uno de los que lo escribieron; 👀 testigo = quien lo vio con sus propios ojos; 🪙 publicano = cobrador de impuestos
@@ -213,6 +233,9 @@ Hace muchos años no había luz eléctrica. Un señor pasaba al anochecer con un
 >escena noche|pa.arriba@28|🏮@36,34,86|🏮@58,30,70|🏮@74,28,62
 Un niño lo miraba desde su ventana. «¿Qué haces?», le preguntó su mamá. «Veo a un hombre que hace **agujeros** en la oscuridad».
 ¿Dónde podrías tú hacer hoy un agujerito de luz?
++m ¿Debajo de la canasta?
+Nadie prende una luz para **esconderla**. Haz la prueba.
+>sim tres lampara
 +h La cadena de velas
 >prueba 🕯️ una vela por persona, 🧑 un adulto con cerillos|Apaguen todas las luces.|El adulto enciende **una** sola vela.|Con esa enciendan la siguiente, y así hasta la última.|Miren sus caras.||Con una sola vela ya se podía ver el cuarto.||La oscuridad más grande no puede apagar la vela más chiquita. ¡La vela **siempre** gana!
 :v 🧂 pizca = poquito que cabe entre dos dedos; 💡 reflejar = devolver la luz que te llega; 🏔️ sermón = plática en que se enseña la Palabra de Dios; 🌟 testimonio = enseñar con mi manera de vivir
@@ -228,6 +251,10 @@ Lo bonito es que la tierra se puede **arreglar**: quitando piedras y arrancando 
 =2
 + La levadura, vista con lupa
 ¿Por qué Jesús compara el Reino con la **levadura**? Porque es tantita, no se ve, no hace ruido… ¡y levanta toda la masa!
++m Cuatro tierras, una semilla
+La semilla es buena en **todas**. Lo que cambia es la tierra.
+>sim tres sembrador
+¿Qué tierra fue tu corazón esta semana? No siempre es la misma.
 +h Haz que crezca
 >prueba 🍾 una botella chica, 🎈 un globo, 🍚 una cucharada de azúcar, 🟤 una de levadura, 💧 agua tibia|Echa el agua tibia, el azúcar y la levadura en la botella.|Agítala un poquito.|Tapa la boca con el globo.|Espera media hora sin tocarla.||¡El globo se infla **solo**!||La levadura está viva: come azúcar y suelta un gas. Así trabaja Dios en ti: en silencio, por dentro, y poco a poco.
 + El que vendió todo
@@ -306,6 +333,9 @@ En la Biblia hay **trece** cartas con su nombre. Cada domingo se lee un pedacito
 +m Viaja con san Pablo
 Escoge un viaje. ¿En cuál hubo un naufragio?
 >sim viaje pablo
++m ¡Naufragio!
+Tormenta, barco roto, una isla y hasta una víbora. A san Pablo le pasó de **todo**, y siguió.
+>sim tres malta
 +h Escribe como Pablo
 >prueba ✉️ un sobre, 📄 papel, ✏️ pluma|Piensa en alguien que esté lejos o triste.|Escribe quién eres y para quién es.|Deséale la **paz** de Jesús.|Dile algo bueno que has visto en él.|Mándala o entrégala tú mismo.||¿Qué cara puso?||Una carta escrita con cariño se guarda años. ¡Las de Pablo se guardaron **dos mil**!
 :v ✉️ epístola = carta de un apóstol; 🔄 conversión = darse la vuelta hacia Dios; ⛵ naufragio = cuando un barco se hunde; 🌍 gentil = quien no era judío
@@ -337,6 +367,9 @@ Es el primer santo mexicano.
 Probablemente nadie te pida la vida. Pero sí cositas que cuestan.
 >escala chiquito>grande|🍬 Dar mi dulce|🗣️ Decir la verdad|🙏 Rezar sin pena|❤️ Perdonar de veras
 A eso los santos le decían morir **a poquitos**.
++m La arena de Roma
+La tradición dice que aquí murieron cristianos que no quisieron **negar** a Jesús. Hoy hay una cruz.
+>sim tres coliseo
 +h La carta que llega lejos
 >prueba 📄 una hoja, 🌍 un mapa del mundo|Con tus papás, busquen un país donde persigan a los cristianos.|Márquenlo en el mapa.|Escribe el nombre del país y pégalo en tu cama.|Reza por ellos **un** Ave María cada noche, durante una semana.||Nunca vas a conocer a ese niño… hasta el Cielo.||En la comunión de los santos, tu oración llega aunque no haya correo.
 :v ✝️ mártir = testigo que da su vida por Jesús; 🔴 martirio = la muerte de un mártir; 🌿 palma = señal de victoria que llevan los mártires en las pinturas; ⛓️ perseguir = molestar y atacar a alguien por lo que cree
@@ -365,6 +398,9 @@ Porque nadie más lo hacía y se estaban **perdiendo**. Copiar una sola Biblia t
 >tiempo 33 🔥 Pentecostés: nace la Iglesia|313 🕊️ Se acaban las persecuciones romanas|529 🔔 San Benito funda Montecasino|1088 🎓 Primera universidad, en Bolonia|1209 🐦 San Francisco funda a los franciscanos|1531 🌹 La Virgen de Guadalupe|1622 🌍 Oficina para mandar misioneros a todo el mundo|1859 ⚽ San Juan Bosco funda a los salesianos
 +p ¿Y las cosas malas que han hecho algunos católicos?
 Las hubo, y dan tristeza. San Juan Pablo II pidió **perdón** por ellas en el año 2000. La Iglesia es santa por Jesús, pero la formamos personas que a veces fallamos. Cuando alguien de la Iglesia hace algo malo, no es por **seguir** a Jesús, sino por no seguirlo.
++m Un barco en la tormenta
+San Juan Bosco soñó a la Iglesia como un **barco** atacado por todos lados. ¿Dónde se amarra?
+>sim tres doscolumnas
 +h Copista por una tarde
 >prueba 📄 una hoja gruesa, 🖋️ una pluma, 🖍️ colores, 📖 una Biblia|Escoge un versículo corto.|Haz la primera letra **enorme** y adórnala con hojas y animales.|Copia lo demás despacio, sin un solo error.|Si te equivocas, ¡empieza otra vez!||¿Cuánto tardaste con un versículo?||Imagina copiar los 35 mil versículos de toda la Biblia. ¡Eso es **paciencia**!
 :v 🔔 monje = hombre que vive para rezar y trabajar en un monasterio; 🖋️ copista = quien copiaba libros a mano; 🏛️ imperio = muchos pueblos bajo un solo gobierno; 🎓 universidad = escuela muy grande para adultos
@@ -429,6 +465,9 @@ Es una pregunta difícil. La mayoría de los santos mártires **no** peleó. Muc
 Reina lo que está **primero**. Contesta con sinceridad:
 >tabla ❓ Pregunta|👑 Mi rey es…||¿En qué pienso al despertar?|…||¿Qué me enoja que me quiten?|…||¿A quién le cuento todo?|…
 Si no te gustó la respuesta, no te asustes. Dile: «Jesús, **siéntate** Tú en el trono».
++m El Rey de los brazos abiertos
+Lo dinamitaron en 1928. El pueblo lo **volvió** a levantar.
+>sim tres cubilete
 +h Un trono para el Rey
 >prueba 📖 una Biblia o una imagen de Jesús, 🧣 una tela bonita, 🌼 flores, 🕯️ una vela|Entre todos, escojan el mejor lugar de la sala.|Pongan la tela, la imagen y las flores.|Un adulto enciende la vela.|Digan juntos: «Cristo Rey, reina en **nuestra** casa».||Déjenlo toda la semana.||Las familias cristeras hacían lo mismo, aunque las pudieran meter a la cárcel. Tú puedes hacerlo **libre**.
 :v 👑 reinar = ser el primero, el que manda; 🔫 verdugo = el que ejecuta a alguien; ✍️ firma = tu nombre escrito para apoyar algo; ⛰️ Cubilete = cerro de Guanajuato con la estatua de Cristo Rey
@@ -451,6 +490,9 @@ Los monjes tienen una manera de rezar con la Biblia. Es como comerse una **naran
 Le pasó hasta a los santos. Santa **Teresa de Calcuta** pasó casi cincuenta años sin sentir nada al rezar. ¡Y nunca dejó de hacerlo!
 Dios no siempre se **siente**. Pero siempre está. Igual que el Sol cuando hay nubes.
 >antes Día nublado: ☁️ No veo el Sol|🤔 ¿Ya no hay? || La verdad: ☀️ Ahí sigue, igual de grande|☁️ Solo hay nubes en medio
++m Un arpa para cada oración
+Alabar, agradecer, confiar, pedir ayuda, pedir perdón. Cada cuerda, un modo de **rezar**.
+>sim tres arpa
 +o Lo que rezar no es
 ! Rezar es decir muchas palabras rápido. | Es **platicar**. Vale más un «te quiero» de verdad que cien Padres Nuestros sin pensar.
 ! Rezo para que Dios se entere. | Él ya lo sabe. Rezas para **abrirle** la puerta.
@@ -490,6 +532,9 @@ No dijeron «es que es obligación». Dijeron «no podemos **vivir**». Como el 
 + ¿Qué puedo llevar yo?
 La Misa no es una función para mirar. Tú también ofreces.
 >tarjetas 😊 Lo bonito de la semana|😢 Lo que me dolió|💪 El esfuerzo que hice|👵 Una persona que me preocupa|🙏 Mi propósito
++m Mira hacia el altar
+Es el mismo sacrificio de la **Cruz**, y es la mesa de la familia. Avanza despacio.
+>sim tres misa 3
 +h Mi lista para el altar
 >prueba 📄 un papelito, ✏️ lápiz, ⛪ tu próxima Misa|El sábado en la noche escribe una alegría, una pena y una persona.|Dobla el papel y llévalo en tu bolsa.|En el ofertorio tócalo y di: «**Esto** también».|Después de comulgar, cuéntaselo a Jesús.||¿Se te hizo más corta la Misa?||Cuando uno lleva algo suyo a la mesa, deja de ser invitado. Es de la **familia**.
 :v ✝️ sacrificio = ofrecerlo todo por amor; 🍷 ofertorio = cuando se llevan el pan y el vino; 🐑 cordero = borreguito que se ofrecía a Dios; ✨ transubstanciación = el pan y el vino se convierten en Jesús
@@ -517,6 +562,9 @@ Fíjate cuántas veces dice «**mis**», «yo», «me». Nunca dijo «gracias».
 Todos tenemos **un** pecado que nos jala más. Descubrirlo es ganar media batalla.
 >lista 😡 ¿Qué es lo que más me regañan?|🔁 ¿Qué confieso siempre?|😳 ¿Qué me da más pena que sepan?
 Cuando lo sepas, no pelees contra los siete a la vez. Trabaja la virtud **contraria** todo un mes.
++m Siete picos
+Cada pico de la piñata es un pecado capital. ¿Con qué se le **gana**?
+>sim tres pinata
 +h El dado de las virtudes
 >prueba 🎲 un dado, 📄 una hoja, ✏️ lápiz|Escribe seis retos: 1, dar las gracias tres veces. 2, prestar algo. 3, no quejarme. 4, ayudar sin que me pidan. 5, comer lo que no me gusta. 6, pedir perdón.|Tira el dado cada mañana.|Cumple el reto **ese** día.|En la noche pon una estrella si lo lograste.||¿Cuál número te da miedo que salga? ¡Ese es el que más te sirve!||Las virtudes son como los músculos: solo crecen cuando **pesa**.
 :v 🔁 hábito = lo que haces casi sin pensar; 💪 virtud = hábito de hacer el bien; 🌱 capital = que es cabeza o raíz de otros; 🙇 humildad = saber quién soy, ni más ni menos
@@ -543,6 +591,9 @@ Perdió su casa, su puesto y la vida. Bromeó hasta el último minuto. ¡Eso es 
 +p ¿La prudencia es ser miedoso?
 No. El miedoso no hace nada. El **prudente** piensa cuál es la mejor manera… ¡y la hace!
 >sino =Miedo/Prudencia|😰 «Mejor no nado nunca»|🙈 No veo el problema|🐢 Lo dejo para después||🏊 «Aprendo primero en lo bajito»|👀 Lo miro bien y pido consejo|✅ Decido y actúo
++m Una puerta que no abre
+Le faltan sus cuatro bisagras. Lee cada caso y pon la **virtud** correcta.
+>sim tres bisagras
 +h Cuatro semanas, cuatro virtudes
 >prueba 📅 un calendario, 🖍️ cuatro colores|Pinta cada semana del mes de un color.|Semana 1: **pensar** tres segundos antes de contestar.|Semana 2: devolver todo lo prestado.|Semana 3: terminar lo que empiece.|Semana 4: dejar un gusto cada día.|Ponle palomita a cada día logrado.||¿Qué semana tuvo más palomitas?||Un músculo se entrena de uno en uno. En un año, podrías dar **doce** vueltas.
 :v 🚪 cardinal = que sostiene, como bisagra; 🧠 prudencia = pensar qué es lo mejor y hacerlo; 💪 fortaleza = no rendirse ante lo difícil; 🧘 templanza = saber decir «hasta aquí»
@@ -573,6 +624,12 @@ Los dones llegan en el **Bautismo** y se hacen fuertes en la **Confirmación**. 
 ? Todos copian en el examen y yo no quiero. | **Fortaleza**.
 ? Leí una parábola y no le entendí. | **Entendimiento**.
 ? Vi un atardecer y me dieron ganas de rezar. | ¡Eso ya es el don de **ciencia**!
++m Siete velas
+Un barco con remos avanza a puro esfuerzo. Con **velas**, el viento lo lleva.
+>sim tres velas
++m Doce frutos
+Si el Espíritu Santo está trabajando en ti, se **nota**. Mira en qué.
+>sim tres frutos
 +h El barquito de papel
 >prueba 📄 papel, 🥢 un palito, 💧 una bandeja con agua|Haz un barco de papel sin vela.|Sopla detrás de él. ¿Qué tanto avanza?|Ahora ponle una vela de papel **grande**.|Sopla con la misma fuerza.||¡Va muchísimo más rápido!||El viento era igual. Lo que cambió fue la **vela**. Dios siempre sopla: abre tú el corazón.
 :v 🎁 don = regalo del Espíritu Santo; 🍎 fruto = lo bueno que se nota en quien vive con Dios; 🫒 crisma = aceite perfumado que bendice el obispo; 🐑 mansedumbre = ser fuerte y suave a la vez
@@ -602,6 +659,9 @@ Esa noche soñó con Jesús… ¡vestido con la mitad de la capa! Le decía a lo
 + Ayudar sin hacer sentir menos
 >tabla ❌ Así humilla|✅ Así dignifica||aventar la moneda|dársela en la mano y saludar||dar lo que ya no sirve|dar algo bueno y limpio||tomarle foto|preguntarle su nombre||ayudar un día y ya|volver
 A veces lo que más falta le hace a alguien no es dinero. Es que lo **miren** a los ojos.
++m Conmigo lo hicieron
+Jesús dijo que en cada pobre está **Él**. Busca qué necesita cada quien.
+>sim tres obras
 +h La bolsita de la puerta
 >prueba 🛍️ una bolsa de papel, 🥫 un atún, 🍪 galletas, 💧 agua, 📄 una estampita|Prepara la bolsa con tus papás.|Escribe en la estampita: «Dios te quiere».|Llévenla en el coche o en la mochila.|Cuando vean a alguien que la necesite, entréguenla **juntos**.|Pregúntenle cómo se llama.||Esa noche recen por él, por su nombre.||Jesús dijo: «A **mí** me lo hicieron». Hoy le diste de comer a Jesús.
 :v 💎 dignidad = valor que Dios puso en cada persona; 🤲 misericordia = corazón que se acerca al que sufre; 🩹 llaga = herida abierta; 🙇 humillar = hacer sentir menos a alguien
@@ -634,6 +694,9 @@ Esa bebé creció, y también es **doctora**. En el año 2004 estuvo en la plaza
 + Cuidar la vida hasta el final
 >tarjetas 👶 Al bebé: con paciencia cuando llora|🤒 Al enfermo: con compañía|👵 Al anciano: escuchando su historia otra vez|♿ Al que no puede solo: con ayuda, no con lástima
 La vida se **recibe** como regalo y se **devuelve** cuando Dios llama. Nadie decide por Él.
++m Una familia como la tuya
+Con mandados, trabajo y cansancio. La familia más santa vivió en una casa **sencilla**.
+>sim tres nazaret
 +h La foto que falta
 >prueba 📷 fotos de cuando eras bebé, 👩 tu mamá o quien te crio|Pregunta: ¿cómo supieron que yo venía?|¿Qué sintieron?|¿Quién escogió mi nombre?|Escribe la historia en una hoja.|Pégala junto a tu primera foto.||¿Te contaron algo que no sabías?||Alguien te esperó, te cargó y te cuidó cuando no podías **nada**. Dale un abrazo hoy.
 :v 💍 fidelidad = cumplir lo que se prometió; 🤰 embarazo = los nueve meses en que mamá lleva al bebé; ✨ concepción = el instante en que empieza una vida; 🏠 Iglesia doméstica = la familia que reza y se ama

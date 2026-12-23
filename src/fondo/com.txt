@@ -14,6 +14,9 @@ Mamá te conoce mucho, pero Dios te conoce **más**. Jesús dijo que hasta los c
 Dios no quiere el mal. Muchas cosas tristes vienen de que las personas usamos mal nuestra **libertad**. Otras no las entendemos todavía. Pero Dios **nunca nos deja solos**, y puede sacar algo bueno hasta de lo más difícil.
 >flujo 😢 Pasa algo triste|🙏 Se lo cuento a Dios|🤗 Él me acompaña y me manda a personas buenas|🌱 Con el tiempo, algo bueno crece
 ! Dios es un señor con barba sentado en una nube. | Dios es **espíritu**: no tiene cuerpo, no se cansa y está en todas partes.
++m ¿Quién le enseñó a la abeja?
+Nadie le dio clases. Y sin ella habría muy pocas manzanas. Cuando veas algo **así** de bien hecho, piensa en quién lo hizo.
+>sim tres polen
 :v ☝️ Creador = el que hizo todo de la nada; ♾️ eterno = que no tuvo principio y no tendrá fin; 💛 conciencia = la voz interior que me dice qué está bien
 #pc1
 =1
@@ -33,6 +36,9 @@ Cuentan que san Agustín caminaba por la playa tratando de entender la Trinidad.
 —Más imposible es que tú metas a Dios **completo** en tu cabeza —contestó el niño.
 + La Trinidad está en mi día
 >pares ✝️ Al persignarme=«En el nombre del Padre, y del Hijo…»|💧 En mi Bautismo=tres veces agua, un solo nombre|🎶 En el Gloria=«Gloria al Padre, y al Hijo…»|🙌 En la bendición=el padre nos bendice en el nombre de los tres
++m Tres Personas, un solo Dios
+Lee las barras del escudo con **calma**. Luego juega a verdad o mentira.
+>sim tres trinidad
 :v 🌊 misterio = verdad tan grande que no la entendemos toda; ☝️ Persona divina = el Padre, el Hijo o el Espíritu Santo; ✨ revelar = dar a conocer algo escondido
 #pc14
 =1
@@ -50,6 +56,9 @@ Tu ángel no es de adorno. Puedes platicar con él.
 >flujo 🌅 Al despertar: «Buenos días, ángel mío»|🚸 Al cruzar la calle: «Cuídame»|📝 En un examen: «Ayúdame a estar tranquilo»|🌙 Al dormir: «Ángel de mi guarda, dulce compañía…»
 + Mi ángel y mi libertad
 >dialogo t.duda: Si tengo ángel, ¿por qué a veces me porto mal?|mt: Porque el ángel te aconseja, pero no te obliga. Tú decides.|t: ¿Como cuando siento que algo no está bien?|mt: Sí. Escucha esa ayuda.
++m Suben y bajan
+Los ángeles van y vienen entre el Cielo y la **tierra**. Jacob los vio en un sueño.
+>sim tres jacob
 :v 👼 espíritu = ser que existe sin cuerpo; 📯 arcángel = ángel con una misión muy grande; ⚔️ soberbia = creerse más que Dios y que los demás
 #pc2
 =1
@@ -68,6 +77,9 @@ Cuando Adán y Eva dijeron que no, algo se rompió. Todos lo notamos: a veces **
 Para que haya pecado hay que **saber** que está mal y **querer** hacerlo.
 >sino =No es pecado/Sí es pecado|🥛 Se me cayó la leche|😴 Tuve un mal sueño|🤷 No sabía que era de él||🥛 La tiré a propósito|🤥 Mentí para no recibir regaño|🤫 Sabía que era de él y me lo llevé
 =5
++m Todo empezó por amor
+Dios no **necesitaba** nada. Hizo el mundo para compartir su alegría.
+>sim tres creacion
 :v 🍎 pecado original = el primer pecado, que heredamos al nacer; 🕊️ libertad = poder elegir el bien; ⏸️ omisión = no hacer el bien que debía
 #pc15
 =1
@@ -83,6 +95,9 @@ Muchos años antes, los profetas dijeron cómo sería el Salvador. ¡Y se cumpli
 + Yo también espero
 Cada año, en **Adviento**, hacemos como el pueblo de Israel: esperamos a Jesús. ¿Cómo se prepara un corazón?
 >flujo 🧹 Limpio: pido perdón|🎁 Adorno: con obras buenas|🕯️ Enciendo: rezo en familia|👶 Recibo a Jesús
++m La promesa que fue creciendo
+De Adán y Eva hasta María. Toca y mira **crecer** el árbol.
+>sim tres jese
 :v 🤝 alianza = pacto de amor entre Dios y su pueblo; 📜 profeta = quien habla en nombre de Dios; ✨ Mesías = el Salvador elegido y enviado por Dios
 #pc16
 =1
@@ -101,6 +116,9 @@ Cuenta los meses: del 25 de marzo al 25 de diciembre hay **nueve**, los que tard
 + El Ángelus
 A las doce del día muchos católicos se detienen un momento a recordar esto. Suenan las campanas y rezan el **Ángelus**.
 >reloj 12:00=«El ángel del Señor anunció a María…»
++m El sí que cambió todo
+Quédate un momento en el **último** paso, sin tocar nada.
+>sim tres anunciacion
 :v 😇 Anunciación = cuando el ángel le avisó a María; 👶 Encarnación = el Hijo de Dios se hace hombre; 🙋 hágase = «que se cumpla lo que Dios quiere»
 #pc17
 =1
@@ -149,6 +167,9 @@ En la parábola del **sembrador**, la semilla es la Palabra de Dios y la tierra 
 +m Los caminos de Jesús
 Encuentra el lugar del **primer milagro**:
 >sim viaje jesus 2
++m ¿Qué tierra eres?
+El Reino empieza cuando la Palabra **cae** en tu corazón.
+>sim tres sembrador
 :v 👑 Reino de Dios = donde se vive como Dios quiere; 🌾 parábola = cuento corto con una enseñanza; 🔄 convertirse = cambiar el corazón para seguir a Dios
 #pc3
 =1
@@ -168,6 +189,10 @@ Es largo, pero está muy bien ordenado. Va así:
 >flujo 👑 El Padre: «Creo en Dios, Padre todopoderoso…»|✝️ El Hijo: «…y en Jesucristo, su único Hijo…»|🔥 El Espíritu Santo: «Creo en el Espíritu Santo…»|⛪ La Iglesia y lo que esperamos: «…la vida eterna. Amén»
 * La palabra «credo» es latín y quiere decir «**creo**». Los primeros cristianos se lo aprendían para su Bautismo.
 ! Creer es solo saberme el Credo de memoria. | Creer es confiar en Jesús y **vivir** como Él.
++m Una de cien
+Le quedaban noventa y nueve. Fue por **ella**.
+>sim tres oveja
+Esa oveja eres tú.
 :v ✝️ Salvador = el que nos rescata del pecado; 🫒 Cristo = «ungido», elegido por Dios; 📜 Credo = resumen de lo que creemos los católicos
 #pc19
 =1
@@ -205,6 +230,9 @@ Casi no podía hablar. Pero dijo palabras que valen oro:
 Sí, y muchísimo, porque también era **hombre de verdad**. Pudo bajarse de la cruz, pero no quiso: se quedó **por ti**.
 >escena israel|✝️@50,120|vm.reza@28=María|jb.triste@72=Juan
 ? ¿Qué hago cuando veo una cruz? | Le puedo decir: «Gracias, Jesús, por quererme tanto». Cada cruz es una carta de amor.
++m Acompáñalo
+El viacrucis es caminar **junto** a Él. No hay prisa.
+>sim tres viacrucis
 :v 🌳 Pasión = los sufrimientos de Jesús por nosotros; ⛰️ Calvario = el monte donde murió; 🩸 redimir = rescatar pagando un precio muy alto
 #pc21
 =1
@@ -242,6 +270,9 @@ San Pablo dice que se nota en los **frutos**, igual que a un árbol se le conoce
 + Invócalo
 Antes de un examen, de una decisión difícil o de leer la Biblia, dile: «**Ven, Espíritu Santo**».
 >dialogo t.triste: No sé qué hacer. Mi amigo me pidió que mienta por él.|ma: Quédate un momento en silencio y dile: «Ven, Espíritu Santo».|t: …Ya sé. Le voy a decir que no, pero que lo acompaño a decir la verdad.
++m Viento y fuego
+Abre la puerta y mira cómo **salen**.
+>sim tres cenaculo
 :v 🔥 Pentecostés = el día en que bajó el Espíritu Santo; 🎁 don = regalo de Dios; 🍎 frutos = lo bueno que se nota cuando el Espíritu Santo actúa
 #pc23
 =1
@@ -257,6 +288,9 @@ Si te duele un dedo, te duele todo. Cuando un cristiano sufre, **a todos nos imp
 + La Iglesia en el mundo
 Somos más de **mil trescientos millones** de católicos. A cada hora, en algún país, alguien está en Misa.
 >mundo america=América|europa=Europa|africa=África|asia=Asia|oceania=Oceanía|*roma=Roma
++m ¿Cuál es tu piedra?
+Construye la Iglesia desde el **principio**.
+>sim tres piedras
 :v 🌎 católica = universal, para todos; 🔑 apostólica = que viene de los apóstoles; 👨‍👩‍👧 bautizado = quien ya es parte de la Iglesia
 #pc24
 =1
@@ -295,6 +329,9 @@ Le dijo algo que también es para ti: «**¿No estoy yo aquí, que soy tu madre?
 + Lee la imagen
 Para los pueblos indígenas, la imagen era como una carta con dibujos:
 >pares ☀️ Los rayos detrás=viene de Dios, más grande que el Sol|🌙 La Luna a sus pies=es más importante que sus antiguos dioses|🎀 El listón negro=está esperando un bebé|🙏 Las manos juntas=reza a Dios: ella no es Dios|⭐ Las estrellas=es Reina del Cielo
++m Una mamá en el Tepeyac
+«¿No estoy yo aquí, que soy tu **Madre**?».
+>sim tres tepeyac
 :v 👑 Madre de Dios = María, porque su hijo Jesús es Dios; ☁️ Asunción = Dios la llevó al Cielo en cuerpo y alma; 🧥 tilma = manto que usaba san Juan Diego
 #pc26
 =1
@@ -313,6 +350,9 @@ Tú besas la foto de tu abuelita no porque quieras al papel, sino porque **la qu
 + Mi santo
 ¿Sabes por qué te llamas así? Casi todos los nombres tienen un santo. Busca el tuyo en el **álbum de santos** y averigua qué día es su fiesta.
 >flujo 🔎 Busco mi santo|📖 Leo su historia|🙏 Le pido ayuda|🎉 Celebro su día
++m Amigos en el Cielo
+Tócalos. Cada uno fue niño, como **tú**.
+>sim tres retablo
 :v 😇 comunión de los santos = la unión de todos los amigos de Dios; 🙏 interceder = pedir por otro; 🕯️ purgatorio = purificación antes de entrar al Cielo
 #pc27
 =1
@@ -350,6 +390,9 @@ Dios se los dio a Moisés cuando el pueblo **ya era libre**. Primero los rescat�
 Fíjate en la forma de la cruz: un palo sube y otro abraza.
 >pares ⬆️ El palo que sube=❤️ amar a Dios|↔️ El palo que abraza=🤝 amar al prójimo
 Sin los dos, **no hay cruz**.
++m Diez en dos tablas
+Toca un número o juega a **adivinar** cuál se cumplió.
+>sim tres sinai
 :v 📜 mandamiento = lo que Dios nos pide para ser felices; ⛰️ Sinaí = monte donde Dios habló con Moisés; 🤝 prójimo = toda persona que tengo cerca
 #pc28
 =1
@@ -385,6 +428,9 @@ Mamá dice: «Apaga la tele y recoge». ¿Qué pasa dentro de ti?
 + Jesús, el hijo que obedecía
 >cita Bajó con ellos a Nazaret y los obedecía | San Lucas 2, 51
 Si el Hijo de Dios recogía su plato, ¡tú también puedes!
++m En casa de José
+Jesús, que es Dios, **obedecía** a María y a José.
+>sim tres nazaret
 :v 🙇 honrar = amar, respetar y cuidar; 👂 obedecer = hacer con gusto lo que me piden para mi bien; 🏛️ autoridad = quien tiene la misión de cuidar y dirigir
 #pc30
 =1
@@ -405,6 +451,9 @@ Tu cuerpo es un regalo. Cuidarlo es darle gracias a Dios.
 Si alguna vez te sientes muy triste o alguien te lastima, **cuéntaselo pronto** a un adulto que te quiera. Pedir ayuda es de valientes.
 +p ¿Y si alguien me pega primero?
 >flujo ✋ Digo fuerte: «¡No me gusta! ¡Para!»|🚶 Me alejo|🗣️ Le aviso a un adulto|🙏 Perdono, aunque no tengamos que jugar juntos
++m Cuidar la vida del otro
+No basta con no hacer daño. Hay que **detenerse**.
+>sim tres samaritano
 :v 💛 dignidad = lo mucho que vale cada persona por ser hija de Dios; 😠 rencor = coraje guardado; 🕊️ paz = estar bien con Dios y con los demás
 #pc31
 =1
@@ -423,6 +472,9 @@ El **pudor** es ese sentimiento que te hace cerrar la puerta del baño. No es ve
 + Un corazón transparente
 >cita Dichosos los limpios de corazón, porque verán a Dios | Jesús, en el Sermón de la Montaña
 Un vidrio limpio deja pasar la luz. Así es un corazón puro.
++m Cuarto por cuarto
+Un corazón limpio se **cuida**, como una casa.
+>sim tres casacorazon
 :v 🤍 pureza = respetar mi cuerpo y el de los demás con el corazón limpio; 💎 pudor = cuidar mi intimidad; ⛪ templo del Espíritu Santo = así llama san Pablo a nuestro cuerpo
 #pc32
 =1
@@ -441,6 +493,9 @@ Haz la prueba: di cinco cosas por las que das gracias **ahorita**.
 Dios hizo el mundo para **todos**. Lo que me sobra le hace falta a alguien.
 >barra 6 tacos|3 para mí|3 para mi amigo
 Compartir no es dar lo que ya no sirve. Es dar algo **bueno**.
++m «Le devuelvo cuatro veces más»
+Pedir perdón por robar incluye **regresar** lo robado. Zaqueo lo entendió rápido.
+>sim tres zaqueo
 :v 🎒 restituir = devolver lo que tomé; 👀 codiciar = desear con ansia lo que es de otro; 🤲 generosidad = dar con gusto
 #pc33
 =1
@@ -483,6 +538,9 @@ Los niños **no** tienen que dejar de comer: necesitan alimentarse para crecer. 
 La **ofrenda** de la Misa sirve para muchas cosas:
 >lista 💡 Pagar la luz y arreglar el techo|🍲 Dar despensas a quien no tiene|✈️ Ayudar a los misioneros|📚 El catecismo de los niños
 Y no solo se ayuda con dinero: también barriendo, cantando o acomodando las bancas.
++m Uno en cada dedo
+Cinco mandamientos, cinco **dedos**.
+>sim tres mano5
 :v 🍽️ ayuno = comer menos por amor a Dios (los adultos); 🐟 abstinencia = no comer carne ciertos días; 🧺 ofrenda = lo que damos a Dios y a la Iglesia
 #pc34
 =1
@@ -502,6 +560,9 @@ La **gracia** es la vida de Dios dentro de ti. Imagina tu alma como un foco:
 Una buena **confesión** vuelve a encender el foco.
 +p ¿Y si vuelvo a caer en lo mismo?
 >dialogo s.triste: Siempre me confieso de lo mismo: peleo con mi hermano.|pc: ¿Te bañas una sola vez en la vida?|s: ¡No! Me ensucio cada rato.|pc: Pues el alma igual. Dios no se cansa de perdonar. No te canses tú de **pedir perdón**.
++m Una rama cortada… y sanada
+Toca las tijeras. Luego, la **Confesión**.
+>sim tres vid
 :v ✨ gracia = la vida de Dios en mi alma; 💔 pecado mortal = pecado grave que rompe la amistad con Dios; 🩹 pecado venial = pecado leve que la debilita
 #pc35
 =1
@@ -519,6 +580,9 @@ Un **ancla** es un gancho pesado que evita que el barco se vaya en la tormenta.
 Cuentan que Fe, Esperanza y Caridad caminan de la mano. La **fe** nos muestra el camino, la **esperanza** no nos deja rendirnos y la **caridad** es la que hace.
 >flujo ✝️ Creo que Jesús está en mi hermano|⚓ Confío en que me ayudará|❤️ Le doy la mitad de mi torta
 En el Cielo ya no hará falta la fe, porque **veremos** a Dios; ni la esperanza, porque ya llegamos. ¡Solo quedará el **amor**!
++m Tres regalos
+Toca cada símbolo. Después, **reconócelos** en la vida real.
+>sim tres teologales
 :v ✝️ fe = creer en Dios y en lo que nos reveló; ⚓ esperanza = confiar en que Dios cumple; ❤️ caridad = amar a Dios sobre todo y al prójimo por Él
 #pc6
 =1
@@ -535,6 +599,9 @@ Tu cuerpo nace, crece, come y se cura. ¡Tu alma también!
 Los tres primeros dejan en el alma una **marca que no se borra nunca**, ni en el Cielo.
 +p ¿Y si el sacerdote no es muy bueno?
 >dialogo m.duda: ¿Y si el padre se portó mal? ¿Vale el sacramento?|ab: El agua limpia llega a tu vaso por un tubo de oro o por un tubo viejo. ¿Cambia el agua?|m: No, es la misma.|ab: Pues el agua es **Jesús**. Es Él quien bautiza, perdona y consagra.
++m La fuente
+Siete canales por donde te llega la vida de **Dios**.
+>sim tres fuente
 :v ✨ sacramento = signo visible que da la gracia de Dios; 🌱 iniciación = lo que me hace cristiano por completo; ♾️ carácter = la marca en el alma que no se borra
 #pc7
 =1
@@ -552,6 +619,9 @@ Normalmente bautiza el sacerdote o el diácono. Pero si un bebé está en peligr
 + Mi ficha de Bautismo
 Pregunta en casa y completa estos datos. Te los van a pedir para tu Primera Comunión.
 >doc Mi Bautismo|Fecha: ¿qué día fue?|Parroquia: ¿en qué iglesia?|Quién me bautizó: el padre…|Mis padrinos: …|Mi vela: ¿todavía la tenemos?
++m Lo que pasó ese día
+Seis momentos. En uno de ellos dejaste de ser solo criatura y te volviste **hijo**.
+>sim tres bautismo
 :v 💧 pila bautismal = fuente donde se bautiza; 🫒 óleo = aceite bendito; 🕯️ cirio pascual = vela grande que representa a Jesús resucitado
 #pc36
 =1
@@ -567,6 +637,9 @@ Lo que les pasó a los apóstoles, te pasa a ti en la **Confirmación**.
 +p ¿Para qué quiero fuerza?
 Ser cristiano a veces cuesta: cuando se burlan, cuando todos hacen trampa, cuando nadie más quiere rezar.
 >dialogo t: Si me río cuando se burlan de él, quedo bien con todos.|pa: ¿Y con Jesús?|t.duda: …Me va a costar.|pa: Para eso es la fortaleza. No la tienes que fabricar tú: **se la pides** al Espíritu Santo.
++m Con velas
+La Confirmación despliega las **siete** velas. Son los dones del Espíritu Santo.
+>sim tres velas
 :v 🔥 Confirmación = sacramento que nos da la fuerza del Espíritu Santo; 🫒 ungir = poner aceite santo; 📣 testigo = quien cuenta y demuestra lo que ha visto
 #pc8
 =1
@@ -590,6 +663,9 @@ Pon tu mano abierta y piensa con cada dedo:
 Jesús explicó la confesión con un papá que **corre** a abrazar a su hijo. No le preguntó cuánto gastó: mandó hacer una fiesta.
 >escena campo|vb.arriba@30"¡Hijo mío!"|jb.triste@56"Perdón, papá."|🏠@88,64
 Cada vez que te confiesas hay **fiesta en el Cielo**.
++m ¿Qué hay adentro?
+Asómate antes, para que ese día no haya **sorpresas**.
+>sim tres confesionario
 :v 💗 contrición = dolor por haber ofendido a Dios; 🔒 sigilo = el secreto de la confesión, que el padre nunca rompe; ✨ absolución = cuando Dios perdona por medio del sacerdote
 #pc37
 =1
@@ -606,6 +682,9 @@ También te puedes confesar sentado de frente. Tú eliges.
 >sino =Tranquilo/Cuidado|🤷 Se me olvidó sin querer: queda perdonado, y lo digo la próxima vez|😶 Me puse nervioso: el padre me ayuda||🤐 Lo escondí a propósito por pena: así no vale. Regresa y dilo con confianza
 + Al salir
 >flujo 🙏 Cumplo la penitencia: de una vez, para que no se me olvide|💗 Doy gracias a Jesús|🔧 Arreglo lo que pueda: devuelvo, aclaro, pido perdón|😊 ¡Sonrío! Estoy limpio
++m Antes de entrar
+Un examen tranquilo, con la **luz** prendida.
+>sim tres casacorazon
 :v 📝 examen de conciencia = pensar en lo que hice mal; 🙏 penitencia = oración u obra buena para reparar; 💪 propósito = decisión de no volver a hacerlo
 #pc38
 =1
@@ -643,6 +722,9 @@ Antes de la Misa, conoce la **casa**. ¿Dónde está el sagrario?
 =4
 +p Si me aburro, ¿qué hago?
 >dialogo t.triste: No entiendo y se me hace larga.|ab: ¿Qué pasa si ves un partido sin saber las reglas?|t: Me aburro.|ab: ¡Eso! Vamos a aprender las reglas. Cada domingo busca **una cosa**: hoy, cuenta cuántas veces dicen «Señor».
++m De la entrada a la salida
+Toda la Misa, momento por **momento**. ¿Sabes cuándo ponerte de pie?
+>sim tres misa
 +h Detective de la Misa
 >prueba 📝 una libreta chiquita|El domingo, anota de qué color va vestido el padre.|Escucha una frase del Evangelio y guárdala.|Fíjate cuándo suena la campanita.|De regreso a casa, cuéntale a tu familia lo que descubriste.||Se pasa más rápido y entiendes mucho más.||Cuando buscas algo, tu mente y tu corazón están despiertos.
 :v 🍞 consagración = el pan y el vino se convierten en Jesús; 📖 homilía = la explicación del Evangelio que da el padre; 🙌 liturgia = la oración oficial de la Iglesia
@@ -666,6 +748,9 @@ Después de comulgar, Jesús está **dentro de ti**. ¡No lo dejes solo volteand
 + ¿Qué hace la Eucaristía en mí?
 La comida se convierte en ti: la zanahoria se hace tu cuerpo. Con la Eucaristía pasa **al revés**: ¡tú te vas pareciendo a Jesús!
 >causas ✝️ Comulgo bien >> ❤️ Jesús vive en mí >> 💪 Me da fuerza contra el pecado|🤝 Me une a los demás|🌅 Me prepara para el Cielo
++m Donde Él se queda
+Después de la Misa, Jesús **sigue** aquí.
+>sim tres sagrario
 :v ⚪ Hostia = el pan de la Misa, que se convierte en Jesús; 🏮 Sagrario = donde se guarda a Jesús Eucaristía; 🙇 adorar = amar a Dios sobre todo y reconocer que es Dios
 #pc11
 =1
@@ -682,6 +767,9 @@ Una oración nueva es como una canción: se pega **repitiéndola**.
 >tabla 📅 Días|💪 Qué hago||1 y 2|La leo tres veces despacio||3 y 4|Leo una frase, cierro los ojos y la digo||5 y 6|La digo sin ver, y mamá me ayuda si me atoro||7|¡La rezo yo solo en familia!
 + Rezar no es recitar
 >sino 🐢 Despacio|💭 Pensando en lo que digo|❤️ Hablándole a Alguien||🏎️ Rapidísimo para acabar|🦜 Como perico
++m La primera de todas
+La señal de la cruz es una oración **completa**. Hazla con él.
+>sim tres signcross es
 :v 🧠 memorizar = guardar algo en la mente; 🙏 Gloria = oración para alabar a la Trinidad; ✊ omisión = no hacer el bien que podía
 #pc39
 =1 >flujo 🌟 Santificado sea tu nombre: que todos te amen|👑 Venga tu Reino: que haya amor y justicia|☁️ Hágase tu voluntad: que yo haga lo que Tú quieres|🍞 Danos hoy nuestro pan: lo que necesitamos|💗 Perdona nuestras ofensas: como nosotros perdonamos|🛡️ No nos dejes caer en tentación: danos fuerza|⚔️ Líbranos del mal: protégenos
@@ -698,6 +786,9 @@ Pedimos para **hoy**, no para veinte años: mañana, Dios también estará.
 =2
 + La parte más difícil
 >dialogo t.triste: No puedo perdonar a Memo. Rompió mi avión a propósito.|pa: ¿Quieres que Dios te perdone a ti?|t: Sí…|pa: Perdonar no es decir «no pasó nada». Es decidir **no guardar el coraje**. Empieza pidiendo: «Jesús, ayúdame a querer perdonarlo».
++m Peldaño por peldaño
+Siete peticiones. Las tres primeras, para **Él**.
+>sim tres padrenuestro
 :v 🌟 santificar = tratar como santo; ☁️ voluntad de Dios = lo que Dios quiere, que siempre es lo mejor; 🙏 petición = algo que pedimos en la oración
 #pc40
 =1
@@ -714,6 +805,9 @@ Cinco misterios de diez avemarías: **cincuenta rosas** para la Virgen. Por eso 
 >dialogo m: ¿No se cansa la Virgen de oír lo mismo?|ab: ¿Cuántas veces me has dicho «te quiero, abuelita»?|m: ¡Un montón!|ab: ¿Y crees que me aburro?|m.sorpresa: ¡No!|ab: Mientras los labios repiten, el **corazón** mira a Jesús.
 + Empieza poquito
 >flujo 1️⃣ Una avemaría al dormir|3️⃣ Tres avemarías cada noche|🔟 Un misterio en familia|📿 ¡El rosario completo!
++m Entre tus dedos
+Avanza de cuenta en **cuenta**. Cuando llegues a un misterio, detente e imagínalo.
+>sim tres rosario
 :v 📿 misterio = momento de la vida de Jesús y María que recordamos; 🌹 rosario = corona de oraciones a la Virgen; 😇 gracia = regalo de Dios; María está llena de ella
 #pc12
 =1

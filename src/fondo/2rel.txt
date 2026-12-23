@@ -22,6 +22,10 @@ Prueba con esta: **Salmo 23, 1**. ¿Qué dice?
 + ¿Cómo se lee?
 No se lee como una revista. Se lee como la **carta** de alguien que te ama.
 >flujo ✝️ Me persigno|🙏 «Habla, Señor»|📖 Leo un pedacito|🤔 ¿Qué me dice a mí?|💛 Le contesto
++m Una biblioteca de 73 libros
+La Biblia parece un solo libro, pero es un **librero** completo. Cada color es un grupo.
+>sim tres biblia
+Los libros azules son los Evangelios. Son los que más se leen. ¿Por qué será?
 +h Mi frasco de versículos
 >prueba 🫙 un frasco, 📄 papelitos, 📖 una Biblia|Con tus papás, copien diez frases cortitas de la Biblia.|Dóblenlas y métanlas al frasco.|Cada noche saquen una y léanla juntos.||¡Diez días con Dios!||«Tu palabra es lámpara para mis pasos», dice el Salmo 119.
 :v 📖 Biblia = libros con la Palabra de Dios; 🕊️ inspirado = guiado por el Espíritu Santo; ✍️ evangelista = quien escribió un Evangelio; 🔹 versículo = cada pedacito numerado
@@ -42,6 +46,9 @@ La Biblia no es un libro de ciencias: dice con palabras hermosas lo **más impor
 + ¿Por qué domingo y no sábado?
 Los judíos descansan el **sábado**. Nosotros celebramos el **domingo** porque ese día Jesús **resucitó**. ¡Es como si empezara una creación nueva!
 >formula 🌍 La creación + ✝️ La Resurrección = ⛪ El domingo
++m Día por día
+Enciende los días en orden y luego hazte la **pregunta**: ¿qué día fue?
+>sim tres creacion
 +h La rueda de la creación
 >prueba 🍽️ un plato de cartón, 🖍️ colores, 📌 un broche|Divide el plato en siete rebanadas.|Dibuja en cada una lo que Dios hizo ese día.|En la séptima pon una iglesia.|Ponle una flecha con el broche y gírala cada mañana.||El lunes da gracias por la luz, el martes por el cielo…||Agradecer algo distinto cada día te abre los ojos a lo que Dios te regala.
 :v 🌍 Génesis = primer libro de la Biblia; quiere decir «origen»; ✨ crear = hacer de la nada; 🙏 bendecir = desear y dar un bien de parte de Dios; 🪞 semejanza = parecido
@@ -72,6 +79,9 @@ Cuando vas con papá en la calle de noche, no ves todo el camino. Pero vas **tra
 +m Camina con Abraham
 Salió sin saber a dónde iba. Tú sí puedes seguirlo en el mapa:
 >sim viaje abraham
++m La noche de las estrellas
+«Cuéntalas, si puedes», le dijo Dios. **Inténtalo**.
+>sim tres estrellas
 +h Cuenta las estrellas
 >prueba 🌌 una noche despejada, 👨‍👩‍👧 tu familia|Salgan y apaguen las luces.|Traten de contar las estrellas.|Cuando se cansen, di: «Así de grande es la familia de Dios, y yo soy parte de ella».|Recen por alguien que no conoce a Jesús.||¡Es imposible contarlas todas!||Dios cumple sus promesas, aunque a veces tardemos en verlo.
 :v 🙏 fe = confiar en Dios y creer lo que dice; 🤝 promesa = algo que Dios asegura que hará; 👨‍👩‍👧‍👦 descendencia = hijos, nietos y todos los que siguen; ⛺ patriarca = papá de una gran familia de fe
@@ -98,6 +108,12 @@ José lloró. Le **dolió**. Pero no se quedó con el rencor, porque vio que Dio
 >dialogo ry[José]: ¡Soy yo, José, su hermano!|hb.sorpresa[Los hermanos]: ¿No nos vas a castigar?|ry[José]: No tengan miedo. Vengan, los abrazo.
 + José se parece a Alguien
 >tabla 🧥 José|✝️ Jesús||lo vendieron por 20 monedas|lo vendieron por 30||sus hermanos no lo quisieron|los suyos no lo recibieron||perdonó|«Padre, perdónalos»||dio pan al pueblo|nos da el **Pan de vida**
++m La escalera del sueño
+Jacob dormía con una piedra de almohada. Y esa noche, el Cielo se **abrió**.
+>sim tres jacob
++m El muchacho de la túnica
+Lo vendieron sus hermanos. Años después, tuvo la vida de ellos en sus **manos**.
+>sim tres jose
 +h La túnica de colores
 >prueba 📄 papel de colores, ✂️ tijeras, 🩹 pegamento|Dibuja una túnica grande.|Pega tiras de colores.|En cada tira escribe el nombre de alguien a quien perdonas o a quien le pides perdón.|Reza por cada uno.||¡Quedó llena de colores… y de paz!||Perdonar no borra lo que pasó. Lo que quita es el **peso** de tu corazón.
 :v 👥 tribu = familia muy grande; 🧥 túnica = vestido largo de antes; 😒 envidia = tristeza por el bien de otro; 🤝 perdonar = dejar de guardar rencor
@@ -156,6 +172,10 @@ Hoy Jesús está realmente en el **Sagrario** de tu parroquia. ¡Es mucho más q
 +m Sigue el camino
 Del mar a la tierra prometida. Toca «Seguir»:
 >sim viaje exodo
++m El campamento
+Hambre, sed, miedo. Y a cada queja, Dios contesta con un **regalo**.
+>sim tres desierto
+¿Tú de qué te quejas más? ¿Qué regalo no estás viendo?
 +h Mi arca de gratitud
 >prueba 📦 una cajita, 🎨 pintura o papel dorado|Decora la caja como el Arca.|Escribe en papelitos cosas que Dios te ha dado.|Guárdalos adentro.|Cuando estés triste, ábrela y léelos.||¡Está llena de regalos de Dios!||El pueblo se quejaba porque **olvidaba**. Recordar nos ayuda a confiar.
 :v 🤝 alianza = pacto de amor entre Dios y su pueblo; ⛺ tabernáculo = tienda donde estaba Dios; 🐂 ídolo = algo que se adora en lugar de Dios; 🐦 codorniz = ave parecida a una gallinita
@@ -181,6 +201,9 @@ Pasó **tres** veces antes de que entendieran. A veces Dios insiste con cariño.
 +p ¿Cómo me habla Dios a mí?
 Casi nunca con una voz que se oye. Te habla de otras maneras:
 >tarjetas 📖 En la Biblia|⛪ En la Misa|👨‍👩‍👧 Por tus papás|💛 Con una paz en el corazón|🌅 En lo que creó
++m Siete vueltas y un grito
+Ningún general haría un plan así. Pero era el plan de **Dios**. ¡A marchar!
+>sim tres jerico
 +h El minuto de Samuel
 >prueba ⏱️ un reloj, 🤫 un lugar callado|Siéntate derecho y cierra los ojos.|Di: «Habla, Señor, que tu siervo escucha».|Quédate un minuto **completo** en silencio.|Al final dile algo a Dios.||Un minuto parece larguísimo, ¿verdad?||El silencio no está vacío: es el lugar donde se oye a Dios.
 :v 🧱 muralla = pared que protege una ciudad; 🌾 espiga = punta del trigo con granitos; 👂 siervo = quien sirve a su señor; 💛 fidelidad = no abandonar a quien amas
@@ -208,6 +231,12 @@ David cometió un pecado muy grande. El profeta **Natán** se lo dijo de frente.
 >flujo 😔 Peca|🗣️ Natán le habla|😢 «Pequé contra el Señor»|🤗 Dios lo perdona|🎵 Escribe el Salmo 51
 Lo grande de David no fue no caer, sino **levantarse** con Dios.
 =4
++m Cinco piedras lisas
+Todos veían a un **gigante** invencible. David veía un blanco muy grande.
+>sim tres david
++m Toca el arpa del rey
+David cuidaba ovejas, y mientras cantaba. Hay un salmo para cada cosa que **sientes**.
+>sim tres arpa
 +h Escribe tu propio salmo
 >prueba ✏️ papel y lápiz|Empieza con: «Señor, Tú eres como…» y compáralo con algo fuerte o tierno.|Sigue: «Cuando tengo miedo, Tú…».|Agrega: «Gracias por…».|Termina: «Por siempre cantaré tu nombre».|Ponle música.||¡Ya eres salmista como David!||Los salmos son oraciones para cuando estás feliz, triste, enojado o agradecido.
 :v 🎵 salmo = oración que se canta; 🪨 honda = tira para lanzar piedras; 🫗 ungir = poner aceite para dar una misión; 🐑 pastor = quien cuida a las ovejas
@@ -251,6 +280,9 @@ Porque la verdad a veces incomoda. A Jeremías lo echaron a un pozo con lodo. Pe
 + Tú también eres profeta
 El día de tu Bautismo te ungieron para ser como Jesús: sacerdote, **profeta** y rey.
 >tarjetas 🗣️ Digo la verdad|💛 Hablo bien de Dios|🤝 Defiendo al que nadie defiende
++m Crece la promesa
+Cada profeta agregó una pista, hasta que llegó el día. Mira cómo crece el árbol de la **familia** de Jesús.
+>sim tres jese
 +h El camino al revés
 >prueba 📏 una tira larga de papel, 🖍️ colores|En una punta dibuja a Isaías y en la otra a Jesús.|En medio escribe los anuncios.|Une cada anuncio con lo que pasó en la vida de Jesús.||¡La historia encaja como rompecabezas!||Dios preparó la llegada de su Hijo con muchísimo cuidado.
 :v 📣 profeta = quien habla de parte de Dios; 👑 Mesías = el Salvador prometido; 💛 Emmanuel = «Dios con nosotros»; ✅ profecía = anuncio que viene de Dios
@@ -273,6 +305,9 @@ Después de su gran victoria, Elías tuvo miedo y huyó. Se acostó bajo un arbo
 Cuando estés muy triste, descansa, come, reza y **platícalo**.
 + ¿Cómo terminó?
 Elías no murió como los demás: un **carro de fuego** se lo llevó al Cielo. Y apareció otra vez, junto a Moisés, el día de la Transfiguración de Jesús.
++m Fuego en el Carmelo
+Dos altares, un solo Dios verdadero. ¿Quién **contestará** con fuego?
+>sim tres carmelo
 +h Busca la brisa
 >prueba 🌳 un lugar tranquilo, 📵 sin pantallas|Siéntate cinco minutos sin hablar.|Escucha: ¿cuántos sonidos chiquitos oyes?|Dile a Dios: «Aquí estoy».|Escribe o dibuja lo que sentiste.||¡Había muchos sonidos que nunca notas!||Dios casi nunca grita. Para oírlo hay que **bajar el volumen**.
 :v 🔥 profeta de fuego = así le dicen a Elías por su valor; 🗿 Baal = dios falso que otros pueblos adoraban; ⛰️ Carmelo = monte donde bajó fuego del cielo; 🍃 brisa = viento suavecito
@@ -298,6 +333,9 @@ En la Pascua, un cordero moría para **salvar** a la familia. Jesús iba a dar s
 + Ser flecha
 Juan era como una **flecha**: no decía «mírenme», sino «mírenlo a Él».
 >cita Es necesario que Él crezca y que yo disminuya | Juan 3, 30
++m La voz que gritaba
+Juan no quería que lo miraran a él. Quería que miraran a **Jesús**.
+>sim tres jordan
 +h Prepara el camino
 >prueba 🏠 tu cuarto, 📝 una lista|Imagina que Jesús viene **hoy** a tu casa.|¿Qué arreglarías? Haz una lista: cosas del cuarto y cosas del corazón.|Haz una de cada una hoy mismo.||Cuarto limpio y corazón limpio.||Preparar el camino es quitar lo que **estorba** para que Jesús entre.
 :v 📣 precursor = el que va adelante preparando el camino; 🐑 Cordero de Dios = Jesús, que se entrega por nosotros; 💧 penitencia = arrepentirse y cambiar; 🙇 humildad = no creerse más que otros
@@ -322,6 +360,9 @@ Mientras más pronto digas «no», más fácil es.
 >tarjetas 📖 La Palabra de Dios|🙏 La oración|👋 Alejarme del lugar|🗣️ Contárselo a mis papás|👼 Pedir ayuda a mi ángel
 + Tu propio Bautismo
 Ese día el Padre también dijo de **ti**: «Este es mi hijo amado». ¿Sabes en qué fecha fue?
++m Se abrió el cielo
+Ve despacio en el paso **cuatro**: ahí están juntos el Padre, el Hijo y el Espíritu Santo.
+>sim tres jordan
 +h Descubre tu fecha
 >prueba 📷 fotos de tu bautizo, 📅 un calendario|Pregunta a tus papás el día, la iglesia y quiénes son tus padrinos.|Márcalo en el calendario.|Cada año enciende una vela ese día, con un adulto, y renueva tus promesas.||¡Es tu **segundo** cumpleaños!||Ese día naciste a la vida de Dios.
 :v 🕊️ Trinidad = un solo Dios en tres Personas; 😈 tentación = invitación a hacer el mal; 🍽️ ayunar = no comer por amor a Dios; 🏞️ Jordán = río donde se bautizó Jesús
@@ -344,6 +385,9 @@ Como las doce **tribus** de Israel. Jesús estaba formando un pueblo nuevo: la *
 Los apóstoles pusieron las manos sobre otros, y esos sobre otros… hasta hoy.
 >flujo ✝️ Jesús|🔑 Pedro y los apóstoles|👐 Los obispos|⛪ El Papa y los obispos de hoy
 Ha habido más de **260** Papas, uno tras otro, desde san Pedro.
++m «Porque tú lo dices»
+Pedro era experto pescador y sabía que así no se pescaba. Aun así, **obedeció**.
+>sim tres red
 +h La red de los doce
 >prueba 🕸️ una red dibujada o de estambre, 🐟 doce peces de papel|En cada pez escribe el nombre de un apóstol.|Pégalos en la red.|Agrega uno más con **tu** nombre.|Apréndete tres esta semana.||¡Tú también cabes en la red de Jesús!||Jesús sigue llamando hoy. ¿Qué te estará pidiendo a ti?
 :v 📣 apóstol = «enviado»; 🎣 red = tejido para pescar; 🔑 Papa = el que sigue en el lugar de san Pedro; 🚶 discípulo = el que sigue y aprende del maestro
@@ -368,6 +412,10 @@ El maestro de la ley preguntó: «¿**Quién** es mi prójimo?». Jesús le camb
 + Hoy también pasa
 >escena calle|ao.triste@26|m@52"¿Le ayudo, señor?"|🎒@66,30
 Si ves a alguien en peligro, **no vayas solo**: avísale a un adulto. Eso también es ser buen samaritano.
++m El que sí se detuvo
+Pasan tres. **Fíjate** qué hace cada uno.
+>sim tres samaritano
+De los tres, ¿a cuál te pareciste esta semana?
 +h El botiquín del corazón
 >prueba 📦 una cajita, 🩹 curitas, 📝 papelitos|Mete curitas de verdad.|Agrega papelitos: «un abrazo», «te escucho», «te ayudo con la tarea».|Tenla a la mano en tu casa.|Cuando alguien esté triste, que saque uno.||¡Funciona hasta con los papás!||Hay heridas que se ven y otras que no. Las dos necesitan **cuidado**.
 :v 🤝 prójimo = quien está cerca y me necesita; 🌍 samaritano = de Samaria, pueblo que no se llevaba con los judíos; ⛪ levita = ayudante del Templo; 🏨 posada = casa donde duermen los viajeros
@@ -390,6 +438,9 @@ El mayor se enojó: «Yo siempre me porté bien y nunca me hiciste una fiesta».
 =4
 + La historia de cada confesión
 >tabla 🏠 El hijo pródigo|⛪ Mi confesión||«entró en sí mismo»|examen de conciencia||«pequé contra ti»|digo mis pecados||se levanta y vuelve|propongo cambiar||el abrazo del padre|la **absolución**||la gran fiesta|la alegría y la Comunión
++m Corriendo a abrazarlo
+Venía ensayando un discurso de disculpa. Su papá no lo dejó **terminar**.
+>sim tres regreso
 +h Dibuja el abrazo
 >prueba 📄 una hoja, 🖍️ colores|Dibuja al papá con los brazos abiertos, enormes.|Dibújate a ti corriendo hacia él.|Escribe lo que le dirías.|Guárdalo para el día de tu próxima confesión.||Los brazos del Padre siempre son más grandes que el pecado.||No hay nada que Dios no quiera perdonarte si te arrepientes.
 :v 💸 pródigo = que gasta sin medida; 💰 herencia = lo que dejan los papás a sus hijos; 😔 arrepentirse = sentir dolor por haber hecho el mal; 📖 parábola = historia de Jesús que enseña algo
@@ -410,6 +461,9 @@ No. Un caballo manso es **fuertísimo**, pero no patea. Ser manso es tener fuerz
 + ¿Por qué son felices si sufren?
 Porque la promesa es más grande que el dolor. Cada bienaventuranza tiene dos partes:
 >formula 😢 Lo difícil de hoy + 🤝 La promesa de Dios = 😊 Alegría que no se acaba
++m Enciende la montaña
+Ocho luces, ocho maneras de ser feliz de **verdad**. Préndelas todas y mira qué pasa.
+>sim tres bienav
 +h La bienaventuranza de la semana
 >prueba 📅 ocho semanas, 📝 ocho tarjetas|Escribe una bienaventuranza en cada tarjeta.|Cada lunes saca una y ponla en el refrigerador.|Durante la semana busquen una manera de vivirla.|El domingo cuenten cómo les fue.||En dos meses las habrán vivido todas.||No se aprenden de memoria: se aprenden **haciéndolas**.
 :v 😊 bienaventurado = muy feliz, de parte de Dios; 🐑 manso = fuerte y tranquilo; 💛 misericordia = corazón que se compadece y ayuda; 👑 Reino de los cielos = donde Dios reina
@@ -432,6 +486,9 @@ Rezar es subir al monte. Ayudar es bajar. Las dos cosas van **juntas**.
 + Escuchar a Jesús
 El Padre dijo una sola cosa: «Escúchenlo». ¿Dónde lo escuchas tú?
 >tarjetas 📖 En el Evangelio|⛪ En la Misa|👴 En los consejos del Papa y los obispos|💛 En tu conciencia
++m La luz en el monte
+Tres amigos lo vieron brillar. Guardaron esa luz para cuando llegara lo **difícil**.
+>sim tres tabor
 +h Mi momento de luz
 >prueba 🕯️ una vela con un adulto, 📒 un cuaderno|Prendan la vela en un cuarto oscuro.|Recuerda un día en que te sentiste muy cerca de Dios.|Dibújalo o escríbelo.|Cuando tengas un día difícil, ábrelo.||Una vela chiquita vence toda la oscuridad del cuarto.||Dios nos da momentos de luz para que no nos rindamos en los de oscuridad.
 :v ✨ transfigurarse = cambiar de aspecto; ⛰️ Tabor = monte de la Transfiguración; 🌟 gloria = la luz y grandeza de Dios; 📜 Ley = los mandamientos que Dios dio a Moisés
@@ -454,6 +511,9 @@ Jesús no se enojó. Lo ayudó. Tú tampoco tengas miedo de decirle tus dudas.
 Pedro había negado a Jesús **tres** veces. Junto al lago, Jesús le preguntó tres veces: «¿Me amas?». Y las tres dijo que sí.
 >antes La noche del jueves: 😔 «No lo conozco» ×3 || En el lago: ❤️ «Señor, Tú sabes que te amo» ×3
 Jesús no le echó en cara nada. Le dio otra **oportunidad**… ¡y le encargó su Iglesia!
++m La piedra movida
+María Magdalena llegó llorando, muy tempranito. Y la piedra ya **no** tapaba la entrada.
+>sim tres sepulcro
 +h Pescado en la playa
 >prueba 🍞 pan, 🐟 atún o pescado, 🧺 una manta en el piso|Hagan un picnic con pan y pescado.|Lean Juan 21, 9-14.|Cada quien contesta: «¿Me amas?».|Digan juntos: «Señor, Tú sabes que te amo».||¡Jesús resucitado hizo el desayuno para sus amigos!||No era un fantasma: comió, lo tocaron y cocinó. **Está vivo**.
 :v ✝️ resucitar = volver a la vida para no morir más; 🍞 partir el pan = así llamaban a la Misa; 👁️ testigo = quien vio y lo cuenta; 🪦 sepulcro = tumba en la roca
@@ -476,6 +536,9 @@ No se ve, pero se nota lo que hace.
 =4 >tabla 🎁 Don|💡 Me ayuda a…||Sabiduría|gustar las cosas de Dios||Entendimiento|comprender la fe||Consejo|escoger bien||Fortaleza|ser valiente||Ciencia|ver a Dios en la creación||Piedad|quererlo como Papá||Temor de Dios|no querer ofenderlo nunca
 +p ¿Yo ya tengo al Espíritu Santo?
 ¡Sí! Desde tu **Bautismo**. En la Confirmación lo recibirás con más fuerza. Puedes hablarle hoy mismo: «Ven, Espíritu Santo».
++m Con la puerta cerrada
+Tenían miedo. Estaban encerrados. Y de pronto, un **viento**…
+>sim tres cenaculo
 +h El rehilete
 >prueba 📄 papel rojo cuadrado, 📌 una tachuela, ✏️ un lápiz|Corta de las esquinas hacia el centro, sin llegar.|Dobla una punta sí y otra no al centro y clava la tachuela en la goma del lápiz.|Escribe un don en cada aspa.|Sopla o corre con él.||¡Gira aunque no veas el aire!||Así es el Espíritu Santo: no lo ves, pero **mueve** tu vida si te dejas.
 :v 🔥 Pentecostés = «día cincuenta» después de la Pascua; 🎁 don = regalo de Dios; ⛪ Iglesia = la familia de los bautizados; 9️⃣ novena = nueve días de oración
@@ -501,6 +564,9 @@ Porque habían encontrado un **tesoro** y no lo podían callar. Preferían perde
 + ¡Creció y creció!
 >region =Así viajó el Evangelio|med|z:7,27.5,43,44.5|*jerusalen!d|*antioquia!d|*efeso!a|*corinto!b|*roma!i|*alejandria!i|>jerusalen,antioquia,efeso,corinto,roma=en solo 30 años
 * En **Antioquía** les dijeron por primera vez «cristianos».
++m Dibujos en la oscuridad
+Con una lamparita, bajo la tierra, pintaban su **fe** en las paredes. Alúmbralas.
+>sim tres catacumbas
 +h Dibuja la seña
 >prueba 🏖️ arena, harina en una charola o un gis, 👥 un compañero|Dibuja la primera curva.|Que el otro dibuje la segunda, al revés.|¡Es un pez!|Díganse uno al otro: «Jesús es el Señor».||Con dos líneas dijeron todo lo que creían.||Hoy podemos decirlo en voz alta. ¡Demos gracias por esa **libertad**!
 :v ✝️ mártir = quien da la vida por Jesús; 🕯️ catacumba = cementerio bajo tierra; 🐟 ichthys = pez en griego, señal de los cristianos; 🤝 comunión = estar unidos con Dios y entre nosotros
@@ -523,6 +589,9 @@ Se llamaba Isabel, pero le decían Rosa por bonita. Cuidaba flores, bordaba para
 =2
 + Santos de México que quizá no conoces
 >tabla 😇 Santo|💛 Qué hizo||Juan Diego|llevó el mensaje de la Virgen||Madre Lupita|cuidó enfermos de rodillas||Rafael Guízar|obispo que predicaba con acordeón||Toribio Romo|sacerdote mártir; ayuda a los migrantes||José Sánchez del Río|mártir a los 14 años
++m El retablo de nuestra América
+Un indígena mexicano, un peruano hijo de una mujer que fue esclava y una muchacha mohawk. Dios llama en **todas** partes.
+>sim tres retablo america
 +h Mi equipo de santos
 >prueba 🃏 cinco tarjetas, 🖍️ colores|Dibuja a cinco santos de América.|Atrás escribe su día, su país y su «superpoder»: paciencia, alegría, valor…|Cada mañana escoge uno y pídele que rece por ti.||¡Tienes un equipo en el Cielo!||Ellos ya llegaron y nos **animan** desde allá, como porras en un partido.
 :v 😇 santo = persona que vive para siempre con Dios en el Cielo; 🌎 continente = tierra muy grande con muchos países; 🧹 humildad = hacer con amor lo más sencillo; ⛪ canonizar = cuando la Iglesia declara santo a alguien
@@ -549,6 +618,9 @@ Si todavía no aguantas cinco misterios, empieza con **uno**. ¡A la Virgen le e
 En 1917, en **Fátima**, Portugal, la Virgen se apareció a **Lucía, Francisco y Jacinta**. Tenían 10, 9 y 7 años.
 >tarjetas 📿 Recen el rosario todos los días|🕊️ Para que haya paz|💛 Ofrezcan sacrificios por los pecadores
 Francisco y Jacinta son de los santos **más jóvenes** que no fueron mártires.
++m Cuenta por cuenta
+Escoge los misterios de hoy y ve **avanzando**. Puedes rezar una decena de verdad.
+>sim tres rosario
 +h Haz tu rosario
 >prueba 🧵 un cordón, 🍝 pasta con hoyo pintada o cuentas, ✝️ una cruz|Ensarta diez cuentas de un color y una de otro.|Repite hasta tener cinco grupos.|Une las puntas y pon la cruz.|Pídele al padre que lo **bendiga**.||¡Tu propio rosario!||Uno chiquito, de diez cuentas, se llama **denario** y cabe en la bolsa.
 :v 📿 rosario = oración con cuentas para mirar la vida de Jesús con María; 🌟 misterio = momento de la vida de Jesús; 🎯 intención = por quién o por qué rezo; 🌹 decena = diez Ave Marías
@@ -572,6 +644,12 @@ En la Vigilia Pascual se enciende el **cirio**. Toda la iglesia está a oscuras 
 + El Tiempo Ordinario no es aburrido
 Es el más **largo**: unas 34 semanas. En él seguimos a Jesús en lo de todos los días, como cuando crece una planta: no se nota, pero crece.
 >barras =Semanas|🟣 Adviento 4|⚪ Navidad 2|🟣 Cuaresma 6|⚪ Pascua 7|🟢 Ordinario 34
++m La rueda completa
+Avanza tiempo por tiempo. Luego juega a **adivinar**: ¿en qué tiempo estamos?
+>sim tres anio
++m ¿De qué color se viste el padre?
+Vístelo prenda por prenda y escoge el **color** que toca.
+>sim tres vestiduras
 +h Tu rueda litúrgica
 >prueba 📄 un círculo de cartón, 🖍️ morado, verde y rojo, 📌 un broche|Divídelo como un pastel: Adviento chiquito, Ordinario grandote…|Pinta cada pedazo de su color.|Pon una flecha.|Muévela cada domingo después de Misa.||¡Un reloj que marca el tiempo de Dios!||La Iglesia nos lleva de la mano por **toda** la vida de Jesús, año con año.
 :v 📅 año litúrgico = calendario de la Iglesia; 🕯️ Adviento = tiempo de esperar a Jesús; 🟣 Cuaresma = 40 días para prepararnos a la Pascua; 🕯️ cirio pascual = vela grande que es signo de Cristo resucitado
