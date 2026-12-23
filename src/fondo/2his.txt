@@ -201,7 +201,7 @@ Aunque comamos y hablemos distinto, tenemos la misma bandera, la misma historia 
 + ¿Dónde y cuándo vivieron?
 No vivieron todos al mismo tiempo. Unos desaparecieron antes de que llegaran los otros.
 >tiempo Hace 3200 años 🗿 Olmecas: cabezas gigantes|Hace 2000 años 🔺 Teotihuacanos: la ciudad de las pirámides|Hace 1500 años ⭐ Mayas: astrónomos y matemáticos|Hace 700 años 🦅 Mexicas: Tenochtitlan
->mx =¿Dónde vivieron?|ver,tab=Olmecas|oax=Zapotecos|yuc,cam,roo,chp=Mayas|*teotihuacan|*tenochtitlan
+>mx =¿Dónde vivieron?|ver,tab=Olmecas|oax=Zapotecos|yuc,cam,roo,chp=Mayas|*teotihuacan!a|*tenochtitlan!i
 + Una pirámide por partes
 Se construían **sin** animales de carga y sin herramientas de metal. ¡Piedra por piedra, con pura fuerza y mucha inteligencia!
 >esquema piramide

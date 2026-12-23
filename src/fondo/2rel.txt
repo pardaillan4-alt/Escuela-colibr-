@@ -301,7 +301,7 @@ Juan era como una **flecha**: no decía «mírenme», sino «mírenlo a Él».
 Juan también se sorprendió: «¡Soy yo el que necesita que Tú me bautices!». Jesús quiso ponerse en la fila **con nosotros**, los pecadores, y hacer santa el agua de todos los bautizos.
 >antes Bautismo de Juan: 💧 Señal de que me arrepiento || Bautismo de Jesús: 💧🕊️ Me quita el pecado|👑 Me hace **hijo de Dios**
 + ¿Dónde fue?
->region =Del Jordán al desierto|santa|*35.55;31.84!i=Río Jordán|*nazaret|*jerusalen|@35.4,31.6=Desierto|>nazaret,35.5;32.3,35.55;31.84=Jesús viene de Nazaret
+>region =Del Jordán al desierto|santa|*35.55;31.84!d=Río Jordán|*nazaret|*jerusalen!i|@35.4,31.6=Desierto|>nazaret,35.5;32.3,35.55;31.84=Jesús viene de Nazaret
 =2
 + Un solo Dios, tres Personas
 Aquí se ve con claridad la **Santísima Trinidad**. Lee el dibujo siguiendo las líneas: «El Padre **es** Dios», «El Padre **no es el** Hijo»…
@@ -417,7 +417,7 @@ Faltaba poco para la **cruz**. Jesús quiso que sus amigos guardaran esa luz en 
 >antes En el Tabor: ✨ Lo ven lleno de gloria || En el huerto: 😢 Lo ven sufrir
 ¡Eran los mismos tres: Pedro, Santiago y Juan!
 + ¿Dónde fue?
->region =El monte Tabor|santa|*35.39;32.687!m=Monte Tabor|*nazaret|*cafarnaum|z:34.8,32.3,36,33.2
+>region =El monte Tabor|santa|*35.39;32.687!d=Monte Tabor|*nazaret!i|*cafarnaum|z:34.8,32.3,36,33.2
 =2
 + «Hagamos tres tiendas»
 Pedro estaba tan contento que se quería **quedar ahí** para siempre.
@@ -493,7 +493,7 @@ Lo apedrearon por hablar de Jesús. Antes de morir dijo: «Señor, **no les tome
 +p ¿Por qué no se escondían y ya?
 Porque habían encontrado un **tesoro** y no lo podían callar. Preferían perder la vida que perder a Jesús.
 + ¡Creció y creció!
->region =Así viajó el Evangelio|med|*jerusalen!i|*antioquia|*efeso|*corinto|*roma!i|*alejandria|>jerusalen,antioquia,efeso,corinto,roma=en solo 30 años
+>region =Así viajó el Evangelio|med|z:7,27.5,43,44.5|*jerusalen!d|*antioquia!d|*efeso!a|*corinto!b|*roma!i|*alejandria!i|>jerusalen,antioquia,efeso,corinto,roma=en solo 30 años
 * En **Antioquía** les dijeron por primera vez «cristianos».
 +h Dibuja la seña
 >prueba 🏖️ arena, harina en una charola o un gis, 👥 un compañero|Dibuja la primera curva.|Que el otro dibuje la segunda, al revés.|¡Es un pez!|Díganse uno al otro: «Jesús es el Señor».||Con dos líneas dijeron todo lo que creían.||Hoy podemos decirlo en voz alta. ¡Demos gracias por esa **libertad**!

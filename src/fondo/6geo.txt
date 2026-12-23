@@ -1,0 +1,353 @@
+// Geografía 6.º
+#6g1
+~1 Del barro al satélite
+>tiempo 600 a. C. 🧱 Babilonia: El primer mapa del mundo, en una tablita de barro|1569 🧭 Mercator: Un mapa para no perderse en el mar|1957 🌊 Marie Tharp: Dibuja el fondo del océano|1972 🌍 La canica azul: Foto de la Tierra completa|1995 📍 GPS: Tu lugar exacto, en el bolsillo
+En el mapa babilonio, el centro del mundo es… **Babilonia**. Todos ponemos nuestra casa en medio.
+~2 Aplanar una naranja
+La cáscara se rompe o se estira. No hay de otra.
+>esquema proyecciones
++m Atrapa al mentiroso
+>sim tamanos
+? ¿Por qué se sigue usando el mapa de Mercator? | Porque conserva los **ángulos**: un barco puede trazar una línea derecha y seguirla con la brújula. Tu aplicación de mapas también lo usa.
++ La escala es una división
+>formula 📏 distancia **real** ÷ 🗺️ distancia en el **mapa** = 🔢 escala
+>sim escala
++e Calcula como geógrafo
+? A escala 1 : 50 000, dos pueblos están a 8 cm | 8 × 50 000 = 400 000 cm = **4** km.
+? Dos ciudades están a 300 km. En un mapa 1 : 5 000 000, ¿a cuántos centímetros? | 300 km = 30 000 000 cm. ÷ 5 000 000 = **6** cm.
+? Mides 12 cm en el mapa y sabes que son 6 km reales. ¿Qué escala es? | 600 000 cm ÷ 12 = 50 000. **1 : 50 000**.
++ Mapas como pastel de capas
+Los **sistemas de información geográfica** ponen un mapa encima de otro.
+>capas 🛣️ Calles|🏥 Hospitales|👵 Dónde viven ancianos solos|🌊 Lo que se **inunda**
+? ¿Dónde pondrías un albergue? | Donde haya calle, cerca de los ancianos… y donde **no** se inunde. Una sola hoja no te lo dice; las cuatro juntas, sí.
++c «Cosas de muchachas»
+En 1952 a **Marie Tharp** no la dejaban subir a los barcos de investigación por ser mujer. Se quedó en la oficina, con miles de números de profundidad, y los fue **dibujando**. Apareció algo rarísimo: una cordillera a la mitad del Atlántico… partida por un valle. «Ahí se está rompiendo el mundo», dijo. Su jefe contestó: «Cosas de muchachas». Tenía **razón** ella: por ahí se separan los continentes.
++h Tu propio sistema de capas
+>prueba 📄 un plano de tu colonia, 🧾 tres hojas de papel albanene o plástico, 🖍️ plumones, 📎 clips|En la primera hoja transparente marca **escuelas y hospitales**.|En la segunda, lugares **oscuros** o peligrosos.|En la tercera, tu recorrido de cada semana.|Pon las tres encima del plano.||¿Qué viste que no sabías?||Quizá pasas a diario por el lugar más oscuro… habiendo otra calle. Eso hacen los que planean ciudades: no buscan datos nuevos, los ponen **encima**.
+:v 🗺️ proyección = manera de pasar el globo a un papel; 🔢 escala = cuántas veces se redujo; 🛰️ SIG = mapas por capas en una computadora; 🧭 croquis = dibujo rápido, sin escala
+
+#6g2
+~1 Vas a 1 570 kilómetros por hora
+Ahora mismo. Sentado. A esa velocidad gira contigo la Ciudad de México. ¿Por qué no te despeinas? Porque el **aire** va contigo.
+>sim globo dia
+~2 No es que estemos más cerca
+En **enero** la Tierra está más cerca del Sol que en julio. ¡Y hace frío! La culpa es de un eje chueco: **23 grados**.
+>sim estaciones
++ El día más largo
+>tabla 📅 Fecha|🇲🇽 México|🇳🇴 Oslo||21 de marzo, equinoccio|12 horas de luz|12 horas||21 de junio, solsticio|**13** horas|casi **19**||22 de septiembre, equinoccio|12 horas|12 horas||21 de diciembre, solsticio|**11** horas|menos de **6**
+? ¿Por qué en México casi no cambia? | Porque estamos cerca del **Ecuador**. Mientras más arriba, más exagerado.
++m ¿Qué hora es allá?
+>sim husos
++e Llama sin despertar a nadie
+Roma va **siete** horas adelante de México en invierno y ocho en verano.
+? El Papa reza el Ángelus a las 12, en enero. ¿A qué hora lo ves aquí? | A las **5** de la mañana.
+? Son las 9 de la noche en México, en julio. ¿Está despierto tu primo en Roma? | Allá son las **5** de la mañana. Mejor mándale mensaje.
+? Sales de Tokio el lunes a las 6 de la tarde y llegas a México… ¡el lunes a las 4 de la tarde! ¿Viajaste en el tiempo? | Volaste **contra** el reloj: cruzaste quince husos.
++c El día perdido
+En 1522, los que dieron la primera vuelta al mundo pararon en Cabo Verde. Preguntaron qué día era. «Jueves». ¡Imposible! En su diario era **miércoles**, y no habían fallado ni una anotación. ¿Quién se equivocó? Nadie. Al ir siempre hacia el oeste, persiguiendo al Sol, vieron salir el Sol **una vez menos**. Se angustiaron: habían comido carne en viernes y celebrado la Pascua en lunes.
++ El minuto que sobra
+El año no dura 365 días: dura 365 días, 5 horas, 48 minutos y 46 segundos.
+>formula ¼ de día + ¼ de día + ¼ de día + ¼ de día = 📅 29 de **febrero**
+Pero no es un cuarto exacto. Desde los tiempos de Constantino ya sobraban **diez días**. En 1582 el papa **Gregorio XIII** lo corrigió: la gente se durmió el 4 de octubre y despertó el **15**. Esa noche murió santa Teresa.
++p ¿Cómo sabemos que gira, si no se siente?
+En 1851, **Foucault** colgó de la cúpula del Panteón de París una bola de 28 kilos con un cable larguísimo. Al oscilar, iba tirando conos de arena, uno por uno, en círculo. La bola no cambiaba de rumbo: el **piso** giraba debajo de ella. Miles de personas fueron a **ver** girar la Tierra.
++h El palillo que viaja
+>prueba 🍊 una naranja, 🥢 dos palillos, 🔦 una lámpara, 🌑 un cuarto oscuro|Atraviesa la naranja con un palillo: es el **eje**. Inclínalo un poco.|Clava medio palillo donde estaría México.|Gira despacio frente a la lámpara. ¿Cuándo sale el Sol? ¿Cuándo es mediodía?|Sin enderezar el eje, pasa la naranja al **otro lado** de la lámpara.||¿Cambió la sombra del palillo?||Más corta de un lado (verano) y más larga del otro (invierno). El eje apuntó **siempre** al mismo rincón del cuarto. Ese es todo el secreto de las estaciones.
+:v 🌀 rotación = la vuelta de la Tierra sobre sí misma; ☀️ traslación = la vuelta alrededor del Sol; 📏 solsticio = el día más largo o el más corto; ⚖️ equinoccio = día y noche iguales
+
+#6g3
+~1 Un huevo duro con la cáscara rota
+Así es la Tierra por dentro: una cáscara finísima, partida en unas quince piezas grandes.
+>capas 🏔️ **Corteza**: 5 a 70 km|🟠 **Manto**: roca caliente que fluye como melcocha, 2 900 km|🟡 **Núcleo externo**: hierro líquido, 2 200 km|⚪ **Núcleo interno**: una bola sólida, tan caliente como la superficie del Sol
+~2 Tres maneras de encontrarse
+>sim placas
++ Debajo de tus pies
+>esquema subduccion
++m Doscientos millones de años en un minuto
+>sim pangea
++ El Cinturón de Fuego
+Nueve de cada diez temblores ocurren alrededor del **Pacífico**.
+>mundo +🌋@-98.6;19=Popo|+🌋@138.7;35.4=Fuji|+🌋@-122;46=Sta. Elena|+🌋@106;-6=Krakatoa|+🌋@-78.4;-0.7=Cotopaxi|+🌋@175.6;-39=Ruapehu
++ Cada número es un brinco enorme
+>tabla 🔢 Magnitud|💥 Energía|💬 Se siente…||**5**|1|se mueve la lámpara||**6**|32 veces más|se caen los platos||**7**|**1 000** veces más|se agrietan casas||**8**|**32 000** veces más|el de 1985
+? ¿Magnitud e intensidad son lo mismo? | No. La **magnitud** es una sola: cuánta energía soltó. La **intensidad** cambia: cuánto se sintió en tu casa.
++c La que escuchó el corazón de la Tierra
+**Inge Lehmann**, danesa, guardaba sus registros de temblores en cajas de avena. Todos creían que el centro de la Tierra era líquido. Ella notó que unas ondas llegaban donde no debían, como si hubieran **rebotado** en algo. En 1936 lo dijo: adentro del líquido hay una bola **sólida**. Nadie ha ido. Lo sabemos porque ella supo escuchar. Vivió 104 años.
++p ¿Se puede predecir un temblor?
+**No**. Quien te diga «mañana a las siete» miente, aunque salga en internet. Sí se puede saber **dónde** es probable, construir bien y avisar segundos antes. El miedo se cura practicando, no adivinando.
++h El edificio de espagueti
+>prueba 🍝 espagueti crudo, 🍡 bombones chicos, 🍮 una charola de gelatina firme, ⏱️ reloj|Construye dos torres de cuatro pisos. Una, solo con cuadros.|A la otra ponle **diagonales**: triángulos.|Párenlas sobre la gelatina y sacudan la charola, primero suave.|Suban la fuerza.||¿Cuál aguantó?||La de los **triángulos**: un cuadro se dobla; un triángulo, no. Y la gelatina es el suelo del centro de la Ciudad de México: tiembla más que la roca. Por eso ahí se construye distinto.
+:v 🧩 placa tectónica = pedazo gigante de corteza que se mueve; 📍 epicentro = el punto de la superficie arriba del temblor; 🔢 magnitud = energía que libera un sismo; ⬇️ subducción = una placa se mete debajo de otra
+
+#6g4
+~1 Si toda el agua cupiera en cien litros
+>pastel =De cada 100 litros|Mar 97|Hielo 2|Bajo el suelo 1
+¿Y los ríos y los lagos? Son tan poquitos que no se ven en la gráfica: ni **dos cucharaditas**. De ahí bebemos ocho mil millones.
+~2 Ríos dentro del mar
+>sim corrientes
++c El primo ballenero
+**Benjamín Franklin** era jefe de correos. Las cartas de Inglaterra tardaban dos semanas **más** de venida que de ida. ¿Por qué? Le preguntó a su primo, capitán ballenero. «Es que tus capitanes navegan contra la corriente, y son muy orgullosos para hacerle caso a un pescador». Franklin la mapeó metiendo un **termómetro** al mar: la corriente del Golfo es tibia.
++p ¿Por qué en Irlanda hay palmeras?
+Está a la misma altura que la costa de Labrador, en Canadá, donde el mar se **congela**. Pero le llega esa corriente que salió calientita del **golfo de México**. Es como si le mandáramos una calefacción por correo.
++ Cinco climas
+>sim climograma
+>parejas =¿Cómo se ve cada uno?|🌴 Tropical=Selva: llueve casi diario|🌵 Seco=Desierto: calor de día, frío de noche|🌳 Templado=Bosque: cuatro estaciones|🌲 Frío=Taiga: pinos y nieve medio año|❄️ Polar=Hielo y musgo: ni un árbol
++ La montaña rusa del agua
+>ciclo =El agua no se gasta|☀️ Se evapora|☁️ Forma nubes|🌧️ Llueve|🏞️ Va al mar|💧 Se filtra
+El agua que bebiste hoy ya la bebió un **dinosaurio**. No se acaba: se ensucia, o se va a donde no la necesitas.
++ ¿Cuánto cambia la altura?
+>formula ⛰️ Subir 1 000 metros = 🌡️ **6** grados menos
+? Acapulco está a 30 °C, al nivel del mar. ¿Qué temperatura habrá a 2 000 metros? | 30 − 12 = **18** °C. Por eso en la capital usas suéter y a cuatro horas nadas.
++h Un mar en un vaso
+>prueba 🫙 un recipiente grande y transparente, 💧 agua al tiempo, 🧊 un hielo pintado de azul, ☕ un frasquito con agua caliente roja|Llena el recipiente con agua al tiempo y espera a que se **calme**.|Pon el hielo azul en un extremo.|Mete despacio el frasquito rojo, destapado, en el otro.|No muevas la mesa. Mira de lado.||¿Quién se fue al fondo?||El agua **fría** pesa más y baja; la caliente sube. En el planeta, el agua helada de Groenlandia se hunde y jala al resto. Una sola gota puede tardar **mil años** en dar la vuelta completa.
+:v 💧 hidrosfera = toda el agua del planeta; 🌊 corriente marina = río dentro del mar; 📅 clima = el tiempo que casi siempre hace; 🧊 glaciar = río de hielo
+
+#6g13
+~1 Un tiburón en la sala
+Un tiburón en el mar no te preocupa si estás en tu **sillón**. Es un peligro, pero no un riesgo.
+>formula 🦈 Peligro × 🏊🏽 Estar ahí × 🩹 No estar listo = ⚠️ **Riesgo**
+? Si cualquiera de los tres es cero, ¿cuánto da? | **Cero**. No puedes quitar al tiburón. Los otros dos dependen de ti.
+~2 La ola que frena… y crece
+>sim tsunami
++c La niña que puso atención en Geografía
+26 de diciembre de 2004, una playa de Tailandia. **Tilly Smith**, inglesa, de **diez** años, ve que el mar hace burbujas y se retira. Dos semanas antes, su maestro les había enseñado un video. «¡Mamá, va a haber un **tsunami**!». Nadie le creía. Gritó tanto que su papá avisó al guardia. Evacuaron la playa. Minutos después llegó la ola. Ahí no murió nadie: eran unas **cien** personas.
+? ¿Para qué sirve estudiar Geografía? | Ya sabes qué contestar.
++ Cuatro tiempos, no uno
+>ciclo =Gestión del riesgo|🏗️ Prevenir: construir donde y como se debe|🎒 Preparar: ensayar|🚑 Responder: ayudar rápido|🧱 Reconstruir: **mejor** que antes
+La mayoría solo piensa en el tercero.
++ La prueba de que sirve
+Los ciclones pegan igual de fuerte en **Bangladés** desde hace siglos.
+>tabla 🌀 Año|😢 Murieron|🛠️ ¿Qué había?||1970|más de **300 000**|nada||1991|138 000|algunos refugios||2007|3 400|2 500 refugios, radio||2020|**26**|voluntarios en bicicleta con megáfono
+Un país pobre lo logró. No fue con máquinas: fue con **gente** organizada.
++ ¿Quién lo causó?
+>clasifica =🌍 La naturaleza/🧍🏽 Nosotros/🤝 Los dos|Un sismo=1|Un incendio por una fogata mal apagada=2|Una inundación donde talaron el cerro=3|Una erupción=1|Un derrame de petróleo=2|Una sequía que dura cada vez más=3
++m Cuenta los segundos
+>sim alerta
++ Por dentro de un gigante
+>esquema huracan
++h El mapa de riesgos de tu casa
+>prueba 📄 un plano de tu casa, 🔴 plumón rojo, 🟢 plumón verde, 👨‍👩‍👧 familia|Marca en **rojo**: vidrios, libreros sin fijar, tanque de gas, escaleras.|En **verde**: columnas, salidas, extintor, botiquín, llaves de gas y de agua.|Escojan dos puntos de reunión.|Arreglen **un** rojo esta semana.||¿Cuántos rojos había en tu cuarto?||Casi siempre el más peligroso es un mueble alto junto a la **cama**. Cuesta dos tornillos arreglarlo. La mayoría de las heridas en un temblor no las causa el edificio: las causan las cosas que caen.
+:v ⚠️ riesgo = probabilidad de sufrir un daño; 🛡️ vulnerabilidad = qué tan fácil es que te dañe; 🌊 tsunami = olas enormes por un movimiento del fondo del mar; 🧱 resiliencia = capacidad de levantarse
+
+#6g5
+~1 Cada punto, veinte millones
+>sim poblacion
+~2 Un círculo en el mapa
+>esquema mitad
++ ¿Cómo es un país por dentro?
+>sim edades
+? México en 1970 tenía la base ancha. ¿Y hoy? | Se está volviendo **columna**: menos niños, más abuelos. En 2050 habrá más abuelos que **niños**.
++ Las gigantes de hoy
+>barras =Millones de habitantes|Yakarta 42|Daca 37|Tokio 33|Delhi 30|Shanghái 30|Cairo 26
+En 1950 solo **dos** ciudades pasaban de diez millones: Nueva York y Tokio. Hoy son más de treinta, y la de México es una de ellas.
++ ¿Dónde se vive mejor?
+>sino =Lo bueno de la ciudad/Lo bueno del campo|🏥 Hospital cerca|🎓 Universidad|💼 Más trabajos|🎭 Museos, conciertos||🌌 Estrellas|🤝 Todos se conocen|🥚 Comida fresca|🔇 **Silencio**
++c La lavadora mágica
+El doctor **Hans Rosling** contaba esto. Suecia, años cincuenta. Su familia compró la primera lavadora. Invitaron a la abuela, que toda su vida lavó a mano con agua calentada en leña. Se sentó frente a la máquina… y se quedó a ver **todo** el ciclo, como si fuera el cine. Después su mamá cargó la ropa y le dijo: «Hans, ya pusimos la lavadora. Ahora podemos ir a la **biblioteca**».
+? ¿Qué salía de la máquina, además de ropa limpia? | **Tiempo**. Y del tiempo, libros. Todavía hoy, miles de millones lavan a mano.
++p ¿Son muchos o son pocos?
+Durante años se dijo: «Nacen demasiados». Hoy, en más de la mitad de los países, nacen **menos** niños de los que hacen falta: escuelas vacías, abuelos solos. Una sociedad que ve a los niños como un **problema** acaba quedándose sin futuro. La Iglesia lo ha dicho siempre: cada hijo es un **don**, y el papá y la mamá lo reciben con generosidad y responsabilidad.
++h La pirámide de mi cuadra
+>prueba 📝 una hoja con renglones por edades, 🖍️ dos colores, 🚪 diez casas de conocidos, 👩🏽 mamá o papá|Pregunta cuántas personas viven y qué edad tienen: de 0 a 9, de 10 a 19…|Dibuja barras: niños a un lado, niñas al otro.|Compárala con la de México.|¿Es pirámide, columna o copa?||¿Tu cuadra es joven o vieja?||De la forma sale el futuro: si es copa, hará falta un **centro de día** para abuelos; si es pirámide, un parque y una primaria. Los gobiernos leen así las ciudades. Tú acabas de leer la tuya.
+:v 👥 población = la gente de un lugar; 🏙️ urbano = de la ciudad; 🌾 rural = del campo; ⏳ esperanza de vida = cuántos años se vive en promedio
+
+#6g6
+~1 Lo que empuja y lo que jala
+>sino =Empuja/Jala|💼 No hay trabajo|😨 Violencia|🌵 Sequía|💔 Nada que perder||💵 Mejor sueldo|👨‍👩‍👧 Familia que ya está allá|🎓 Una beca|🕊️ Paz
+Nadie deja su casa por **gusto** cuando su casa es segura.
+~2 Los caminos de hoy
+>mundo z:-125,-12,95,62|>-100;22,-95;38=De México a Estados Unidos|>78;25,48;25=De India a los países del Golfo|>38;35,12;50=De Siria a Alemania|>-66;8,-74;5=De Venezuela a Colombia|>31;49,20;52=De Ucrania a Polonia
+Casi **cuatro** de cada cien personas viven en un país donde no nacieron.
++ México es cuatro países en uno
+>tarjetas 🧳 **Origen**: once millones viven en Estados Unidos|🚂 **Tránsito**: cruzan de Centroamérica, Haití, Venezuela|🏠 **Destino**: muchos deciden quedarse|🔁 **Regreso**: vuelven, con hijos que casi no conocen México
++ Siete mil maneras de decir «mamá»
+>barras =Lenguas por continente|Asia 2300|África 2140|Oceanía 1310|América 1060|Europa 290
+Cada dos semanas se apaga **una**.
++c La última que lo hablaba
+En el fin del mundo, en una isla de Chile, **Cristina Calderón** tejía canastas. Era la última persona que había crecido hablando **yagán**, la lengua de los navegantes de los canales. Cuando murió su hermana ya no tuvo con quién platicar en ella. Entonces, con su nieta, hizo un **diccionario**. Murió en 2022, a los 93 años.
+? ¿Qué se pierde con una lengua? | Una manera de **mirar**. En yagán hay una sola palabra, _mamihlapinatapai_, para la mirada de dos personas que esperan a que la otra empiece.
++m Escribe como otros pueblos
+>sim alfabeto griego
++p ¿Todo lo de una cultura es bueno?
+No. En toda cultura hay **tesoros** y hay cosas que deben cambiar: también en la nuestra. Los mexicas hacían poemas bellísimos… y sacrificios humanos. El Evangelio no borra a un pueblo: le quita lo que lo lastima y hace **brillar** lo demás. Por eso la Virgen de Guadalupe le habló a Juan Diego en náhuatl, no en español.
++m El idioma del corazón
+>decide 📞 Tu compañero habla otomí con su abuela por teléfono. Al colgar se pone rojo.|-🤭 Le digo que suena chistoso = Quizá mañana conteste en español… y la abuela se quede **sola**.|+🤩 «¿Me enseñas a decir gracias?» = _Jamädi_. Ya sabes una palabra de una lengua con miles de años.|😶 Hago como que no oí = Él sigue pensando que da **pena**.
++h Un árbol con caminos
+>prueba 🧵 estambre, 🗺️ mapa, 📞 un pariente que vive lejos, 📝 cinco preguntas|Llama a alguien de tu familia que se **fue**.|Pregunta: ¿qué metiste en la maleta?, ¿qué fue lo más difícil?, ¿qué extrañas?|Marca su ruta en el mapa.|Mándale una foto de algo que extrañe.||¿Qué traía en la maleta?||Casi siempre algo que no «servía»: una foto, un rosario, chile seco. Uno no empaca lo que necesita, sino lo que no quiere **olvidar**.
+:v 🧳 migración = mudarse de un lugar a otro para vivir; 🗣️ lengua materna = la primera que aprendes; 🌍 diversidad cultural = las muchas maneras de vivir; 🚂 tránsito = ir de paso
+
+#6g14
+~1 De cada cien personas
+>pastel =¿En qué creen?|Cristianos 29|Musulmanes 26|Sin religión 24|Hindúes 15|Budistas 4|Otras 2
+Tres de cada cuatro personas en la Tierra tienen una religión. Buscar a Dios es de lo más **humano** que hay: ningún animal lo hace.
+~2 Hijos de Abraham
+>tabla 📖|✡️ Judíos|✝️ Cristianos|☪️ Musulmanes||su libro|Tanaj|Biblia|Corán||se reúnen en|la sinagoga|la iglesia|la mezquita||su día|sábado|**domingo**|viernes||¿quién es Jesús?|un maestro judío|**Dios** hecho hombre|un profeta
+Los tres creen en un solo Dios. La última fila es la que hace toda la **diferencia**.
++ Del otro lado del Himalaya
+>tarjetas 🪔 **Hinduismo**: muchos dioses y muchas vidas; el Ganges es sagrado|☸️ **Budismo**: no habla de un Dios; busca apagar el sufrimiento dominando los deseos
+Hay en ellas cosas hermosas: el silencio, la compasión, el dominio de uno mismo.
++ La familia cristiana, separada
+>pastel =De cada 100 cristianos|Católicos 50|Protestantes 38|Ortodoxos 12
+Jesús pidió la noche antes de morir: «Que todos sean **uno**». Todavía no le cumplimos. Por eso cada enero se reza por la unidad.
++c El fraile y el sultán
+1219. En Egipto hay guerra: es una cruzada. **San Francisco**, sin armas y con un solo compañero, cruza el campo de batalla y pide hablar con el **sultán** Al-Kamil. Lo golpean, pero lo llevan. Platican varios días. Francisco le habla de Jesús, sin insultar a nadie. El sultán no se bautizó. Pero lo escuchó con gusto, le ofreció regalos que él no quiso y lo mandó de vuelta con **escolta**. Mientras miles se mataban afuera, dos hombres se trataron como hermanos.
++p ¿Entonces todas son iguales?
+No. Dicen cosas distintas, y dos cosas contrarias no pueden ser verdad al mismo tiempo. La Iglesia enseña dos cosas a la vez: que **respeta** todo lo bueno y verdadero que hay en las otras religiones, y que la verdad completa tiene un nombre: **Jesucristo**. Por eso lo anunciamos. Pero la fe se **propone**; nunca se impone.
++ ¿Cómo se dice con respeto?
+! «Tu religión es una tontería» | «Yo creo otra cosa. ¿Me cuentas por qué crees tú?»
+! «Todas son lo mismo» | «Hay cosas que compartimos y cosas que no.»
+! «No me hables de Dios» | «No quiero platicar de eso hoy. Gracias por contarme.»
++m La mesa de los cuatro
+>decide 🍽️ En tu equipo hay una niña judía que no come jamón, y llevaste tortas de jamón.|-🤷🏽 Pues que se lo quite = Para ella no es un gusto: es una **promesa** a Dios.|+🥪 Le hago una de queso y le pregunto por qué = Jesús tampoco comía cerdo, ¿sabías? Era **judío**.|😅 Me burlo tantito, de cariño = Lo sagrado del otro no es material para chistes. Tampoco lo tuyo.
++h Las preguntas de Francisco
+>prueba 👥 alguien de otra religión que conozca tu familia, 📝 tres preguntas, 👩🏽 mamá o papá|Con tus papás, prepara tres preguntas: ¿cómo rezan?, ¿cuál es su fiesta más alegre?, ¿qué les enseñaron de niños?|Escucha **sin** discutir.|Si te pregunta de la tuya, cuéntale. ¿Sabes explicar por qué vas a Misa?|Den las gracias.||¿Cuál te costó más: preguntar o explicar?||Casi siempre **explicar**. San Pedro aconseja estar «siempre listos para dar razón de su esperanza… con mansedumbre y respeto». El que no conoce su fe, se asusta con las ajenas.
+:v 🕍 sinagoga = casa de oración de los judíos; 🕌 mezquita = casa de oración de los musulmanes; 🤝 ecumenismo = buscar la unidad de los cristianos; 🕊️ libertad religiosa = derecho a creer sin que nadie te obligue
+
+#6g12
+~1 Diez minutos y una mochila
+Oyes sirenas. Papá dice: «Nos vamos. **Ya**». ¿Qué metes?
+>clasifica =🎒 Va en la mochila/🚪 Se queda|Documentos=1|El videojuego=2|Agua=1|Las medicinas de la abuela=1|Todos mis libros=2|Una foto de la familia=1|La bicicleta=2
+Eso les pasó a más de **ciento veinte millones** de personas que hoy viven lejos de su casa a la fuerza. Uno de cada 67 en el mundo.
+~2 No todas las palabras son iguales
+>parejas =¿Quién es quién?|🏃🏽 Refugiado=Huyó a **otro país** para salvar su vida|🏚️ Desplazado=Huyó, pero sigue en su país|📝 Solicitante de asilo=Pidió protección y espera respuesta|🧳 Migrante=Se mudó por trabajo, estudio o familia
+A un refugiado, la ley del mundo **prohíbe** regresarlo a donde lo quieren matar.
++ ¿Por qué empieza una guerra?
+>causas 🛢️ Querer lo que el otro tiene|😡 Una ofensa vieja que nadie curó|📣 Mentiras que dan miedo|👑 Alguien que quiere mandar en todo >> Guerra >> 🏚️ Ciudades rotas|🧒 Niños sin escuela|⏳ Odio para los nietos
+? ¿Cuál de las cuatro causas puedes parar tú, en tu salón? | La segunda y la **tercera**: perdonar pronto y no repetir chismes.
++c «Todos hermanos»
+1859. **Henri Dunant**, un comerciante suizo, llegó por negocios a un pueblo italiano, Solferino. Acababa de haber una batalla: cuarenta mil heridos tirados al sol. Dunant olvidó sus negocios. Juntó a las señoras del pueblo, metieron a los heridos en la **iglesia** y los curaron a todos, amigos y enemigos. Cuando alguien protestaba, ellas contestaban: _Tutti fratelli_: «todos hermanos». Escribió un libro. De ese libro nació la **Cruz Roja**.
++ Hasta la guerra tiene reglas
+>clasifica =✅ Obligatorio/🚫 Crimen de guerra|Curar al enemigo herido=1|Bombardear un hospital=2|Dar de comer a los prisioneros=1|Usar niños como soldados=2|Dejar pasar la ayuda=1|Atacar a la gente que no pelea=2
+? ¿Quién las escribió? | Los **Convenios de Ginebra**, firmados por casi todos los países.
++ ¿Quién ayuda?
+>tabla 🏳️ Quién|🗓️|🤲 Hace||**Cruz Roja**|1863|heridos y prisioneros||**Cáritas**|1897|la ayuda de la Iglesia en 200 países||**ONU**|1945|que los países hablen||**ACNUR**|1950|casa y papeles para refugiados
++p ¿Cómo se construye la paz?
+En 1962 dos países estuvieron a punto de usar bombas atómicas. Meses después, san **Juan XXIII** escribió una carta al mundo entero. Dijo que la paz es una casa con cuatro **columnas**:
+>tarjetas 💡 **Verdad**|⚖️ **Justicia**|❤️ **Amor**|🕊️ **Libertad**
+Si falta una, el techo se cae. Pío XII ya lo había dicho: «Nada se pierde con la paz. Todo puede perderse con la guerra».
++m El nuevo del salón
+>decide 🎒 Llega Amira. Huyó de una guerra. Cuando truena un cohete, se mete debajo de la mesa.|-😂 Me da risa = Para ella no es un cohete. Es **aquella** noche.|+🤲 Me agacho junto a ella y espero = No tienes que decir nada. Eso se llama **compañía**.|🗣️ Le pregunto qué le pasó = Quizá algún día te cuente. Hoy no. Que ella escoja cuándo.
++h El tratado de los hermanos
+>prueba 📜 papel, 🖊️ pluma, 👥 dos que pelean seguido, 🧑 un mediador|Cada uno escribe **tres** cosas que le molestan del otro… y una que admira.|El mediador lee en voz alta empezando por la que **admira**.|Escriban un tratado de tres artículos, con qué pasa si alguien lo rompe.|Fírmenlo y péguenlo.||¿Cuánto duró?||Los tratados de verdad también se rompen, y se vuelven a firmar. Lo que cambia la historia no es que dure para siempre: es que la próxima vez haya **a dónde regresar**.
+:v 🏃🏽 refugiado = quien huye a otro país para salvarse; 📝 asilo = protección que da un país; 🏥 ayuda humanitaria = comida, techo y medicinas en una emergencia; 🕊️ tregua = parar de pelear un tiempo
+
+#6g10
+~1 La lotería de la Tierra
+A cada país le tocó algo distinto. Nadie lo escogió.
+>mundo z:-130,-50,150,68|+🛢️@50;22=Petróleo|+🟤@-70;-32=Cobre|+🌳@-58;-3=Selva|+💧@-95;56=Agua dulce|+💎@25;-26=Diamantes|+🌾@34;52=Trigo|+🔋@22;-2=Cobalto
+~2 Renovable no quiere decir infinito
+>clasifica =☀️ No se acaba/🌳 Se repone si lo cuidas/🛢️ No se repone|Viento=1|Un bosque=2|Petróleo=3|Los peces del mar=2|El Sol=1|Oro=3|Agua limpia bajo la ciudad=2|Carbón=3
++ ¿Para cuántos años alcanza?
+>barras =Años que quedan, al ritmo de hoy|Petróleo 53|Gas 49|Carbón 139
+? ¿Cuántos años tendrás cuando se acabe el petróleo? | Suma. Te va a tocar a **ti** resolverlo.
++m Que no se vaya la luz
+Eres quien decide. La ciudad gasta poco en la madrugada y muchísimo a las ocho de la noche.
+>sim energia
+? ¿Por qué no basta con poner muchos paneles? | Porque la gente llega a su casa cuando el Sol ya se fue. Hay que **guardar**.
++c La isla más rica del mundo
+**Nauru** es una isla tan chica que le das la vuelta en una tarde. Estaba cubierta de **fosfato**, un abono carísimo. En los años setenta, sus diez mil habitantes eran de los más ricos del planeta: nadie pagaba impuestos y todos tenían coche… con una sola carretera. Escarbaron y escarbaron. En 1990 casi se había terminado. Hoy el centro de la isla es un desierto de **piedras** y el dinero se perdió en malos negocios.
+? ¿Qué debieron hacer? | Guardar una parte y sembrar otra cosa **mientras** había.
++c El hombre que plantó un bosque
+India, 1979. **Jadav Payeng**, de dieciséis años, encontró serpientes muertas de calor en un banco de arena sin un solo árbol. Se sentó a llorar. Luego plantó veinte bambúes. Al otro día, más. Lleva más de **cuarenta años** plantando uno por uno. Hoy es un bosque del tamaño de **setecientas** canchas de futbol, con ciervos, tigres y elefantes.
++p ¿De quién es la riqueza de la Tierra?
+La Iglesia tiene un principio con nombre largo: el **destino universal de los bienes**. Dios hizo la Tierra para todos. Puedes tener cosas tuyas: es un derecho. Pero nunca son **tan** tuyas que otro se pueda morir de hambre junto a ellas.
++h Un día sin enchufes
+>prueba 🔌 tu casa, 📝 una lista, 🧾 el recibo de luz, 🕯️ una tarde|Cuenta **todo** lo que está enchufado. ¿Treinta cosas?|Marca las que gastan aunque estén apagadas (tienen un foquito).|Desconéctalas una semana.|Compara el siguiente recibo.||¿Cuánto bajó?||Entre cinco y diez de cada cien pesos: se los estabas pagando a los **foquitos**. La energía más limpia es la que no hizo falta producir.
+:v ♻️ renovable = que se vuelve a formar; 🛢️ combustible fósil = petróleo, gas y carbón, de seres antiguos; ⛏️ mineral = lo que se saca de las minas; 🔋 almacenar = guardar energía para después
+
+#6g11
+~1 Cuatro pisos de trabajo
+>clasifica =🌾 Primario/🏭 Secundario/🛎️ Terciario/💻 Cuaternario|Pescadora=1|Obrero de autos=2|Enfermero=3|Programadora=4|Minero=1|Panadero de fábrica=2|Taxista=3|Científica=4
+~2 Mientras más rico, menos campesinos
+>barras =De cada 100 trabajadores, en el campo|Etiopía 63|India 44|México 12|Alemania 1
+? ¿Los alemanes no comen? | ¡Comen lo que siembra **uno** con tractor! En Etiopía hacen falta sesenta y tres, con azadón.
++ De la espiga a la concha
+>flujo 🌾 Trigo en el campo: **1** peso|⚙️ Harina: 2 pesos|🚚 Llega a la ciudad: 3 pesos|🥐 Panadería: 12 pesos|📱 A domicilio: 25 pesos
+? ¿Quién agregó más valor? | El panadero y el repartidor. Pero sin el **primer** peso, no hay nada que agregar.
++c Un sabio en los surcos de Sonora
+**Norman Borlaug** llegó a México en 1944 y se fue a los campos de Sonora. El trigo mexicano se enfermaba, y si crecía mucho se doblaba. Trabajó con campesinos bajo el sol, cruzando plantas a mano, **miles** de veces, hasta lograr un trigo chaparrito y fuerte. Cuando en la India y Pakistán se avecinaba una hambruna, salieron barcos cargados de semilla **mexicana**. Se calcula que salvó a cientos de millones de personas. Le dieron el Nobel… de la **Paz**.
++ ¿Por qué hay hambre si hay comida?
+>tabla 🍞 En el mundo…|🔢||se produce comida para|**10 000** millones||vivimos|8 200 millones||se acuesta con hambre|uno de cada **doce**||se tira a la basura|casi la **tercera** parte
+No falta pan. Falta **mesa**.
++p ¿Para qué se trabaja?
+Hay quien trabaja para vivir y quien vive para trabajar. Dios trabajó seis días y al séptimo **descansó**: no porque estuviera cansado, sino para enseñarnos. El domingo le recuerda al patrón, al obrero y al celular que nadie es una máquina.
++ ¿Qué exporta cada quien?
+>parejas =Une el país y lo que vende|🇯🇵 Japón=Autos y videojuegos|🇨🇱 Chile=Cobre y uvas|🇪🇹 Etiopía=Café, donde nació|🇧🇩 Bangladés=La ropa que traes puesta|🇲🇽 México=Coches, pantallas y aguacates
++h ¿Cuánto cuesta una sopa?
+>prueba 🍲 una sopa de verduras, 🧾 precios, ⏱️ reloj, 🧮 calculadora|Anota el precio de cada ingrediente.|Mide el tiempo de comprar, picar, cocinar y lavar.|Multiplica las horas por el sueldo que tú pondrías.|Suma todo.||¿Cuánto debería cobrar quien te la hace?||Más de lo que creías. El trabajo de la casa **no sale** en las cuentas del país, porque nadie lo paga. Si se pagara, sería una de las industrias más grandes de México.
+:v 🌾 sector primario = saca cosas de la naturaleza; 🏭 secundario = las transforma; 🛎️ terciario = da servicios; 💻 cuaternario = trabaja con información e ideas
+
+#6g7
+~1 Tu desayuno dio la vuelta al mundo
+>mundo z:-130,-30,150,66|+☕@-97;20=Café|+🍌@-78;-8=Plátano|+🌾@-100;50=Trigo|+🍫@-5;7=Cacao|+🍵@80;10=Té|+🥄@112;34=La cuchara
+Antes, un rey no podía desayunar lo que desayunas **tú**.
+~2 Un barco atorado
+Marzo de 2021. Un barco del tamaño de un rascacielos, el _Ever Given_, se atraviesa en el canal de **Suez**. Seis días. Detrás se forman cuatrocientos barcos.
+>causas 🌬️ Viento|⛵ Un error de timón >> Un barco atravesado >> 📦 Faltan sillas en Europa|⛽ Sube la gasolina|🐄 Barcos con animales sin comida|🏭 Fábricas paradas en China
+Eso es la **globalización**: estornuda uno y a todos les da gripe.
++ Dos caras de la misma moneda
+>sino =Gracias a ella/Por culpa de ella|💊 Una vacuna llega a todos|📚 Aprendes de cualquier país|💼 Trabajos nuevos|🎶 Oyes música de Corea||🏭 Fábricas que se van a donde pagan menos|🌽 El campesino compite con gigantes|🍔 Todas las plazas son iguales|💰 Unos pocos ganan casi todo
++c El foco que no se funde
+En una estación de bomberos de California hay un foco encendido desde **1901**. Tiene más de 120 años. ¿Por qué los de tu casa se funden? En 1924 las compañías grandes se pusieron de acuerdo: ninguno debía durar más de **mil horas**. Al que hacía focos mejores, le ponían **multa**. Se llama _obsolescencia programada_: hacer las cosas para que se echen a perder.
+? ¿Qué cosa de tu casa se descompuso justo al terminar la garantía? | Pregúntales a tus papás. Siempre hay una.
++ La camiseta más cara del mundo
+>flujo 👕 Cuesta 90 pesos|📱 La compro por aburrimiento|👗 Me la pongo siete veces|🗑️ La tiro|🏜️ Acaba en el desierto de **Atacama**, en una montaña de ropa que se ve desde el espacio
++e Las cuentas del «al fin que es poquito»
+? 25 pesos diarios de refresco y papas, en un año | 25 × 365 = **9 125** pesos.
+? «¡50 % de descuento!» en algo de 800 que no necesitas. ¿Cuánto ahorraste? | Nada. **Gastaste** 400.
+? Unos tenis de 900 duran tres años; unos de 400, seis meses. ¿Cuáles son más baratos? | Los de 900: 300 al año. Los otros, **800**.
++p ¿Qué es la cultura del descarte?
+Así la llamó el papa **Francisco**. Empieza con vasos y acaba con personas: se descarta lo viejo, lo lento, lo que no luce. Al abuelo que ya no oye. Al bebé que viene enfermo. La cura es la misma para las cosas y para la gente: **cuidar** en vez de tirar.
++m Últimas piezas
+>decide 🛒 «¡Solo hoy! ¡Quedan 3! ¡14 personas lo están viendo!».|-⚡ ¡Rápido, cómpralo! = Ese letrero dice lo mismo **todos** los días.|+⏳ Lo dejo 48 horas en el carrito = A la mitad de las cosas ya ni las quieres.|🤔 Pregunto: ¿dónde lo voy a guardar? = Si no tiene lugar, no te hace falta.
++h Siete días sin comprar
+>prueba 📅 una semana, 📝 una hoja en el refri, 🧰 herramientas, 👨‍👩‍👧 toda la familia|Compren comida para siete días. Después, **nada**.|Cada vez que alguien diga «necesito», escríbanlo en la hoja.|Busquen cómo resolverlo: reparar, pedir prestado, inventar.|Al séptimo día, revisen la lista.||¿Cuántos «necesito» seguían vivos?||Dos o tres de veinte. Los demás eran **ganas** disfrazadas. Y seguramente inventaron algo que no habrían inventado con dinero en la mano.
+:v 🌐 globalización = todo el mundo conectado; 🛍️ consumismo = comprar por comprar; ⏳ obsolescencia = que algo deje de servir; 📦 cadena de suministro = el camino de un producto hasta ti
+
+#6g8
+~1 La cobija engorda
+>sim invernadero
+~2 Cinco focos rojos
+>tabla 🚨|📉 Dato|🛠️ Lo que sí sirve||🌳 **selvas**|una cancha talada cada cinco segundos|cuidar a quien vive ahí||🌊 **mares**|un camión de plástico por minuto|dejar el que se usa una vez||🐆 **especies**|un millón en peligro|santuarios||💧 **agua**|dos mil millones sin agua segura|no tirarla ni ensuciarla||🌡️ **calor**|los diez años más calientes, los últimos diez|energía limpia
++m La isla de basura
+Suelta un pato frente a California y míralo dar vueltas.
+>sim corrientes
+Así se junta el plástico: hay una mancha **más grande** que Francia. No es una isla: es una sopa de pedacitos.
++ El bosque que hace llover
+>ciclo =Ríos voladores|💧 Raíces: beben|🌳 Hojas: sueltan vapor|☁️ Nubes: viajan|🌧️ Lluvia: cae lejos|🌱 Campos: crecen
+Un solo árbol grande del Amazonas echa al aire **mil litros** al día. Si lo cortas, deja de llover… en otro país.
++c El hoyo que sí se está cerrando
+En 1974 un mexicano, **Mario Molina**, descubrió que el gas de los aerosoles y los refrigeradores rompía el **ozono**, el escudo del cielo. Las compañías se rieron. En 1985 encontraron el agujero sobre la Antártida. Y entonces pasó algo increíble: **todos** los países del mundo firmaron un acuerdo y dejaron de usar esos gases. El hoyo se está cerrando. Molina ganó el Nobel.
+? ¿Qué demuestra? | Que cuando la humanidad se pone de acuerdo, **puede**.
++p ¿Qué es el desarrollo sustentable?
+Imagina que el coche no es tuyo: te lo prestó tu **nieto**. Puedes usarlo, claro. Pero se lo tienes que regresar entero, limpio y con gasolina. El papa Francisco escribió una carta, _Laudato si’_, que lo dice en tres palabras: «Todo está **conectado**». Lo que le haces a la Tierra le cae primero a los pobres.
++ Pequeño, mediano, enorme
+>clasifica =🌱 Ayuda poquito/🌳 Ayuda mucho|Apagar un foco=1|Caminar en vez de coche corto=2|No tirar comida=2|Usar popote de papel=1|Que la ropa me dure el doble=2|Separar una lata=1
+Haz las dos. Pero si solo vas a hacer **una**, que sea de las de la derecha.
++h Dos hielos, dos mares
+>prueba 🥣 dos platos hondos, 🧊 hielos, 🪨 una piedra grande, 🖊️ plumón|Plato A: los hielos **flotan** en el agua. Marca el nivel.|Plato B: la piedra es tierra; los hielos van **encima**. Marca el nivel del agua.|Espera a que se derritan.|Compara las dos marcas.||¿En cuál subió?||Solo en el **B**. El hielo que flota (el del Ártico) ya ocupaba su lugar. El que está sobre tierra (Groenlandia y la Antártida) llega nuevo al mar. Por eso ese es el que preocupa a los puertos.
+:v 🌡️ calentamiento global = la Tierra se calienta por los gases; 🪓 deforestación = perder bosques; 🌱 sustentable = que se puede seguir haciendo sin acabarse el mundo; 🛡️ ozono = gas que nos protege del Sol
+
+#6g9
+~1 ¿Qué hace falta para vivir bien?
+>clasifica =🏠 Indispensable/🎈 Bonito, pero no urge|Agua limpia=1|Pantalla gigante=2|Alguien que te quiera=1|Escuela=1|Tenis de marca=2|Dormir sin miedo=1|Vacaciones en la playa=2|Poder rezar en paz=1
+~2 Tres niños de once años
+>tabla 👧🏽 Nacer en…|🇳🇴 Noruega|🇲🇽 México|🇳🇪 Níger||vivirá unos|83 años|75|**62**||irá a la escuela|13 años|9|**1**||de cada 100, no llegan a los 5|0|1|**12**||tiene agua en su casa|sí|casi siempre|casi nunca
+Ninguno de los tres **escogió** dónde nacer.
++ ¿Cómo se mide?
+>formula ❤️ Salud + 📚 Educación + 💵 Ingreso = 📏 **Índice de Desarrollo Humano**
+? ¿Qué no mide? | Si te **escuchan** en la cena. Si tienes amigos. Si duermes tranquilo. Si sabes para qué vives.
++c La pobreza de los ricos
+La **Madre Teresa** visitó un asilo elegantísimo en un país rico. Había de todo: comida, televisión, jardines. Pero ningún anciano sonreía, y todos miraban la **puerta**. Preguntó por qué. «Es así todos los días», le dijo una monja. «Esperan que un hijo venga a verlos». Ella escribió: la pobreza más terrible es la **soledad** y sentir que nadie te quiere.
++ Lo que más cambia una vida
+>flujo 👩🏽 Una mamá aprende a **leer**|💊 Entiende la receta|👶🏽 Su bebé sobrevive|🎒 Lo manda a la escuela|🏘️ Cambia el pueblo
+Cuando una niña estudia hasta terminar la secundaria, sus hijos tienen mucha más oportunidad de vivir. Una escuela también es un **hospital**.
++p ¿Qué es el bien común?
+No es la suma de lo que a cada uno le conviene. Es lo que hace falta para que **todos** podamos ser mejores: paz, justicia, trabajo, aire limpio, verdad. Como una fogata: nadie se la lleva a su casa, pero a todos calienta. Y se apaga si nadie pone **leña**.
++ ¿A quién le toca?
+>parejas =Cada quien pone algo|👨‍👩‍👧 Familia=Cariño y buenas costumbres|🏛️ Gobierno=Leyes justas, hospitales, calles|⛪ Iglesia=Fe, consuelo, comedores, escuelas|🏢 Empresas=Trabajo y salarios dignos|🙋🏽 Tú=Lo que te **toca** hoy
++ El rey que contó sonrisas
+En **Bután**, un país chiquito del Himalaya, un rey de diecisiete años dijo: «Nos importa más la Felicidad Nacional Bruta que el Producto Nacional Bruto». Desde entonces hacen encuestas: ¿cuánto duermes?, ¿rezas o meditas?, ¿confías en tus vecinos? Son pobres en dinero. Pero se hacen buenas **preguntas**.
++h El índice de mi cuadra
+>prueba 📝 una tabla, 🖍️ tres colores, 🚶🏽 una caminata, 👩🏽 mamá o papá|Inventa **seis** indicadores: sombra, basura, ruido, vecinos que saludan, banquetas, dónde jugar.|Califica cada uno: verde, amarillo o rojo.|Escoge un rojo y piensa quién lo puede cambiar.|Haz **una** cosa esta semana.||¿Cuál fue el más fácil de poner en verde?||«Vecinos que saludan». Cuesta cero pesos y depende de quien empieza. La calidad de vida de una calle a veces sube con un simple **buenos días**.
+:v 🌡️ calidad de vida = qué tan bien se puede vivir; 📏 indicador = dato que mide algo; 🔥 bien común = lo que nos hace bien a todos; ⚖️ desigualdad = cuando unos tienen mucho y otros casi nada

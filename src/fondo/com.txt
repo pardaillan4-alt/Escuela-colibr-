@@ -128,7 +128,7 @@ De Nazaret a Belén, a Egipto y de regreso. Toca «Seguir»:
 #pc18
 =1
 + ¿Dónde pasó todo?
->region =La tierra de Jesús|santa|*nazaret!i=Nazaret, donde creció|*35.57;32.88=Cafarnaúm|*35.55;31.84=El Jordán, su Bautismo|*jerusalen!i
+>region =La tierra de Jesús|santa|*nazaret!i=Nazaret, donde creció|*35.57;32.88=Cafarnaúm|*35.55;31.84!b=El Jordán|*jerusalen!i
 Casi toda su vida pública pasó cerca del **lago de Galilea**, donde pescaban sus amigos. Caminaba de pueblo en pueblo.
 + ¿Qué es el Reino de Dios?
 No es un castillo ni un país. Es donde **Dios reina**: donde la gente se quiere, se perdona y hace lo que Dios quiere.
