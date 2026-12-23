@@ -11,6 +11,10 @@ Aunque no sepas todas las letras, ya reconoces muchas cosas:
 + De la letra al cuento
 Todo empieza con algo chiquito.
 >flujo 🔤 Letra: s, o, l|🧩 Palabra: sol|🗣️ Oración: El sol sale.|📖 Texto: ¡un cuento entero!
++m ¡Ya puedes leer esto!
+Arriba está la palabra, partida en pedacitos. Junta los sonidos y **toca el dibujo** que dice.
+>sim tres palabras lee
+Si te atoras, tapa con el dedo y destapa de una parte en una.
 +h Cazador de letras
 >prueba 🥣 cajas y latas de la cocina, 🖍️ un color|Busca la primera letra de tu nombre en las cajas.|Encuéntrala cinco veces.|¿Está grande o chiquita? ¿De qué color?||¡Está en todos lados!||Tus ojos aprenden a reconocer la letra aunque cambie de tamaño y de color.
 :v 🔤 letra = dibujo que representa un sonido; 🧩 palabra = letras juntas que significan algo; 📖 texto = muchas palabras que cuentan o explican algo
@@ -31,6 +35,9 @@ Sin vocales las palabras se quedan **sin voz**.
 + Cambia una y cambia todo
 >flujo 🐱 g**a**to|💧 g**o**ta… cambian las vocales|👄 b**o**ca|🐄 v**a**ca
 >pares p**a**so=👣|p**e**so=⚖️|p**i**so=🟫|p**o**zo=🕳️
++m Vocales que se tocan
+Di el nombre de cada cosa y alarga el principio: **aaaa**-guacate, **ooo**-so. ¿Cuál empieza con la vocal de arriba?
+>sim tres palabras letra A,E,I,O,U
 +h La canción con una sola vocal
 >prueba 🎶 una canción que sepas|Cántala normal.|Ahora cántala usando solo la **a**: «astaba la pajara panta…».|Luego solo con la **i**, y con la **o**.||¡Te vas a morir de risa!||Al cambiar las vocales escuchas muy bien cómo suena cada una.
 :v 👄 vocal = a, e, i, o, u; 🔠 mayúscula = letra grande; 🔡 minúscula = letra chiquita; 🔤 consonante = todas las demás
@@ -52,6 +59,10 @@ Mira solo la **primera** letra: ¿cuál va antes en el abecedario?
 >flujo 🐝 **a**beja|🏠 **c**asa|🐸 **r**ana|🍇 **u**va
 ? ¿Y si empiezan igual, como casa y cuna? | Mira la **segunda** letra: la a va antes que la u. Primero **casa**, luego **cuna**.
 * Hace años el abecedario tenía también la **ch** y la **ll**. Hoy se consideran dos letras juntas.
++m La fila del abecedario
+Cuatro cosas quieren formarse. La fila va **en orden alfabético**. ¿Quién pasa primero?
+>sim tres palabras abc
+Canta el abecedario bajito: la letra que cantes primero, va primero.
 :v 🔠 abecedario = todas las letras en orden; 🇲🇽 eñe = letra especial del español; 📇 orden alfabético = acomodado de la a a la z
 #e18
 =1
@@ -63,6 +74,9 @@ Dila **muuuy** despacio y fíjate qué hace tu boca primero.
 >letra M m|🖐️ mano|🍎 manzana|🐒 mono
 >letra S s|☀️ sol|🥣 sopa|🐸 sapo
 >letra P p|🦆 pato|🍐 pera|🐶 perro
++m ¿Con qué empieza?
+Mira la letra grande. Luego nombra los tres dibujos en voz alta. Uno **suena igual** al principio.
+>sim tres palabras letra M,S,P,L,T,C
 +o No confundas estas gemelas
 ! La **b** y la **d** son iguales. | Tienen la panza de lados distintos. La **b** va con la panza hacia la derecha; la **d**, hacia la izquierda.
 Truco: haz dos puños con los pulgares arriba y júntalos: **b d**. ¡Parece una **cama**!
@@ -93,6 +107,9 @@ Lee cada escalón tres veces: despacio, normal y rápido.
 + Cambia el orden y cambia la palabra
 >pares pa-ma… ma-pa=🗺️ mapa|mo-pa… pa-mo=no existen|pu-ma=🐆 puma
 Las sílabas son como **cubos**: según las acomodes, sale una palabra o no sale nada.
++m Cosas con M y con P
+Junta los labios. Si zumba, es **M**. Si explota, es **P**.
+>sim tres palabras letra M,P
 :v 🧩 sílaba = golpe de voz; 🤝 combinar = juntar dos sonidos; 📖 fluidez = leer sin atorarse
 #e4
 =1
@@ -111,6 +128,9 @@ Las sílabas son como **cubos**: según las acomodes, sale una palabra o no sale
 +p ¿Por qué a veces leo una cosa y dice otra?
 Porque el cerebro **adivina**. Ve «pa…» y piensa «papá», pero dice «pato».
 >flujo 👀 Miro **todas** las letras|👆 Sigo con el dedo|🧠 ¿Tiene sentido?|🔁 Si no, regreso
++m Víbora, canción o golpecito
+**Sss**, **lll** o **t**. Di cada dibujo y fíjate qué hace tu lengua.
+>sim tres palabras letra S,L,T
 :v 🐍 siseo = el sonido de la s; 👆 señalar = seguir con el dedo; 🔁 releer = volver a leer
 #e5
 =1
@@ -129,6 +149,9 @@ Pon la lengua arriba, detrás de los dientes, y suelta el aire. ¡Suena como una
 + Lee conmigo
 >leer La nena Dora|Dora tiene un loro.|El loro es rojo y morado.|El loro repite: «¡Rrrosa, rrrosa!».|Dora se ríe del loro.
 ? ¿De qué color es el loro? | **Rojo y morado**.
++m Busca la N, la D y la R
+Para la **R** del principio, ¡enciende el motor! Rrrana, rrreloj.
+>sim tres palabras letra N,D,R
 :v 🏍️ vibrar = temblar rápido; 🐕 doble r = dos r juntas que suenan fuerte; 🔊 suave = que suena bajito
 #e6
 =1
@@ -167,6 +190,9 @@ Porque una **taza** es taza aunque la voltees. ¡Pero una letra no! Una b voltea
 + Lee conmigo
 >leer La piñata|Mañana es el cumpleaños de Toño.|Su mamá llenó la piñata.|Le puso chocolates y cacahuates.|¡Toño le pegó y llovieron dulces!
 ? ¿Qué tenía la piñata? | **Chocolates y cacahuates**.
++m Cha, lla, ña
+Dos letras que se juntan y una con sombrerito. Encuentra quién las lleva.
+>sim tres palabras letra Ch,Ll,Ñ
 :v 〰️ virgulilla = la rayita de la ñ; 🪞 espejo = letras que se parecen al voltearlas; 🤝 dígrafo = dos letras que hacen un sonido
 #e19
 =1
@@ -186,6 +212,10 @@ Muerde tantito tu labio de abajo y sopla: **fff**. Suena como un gato enojado.
 ? ¿Qué hizo Fifí cuando vio el barco? | **Bailó** sobre una ola.
 + Un truco para no olvidar
 >pares 🐄 **v**aca=sus cuernos forman una **V**|👶 **b**ebé=la **b** tiene pancita|🌋 **v**olcán=es una **V** al revés
++m ¿Barco o vaca?
+La **b** y la **v** suenan igual. Por eso aquí las vas a **ver**: mira la letra de arriba y busca su dibujo.
+>sim tres palabras letra B,V,F
+¿Dudas? Toca el dibujo: te dice con cuál empieza.
 :v 🅱️ be grande o labial = b; ✌️ ve chica = v; 📝 ortografía = escribir bien las palabras
 #e20
 =1
@@ -205,6 +235,9 @@ Casi no hay: la **c** ya hace ese trabajo. Solo unas pocas palabras raras llevan
 + Lee conmigo
 >leer La jirafa Josefina|La jirafa Josefina tiene frío.|Necesita una bufanda larga, larga.|La abeja Cecilia teje sin parar.|¡En cinco días la terminó!
 ? ¿Cuántos días tardó Cecilia? | **Cinco** días.
++m Jirafas y zapatos
+La **J** raspa en la garganta. La **Z** silba entre los dientes.
+>sim tres palabras letra J,Z
 :v 🗣️ garganta = lugar de donde sale la j; 🔀 zigzag = línea que va de un lado al otro; 🧣 suavizar = hacer que suene más suave
 #e21
 =1
@@ -223,6 +256,9 @@ Los mexicas decían «**Meshico**». Los españoles escribieron ese sonido con x
 + Lee conmigo
 >leer El hada Hilda|El hada Hilda vive en un hongo.|Hoy hace mucho calor.|Hilda hizo helado de hierbabuena.|Las hormigas hicieron fila.
 ? ¿Quiénes hicieron fila? | Las **hormigas**.
++m La H se queda calladita
+Toca los dibujos y dilos. En **huevo** y **hospital** la H está, pero no suena.
+>sim tres palabras letra H,Y
 :v 🤫 muda = que no suena; 📜 latín = idioma antiguo del que nació el español; 🇲🇽 náhuatl = idioma de los mexicas
 #e22
 =1
@@ -252,6 +288,10 @@ La de la barbilla nunca falla: ¡pruébala con **chocolate**!
 +p ¿Sílaba y letra es lo mismo?
 No. «Tren» tiene **4 letras** y una sola **sílaba**.
 >tabla 🔤 Palabra|✏️ Letras|👏 Sílabas||oso|3|2||tren|4|1||iglesia|7|3||flor|4|1
++m Aplaude la palabra
+Un aplauso por cada **sílaba**. ¿Cuántos te salieron?
+>sim tres palabras silabas
+Otro truco: pon la mano bajo la barbilla. Cada vez que baja, es una sílaba.
 +o Cada sílaba necesita una vocal
 ! Separo «blusa» así: b-lu-sa. | La b no puede ir sola: no tiene vocal. Es **blu-sa**.
 ! «Perro»: per-ro. | La rr no se separa: **pe-rro**.
@@ -275,6 +315,9 @@ Agrega pedacitos y mira cómo crece:
 + La palabra más larga que uses hoy
 >silabas 🚲 bi-ci-cle-ta|📺 te-le-vi-sión|🦖 di-no-sau-rio|🚁 he-li-cóp-te-ro
 ¿Conoces una más larga? Aplaude y cuéntala.
++m Cosas grandes, palabras cortas
+Un **tren** es enorme y su palabra tiene una sola sílaba. ¿Y **zanahoria**? Cuéntalas.
+>sim tres palabras silabas
 :v 📏 larga = con muchas letras; ✂️ corta = con pocas letras; 👨‍👩‍👧 familia de palabras = palabras que nacen de la misma
 #e24
 =1
@@ -291,6 +334,9 @@ Lee y di si es **cierto**:
 >sino La tortuga está en el pasto.|La mariposa vuela.||La tortuga está arriba del árbol.|La mariposa duerme.
 + Escribe tú la etiqueta
 >partes 🏠 Una casa|te-cho|puer-ta|ven-ta-na|pa-red
++m Lee y señala
+Lee **toda** la palabra antes de tocar. No le hagas caso solo a la primera letra.
+>sim tres palabras lee
 +h Etiquetas en mi cuarto
 >prueba 📝 papelitos, ✏️ lápiz, 🩹 cinta|Escribe el nombre de cinco cosas: cama, puerta, silla…|Pega cada papelito en su cosa.|Léelos cada vez que pases.|Mañana cámbialos de lugar para confundir a tu familia.||En una semana los lees sin pensar.||Ver la palabra junto a la cosa muchas veces la guarda en tu memoria.
 :v 🏷️ etiqueta = papelito con el nombre de algo; 👀 comprobar = ver si acerté; 🧠 imaginar = verlo en la mente
@@ -311,6 +357,9 @@ Lee sin puntos: «mi perro corre el gato duerme papá llegó». ¡Qué revoltijo
 + Haz crecer una oración
 >flujo 🌱 El niño corre.|🌿 El niño corre **rápido**.|🌳 El niño **pelirrojo** corre rápido.|🌲 El niño pelirrojo corre rápido **en el parque**.
 Cada pedacito contesta una pregunta: ¿cómo?, ¿cuál?, ¿dónde?
++m La oración se mueve
+Escoge **quién** y escoge **qué hace**. Si falta uno de los dos, no pasa nada: la oración no está completa.
+>sim tres oracion
 +o Revisa antes de entregar
 ! el sol brilla | **E**l sol brilla**.** Mayúscula al inicio y punto al final.
 ! Elsol brilla. | Un **espacio** entre palabra y palabra: El sol brilla.
@@ -424,6 +473,10 @@ Porque señala a alguien **único**. Es una forma de respeto.
 =3
 + ¿-s o -es?
 >tabla 🔚 Termina en…|➕ Agrego|📌||vocal|-s|gato → gato**s**||consonante|-es|flor → flor**es**||z|cambia a c y -es|luz → lu**ces**
++m La granja sin nombres
+Estos son nombres **comunes**: vaca, gallina, burro. Tócalos. Luego ponle a uno su nombre **propio**: ¿Canela? ¿Pinto?
+>sim tres zoo farm es
+«Vaca» va con minúscula. «Canela», con mayúscula: es suyo y de nadie más.
 +o Errores que se ven mucho
 ! Mi perro se llama canelo. | **C**anelo: es su nombre propio.
 ! Me gusta el Perro. | «perro» es común: va con minúscula si no empieza la oración.
@@ -463,6 +516,9 @@ También hay verbos que no se ven:
 + Quién lo hace cambia el final
 >tabla 👤 ¿Quién?|🎵 cantar||yo|cant**o**||tú|cant**as**||ella|cant**a**||nosotros|cant**amos**||ellos|cant**an**
 El verbo te dice **quién** aunque no lo menciones: «Cantamos» = nosotros.
++m Verbos en acción
+Toca un verbo y míralo. Luego hazlo tú también.
+>sim tres verbos run,jump,read,write,sing,eat
 +o Verbos rebeldes
 ! Yo sabo la respuesta. | Yo **sé** la respuesta. Hay verbos que no siguen la regla.
 ! Se rompió, yo lo poní ahí. | Yo lo **puse** ahí.
@@ -480,6 +536,9 @@ Di «**casa**». ¿Qué te imaginas? Ahora: «casa **vieja, enorme y azul**». �
 >mapa =🍎 Una manzana|👀 Color: roja|📏 Tamaño: pequeña|👅 Sabor: dulce|✋ Textura: lisa|👃 Olor: fresca|🔵 Forma: redonda
 + El adjetivo se viste igual que el nombre
 >tabla 🏷️ Nombre|🎨 Adjetivo||el gato|negr**o**||la gata|negr**a**||los gatos|negr**os**||las gatas|negr**as**
++m Cámbiale lo que quieras
+Aquí un **adjetivo** sí se nota: el perro se vuelve alto, largo o dorado.
+>sim tres oracion adj
 +o Que combinen
 ! la niña alto | la niña alt**a**. Si el nombre es femenino, el adjetivo también.
 ! los perros grande | los perros grande**s**.
@@ -509,6 +568,12 @@ Por eso el **artículo** es la mejor pista.
 Si cambia uno, cambian **todos**:
 >flujo 1️⃣ **El** gat**o** negr**o** duerme.|👯 **Los** gat**os** negr**os** duerm**en**.
 >flujo 👦 **El** niñ**o** content**o**|👧 **La** niñ**a** content**a**
++m ¿El o la?
+Dilo de las dos formas y escucha cuál suena bien: «el pelota»… ¡no!
+>sim tres palabras genero
++m Uno, dos… ¡muchos!
+Hay una cosa y luego tres. ¿Cómo cambia el **final** de la palabra?
+>sim tres palabras plural
 +o Cuidado
 ! El agua está frío. | El agua está frí**a**. «Agua» es femenina, aunque diga «el» para que suene mejor.
 ! los lápizs | los lápi**ces**: la z cambia a c.
@@ -523,6 +588,10 @@ Si cambia uno, cambian **todos**:
 No. En México usamos el diminutivo con **cariño**.
 >tabla 🗣️ Digo…|💛 Quiero decir…||abuel**ita**|la quiero mucho||un cafec**ito**|vamos a platicar||ahor**ita**|¡quién sabe cuándo!||despac**ito**|con cuidado
 Cuentan que esto viene del **náhuatl**, que agregaba _-tzin_ para mostrar cariño y respeto.
++m Gatito, gato, gatote
+El mismo animal en tres tamaños. Encuentra el que dice la voz.
+>sim tres palabras tamanos
+A veces -ito no habla de tamaño, sino de **cariño**: «abuelita», «hijito».
 +o No todo lo que termina así lo es
 ! «Cabrito» es siempre una cabra chiquita. ¿Y «mosquito», una mosca chiquita? | **Mosquito** es otro animal.
 ! «Ratón» es una rata grandota. | **Ratón** es el nombre del animal, no un aumentativo.
@@ -716,6 +785,9 @@ Escoge algo: **la escoba**.
 >leer Adivinanza|Soy flaca y despeinada,|bailo por toda la casa|y donde paso, no queda nada.
 +p ¿Por qué nos gustan tanto las rimas?
 Porque el oído **espera** el sonido y, cuando llega, ¡se siente bonito! Además ayudan a **recordar**: por eso las canciones se pegan.
++m ¿Quién rima con quién?
+Di las dos palabras **seguidas** y oye el final. Si suenan como gemelas, riman.
+>sim tres palabras rima
 +h Cadena de rimas
 >prueba 🗣️ dos o más personas|Uno dice una palabra: «pelota».|El otro contesta algo que rime: «¡gota!».|Sigan hasta que a alguien no se le ocurra nada.||«Sol, caracol, girasol, fútbol…»||Buscar rimas despierta muchísimas palabras dormidas en tu cabeza.
 :v 🎵 rima = terminar con el mismo sonido; 👅 trabalenguas = frase difícil de decir; 🤔 adivinanza = descripción con el nombre escondido
@@ -834,6 +906,10 @@ La portada da **pistas**, pero a veces engaña. Hay libros con portada fea y una
 + Haz una predicción
 >tabla 📕 Título|🔮 ¿De qué tratará?||El ratón que quería volar|un ratón con un sueño||Las recetas de mi abuela|cómo cocinar||Los planetas|información del espacio
 Fíjate: unos son **cuentos** y otros dan **información**.
++m Un libro por todos lados
+Gíralo con tu dedo, como si lo tuvieras en las manos.
+>sim tres libro
+Ve por un libro de tu casa y encuentra las mismas partes.
 +h Cuida tus libros
 >prueba 📄 papel, ✂️ tijeras, 🖍️ colores|Recorta una tira de papel del largo del libro.|Decórala: es tu separador.|Úsalo en lugar de doblar la hoja.||Un libro bien cuidado puede durar más de cien años.||Los libros son amigos: no se rayan ni se mojan.
 :v 📕 portada = la cara del libro; ✍️ autor = quien lo escribió; 🎨 ilustrador = quien hizo los dibujos; 🔮 predecir = imaginar lo que va a pasar
@@ -892,6 +968,9 @@ La historia sube, sube… ¡y luego baja!
 >tabla 🎭 Lo que hace|💛 Cómo es||comparte su pan|generoso||se esconde|miedoso||dice la verdad aunque lo regañen|honesto||se burla de todos|presumido
 + Inventa un cuento con cuatro preguntas
 >flujo 👤 ¿Quién?: un caracol|💭 ¿Qué quiere?: llegar a la luna|⚠️ ¿Qué problema tiene?: es lentísimo|✅ ¿Cómo se resuelve?: ¡la luna baja a un charco!
++m El cuento de Canelo
+Abre el libro. ¿Quién es el personaje? ¿Qué **le pasa**? ¿Cómo termina?
+>sim tres libro cuento
 +h Títeres de calcetín
 >prueba 🧦 calcetines viejos, 🔘 botones, 🧵 estambre|Haz dos personajes.|Dales nombre y voz.|Actúa un cuento con inicio, problema y final.|Que tu familia sea el público.||Al hacer la voz sabes mejor cómo es cada uno.||Actuar un cuento te ayuda a entender qué siente cada personaje.
 :v 🎬 inicio = cómo empieza; ⚠️ nudo = el problema; ✅ desenlace = cómo termina; 🎭 personaje = quien participa en la historia
@@ -947,6 +1026,10 @@ Lo que está entre **paréntesis** no se dice: se **actúa**.
 Aunque en el escenario veas a dos, atrás hay **muchos** ayudando.
 + De cuento a historieta
 >flujo 📖 Leo el cuento|✂️ Escojo cuatro momentos|🖼️ Dibujo una viñeta de cada uno|💬 Pongo los globos
++m ¡Tercera llamada!
+Se abre el telón. Lo que va entre paréntesis no se dice: **se hace**.
+>sim tres teatro pastel
+Represéntenla en la sala. Solo necesitan un plato vacío… y migajas.
 +h Teatro en la sala
 >prueba 🛏️ una sábana, 🪑 dos sillas, 🎭 disfraces de casa|Cuelga la sábana: es el telón.|Escojan un cuento corto.|Repartan personajes y ensayen dos veces.|¡Función para la familia!||Los nervios se quitan al empezar.||Al actuar aprendes a hablar fuerte, claro y mirando al público.
 :v 🖼️ viñeta = cada cuadro de la historieta; 💬 globo = donde se escribe lo que dicen; 📜 guion = texto de una obra; 💥 onomatopeya = palabra que imita un sonido
@@ -999,6 +1082,9 @@ Para que no se te olvide nada, sigue un **orden**:
 +p ¿Lo de afuera o lo de adentro?
 Las dos cosas. Pero lo que más vale **no se ve**.
 >antes Por fuera: 👀 ojos cafés|📏 bajita || Por dentro: 💪 valiente|🤲 comparte su lunch|😂 cuenta buenos chistes
++m Las partes de una cara
+Para describirte hay que saber **nombrar**. Toca cada parte y luego búscala en el espejo.
+>sim tres face es
 +o Describir no es criticar
 ! Es gordo y feo. | Eso lastima. Di algo **respetuoso**: «es robusto y tiene una sonrisa enorme».
 ! Es normal. | «Normal» no dice nada. ¿Alto? ¿Rizado? ¿Risueño? ¡Da **detalles**!
@@ -1018,6 +1104,9 @@ Primero **juntas** todo y luego empiezas. Si no, ¡a media receta descubres que 
 =3
 + ¿Recado o receta?
 >sino =Recado/Receta|Mamá, te habló la tía Rosa.|Vuelvo en un rato.||Bate dos huevos.|Agrega una taza de harina.
++m Primero, después, al final
+Una receta tiene **orden**. Escoge qué va primero. Si te lo saltas… ya verás.
+>sim tres pasos torta
 +h Sorpresa en el refrigerador
 >prueba 📝 una notita, 🧲 un imán|Escribe un recado bonito para alguien de tu casa.|Pon: para quién, el mensaje y tu nombre.|Pégalo en el refrigerador.|Espera a ver su cara.||¡Un papelito puede alegrar un día!||Escribir tiene un poder: tus palabras hablan aunque tú no estés.
 :v 📝 recado = mensaje corto; 🥣 ingredientes = lo que lleva una comida; 👣 procedimiento = los pasos en orden
@@ -1048,6 +1137,9 @@ Cuando te invitan, avisa si vas o no.
 >flujo ✍️ La escribo|✉️ La meto en un sobre|🏷️ Pongo la dirección y el timbre|📮 Al buzón|🚚 Viaja|🏠 El cartero la entrega
 + ¿Cómo empiezo y cómo termino?
 >tabla 👤 Para…|👋 Saludo|🤗 Despedida||un amigo|Hola, Beto:|Tu amigo||mi abuelita|Querida abuelita:|Con todo mi cariño||la maestra|Estimada maestra:|Con respeto
++m Escribe, dobla y manda
+Mira cómo se arma una carta, parte por parte, hasta que llega al **buzón**.
+>sim tres carta
 +h Una carta para Jesús
 >prueba ✉️ hoja y sobre, ✏️ lápiz|Ponle fecha y empieza: «Querido Jesús:».|Cuéntale algo bueno y algo que te preocupa.|Dale las gracias.|Fírmala y guárdala en tu Biblia.||Léela dentro de un año. ¡Te vas a sorprender!||Escribir ayuda a ordenar lo que sientes.
 :v ✉️ sobre = bolsita de papel para la carta; ✍️ firma = tu nombre escrito a tu manera; 📮 buzón = donde se dejan las cartas; 🏷️ destinatario = a quien va dirigida
@@ -1062,6 +1154,9 @@ En un instructivo cada paso empieza con una **orden**.
 >sino 1️⃣ Pon agua en el vaso|2️⃣ Agrega el chocolate|3️⃣ Mueve||1️⃣ Mueve|2️⃣ Agrega el chocolate|3️⃣ Pon el vaso
 + Haz un barquito de papel
 >flujo 📄 Dobla la hoja a la mitad|📐 Dobla las dos puntas de arriba hacia el centro|⬆️ Sube las tiras de abajo, una por cada lado|◆ Ábrelo y aplástalo hasta que quede un rombo|⛵ Jala las puntas de los lados: ¡tu barco!
++m ¿Qué paso sigue?
+Lee las acciones: lava, exprime, agrega… Ponlas en orden y prepárala de verdad con un adulto.
+>sim tres pasos limonada
 +o Instrucciones claras
 ! Ponle tantita agua. | ¿Cuánta? Mejor: **medio vaso** de agua.
 ! Haz lo de antes. | Di exactamente qué: **dobla** otra vez la hoja.

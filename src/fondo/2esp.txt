@@ -16,6 +16,9 @@ La **m** va antes que la **r**, y la **r** antes que la **s**. Por eso: cama, ca
 + ¿Para qué me sirve?
 Con este orden encuentras una palabra entre miles en unos segundos.
 >tarjetas 📕 El diccionario|📱 Los contactos del celular|📋 La lista de asistencia|📚 Los libros de la biblioteca
++m A formarse
+Si dos palabras empiezan distinto, basta ver la **primera** letra. ¿Quién va antes?
+>sim tres palabras abc
 +h Ordena a tu familia
 >prueba 📝 papelitos, ✏️ lápiz|Escribe el nombre de cada persona de tu familia en un papelito.|Revuélvelos.|Ponlos en orden alfabético, contra reloj.|Agrega a las mascotas.||Cada vez tardas menos.||Tu cerebro aprende a saltar directo a la letra que busca.
 :v 🔤 abecedario = todas las letras en orden; 📇 orden alfabético = acomodar de la a a la z; 🪪 inicial = la primera letra
@@ -39,6 +42,9 @@ Es la persona que estudia cómo trabaja el cerebro. ¡Aplaude **diez** veces!
 +m Letras para otros ojos y otros dedos
 Una misma palabra se puede escribir de muchas maneras. Escribe tu nombre:
 >sim alfabeto braille
++m De la palabra a la sílaba
+Di la palabra como robot: con pausas. Cada pedazo es una **sílaba**.
+>sim tres palabras silabas
 +h Sílabas saltarinas
 >prueba 🖍️ gis o cinta, 👟 tus pies|Dibuja en el piso cuatro cuadros en fila.|Alguien dice una palabra.|Salta un cuadro por cada sílaba.|El cuadro donde caes te dice si es mono, bi, tri o polisílaba.||«Pan»: un salto. «Chocolate»: ¡cuatro!||Cuando el cuerpo se mueve, el oído separa mejor los sonidos.
 :v 👏 sílaba = pedacito que se dice de un golpe de voz; 1️⃣ monosílaba = de una sílaba; 2️⃣ bisílaba = de dos; 3️⃣ trisílaba = de tres; 🔢 polisílaba = de cuatro o más
@@ -281,6 +287,9 @@ Los refranes pasan de boca en boca durante **siglos**. Nadie sabe quién dijo mu
 + ¿Qué quiero decir?
 >tabla ⚖️ Quiero decir…|✏️ Uso…||🔺 tiene más|más … que||🔻 tiene menos|menos … que||🟰 es igual|tan … como||🟰 hay la misma cantidad|tantos … como
 «Tengo **tantos** primos **como** mi hermana.» ¡Claro, son los mismos!
++m De alta a altísima
+Compara con un árbol, con una casa… y luego **exagera** sin miedo.
+>sim tres oracion grados
 +o Las cuatro rebeldes
 Estas ya traen el «más» adentro.
 >pares 👍 más bueno=**mejor**|👎 más malo=**peor**|👵 con más años=**mayor**|👶 con menos años=**menor**
@@ -330,6 +339,10 @@ En México usamos **-ito** hasta cuando no es pequeño. ¡Es nuestra manera de d
 ? ¿Cuánto es «ahorita»? | ¡Nadie lo sabe! Puede ser en un minuto… o en la noche.
 + Lee en voz alta
 >leer El ratoncito y el perrote|Un ratoncito vivía en una casona.|Afuera dormía un perrote de orejotas.|—¡Qué dientotes! —pensó el ratoncito.|Pero el perrote tenía frío y temblaba.|El ratoncito le llevó una mantita. ¡Desde entonces son amigotes!
++m Casita, casa, casota
+Escucha cuál te piden y tócala. Fíjate en el **final** de cada palabra.
+>sim tres palabras tamanos
+De **flor** sale florecita; de **pez**, pececito. El español se da sus lujos.
 :v 🐣 diminutivo = palabra que dice que algo es pequeño o querido; 🦣 aumentativo = palabra que dice que es muy grande; 💛 cariño = afecto
 #2e28
 =1 >oracion El perro {sujeto}|corre en el parque {predicado}||Mi abuelita {sujeto}|hace tamales {predicado}||Los pájaros {sujeto}|cantan de madrugada {predicado}
@@ -348,6 +361,9 @@ A veces no se dice, porque el verbo ya nos **avisa**.
 Una oración dice algo **completo**. Tiene que tener verbo.
 >sino =✅ Sí es oración/❌ Le falta algo|El gato duerme.|Llueve.|Ana reza.||El gato negro de mi tía|En la mesa grande|Muy temprano
 «Llueve» tiene una sola palabra, ¡y es una oración!
++m Dos piezas: sujeto y predicado
+Cambia el sujeto y deja el mismo predicado. Luego al revés. ¡Salen treinta oraciones distintas!
+>sim tres oracion
 +h Oraciones locas
 >prueba 📄 papelitos de dos colores|En los azules escribe sujetos: «Mi maestra», «Un elefante», «El tío Beto».|En los rojos escribe predicados: «come tacos en la luna», «baila con calcetines».|Saca uno azul y uno rojo.||«Un elefante baila con calcetines.» ¡Es loca, pero está **bien hecha**!||Una oración puede ser disparatada y tener sus dos partes completas.
 :v 👤 sujeto = de quién se habla; 🗣️ predicado = lo que se dice del sujeto; 🏃 verbo = la palabra de acción
@@ -355,6 +371,9 @@ Una oración dice algo **completo**. Tiene que tener verbo.
 =1
 + El artículo te da la pista
 >tabla 1️⃣ Uno|🔢 Varios||**el** niño|**los** niños||**la** niña|**las** niñas||**un** gato|**unos** gatos||**una** flor|**unas** flores
++m El final cambia
+Vocal al final: **s**. Consonante al final: **es**. ¿Y si termina en **z**? Prueba con «lápiz».
+>sim tres palabras plural
 +o Las que engañan
 No todo lo que termina en **a** es femenino.
 >sino =Masculino/Femenino|🗺️ **el** mapa|📅 **el** día|🪐 **el** planeta|🤔 **el** problema||✋ **la** mano|📷 **la** foto|🏍️ **la** moto
@@ -384,6 +403,9 @@ Una «vieja amiga» puede tener ocho años: solo quiere decir que la conoces des
 Aquí tienes un dibujo. Dile a cada cosa **dos** adjetivos.
 >escena granja|ca@28|🐄@50,62|🐥@66,26|🐥@73,26|l.arriba@86
 Por ejemplo: «una vaca **enorme** y **tranquila**».
++m El adjetivo se nota
+«Alto» y «alta», «dorado» y «dorada»: el adjetivo se pone de acuerdo con el nombre. Cambia de cosa y mira.
+>sim tres oracion adj
 +h ¿Quién soy?
 >prueba 🎲 fotos de la familia o de animales|Escoge una sin enseñarla.|Di solo adjetivos: «Es pequeña, peluda, juguetona y negra».|Los demás tienen tres oportunidades.||Con cuatro adjetivos casi siempre adivinan.||Los adjetivos precisos valen más que «bonito».
 :v 🎨 adjetivo = palabra que dice cómo es; 🤝 concordar = que combinen en género y número; 📍 gentilicio = dice de dónde es alguien
@@ -402,6 +424,9 @@ Sin verbos, tu día estaría **congelado**.
 + Verbos que dan instrucciones
 Cuando pides algo, el verbo se pone firme. Con «por favor» se vuelve **amable**.
 >pares 📢 Cierra la puerta.=😊 Cierra la puerta, **por favor**.|📢 Dame eso.=😊 ¿Me lo das?|📢 ¡Espérate!=😊 Espérame tantito.
++m ¿Qué está haciendo?
+Mira el muñeco y adivina el **verbo**. En infinitivo termina en -ar, -er o -ir.
+>sim tres verbos dance,cook,write,swim,help,sleep
 +h Estatuas de verbos
 >prueba 🎵 música, 👨‍👩‍👧 la familia|Bailen mientras suena la música.|Al parar, alguien grita un verbo: «¡pescar!».|Todos se quedan como estatuas haciendo esa acción.||Con «pensar» y «amar» cuesta más trabajo.||Tu cuerpo entiende el verbo antes que tu lápiz.
 :v 🏃 verbo = palabra de acción; 💤 infinitivo = el verbo sin conjugar: cantar, comer, vivir; 🔚 conjugar = cambiar el final del verbo
@@ -411,6 +436,9 @@ Cuando pides algo, el verbo se pone firme. Con «por favor» se vuelve **amable*
 >tabla ⏪ Pasado|📍 Presente|⏩ Futuro||cant**é**|cant**o**|canta**ré**||cant**ó**|cant**a**|canta**rá**||cant**aron**|cant**an**|canta**rán**
 El futuro es el más fácil de reconocer: casi siempre trae una **r** con acento.
 =2
++m La misma acción, tres días
+Escoge un verbo y cámbialo a **ayer**, **hoy** y **mañana**. ¿Qué letras cambiaron?
+>sim tres verbos tiempos run,sing,read,sleep,eat
 +o Una rayita que cambia el día
 >pares ≠ Yo **canto** 📍 hoy=Él **cantó** ⏪ ayer|Yo **hablo** 📍 hoy=Ella **habló** ⏪ ayer|Yo **tomo** 📍 hoy=Él **tomó** ⏪ ayer
 ¡Un acento chiquito te manda al pasado **y** cambia a la persona!
@@ -514,6 +542,9 @@ Sin problema no hay cuento. Pero el problema no siempre es un villano.
 >tabla ⚔️ Puede ser…|📖 Por ejemplo…||🐺 alguien|un lobo que tiene hambre||🌊 la naturaleza|una inundación||😨 algo que siento|le da miedo la oscuridad||🗝️ algo que falta|se perdió la llave
 + ¿Quién lo cuenta?
 >pares «**Yo** vi un dragón.»=🙋 lo cuenta el personaje|«**Tomás** vio un dragón.»=🎙️ lo cuenta un narrador
++m Inicio, nudo y desenlace
+El libro levanta tres escenas. En una de ellas está el **problema**. ¿Cuál es?
+>sim tres libro cuento
 +h El dado de los cuentos
 >prueba 🎲 un dado, 📝 papel|Tira para el personaje: 1 una abuela, 2 un burro, 3 una niña, 4 un robot, 5 un pastor, 6 una hormiga.|Tira para el lugar: 1 el mercado, 2 la Luna, 3 una iglesia, 4 el mar, 5 un volcán, 6 la cocina.|Tira para el problema: 1 se perdió, 2 llueve mucho, 3 no puede dormir, 4 tiene un secreto, 5 se rompió algo, 6 llega un visitante.|Cuéntalo con inicio, desarrollo y final.||¡Hay **216** cuentos distintos esperándote!||6 × 6 × 6 = 216. Con pocas piezas se arman muchísimas historias.
 :v 🏡 inicio = presenta a los personajes y el lugar; ⚔️ desarrollo = donde pasa el problema; 🌅 desenlace = el final; ⭐ protagonista = el personaje principal
@@ -553,6 +584,10 @@ En vez de **decir** lo que siente, enseña lo que le **pasa**.
 Empieza por lo que está **cerca** y termina con lo que está **lejos**.
 >escena pueblo|ab.sentado@18|🎈@32,30,70|m.corre@46|🐕@62,38|ca@82
 ¿Cuántos detalles encontraste? Con ocho ya eres un gran observador.
++m Animales para describir
+Escoge uno. ¿Qué forma tiene? ¿De qué color es? ¿Qué parte te llama más la atención?
+>sim tres zoo wild es
+Descríbelo en voz alta **sin decir su nombre**. ¿Adivinan en tu casa?
 +h El objeto misterioso
 >prueba 🎁 una bolsa de tela, 🧸 un objeto|Mete algo en la bolsa sin que te vean.|Otro mete la mano y lo describe **sin decir su nombre**.|Los demás lo dibujan.|Comparen los dibujos con el objeto.||¿Se parecen? Entonces fue una gran descripción.||Las palabras exactas («rasposo», «puntiagudo») construyen una imagen en la mente del otro.
 :v 👀 describir = decir cómo es; ✋ textura = cómo se siente al tocar; 🔎 detalle = algo pequeño que hace la diferencia
@@ -569,6 +604,9 @@ El orden cambia todo. ¿Qué pasó aquí?
 Ejemplo: «**Mi perro es muy listo.** Sabe abrir la puerta y trae el periódico. **¡Solo le falta hablar!**».
 + Pégalas con conectores
 >antes Sueltas: 😕 Fuimos al zoológico. Llovió. Nos divertimos || Unidas: 😊 Fuimos al zoológico, **pero** llovió. **Aun así**, nos divertimos
++m Ideas que no se pueden revolver
+Con las ideas pasa igual que con una torta: si cierras antes de rellenar, no sirve.
+>sim tres pasos torta
 +h Cuento en tiras
 >prueba 📖 un cuento viejo o fotocopiado, ✂️ tijeras|Corten el cuento en seis tiras.|Revuélvanlas.|Ármenlo otra vez fijándose en los conectores.||¿Cuáles palabras les dieron la pista?||«Entonces», «al día siguiente» y «por fin» son como flechas que dicen qué va primero.
 :v 🔗 conector = palabra que une ideas; 💡 idea principal = lo más importante; 📄 cierre = la frase que termina el párrafo
@@ -641,6 +679,9 @@ Lo que va entre paréntesis **no se dice**: se actúa.
 >doc 🎭 El pan perdido|LUCÍA: (asustada, buscando) ¡No está el pan!|MATEO: (con la boca llena) Mmm… ¿cuál pan?|LUCÍA: (cruza los brazos) Tienes migajas en la nariz.|MATEO: (apenado, saca medio bolillo) ¿Quieres la mitad?
 +h Teatro de calcetines
 >prueba 🧦 dos calcetines limpios, 🔘 botones o plumones, 📦 una caja|Ponles ojos y boca a los calcetines.|Usa la caja o una mesa como escenario.|Actúen «El pan perdido».|Cambien el final.||¡El público aplaude!||Detrás de un títere, hasta el más penoso se anima a hablar.
++m La cueva que contestaba
+Una obra cortita con un personaje que **no se ve**. ¿Quién habla desde afuera?
+>sim tres teatro cueva
 +o Reír con otros, no de otros
 Una caricatura exagera para hacernos reír. Pero nunca se usa para **humillar**.
 >sino =Con cariño/Lastima|😄 Me dibujo con mis orejotas|🐕 Exagero la cola de mi perro||😢 Dibujo a un compañero para burlarme|📱 Lo subo para que otros se rían
@@ -678,6 +719,9 @@ Cuenta con los dedos. ¿Salieron ocho?
 En **Yucatán**, en medio del baile, se para la música y alguien grita «¡Bomba!». Entonces dice una copla chistosa.
 >leer ¡Bomba!|Ayer pasé por tu casa, / me invitaste a merendar; / me comí veinte panuchos / ¡y no me pude parar!
 ¡Y todos gritan: «**¡Bravooo!**»!
++m A la caza de rimas
+Las coplas viven de esto: dos finales que suenan **igual**.
+>sim tres palabras rima
 +h Fábrica de coplas
 >prueba 📝 papel, 🎵 ganas de cantar|Escoge la palabra final: «ratón».|Busca rimas: jabón, avión, balcón, sillón.|Escribe el verso 4 primero.|Inventa los demás.||Cántala con la tonada de «Cielito lindo» o la que quieras.||Los copleros escriben el final antes que el principio. ¡Así la rima nunca falla!
 :v 🎶 copla = poema corto de cuatro versos; 🎯 rima consonante = se repiten vocales y consonantes; 🎈 rima asonante = solo se repiten las vocales
@@ -733,6 +777,9 @@ Las dos sirven. Pero ¿quién guarda un mensaje **cincuenta años**?
 +s Cartas de hace dos mil años
 San **Pablo** escribió cartas a los primeros cristianos de Roma, Corinto, Éfeso… Algunas las escribió ¡desde la **cárcel**! Hoy las escuchamos en Misa.
 >flujo ✍️ Pablo escribe en la prisión|⛵ Un amigo la lleva en barco|👥 La leen en voz alta en la comunidad|⛪ La leemos hoy en la segunda lectura
++m La carta y sus cinco partes
+Primero escríbela. Después toca «❓» y encuentra la parte que te piden.
+>sim tres carta
 +h Una carta de verdad
 >prueba 📝 papel, ✉️ un sobre, 📮 una estampilla|Escribe a alguien que viva lejos.|Cuéntale tres cosas y hazle una pregunta.|Llévala al correo con tus papás.|Espera… ¡La espera es parte de la emoción!||Días después, alguien abre tu sobre y sonríe.||Recibir algo escrito a mano hace sentir: «Se tomó el tiempo para mí».
 :v ✉️ remitente = quien manda la carta; 📬 destinatario = quien la recibe; 📝 posdata = lo que agrego al final (P. D.)
@@ -764,6 +811,9 @@ Un instructivo tiene que ser tan **claro** que hasta un robot lo entienda.
 En México tiembla. Este instructivo hay que saberlo **de memoria**.
 >flujo 🔔 Suena la alerta|🤫 No grito, no corro, no empujo|🚶 Voy al punto de reunión, o me alejo de vidrios y cosas que se caen|🙏 Espero con mi familia y sigo a los adultos
 ¿Dónde es el punto de reunión de **tu** familia? Pregúntalo hoy.
++m Un frijol, seis pasos
+Si riegas antes de sembrar, riegas **nada**. El orden manda.
+>sim tres pasos semilla
 :v 📋 instructivo = texto que dice cómo hacer algo; 🧰 materiales = lo que se necesita; 🔢 paso = cada acción, en orden
 #2e43
 =1
@@ -776,6 +826,9 @@ Una cucharada tiene lo mismo que **tres** cucharaditas. ¡No las confundas con l
 + Dos maneras de indicar
 >tabla 📋 En la receta|🗣️ A una persona||**cortar** el pan|**corta** el pan||**mezclar** la harina|**mezcla** la harina||**servir** frío|**sirve** frío
 Escoge una y úsala en **toda** la receta. No las revuelvas.
++m Verbos que dan órdenes
+Lava, exprime, agrega, endulza, revuelve, sirve. ¿En qué orden?
+>sim tres pasos limonada
 +h Guacamole de la casa
 >prueba 🥑 3 aguacates maduros, 🍅 1 jitomate, 🧅 un cuarto de cebolla, 🍋 1 limón, 🧂 sal|Lava todo muy bien.|Pide a un adulto que pique el jitomate y la cebolla.|Aplasta los aguacates con un tenedor.|Agrega el jitomate, la cebolla, el jugo de limón y una pizca de sal.|Mezcla, prueba y sirve con totopos.||¡Verde y sabroso!||El **limón** no solo da sabor: hace que el aguacate tarde más en ponerse café.
 + ¿Y si cambio el orden?

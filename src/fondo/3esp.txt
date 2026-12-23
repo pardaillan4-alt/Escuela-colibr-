@@ -22,6 +22,9 @@ El diccionario no guarda todas las formas. Solo guarda la **principal**.
 ? «Los buzos vieron un **banco** de sardinas». | Es la **3**.
 +p ¿Para qué quiero diccionario, si está el celular?
 El celular contesta rápido, y está bien. Pero en el libro, al buscar **una**, tus ojos tropiezan con otras cinco: _jícara_, _jilguero_, _jinete_… ¡Así se hace uno sabio sin querer!
++m Fórmense como en el diccionario
+Cuatro palabras. ¿Cuál encontrarías **primero** al hojear?
+>sim tres palabras abc
 +h Duelo de diccionarios
 >prueba 📖 un diccionario, ⏱️ un reloj, 👥 dos personas|Uno dice una palabra rara: «tlacuache».|El otro la busca mientras corre el tiempo.|Lee en voz alta qué quiere decir.|Cambien.|Gana quien tarde **menos** en tres rondas.||¿Cuánto bajó tu tiempo?||Buscar se aprende buscando. A los diez días lo haces casi sin pensar.
 :v 📖 acepción = cada significado de una palabra; 🔤 alfabético = en el orden de las letras; 🎯 contexto = lo que rodea a una palabra y te ayuda a entenderla; 🏷️ palabra guía = la que va arriba de la página
@@ -62,6 +65,9 @@ Algunos no cambian con niño o niña: _amable_, _feliz_, _verde_, _valiente_.
 + Tres maneras de comparar
 Toño mide 1 metro 30. Sofía, 1 metro 25. Lucía, 1 metro 25.
 >oracion Toño es|**más alto que** {más}|Sofía||Lucía es|**menos alta que** {menos}|Toño||Lucía es|**tan alta como** {igual}|Sofía
++m Sube de grado
+Positivo, comparativo, superlativo… y el último botón, que ya es **pura exageración**.
+>sim tres oracion grados
 +o Los tramposos
 Cuatro adjetivos **no** se comparan con «más».
 >tabla ❌ No digas|✅ Di||más bueno|mejor||más malo|peor||más grande de edad|mayor||más chico de edad|menor
@@ -88,6 +94,9 @@ Todos los de **-ar** hacen _-aba_, con **b** de burro. Los demás hacen _-ía_, 
 El copretérito **pinta** el escenario. El pretérito hace que pase algo.
 >oracion **Era** {pinta}|de noche. Todos|**dormían.** {pinta}|De pronto,|**sonó** {¡pasa algo!}|la puerta. Mi papá|**abrió** {¡pasa algo!}
 ? ¿Qué pasaría si todo estuviera en copretérito? | Nunca **pasaría** nada: solo sabríamos cómo estaban las cosas.
++m Ayer, hoy y mañana
+Escoge un verbo irregular, como **leer** o **dormir**, y mira qué le pasa cuando cambia el tiempo.
+>sim tres verbos tiempos sleep,read,run,play,bike
 +o Los que no obedecen
 Hay verbos viejísimos que cambian mucho.
 >tabla 🤪 Verbo|📷 Ayer yo…||ir|**fui**||hacer|**hice**||traer|**traje**||decir|**dije**||poner|**puse**||caber|**cupe**
@@ -119,6 +128,10 @@ Un pronombre tiene que **señalar** a alguien. Si no, nadie entiende.
 En español muchas veces ni lo decimos. ¡El verbo lo delata!
 >oracion **Canto** {yo}|en la regadera||**Fuimos** {nosotros}|al mercado||**Llegaron** {ellos}|tarde
 En otros idiomas, como el inglés, **siempre** hay que decirlo.
++m Cambia la persona
+El muñeco hace lo mismo, pero el verbo cambia: yo canto, tú cantas, ellos cantan.
+>sim tres verbos personas sing,dance,read,sleep
+En español puedes callarte el pronombre: «Canto» ya dice que soy **yo**.
 +o ¿Con acento o sin acento?
 Una rayita cambia todo.
 >tabla ✏️ Con acento: persona|📎 Sin acento: otra cosa||**él** es mi primo|**el** perro ladra||**tú** ganaste|**tu** mochila es roja||a **mí** me gusta|**mi** casa es azul
@@ -139,6 +152,9 @@ Toma un adjetivo en **femenino** y agrégale _-mente_.
 >formula rápido → rápida + mente = rápidamente
 >tabla 🔤 Adjetivo|🏃 Adverbio||lento|lentamente||cuidadoso|cuidadosamente||fácil|fácilmente||feliz|felizmente
 Si el adjetivo tenía acento, el adverbio lo **conserva**: _fácil_, _fácilmente_.
++m ¿Dónde? Pregúntale al gato
+Arriba, abajo, adentro, atrás… Son **adverbios de lugar**: dicen dónde pasa la acción.
+>sim tres donde
 +o ¿Adjetivo o adverbio?
 El adjetivo acompaña a un **nombre**. El adverbio, a un **verbo**.
 ? «Es un niño **rápido**». | **Adjetivo**: dice cómo es el niño.
@@ -164,6 +180,9 @@ La **raíz** es la locomotora. Los prefijos se enganchan adelante y los sufijos 
 + Un mundo que sale de una palabra
 >arbol =🥖 pan|👤 Persona: 🧑‍🍳 panadero|🏪 Lugar: 🏪 panadería|🧺 Objeto: 🧺 panera|🤏 Chiquito: 🥐 panecito
 ¡Cuidado! _Panza_ no viene de _pan_, aunque ahí **termine** el pan.
++m Los sufijos cambian el tamaño
+-ito, -cito, -ote, -ota: se pegan al final y la palabra ya no dice lo mismo.
+>sim tres palabras tamanos
 +o Falsos prefijos
 No todo lo que empieza con _re-_ quiere decir «otra vez».
 ! _Regalo_ es volver a galar. | _Regalo_ no tiene prefijo. Quítale el _re-_: **galo** no es de su familia.
@@ -225,6 +244,9 @@ La sílaba fuerte existe **siempre**. La rayita, que se llama _tilde_, es un avi
 ? **reloj** | re-LOJ. Última silla: aguda. Termina en j. **No** lleva.
 ? **azucar** | a-ZÚ-car. Penúltima: **grave**. Termina en r. ¡Sí lleva! **azúcar**.
 ? **mesa** | ME-sa. Penúltima: grave. Termina en vocal. **No** lleva.
++m Llámala de lejos
+Di la palabra como si la llamaras desde la otra esquina. La parte que se alarga es la **tónica**.
+>sim tres palabras tonica
 +h Palmas y pisotones
 >prueba 👏 tus manos, 👣 tus pies, 📄 diez palabras|Di una palabra en sílabas.|Da una palmada **suave** en cada sílaba.|En la sílaba fuerte, da un **pisotón**.|Haz las diez: ca-FÉ, ÁR-bol, MÉ-di-co…||¿En qué momento cae casi siempre el pisotón?||En español, casi siempre cae en la **penúltima**. ¡La mayoría de las palabras son graves!
 :v 📣 sílaba tónica = la que suena más fuerte; ✏️ tilde = rayita del acento; 🔉 sílaba átona = la que suena suave; 💺 penúltima = la que está antes de la última
@@ -385,6 +407,9 @@ El núcleo del predicado **siempre** es un verbo.
 El sujeto y el predicado pueden **crecer**.
 >flujo 🐦 El pájaro canta|🐦 El pájaro **azul** canta **temprano**|🐦 El pájaro azul **de la jaula vieja** canta temprano **frente a mi ventana**
 ? ¿Cuál sigue siendo el núcleo del sujeto? | **Pájaro**. ¡Siempre pájaro!
++m Dos partes, dos núcleos
+Lo gris adorna; lo de color **manda**. Quita las palabras grises: ¿se entiende todavía?
+>sim tres oracion nucleos
 +o Que se pongan de acuerdo
 ! La gente **son** muy amables. | La gente **es** muy amable. _Gente_ es singular.
 ! Juan y yo **fueron** al río. | Juan y yo **fuimos** al río.
@@ -481,6 +506,9 @@ Una tabla es como el juego de **batalla naval**: buscas la fila, buscas la colum
 Porque **tardarías**. «El camión que sale de Puebla a las diez y media llega a…». ¡Se te va el camión!
 + Tablas que ya conoces
 >tarjetas 📅 El calendario litúrgico|🏆 La tabla de posiciones|🍲 El menú de la semana|💊 El horario de las medicinas del abuelo|⛪ El horario de Misas
++m Instrucciones que funcionan
+Un buen instructivo empieza con un **verbo** y va en orden. Pon a prueba este.
+>sim tres pasos limonada
 +h Instrucciones para un marciano
 >prueba 📄 una hoja, ✏️ lápiz, 👥 alguien que obedezca al pie de la letra|Escribe cómo ponerse un calcetín.|Dáselo a la otra persona.|Que haga **solo** lo que dice, nada más.|Corrige lo que falló y vuelve a intentar.||¿Se lo puso en la mano?||Seguro olvidaste decir «en el **pie**». Lo que para ti es obvio, para otro no.
 :v 📋 instructivo = texto que dice cómo hacer algo; ➡️ fila = renglón acostado; ⬇️ columna = renglón parado; 🧩 discontinuo = texto que no va en párrafos, como una tabla
@@ -506,6 +534,9 @@ Es de **honestos**. Y ayuda a otro a encontrarlo.
 >doc 📓 Ficha|Tema: el ajolote|Lo que encontré: puede volver a hacer crecer sus patas|Libro: _Animales de México_|Quién lo escribió: Rosa Luna|Año y página: 2019, página 34
 +p ¿Copiar y pegar es investigar?
 No. Es como comerse la comida **masticada** de otro. Investigar es leer, entender, cerrar el libro y escribirlo **tú**.
++m Conoce el libro antes de leerlo
+Título, autor, contraportada: en diez segundos ya sabes si te **sirve** para tu investigación.
+>sim tres libro
 +h Tres fuentes, una pregunta
 >prueba ❓ una pregunta curiosa, 📚 un libro, 💻 internet con un adulto, 👵 una persona|Escoge: «¿Por qué el cielo es azul?».|Busca la respuesta en las **tres** fuentes.|Escribe qué dice cada una.|¿En qué coinciden?||Lo que dicen las tres es lo más **seguro**.||Así trabajan los historiadores y los científicos. ¡Y también san **Lucas**! Él dice que investigó todo con cuidado antes de escribir su Evangelio.
 :v 🔍 fuente = lugar de donde sacas información; 🧾 índice = lista de los temas y sus páginas; ✅ confiable = al que se le puede creer; ✍️ autor = quien escribió
@@ -572,6 +603,9 @@ Toma _La Caperucita_. ¿Cómo la contaría… **el lobo**?
 ¡La misma historia, y ya te dio un poquito de **lástima** el lobo!
 + La caja de herramientas
 >tarjetas ⏰ Para empezar: «Hace muchos años», «Una mañana»|⚡ Para sorprender: «De pronto», «Sin aviso»|⏳ Para que pase el tiempo: «Tres días después»|🏁 Para cerrar: «Desde entonces», «Por fin»
++m Un problema en medio
+Sin **nudo** no hay cuento: solo un burro que lleva agua. Pasa las hojas.
+>sim tres libro cuento
 +o Finales que no sirven
 ! «…y todo había sido un **sueño**». | Es trampa. El lector siente que lo engañaste.
 ! «…y llegó un superhéroe y arregló todo». | Tu personaje debe resolverlo **él**, aunque alguien lo ayude.
@@ -695,6 +729,10 @@ La **pastorela** es el teatro más mexicano. La usaban los frailes para contar l
 No. El público **sabe** que es un juego. Actuar es ponerte en el lugar de otro: por un rato eres un rey, un mendigo o un pastor. Después entiendes mejor a los reyes, a los mendigos… y a los pastores.
 + Trucos de actor
 >lista 👣 No des la espalda al público|🗣️ Habla para la última fila|⏸️ Si se ríen, espera a que acaben|😶 Si se te olvida, inventa… ¡y sigue!|👂 Escucha a tu compañero aunque ya sepas lo que va a decir
++m El pastor que tenía sueño
+Una **pastorela** de un minuto. Los frailes las usaban en México para contar la Navidad.
+>sim tres teatro pastorela
+Lee al pastor con flojera y al ángel con prisa. Eso es **dramatizar**.
 +h Teatro de sombras
 >prueba 🔦 una lámpara, 📄 cartón negro, 🥢 palitos, 🧻 una sábana|Recorta tus personajes en cartón y pégales un palito.|Cuelga la sábana y pon la lámpara **atrás**.|Mueve las figuras entre la luz y la tela.|Lean el guion con distintas voces.||Acerca la figura a la lámpara. ¿Qué pasa?||¡Se hace gigante! Mientras más cerca de la luz, **más grande** la sombra.
 :v 📜 guion = texto de una obra; ( ) acotación = instrucción para el actor; 🎬 escena = parte de la obra en un mismo lugar; 🐑 pastorela = obra sobre los pastores de Belén
@@ -769,6 +807,9 @@ Tienes derecho a que te **contesten**. Lo dice la Constitución: el derecho de p
 ? ¿Qué le falta? | Lugar y fecha, quién escribe, **por qué**, las gracias y la firma. ¡Y un poquito de amabilidad!
 + Palabras de traje y corbata
 >tabla 🗣️ De todos los días|🎩 Formal||quiero pedirle|solicito, le pido de favor||darle las gracias|agradezco su atención||arreglar|reparar||los de mi salón|los alumnos de tercero
++m Una carta de «usted»
+Mira en qué cambia: el destinatario lleva su **cargo**, y nadie manda besos.
+>sim tres carta formal
 +h La carta que cambia algo
 >prueba 📄 una hoja blanca, 🖋️ pluma, ✉️ un sobre, 🧑 un adulto|Piensa en **algo** que le haga falta a tu calle o a tu parroquia.|Averigua a quién le toca.|Escribe el borrador y revísalo con un adulto.|Pásalo en limpio y fírmalo.|Entréguenla juntos y pidan un sello de **recibido**.||Guarda la copia. ¿Te contestaron?||Acabas de hacer algo que muchos adultos nunca han hecho: **participar**.
 :v 📝 solicitud = carta para pedir algo; 👤 destinatario = quien recibe la carta; ✍️ remitente = quien la manda; 🎩 atentamente = despedida respetuosa
@@ -900,6 +941,9 @@ Porque hay sonidos **vecinos** que se hacen casi en el mismo lugar de la boca. L
 + Rondas de los abuelos
 >tarjetas 👸 Doña Blanca|🌊 A la víbora de la mar|🐑 El lobo: «¿Lobo, estás ahí?»|🍋 Naranja dulce, limón partido
 ¿Cuál te sabes completa? Tus bisabuelos las jugaban **sin** pilas ni pantalla.
++m Finales gemelos
+Una adivinanza casi siempre rima. Entrena el oído.
+>sim tres palabras rima
 +h Torneo de lenguas
 >prueba ⏱️ un reloj, 👨‍👩‍👧 tu familia, 📄 cinco trabalenguas|Cada quien dice uno tres veces seguidas.|Si se traba, sale.|Los que quedan lo dicen más **rápido**.|El ganador inventa uno nuevo con la primera letra de su nombre.||«Lucía la linda lava la loza a la luz de la luna llena».||Un trabalenguas nuevo solo necesita una letra **terca**, que se repita y se repita.
 :v ❓ adivinanza = pista juguetona para descubrir algo; 👅 trabalenguas = frase difícil de decir rápido; 🔁 estribillo = parte que se repite en una canción; 🥁 ritmo = golpes que marcan el paso

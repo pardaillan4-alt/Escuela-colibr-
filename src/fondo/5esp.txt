@@ -108,6 +108,9 @@ Algunos no usan «más»: bueno → **mejor**; malo → **peor**; grande → **m
 +p ¿Y si pongo diez adjetivos?
 «La hermosa, bella, linda, brillante y preciosa Luna…». ¡Uf! Cansa. El buen escritor busca **uno** que nadie esperaba.
 >dialogo l[Lucía]: Era un silencio muy, muy grande.|ao[Abuelo]: ¿Y cómo se sentía?|l.piensa[Lucía]: … Era un silencio **peludo**.|ao[Abuelo]: ¡Ese sí lo oí!
++m El adjetivo, en vivo
+Cambia el adjetivo y cambia lo que ves en la cabeza. Para eso sirve al **describir**.
+>sim tres oracion adj
 +h El objeto misterioso
 >prueba 🎁 una bolsa que no se transparente, 🧸 cinco objetos, 👥 dos jugadores, ⏱️ un minuto|Mete la mano y toca **sin** ver.|Descríbelo solo con adjetivos: rugoso, frío, puntiagudo…|Tu compañero adivina. Luego cambien.|Segunda ronda: describe cómo se **usa**, solo con adverbios.||¿Con cuáles fue más fácil?||Los adjetivos dicen cómo **es** la cosa; los adverbios, cómo se **hace** algo. Con unos y otros, el que te lee puede ver con los ojos cerrados.
 :v 🎨 adjetivo = palabra que dice cómo es un sustantivo; 🚀 adverbio = palabra que modifica al verbo; 📈 superlativo = el grado más alto; 🧩 frase adverbial = varias palabras que hacen de adverbio
@@ -273,6 +276,9 @@ Para que nadie tenga que adivinar. Mira:
 Y no es lo mismo «Tiene cincuenta **anos**» que «años». ¡La **ñ** también cuenta!
 +c El abogado y la coma… digo, la tilde
 Un letrero decía: «Solicito empleado inutil presentarse sin experiencia». Entre la tilde y la coma que faltan, ¿pide a un inútil o dice que es **inútil** presentarse? Escríbelo bien y verás.
++m Primero oye, luego pon la tilde
+Si no sabes cuál es la sílaba **tónica**, no puedes saber si lleva acento. Entrena aquí.
+>sim tres palabras tonica
 +h Safari de tildes
 >prueba 📷 un cuaderno o el celular de mamá, 🚶🏽 un paseo, ✏️ lápiz|Camina por tu calle o el mercado y anota **diez** letreros.|¿Les falta una tilde? ¿Les sobra?|Clasifica cada palabra: aguda, grave o esdrújula.|Escoge el error más chistoso y dibújalo.||¿Cuántos encontraste?||Muchísimos letreros dicen «**ALMACEN**» o «**POLICIA**». Mucha gente cree que las mayúsculas no llevan tilde. ¡Sí llevan! La Academia nunca dijo lo contrario.
 :v 🎯 sílaba tónica = la que suena más fuerte; ✏️ tilde = la rayita que se escribe; 🔀 diacrítica = tilde que distingue dos palabras iguales; 👂 homófonos = suenan igual, se escriben distinto
@@ -321,6 +327,9 @@ Una metáfora funciona si hay un **secreto** en común:
 Porque hay cosas que no caben en palabras normales. ¿Cómo explicas la tristeza? «Tengo una **piedra** en el pecho». Todos te entienden, y nadie pide una radiografía.
 +c Las que ya no se ven
 Muchas palabras son metáforas **dormidas**: la _pata_ de la mesa, el _ojo_ de la aguja, los _dientes_ del ajo, el _brazo_ del río. Alguien, hace siglos, las inventó. ¡Era un poeta y ni supo!
++m La hipérbole: exagerar a propósito
+«Es tan pequeño que duerme en una cáscara de nuez». Nadie se lo cree, y por eso funciona.
+>sim tres oracion grados
 +h El generador de metáforas
 >prueba 🗂️ veinte tarjetas, 🖍️ colores, 🎲 azar|Escribe en diez tarjetas **sentimientos** o personas: miedo, mi hermana, el lunes…|En otras diez, **cosas**: licuadora, cobija, río, clavo…|Saca una de cada montón: «El **lunes** es una **licuadora**».|Completa: «porque ______».||¿Cuál te gustó?||«Mi abuela es una cobija porque huele rico y quita el frío». El «porque» es lo que la vuelve **buena**. Los poetas hacen esto mismo, solo que se tardan más en escoger.
 :v 🧱 literal = lo que dicen las palabras tal cual; 🎈 figurado = con otro sentido; 🔗 símil = comparación con «como»; 💥 metáfora = decir que una cosa es otra
@@ -369,6 +378,10 @@ Hace 500 años, los frailes no hablaban bien náhuatl, y los indígenas no sabí
 + La voz es un disfraz
 Di «**Ya llegué**» de cinco maneras:
 >tarjetas 😡 Enojado|😴 Con sueño|😨 Con un secreto|👑 Como rey|🎉 Con una sorpresa atrás
++m La función de Juanito Bosco
+De niño, **san Juan Bosco** hacía suertes en el prado los domingos. La entrada costaba un rosario. Él mismo lo contó en sus memorias.
+>sim tres teatro bosco
+Escenario, utilería, reflectores, público: localízalos antes de montar tu obra.
 +h Teatro en una caja
 >prueba 📦 una caja de zapatos, ✂️ tijeras, 🥢 palitos, 🖍️ colores, 🔦 linterna|Corta una ventana: es tu escenario.|Dibuja dos personajes, recórtalos y pégalos en palitos.|Escribe un guion de **seis** parlamentos y dos acotaciones.|Apaga la luz, prende la linterna… ¡y función!||¿Qué fue lo que más le gustó al público?||Casi siempre, algo que **no** estaba en el guion. El teatro está vivo: cada función es distinta, aunque las palabras sean las mismas.
 :v 🎬 acotación = indicación que no se dice; 🗣️ parlamento = lo que dice un personaje; 🎭 acto = cada parte grande de la obra; 🌅 desenlace = cómo se resuelve
@@ -456,6 +469,9 @@ Fíjate: tiene **derechos**, **obligaciones** y **sanciones**. Si solo tuviera p
 Imagina un partido sin reglas: uno agarra el balón con las manos, otro mete tres pelotas. Duraría dos minutos. Las reglas no quitan el juego: lo **hacen posible**.
 +c La Regla más corta
 San **Agustín** escribió una regla para vivir juntos: «Tengan un solo corazón y una sola alma, en camino hacia Dios». Y dijo en un sermón: «**Ama** y haz lo que quieras». Si de verdad amas, casi todas las demás reglas salen sobrando.
++m Un instructivo a prueba
+Trata de equivocarte: el dibujo te dice **qué falta**. Un buen instructivo hace lo mismo.
+>sim tres pasos semilla
 +o Instrucciones imposibles
 ! Calentar bastante y poner un poco de eso | ¿Cuánto es «bastante»? ¿Qué es «eso»? Un buen instructivo da **cantidades, tiempos y nombres**.
 +h El robot de carne y hueso
@@ -478,6 +494,9 @@ San **Agustín** escribió una regla para vivir juntos: «Tengan un solo corazó
 Espera una semana y escribe otra vez, con la **misma** educación: «Le escribo para dar seguimiento a mi carta del 12 de enero». El que insiste sin gritar, casi siempre logra algo.
 +c La niña que le escribió al presidente
 En 1860, **Grace**, de once años, le escribió a un señor flaquísimo que quería ser presidente de Estados Unidos: «Se vería mejor con **barba**: tiene la cara muy flaca». Él le contestó… y se la dejó crecer. Era **Abraham Lincoln**.
++m De papel, y de «usted»
+Un correo electrónico formal lleva casi las mismas partes: solo cambia el buzón.
+>sim tres carta formal
 +h Una carta que sí se mande
 >prueba 📄 hoja blanca, 🖊️ pluma, ✉️ sobre y timbre (o entrega en mano), 🤔 una causa|Busca algo que quieras **pedir** o **agradecer**: al párroco, al del camión de la basura, a la bibliotecaria.|Haz un borrador. Pide a alguien que lo lea: ¿entiende qué quieres?|Pásala en limpio, con fecha y firma.|**Entrégala**.||¿Qué pasó?||Casi nadie recibe cartas ya. Una de verdad, escrita a mano por un niño, se queda **pegada** en la pared de una oficina durante años.
 :v 🎩 formal = con respeto y de «usted»; 👤 destinatario = quien recibe; ✍️ remitente = quien manda; 🎯 asunto = de qué se trata

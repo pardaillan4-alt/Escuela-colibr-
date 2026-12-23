@@ -17,6 +17,9 @@ Fíjate en el verbo: ya no es «reza», es «**rezan**». El verbo siempre le ha
 ? «Nos regaló dulces don Chucho». | Sujeto: don **Chucho**. Verbo: **regaló**.
 ? «Caminamos hasta el santuario». | Sujeto escondido: **nosotros**. Verbo: **caminamos**.
 ? «El perro de los vecinos ladra mucho». | ¿Quién ladra? El **perro**, no los vecinos.
++m Encuentra quién manda
+Arma una oración y luego toca «❓ ¿Cuál es el núcleo?». En el sujeto, busca un **sustantivo**; en el predicado, el **verbo**.
+>sim tres oracion nucleos
 +o Las trampas del sujeto
 ! El sujeto es la **primera** palabra. | No siempre. Pregúntale al verbo: ¿quién?
 ! El sujeto es siempre una **persona**. | «Las campanas suenan»: el sujeto son las **campanas**.
@@ -40,6 +43,9 @@ Unos verbos no respetan la regla. No hay truco: hay que **oírlos** muchas veces
 >tabla 😈 Verbo|✅ Así es|❌ Así no||andar|anduve|andé||caber|quepo, cupe|cabo, cabí||traer|trajeron|trajieron||conducir|conduje|conducí||satisfacer|satisfizo|satisfació
 ? «Yo ___ (caber) en el clóset». | **Quepo**.
 ? «Ellos ___ (traer) el pastel». | **Trajeron**.
++m Una acción, cinco personas
+Cambia de yo a nosotros y fíjate en la **terminación**. La raíz casi no se mueve.
+>sim tres verbos personas help,read,write,eat,sleep
 +o Los tres errores más famosos de México
 ! ¿Ya **fuistes**? ¿Qué **dijistes**? | Con «tú» en pasado, nunca lleva **s** al final: **fuiste**, **dijiste**.
 ! Ojalá **haiga** tamales. | Ojalá **haya** tamales.
@@ -82,6 +88,9 @@ Truco: si lo puedes cambiar por «la razón», es **porqué**, junto y con tilde
 ? «Salimos ___ paraguas y nos mojamos». | **Sin**.
 ? «El avión voló ___ las nubes». | **Sobre** o **entre**. ¡Según lo que pasó!
 ? «No vino ___ está enfermo». | **Porque**.
++m El gato y las preposiciones
+Una palabrita cambia toda la escena: **sobre** la mesa, **bajo** la mesa, **tras** la caja.
+>sim tres donde prepo
 +h Busca al gato
 >prueba 🧸 un muñeco, 📦 una caja o cuarto, 👥 dos personas|Uno esconde el muñeco.|El otro solo puede preguntar con **preposiciones**: «¿Está bajo algo? ¿Está entre dos cosas?».|Se contesta sí o no.|Cambien cuando lo encuentren.||¿Con cuántas preguntas lo hallaste?||Las preposiciones son palabras chiquitas que pintan un **mapa**. Sin ellas, nadie encontraría nada.
 :v 🔗 preposición = palabra que une y dice posición o relación; 🌉 conjunción = palabra que une ideas; ⛔ adversativa = que se opone, como «pero»; 💡 causal = que explica la causa
@@ -260,6 +269,9 @@ Antes de creerle a una gráfica, mira **los números** de la orilla.
 Un buen pie de foto no dice lo que ya se ve. **Agrega** algo.
 ! «Una mariposa». | Eso ya lo veo.
 ? Hazlo mejor. | «Mariposa monarca en Michoacán, después de volar cuatro mil kilómetros».
++m Abre bien el libro
+Antes del índice viene todo esto. Ubica cada parte.
+>sim tres libro
 +h El índice de tu cuaderno
 >prueba 📓 tu cuaderno de Español, ✏️ lápiz, 📏 regla|Numera **todas** las páginas.|En las dos primeras (o en una hoja pegada) escribe: tema y página.|Pon subtemas con sangría.|Pide a alguien: «Busca dónde vimos los acentos». Mide el tiempo.||¿Cuánto tardó con índice? ¿Y sin él?||A partir de hoy, tu cuaderno es un **libro** y tú eres su autor.
 :v 📑 índice = lista de temas con su página; 🔽 nota al pie = explicación al final de la página; 📖 glosario = lista de palabras difíciles con su significado; 📐 sangría = espacio que se deja al principio del renglón
@@ -312,6 +324,9 @@ Si nadie la hubiera **escrito**, se habría olvidado esa noche.
 ? Tercer error | Falta la **lista de ingredientes** y numerar los pasos.
 +p ¿Por qué los pasos van numerados?
 Porque el orden importa, y porque te **pierdes**. Con las manos llenas de masa, miras el papel, ves «4» y sabes dónde ibas. En los hospitales y en los aviones usan listas numeradas para todo. Han salvado muchísimas vidas.
++m Seis verbos, un solo orden
+Pon los pasos en orden. Luego dilos en **infinitivo** (lavarse, partir) y en **imperativo** (lávate, parte).
+>sim tres pasos torta
 +h Masa para modelar
 >prueba 🥣 1 taza de harina, 🧂 media taza de sal, 💧 media taza de agua, 🫒 1 cucharada de aceite, 🎨 colorante|**Mezcla** la harina con la sal.|**Agrega** el aceite y el colorante.|**Vierte** el agua poco a poco, mientras amasas.|**Amasa** cinco minutos, hasta que no se pegue.|**Guárdala** en una bolsa cerrada: dura un mes.||¡Ya tienes masa! Ahora escribe la receta en **infinitivo**.||Mezclar, agregar, verter, amasar, guardarla. Fíjate cómo cambia el tono: antes te hablaban a **ti**; ahora le habla a todos.
 :v 👉 imperativo = verbo que da una orden; 🌳 infinitivo = verbo sin persona: batir; 📋 procedimiento = pasos en orden; ⚖️ precisión = decir la cantidad exacta
@@ -391,6 +406,9 @@ Jesús lo usaba siempre: «Yo soy la **vid**», «Ustedes son la **sal**», «Yo
 ? «Le echó la culpa al muertito». | Culpó a quien no puede defenderse.
 ? «A este niño le falta un tornillo». | Hace cosas locas.
 ? «Me costó un ojo de la cara». | Fue carísimo.
++m Cuando exagerar es arte
+Nadie se peina con una nube. Pero si lo dices, todos entienden que la jirafa es **altísima**. Eso es lenguaje figurado.
+>sim tres oracion grados
 +h El museo de las frases absurdas
 >prueba 📄 seis hojas, 🖍️ colores, 👨‍👩‍👧 tu familia|Escribe seis frases: «se le subieron los humos», «tiró la toalla», «está en la luna», «se ahogó en un vaso de agua»…|Dibuja cada una **exactamente** como suena.|Abajo escribe lo que de verdad quiere decir y tápalo con un papel.|Haz la exposición. ¿Quién adivina?||¿Cuál dio más risa?||Cada dibujo muestra la distancia entre lo que se **dice** y lo que se **quiere decir**. Ahí, en ese hueco, vive la poesía.
 :v 📷 literal = tal como suena; 🎨 figurado = que usa una imagen para decir otra cosa; 🗣️ modismo = frase hecha que usa todo un pueblo; 😵 disparate = cosa sin sentido
@@ -451,6 +469,9 @@ No. Tiene que ser **justo**: que se sienta que no podía ser otro. En «La canic
 >sino =Finales que sirven/Finales tramposos|🌱 El personaje **cambió**|🎁 Se resolvió por lo que él hizo|🤔 Te deja pensando||😴 «Despertó, y todo era un sueño»|🦸 Llega alguien y lo arregla|🏃 Se acaba de golpe
 +e Rompe el orden
 ? ¿Y si el cuento empezara así: «Todas las tardes, Beto ayuda a doña Luz a guardar el puesto. Pero no siempre fue así»? | Empieza por el **final** y luego regresa. Se llama _retrospectiva_. ¡Da ganas de saber qué pasó!
++m Las tres escenas del cuento
+Una **causa** lleva a otra: hay tormenta, se pierde; suena la campana, vuelve. Búscalas.
+>sim tres libro cuento
 +h Cuento de tres objetos
 >prueba 🎒 tres cosas al azar de tu casa, ✏️ lápiz, ⏱️ quince minutos|Cierra los ojos y saca tres objetos: una cuchara, una llave, un calcetín.|El primero abre el cuento. El segundo causa el **problema**. El tercero lo **resuelve**.|Usa al menos dos palabras de tiempo y dos de causa.|Léelo con los objetos en la mano.||¿Cuál fue el más difícil de meter?||Las reglas raras **ayudan** a la imaginación. Con «escribe lo que quieras», muchos se quedan en blanco.
 :v ⚔️ conflicto = problema que mueve la historia; 🏁 desenlace = cómo termina; 🔗 nexo = palabra que une ideas; ⏪ retrospectiva = contar primero lo último y luego regresar
@@ -526,6 +547,9 @@ Les pasa a los actores famosos. El secreto es no ponerse a pensar en la palabra,
 >flujo 😱 ¡Me quedé en blanco!|🌬️ Respiro: parece una pausa dramática|🤔 ¿Qué quería decirle Gila a Bartolo?|🗣️ Lo digo **con mis palabras**|👏 Nadie se dio cuenta
 +c El santo de los actores
 En Roma, hacia el año 303, un actor llamado **Ginés** se burlaba de los cristianos en una comedia. En una escena fingía bautizarse. Pero cuando le echaron el agua, algo pasó de verdad en su corazón. Se levantó y dijo: «Ya no estoy actuando. **Creo**». El público se rio. El emperador, no. Es el patrono de los **actores**.
++m El rey y el zapatero
+Fíjate en tres cosas del guion: el **nombre** de quien habla, lo que dice y la **acotación** entre paréntesis.
+>sim tres teatro rey
 +h El taller de los ruidos
 >prueba 🍚 arroz en una charola, 🥥 dos mitades de coco o dos vasos, 📄 una radiografía o lámina de plástico, 👟 unos zapatos, 🎤 un celular para grabar|Arroz que cae despacio: **lluvia**.|Vasos contra la mesa: un **caballo**.|Sacudir la lámina: **truenos**.|Zapatos en las manos: alguien que se **acerca**.|Graba treinta segundos de una historia **solo** con ruidos.||¿Qué entendió quien la escuchó?||A esto se dedican de verdad en el cine. Se llaman artistas de **foley**. ¡Casi ningún ruido de las películas es el original!
 :v 💬 acotación = indicación entre paréntesis para el actor; 🎭 pastorela = obra sobre los pastores que van a Belén; 🧰 utilería = objetos que usan los actores; 🎬 escena = parte de una obra
@@ -684,6 +708,9 @@ Si pides diez, el que lee no sabe por dónde empezar, y no hace **ninguna**. Pid
 ? ¿Qué falta? | Lugar y fecha, destinatario, **quién** es Luis y **dónde** está la calle.
 ? ¿Qué sobra? | El insulto y los gritos.
 ? Escríbela mejor. | «Estimado señor: En la calle Allende se junta agua cada vez que llueve y los niños no podemos pasar a la escuela. Le solicito que revisen la coladera. Atentamente, Luis Pérez, alumno de 4.º».
++m La solicitud, pieza por pieza
+Escríbela, repasa sus partes y mándala. ¿Dónde está lo que se **pide**?
+>sim tres carta formal
 +h Una carta que sí se manda
 >prueba 📄 papel, 🖊️ pluma, ✉️ sobre, 🧑 un adulto|Escojan un problema **real** de su calle, escuela o parroquia.|Averigüen a **quién** le toca resolverlo.|Escriban la carta con todas sus partes y sáquenle copia.|Llévenla. Pidan que le pongan **sello de recibido** a la copia.|Apunten la fecha: si en un mes no hay respuesta, escriban otra.||¿Contestaron?||Aunque digan que no, ya hiciste algo que muchos adultos **nunca** hacen: hablar con respeto a quien puede cambiar las cosas.
 :v 📬 destinatario = a quien va dirigida; 🤵 lenguaje formal = respetuoso, de usted; ✍️ atentamente = despedida de una carta formal; 📌 sello de recibido = prueba de que la entregaste
