@@ -167,7 +167,7 @@ const ESP1N={
 "e37":ESL("e37","¿Con g o con j?",[
  ["La g suave y la g fuerte","ga, go, gu suenan suave (gato, gota). <b>ge, gi</b> suenan fuerte, como j (gente, girasol). Para ge y gi suaves usamos <b>gue, gui</b> (guitarra).",{t:"silab",c:["g","j"]}],
  ["La j siempre suena fuerte","ja, je, ji, jo, ju: jabón, jirafa, jugo, ojo, conejo.",{t:"cards",x:[["🦒","jirafa"],["🌻","girasol"],["🎸","guitarra"]]}]],
- ["José, el padre de Jesús","San José se escribe con J. Fue un hombre justo y trabajador que cuidó a Jesús y a María.",{t:"photo",src:WM(IM.joseSueno[0],800),alt:"San José",cap:"",credit:IM.joseSueno[1],art:true}],
+ ["José, el padre de Jesús","San José se escribe con J. Fue un hombre justo y trabajador que cuidó a Jesús y a María.",{t:"photo",src:WM(IM.joseCarp[0],800),alt:"San José",cap:"",credit:IM.joseCarp[1],art:true}],
  ["El juego","🎲","Están jugando y tu primo hace trampa.","¿Qué haces?",[["Le digo con calma que juguemos limpio",1,"¡Muy bien!"],["Hago trampa yo también",0,"Eso no arregla nada."],["Dejo de jugar enojado",0,"Mejor habla con calma."]]],
  [["ga, go, gu: suaves.","ge, gi: fuertes como j.","gue, gui: suaves."],["gato","girasol","guitarra","jugo"]],
  ["¿Se escribe «girafa» o «jirafa»?",["Suena fuerte.","Esta palabra se escribe con j."],"jirafa."],

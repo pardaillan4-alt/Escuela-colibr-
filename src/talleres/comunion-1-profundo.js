@@ -167,7 +167,7 @@ const COM1={
 "pc29":FL("pc29","Honrar padre y madre: el 4.º mandamiento",[
  ["Amar a mis papás","El <b>4.º mandamiento</b>: <b>Honrarás a tu padre y a tu madre</b>. Los honro cuando los obedezco, los respeto, les ayudo y los quiero.",{t:"emo",x:"👨‍👩‍👧 ❤️ 🤝"}],
  ["También a otros","Este mandamiento también pide respetar a los abuelos, maestros, sacerdotes y autoridades. Y a los papás les pide cuidar y educar a sus hijos.",{t:"cards",x:[["👵","abuelos"],["👩‍🏫","maestros"],["🙏","sacerdotes"],["🏛️","autoridades"]]}]],
- ["Jesús obedecía","«Bajó con ellos a Nazaret y vivía sujeto a ellos» (Lc 2, 51). ¡El Hijo de Dios obedecía a María y José!",{t:"photo",src:WM(IM.joseSueno[0],800),alt:"San José",cap:"",credit:IM.joseSueno[1],art:true}],
+ ["Jesús obedecía","«Bajó con ellos a Nazaret y vivía sujeto a ellos» (Lc 2, 51). ¡El Hijo de Dios obedecía a María y José!",{t:"photo",src:WM(IM.joseCarp[0],800),alt:"San José",cap:"",credit:IM.joseCarp[1],art:true}],
  ["La respuesta grosera","😠","Tu mamá te dice que apagues la tableta y te enojas.","¿Qué haces?",[["Obedezco sin rezongar y, si quiero, platico después con calma",1,"¡Muy bien!"],["Le contesto feo",0,"Eso va contra el 4.º mandamiento."],["Hago como que no oí",0,"Eso también es desobedecer."]]],
  [["4.º: Honrar padre y madre.","Obedecer, respetar, ayudar y querer.","También abuelos, maestros y autoridades."],["obedecer","ayudar","respetar"]],
  ["¿Cómo honro a mis papás aunque esté enojado?",["Respiro.","Obedezco con respeto.","Después platico con calma."],"Obedeciendo con respeto y hablando con calma."],

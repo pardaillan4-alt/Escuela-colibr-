@@ -865,3 +865,191 @@ En 1891, un maestro llamado **James Naismith** tenía a sus alumnos encerrados p
 +h El comentarista
 >prueba un partido en la tele o en el parque|Baja el volumen dos minutos.|Narra en inglés con lo que sepas: [[He runs! He kicks! Goal!]]|Grábate y escúchate.||Te van a faltar palabras. Apúntalas y búscalas.||Cuando la emoción te gana, el inglés sale **sin miedo**.
 :v 🥅 [[goal]] = gol; 🏆 [[to win]] = ganar; 🙁 [[to lose]] = perder; 👥 [[team]] = equipo; 🧑‍⚖️ [[referee]] = árbitro
+
+#en13
++c La primera ayuda de Lucía
+Lucía y su mamá van por el pan. En la esquina, un señor con mochila le da vueltas a un mapa. Está perdidísimo.
+>escena calle|tz.duda@26="[[Excuse me… the church?]]"|🗺️@40,24|l.idea@60|ma@80
+A Lucía le late fuerte el corazón. Respira. Levanta el brazo y dice, clarito: [[It's next to the park!]] El señor sonríe de oreja a oreja: [[Thank you so much!]]
+Es la primera vez que su inglés le sirve a **alguien más**.
+=1
+=2
++m El pueblo en 3D
+>sim tres town
+=3
++ ¿Dónde queda?
+>tarjetas ↔️ [[next to]]: junto a|🛣️ [[across from]]: enfrente, cruzando la calle|🥪 [[between]]: entre dos cosas|📐 [[on the corner]]: en la esquina
+>vagones The church=la iglesia:q|is=está:v|next to=junto a:l|the park=el parque:c
++ La pregunta se voltea
+>cruza The church is here. / Is the church here? / 1-2 2-3 3-1 4-4
+Para afirmar, primero la cosa. Para preguntar, [[is]] salta **al frente**.
++m ¿Qué hacemos ahí?
+>parejas 🥖 [[bakery]]=[[We buy bread]]|📚 [[library]]=[[We read books]]|⛪ [[church]]=[[We pray]]|🏥 [[hospital]]=[[Doctors help us]]|🌳 [[park]]=[[We play]]
++m El turista
+>charla calle||tz@24|l@74||tz: Excuse me. Where is the market?=Disculpe. ¿Dónde está el mercado?||l.piensa: It's across from the church.=Está enfrente de la iglesia.||tz.duda: Is it far?=¿Está lejos?||l.feliz: No, it's near. Two blocks.=No, está cerca. A dos cuadras.||tz.feliz: You are very kind. Thank you!=Eres muy amable. ¡Gracias!||l.saluda.feliz: You're welcome. Have a nice trip!=De nada. ¡Buen viaje!
++ ¿Cómo suena?
+>boca t|town=pueblo|hospital=hospital|street=calle
++o ¡Ojo!
+! [[Where the bank is?]] | [[Where is the bank?]]
+! [[next of the park]] | [[next to the park]]
+! [[in front of]] para «cruzando la calle» | [[across from]]. [[In front of]] es «delante de».
++ Gemelas y tramposas
+Hay palabras que se escriben casi igual y quieren decir lo mismo. Son **gemelas**. Pero hay otras disfrazadas: parecen conocidas y te engañan.
+>sino =Gemelas/Tramposas|🏥 [[hospital]]: hospital|🌳 [[park]]: parque|🏦 [[bank]]: banco||📚 [[library]]: biblioteca, no librería|🧺 [[carpet]]: alfombra, no carpeta|👗 [[fabric]]: tela, no fábrica
++s Los pueblos que se llaman «iglesia»
+En Irlanda hay cientos de pueblos que empiezan con [[Kil-]]: Kilkenny, Killarney, Kildare. En el idioma antiguo de Irlanda, *cill* quiere decir **iglesia**. Kildare es «la iglesia del roble»: la fundó ahí **santa Brígida**, junto a un árbol enorme, hace mil quinientos años.
+En México pasó algo parecido: San Miguel, San Juan, Santa Fe… ¡La fe quedó escrita en el mapa!
++ Encuéntralos
+>sim sopa church|park|bank|market|library|school|town
++h El mapa de tu colonia
+>prueba cartulina, colores, una caminata con un adulto|Caminen tres cuadras a la redonda y fíjense en todo.|Dibuja el mapa y ponles letrero en inglés a **seis** lugares.|Dile a alguien cómo llegar de tu casa a la iglesia.||Descubres rincones que nunca habías visto.||El que sabe orientar a otro, sabe **ayudar**.
+:v 🏘️ [[neighborhood]] = colonia; 🧱 [[block]] = cuadra; 📍 [[near]] = cerca; 🔭 [[far]] = lejos; 🙏 [[kind]] = amable
+
+#en14
++c El rey que no se movía
+Jack ahorró su domingo durante un mes para conocer al león. Llegó al zoológico corriendo. Y el león… estaba dormido.
+>escena selva|jk.triste@26,84="[[Wake up!]]"|🦁@58,60|ek.duda@84
+Esperó diez minutos. Esperó veinte. El guardia le explicó: un león puede dormir hasta **veinte horas** al día. A los cuarenta minutos, el león abrió un ojo, bostezó enorme… y se volvió a dormir. Jack dijo que fue el mejor día de su vida.
+=1
+=2
++m El safari
+>sim tres zoo wild
+=3
++ Can no cambia nunca
+[[Can]] es el verbo más cómodo del inglés. Sirve igual para todos y nunca lleva **s**.
+>tabla =Siempre igual|Quién|Puede||[[I]]|[[can swim]]||[[A bear]]|[[can swim]]||[[They]]|[[can swim]]
+>vagones An eagle=un águila:q|can=puede:a|fly=volar:v
+>vagones Can=¿puede?:a|a bear=un oso:q|swim?=nadar:v
++ ¿Puede o no puede?
+>clasifica =[[can fly]]/[[can't fly]]|🦅 [[eagle]]=1|🐧 [[penguin]]=2=¡pero nada como torpedo!|🦇 [[bat]]=1=y es un mamífero|🐘 [[elephant]]=2|🦉 [[owl]]=1|🦒 [[giraffe]]=2
++ Campeones de verdad
+>tabla =Récords del reino animal|Animal|Su récord||🦒 [[giraffe]]|[[the tallest]]: la más alta. Mide como un segundo piso.||🐆 [[cheetah]]|[[the fastest]]: el más rápido en tierra, unos segundos.||🐘 [[elephant]]|[[the biggest]]: el más grande en tierra. ¡Y no puede saltar!
++m ¿Puede nadar un león?
+>charla parque||ek@26|m@74||ek: Can a tiger swim?=¿Puede nadar un tigre?||m: Yes, it can. Tigers love water!=Sí puede. ¡A los tigres les encanta el agua!||ek.piensa: Can a monkey fly?=¿Puede volar un mono?||m.feliz: No, it can't. But it can jump far.=No puede. Pero puede saltar lejos.||ek.duda: Can YOU climb that tree?=¿TÚ puedes trepar ese árbol?||m.idea: Yes, I can… with a ladder!=Sí puedo… ¡con una escalera!
++ ¿Cómo suena?
+>boca i|big=grande|swim=nadar|kitten=gatito
++ Detective de lectura
+>pista en: Is the jaguar afraid of water?|The jaguar is a big cat.|It lives in the jungle.|+It swims and eats fish and turtles.|Its coat has black spots.||A swimmer is not afraid of water!
++o ¡Ojo!
+! [[A lion can runs.]] | [[A lion can run.]]
+! [[A bird can to fly.]] | [[A bird can fly.]]
+! [[A snake no can jump.]] | [[A snake can't jump.]]
++e Daniel y los leones
+>cuento =Daniel and the lions||israel|hb.reza@40|ry.enojo@76::Daniel prays to God every day. The king has a bad law.=Daniel le reza a Dios todos los días. El rey tiene una ley mala.||cueva|hb.reza@28|🦁@58,58|🦁@80,58::They put Daniel with the lions.=Echan a Daniel con los leones.||cueva|hb.feliz@26|an.senala@50|🦁@80,54::God sends an angel. The lions can't hurt him!=Dios manda un ángel. ¡Los leones no le pueden hacer daño!||palacio|ry.arriba.feliz@34|hb.feliz@66::In the morning, the king is happy. Daniel is OK!=En la mañana, el rey está feliz. ¡Daniel está bien!
++s El nombre del jaguar
+[[Jaguar]] no es palabra inglesa. Viene del **tupí**, una lengua de Sudamérica. Aquí los mayas le decían *balam* y los mexicas *ocelotl*. Es el felino más grande de América, y todavía vive en nuestras selvas.
++h Charadas salvajes
+>prueba diez papelitos, un sombrero|Escribe un animal en inglés en cada papelito.|Saca uno y actúalo **sin hablar**.|Los demás preguntan: [[Can you fly? Can you swim?]]||Con cuatro preguntas casi siempre adivinan.||Preguntar bien es la mitad de saber.
+:v 🌴 [[jungle]] = selva; 🐾 [[wild]] = salvaje; 🧗 [[to climb]] = trepar; 😴 [[asleep]] = dormido; 🔘 [[spots]] = manchas
+
+#en15
++c ¿Dónde está Luna?
+Sofía llegó con los ojos rojos. Su gata **Luna** no aparecía desde la noche.
+>escena casa|s.triste@22="[[Where is Luna?]]"|ek@44|m.senala@66|jk@84,84
+Buscaron por todos lados. [[Under the bed?]] No. [[Behind the door?]] Tampoco. Fue Jack, el más chiquito, el que cabía en todas partes, quien gritó desde el cuarto de lavado: [[In the basket!]]
+Ahí estaba Luna, en la canasta de la ropa limpia. Con **tres gatitos** recién nacidos.
+=1
+=2
++m El gato y la caja
+>sim tres cat
+=3
++ In y on
+En español decimos «en» para casi todo. El inglés quiere saber si está **adentro** o **encima**.
+>clasifica =[[in]]/[[on]]|🐟 El pez … el agua=1|🖼️ El cuadro … la pared=2=pegado por afuera|🥛 La leche … el refrigerador=1|📖 El libro … la mesa=2|🔑 La llave … mi bolsa=1|🎩 El sombrero … mi cabeza=2
+Y si es un lugar como tu casa o la escuela, usan [[at]]: [[at home, at school, at church]].
++ La máquina de esconder
+>frases The kitten is=El gatito está / in=dentro de;on=sobre;under=debajo de;behind=detrás de;next to=junto a / the box.=la caja.;the bed.=la cama.;the chair.=la silla.
++m El gatito escapista
+Toño se quedó con un gatito. Le puso [[Monday]], porque nació en lunes.
+>charla recamara||t.duda@24|s@72||t.duda: Where is Monday? He isn't in his box!=¿Dónde está Monday? ¡No está en su caja!||s: Is he under the bed?=¿Está debajo de la cama?||t.triste: No, he isn't.=No.||s.piensa: Is he behind the curtain?=¿Está detrás de la cortina?||t: No. Oh! Something is moving in my backpack!=No. ¡Ay! ¡Algo se mueve en mi mochila!||s.feliz: Good morning, Monday!=¡Buenos días, Monday!
++ ¿Cómo suena?
+>boca d|under=debajo|behind=detrás|bed=cama
++o ¡Ojo!
+! [[The picture is in the wall.]] | [[on the wall]]
+! [[behind of the door]] | [[behind the door]]
+! [[next the box]] | [[next to the box]]
++e Tres días buscando
+>cuento =Where is Jesus?||desierto|vm.duda@34|jo.duda@54|hb@76::Mary and Joseph go home from Jerusalem. Where is Jesus?=María y José regresan de Jerusalén. ¿Dónde está Jesús?||israel|vm.triste@30|jo.senala@52|mb@76::He isn't with his uncles. He isn't with the neighbors.=No está con sus tíos. No está con los vecinos.||israel|vb@24|nj.senala@50,96|vb@76::After three days, they find him. He is in the Temple!=Después de tres días, lo encuentran. ¡Está en el Templo!||israel|vm.feliz@30|nj.feliz@50,96|jo.feliz@70::He goes home with them. He obeys them.=Regresa a casa con ellos. Los obedece.
+Jesús tenía doce años. Por eso, cuando no encuentres algo —o a alguien—, pídeles ayuda a María y a José. Ellos saben lo que es buscar con **angustia**… y encontrar.
++s Expresiones que esconden preposiciones
+>tarjetas 🤒 [[under the weather]]: enfermito. Literal, «debajo del clima»|☁️ [[on cloud nine]]: felicísimo. Literal, «en la nube nueve»|🥵 [[in hot water]]: en problemas. Literal, «en agua caliente»
++h La caza del tesoro
+>prueba cinco papelitos, un premio pequeño|Escribe pistas en inglés: [[Look under the pillow.]]|Cada pista lleva a la siguiente. La última, al premio.|Cuando lo encuentren, que ellos te escondan uno a ti.||Todos leen, corren y se ríen.||Si entiendes mal la pista, no hay premio. ¡Así se lee con **atención**!
+:v 🧺 [[basket]] = canasta; 🐱 [[kitten]] = gatito; 🔍 [[to look for]] = buscar; 🎉 [[to find]] = encontrar; 🧱 [[wall]] = pared
+
+#en16
++c Una oración en tres idiomas
+El domingo hubo una Misa especial. Había peregrinos de muchos lados. Al llegar al Padrenuestro, el padre dijo: «Cada quien, en la lengua de su mamá».
+>escena templo|pr.arriba@50|ek.reza@16|pk.reza@28|ab.reza@72|ao.reza@86
+Don Beto lo rezó en **náhuatl**. La abuelita, en español. Los Kelly, en inglés. Parecía que iba a ser un relajo… pero todos llegaron juntos al **amén**.
+=1
+=2
+=3
++p ¿Por qué [[Our]] y no [[My]]?
+Jesús no nos enseñó a decir «Padre **mío**». Dijo «Padre **nuestro**»: [[Our Father]].
+>vagones Our=nuestro:e|Father=Padre:q
+Aunque reces solito en tu cuarto, no rezas solo. Rezas junto con el niño de Irlanda, la abuelita de Corea y el pescador de África. Todos sus **hijos**. Todos hermanos.
++ La primera mitad: primero, Dios
+>tabla =Our Father|En inglés|En español||[[Our Father, who art in heaven,]]|Padre nuestro, que estás en el cielo,||[[hallowed be thy name;]]|santificado sea tu nombre;||[[thy kingdom come,]]|venga a nosotros tu reino;||[[thy will be done]]|hágase tu voluntad||[[on earth as it is in heaven.]]|en la tierra como en el cielo.
++ Palabras con barba blanca
+En esta oración sobreviven palabras de hace **cuatrocientos años**. Hoy se dicen de otra forma.
+>parejas [[thy]]=[[your]], tu|[[art]]=[[are]], estás|[[hallowed]]=[[holy]], santo|[[trespasses]]=[[sins]], ofensas
+Fíjate en [[thy]]: era la forma **cariñosa** de hablarle a alguien muy cercano. Como nuestro «tú».
++ Siete peticiones
+San Agustín contaba siete. Las tres primeras miran a Dios. Las otras cuatro, a nosotros.
+>sino =[[For God]]/[[For us]]|🏷️ [[thy name]]: tu nombre|👑 [[thy kingdom]]: tu reino|💗 [[thy will]]: tu voluntad||🍞 [[our daily bread]]: el pan|🤝 [[forgive us]]: el perdón|🛡️ [[lead us not into temptation]]: la tentación|⚔️ [[deliver us from evil]]: el mal
++ ¿Qué palabra falta?
+>huecos en: Our [Father], who art in [heaven], hallowed be thy [name]; thy [kingdom] come, thy [will] be done on [earth] as it is in heaven.|bread|house
++ Léelo con la luz
+>karaoke en: 40,60|Our Father, / who art in heaven, / hallowed be thy name; / thy kingdom come, / thy will be done / on earth as it is in heaven.
++ ¿Cómo suena?
+>boca er|earth=tierra|Father=Padre|forgive=perdonar
++o ¡Ojo!
+! [[the will]] como «el futuro» | Aquí [[will]] es **voluntad**: lo que Dios quiere.
+! Correr en [[thy will be done]] | Es la parte más valiente. Le dices: «Que se haga lo que quieras **tú**».
+! [[Hour Father]] | [[Our Father]]. [[Hour]] es hora. ¡Suenan igualito!
++s El Padrenuestro en las paredes
+En Jerusalén hay una iglesia llamada **Pater Noster**. En sus muros, en mosaicos de colores, está escrito el Padrenuestro en más de **cien** idiomas. También en náhuatl, en maya y en otras lenguas de México.
++h Un renglón por noche
+>prueba cinco tarjetas, un plumón|Escribe un renglón de la primera mitad en cada tarjeta.|Cada noche agrega una y rézalas todas seguidas.|Al quinto día, rézalo con tu familia, con los ojos cerrados.||Lo que parecía largo se volvió tuyo.||Así aprenden los músicos: compás por compás.
+:v ☁️ [[heaven]] = cielo; 👑 [[kingdom]] = reino; 💗 [[will]] = voluntad; 🌍 [[earth]] = tierra; ✨ [[holy]] = santo
+
+#in12
++c El rosario verde
+Emma abre una cajita y saca un rosario de piedras verdes, frías y pulidas. Era de su abuela, [[Grandma Rose]]. Y antes, de la mamá de su abuela.
+>escena recamara|ek.feliz@30="[[It's from Ireland.]]"|📿@46,28,48|l.sorpresa@64
+—¿Y cuántas veces lo han rezado? —pregunta Lucía.
+Emma hace la cuenta, se marea y se ríe: ¡miles y miles! Las cuentas están **gastadas** de tanto pasar entre los dedos.
+=1
++ ¿Quién dijo qué?
+El Ave María tiene tres partes, y las tres son de personas distintas.
+>flujo 👼 [[Hail Mary, full of grace]]: el **ángel** Gabriel, en Nazaret|🤰 [[Blessed art thou among women]]: su prima **Isabel**, al recibirla|⛪ [[Holy Mary, pray for us]]: la **Iglesia**, o sea, nosotros
++m Story time
+>cuento =Two hellos for Mary||casa|an.saluda@28|vm.sorpresa@66::An angel comes to Mary. Hail, full of grace!=Un ángel llega con María. ¡Alégrate, llena de gracia!||israel|vm.feliz@50|🫏@72,56::Mary goes to help Elizabeth. It is a long way.=María va a ayudar a Isabel. El camino es largo.||israel|mb.arriba.feliz@34|vm.feliz@60::Elizabeth says: Blessed are you! The baby jumps in her womb.=Isabel dice: ¡Bendita eres! El bebé salta en su vientre.||recamara|l.reza@30|ek.reza@52|jk.reza@72,84::Today, we say the same words.=Hoy, nosotros decimos las mismas palabras.
++ Renglón por renglón
+>tabla =Hail Mary|En inglés|En español||[[Hail Mary, full of grace,]]|Dios te salve, María, llena eres de gracia,||[[the Lord is with thee.]]|el Señor es contigo.||[[Blessed art thou among women,]]|Bendita tú eres entre todas las mujeres,||[[and blessed is the fruit of thy womb, Jesus.]]|y bendito es el fruto de tu vientre, Jesús.||[[Holy Mary, Mother of God,]]|Santa María, Madre de Dios,||[[pray for us sinners,]]|ruega por nosotros, pecadores,||[[now and at the hour of our death. Amen.]]|ahora y en la hora de nuestra muerte. Amén.
++ ¿Qué quiere decir [[Hail]]?
+Es un saludo de fiesta, de los que se le hacían a un rey: «¡Salve!», «¡Alégrate!». No es lo mismo que [[hello]]. Al decirlo, te paras derechito por dentro.
+? ¿Le **rezamos** a María como si fuera Dios? | No. A Dios lo **adoramos**. A María le pedimos que rece **por** nosotros: [[pray for us]]. Como cuando le pides a tu mamá que rece por ti.
++ ¿Cómo suena?
+>boca h|Hail=salve|holy=santa|heart=corazón
+Y una tramposa: en [[hour]], hora, la h **no suena**. Se dice igual que [[our]].
+=2
++ ¿Qué palabra falta?
+>huecos en: Hail [Mary], full of [grace], the Lord is with thee. Blessed art thou among [women], and blessed is the [fruit] of thy womb, [Jesus].|water|morning
++ Grábate
+>sim graba Hail Mary, full of grace,=Dios te salve, María, llena eres de gracia,|the Lord is with thee.=el Señor es contigo.|Holy Mary, Mother of God,=Santa María, Madre de Dios,|pray for us sinners,=ruega por nosotros, pecadores,|now and at the hour of our death. Amen.=ahora y en la hora de nuestra muerte. Amén.
++ Léelo con la luz
+>karaoke en: 40,60|Hail Mary, full of grace, / the Lord is with thee. / Blessed art thou among women, / and blessed is the fruit of thy womb, Jesus. / Holy Mary, Mother of God, / pray for us sinners, / now and at the hour of our death. / Amen.
+=3
++o ¡Ojo!
+! [[Hell Mary]] | ¡Cuidado! Es [[Hail]], «jéil», con ei. La otra palabra quiere decir infierno.
+! [[womb]] con b al final | La **b** es fantasma: «wuum».
+! Rezarlo como trabalenguas para acabar | Diez despacio valen más que cincuenta sin pensar.
++s Cuéntalas en inglés
+Un rosario de cinco misterios lleva **cincuenta y tres** Avemarías: tres al empezar y cinco grupos de diez.
+>formula 3 + 5 × 10 = 53
+[[Fifty-three Hail Marys!]] En inglés, a cada grupo de diez le dicen [[a decade]]: una decena.
++h Una decena bilingüe
+>prueba un rosario, tu familia|Escojan a alguien que necesite ayuda y ofrezcan la decena por esa persona.|Uno reza la primera mitad en inglés. Los demás contestan en español.|En la siguiente, cambien.||Al principio se atoran. En la quinta ya se oye bonito.||Dios y la Virgen entienden **todos** los idiomas. Sobre todo, el del cariño.
+:v ✨ [[grace]] = gracia; 🙌 [[blessed]] = bendita; 🍎 [[fruit]] = fruto; 📿 [[rosary]] = rosario; 🙏 [[pray for us]] = ruega por nosotros

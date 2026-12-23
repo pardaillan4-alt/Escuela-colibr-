@@ -123,7 +123,7 @@ const ESP2N={
 "2e27":ESL("2e27","Palabras de oficios",[
  ["¿Quién lo hace?","Muchos oficios se nombran a partir de lo que hacen: el <b>pan</b>adero hace pan, el <b>zapat</b>ero arregla zapatos, el <b>jardin</b>ero cuida el jardín.",{t:"cards",x:[["👨‍🍳","panadero"],["👞","zapatero"],["🌷","jardinero"],["🚒","bombero"]]}],
  ["Terminaciones","Muchos oficios terminan en <b>-ero, -era, -ista, -or</b>: cartero, florista, pescador.",{t:"syl",x:["-ero","-ista","-or"]}]],
- ["San José obrero","San José era carpintero y enseñó su oficio a Jesús. Todo trabajo hecho con amor es valioso para Dios.",{t:"photo",src:WM(IM.joseSueno[0],800),alt:"San José",cap:"",credit:IM.joseSueno[1],art:true}],
+ ["San José obrero","San José era carpintero y enseñó su oficio a Jesús. Todo trabajo hecho con amor es valioso para Dios.",{t:"photo",src:WM(IM.joseCarp[0],800),alt:"San José",cap:"",credit:IM.joseCarp[1],art:true}],
  ["Dar las gracias","📬","El cartero te entrega un paquete de tu abuela.","¿Qué haces?",[["Le doy las gracias con una sonrisa",1,"¡Muy bien! Todo trabajo merece respeto."],["Lo tomo sin decir nada",0,"Agradece su trabajo."],["Me quejo de que tardó",0,"Sé amable."]]],
  [["Oficio = palabra de la familia de lo que hace.","-ero, -ista, -or"],["pan → panadero","flor → florista","pesca → pescador"]],
  ["¿Cómo se llama quien reparte las cartas?",["carta + -ero."],"cartero."],
