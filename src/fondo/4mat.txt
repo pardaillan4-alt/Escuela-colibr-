@@ -46,6 +46,9 @@ Es una pregunta tramposa. La **cifra** de las centenas es 4. Pero ¿cuántos bil
 ? ¿Cuántas centenas completas hay en 37 452? | **374**. Tapa las dos últimas cifras y lee lo que queda.
 ? ¿Cuántos millares completos hay en 58 306? | **58**. Tapa tres cifras.
 ? ¿Cuántas decenas completas hay en 4 090? | **409**.
++m El cero también cuenta
+En 3 406 no hay decenas. Mira la columna roja **vacía** y agrega bloques.
+>sim tres bloques 3406 c4
 +o Cuidado con las casas vacías
 ! 5 DM + 3 D = 53 | Faltan las casas de en medio: **50 030**.
 ! 8 UM + 6 U = 806 | Ocho **millares** y seis unidades: **8 006**.
@@ -222,6 +225,9 @@ Toca **Siguiente** y mira qué pasa con cada billete. La cuenta de tu cuaderno h
 + ¿Y qué hago con lo que sobra?
 La cuenta siempre dice «sobran 3». Pero la **vida** decide qué se hace con ellos:
 >tabla 🧩 Problema|🧮 Cuenta|💡 Respuesta||157 niños viajan en camionetas de 6|26 y sobra 1|**27** camionetas: nadie se queda||Con 157 flores hago ramos de 6|26 y sobra 1|**26** ramos: el otro no se completa||Reparto 13 pesos entre 2|6 y sobra 1|**6.50**: ese peso sí se parte
++m Reparte y mira el residuo
+Son 23 galletas para 5 niños. ¿Qué número va en el **cociente** y cuál en el residuo?
+>sim tres reparte 23 5
 +o El cero invisible
 Mira **612 ÷ 6**. El 1 no alcanza para 6. Ese «no alcanza» se **escribe**: es un cero.
 >col 612/6
@@ -296,6 +302,9 @@ La campana de la capilla suena cada **4** minutos y la de la escuela cada **6**.
 ? ¿Y luego? | A los **24**, a los 36, a los 48…
 +p ¿Por qué la hora tiene 60 minutos y no 100?
 Porque a los sabios de **Babilonia**, hace cuatro mil años, les encantaba el 60. Se puede partir entre 2, 3, 4, 5, 6, 10, 12, 15, 20 y 30 **sin que sobre nada**. Por eso puedes decir «media hora», «un cuarto de hora» y «veinte minutos» y siempre da exacto. ¡El 100 no se deja partir entre 3!
++m Solo pisa múltiplos de 4
+Si la rana cae en un número, ese número es **múltiplo** de 4. ¿Cae en el 30?
+>sim tres rana salta 4 0 48
 +o No los confundas
 ! 6 es múltiplo de 18 | Al revés: 18 es múltiplo de 6. El 6 es **divisor**.
 ! El 1 no es divisor de nadie | El 1 es divisor de **todos**. Es el amigo universal.
@@ -355,6 +364,9 @@ En ese puntito rojo viven 1/2, 2/4, 4/8 y 50/100. Una sola casa, muchos nombres 
 ? 2/5 y 4/9 | **No**: arriba es por 2, pero 5 × 2 es 10, no 9.
 ? 5/10 y 7/14 | **Sí**: las dos son **la mitad**.
 ? 3/6 y 4/8 | **Sí**. También son la mitad.
++m Dos tercios con muchos nombres
+Corta más y más. Cambian los números, no el pastel.
+>sim tres pastel igual 2/3
 +o Sumar no es lo mismo
 ! 1/2 = 2/3, porque sumé 1 arriba y abajo | ¡No! Media pizza no es lo mismo que dos tercios. Solo se vale **multiplicar** o **dividir**.
 >fraccion c 1/2|2/3
@@ -375,6 +387,9 @@ El de abajo es el **apellido**: dice de qué tamaño son los pedazos. No se suma
 ~2 Cuando sale más de uno
 Mueve hasta tener **5/4**. ¿Cuántas pizzas necesitaste?
 >sim fracciones mas 5/4
++m Quitar rebanadas
+Restar fracciones es **quitar rebanadas** del mismo tamaño.
+>sim tres pastel resta 5/6 2/6
 +o La pizza que encogió
 ! 1/2 + 1/2 = 2/4 | Mira: 2/4 es **la mitad**. ¿Junté dos medias pizzas y me quedó media? Algo está mal. Es **2/2 = 1**.
 >fraccion c 1/2|1/2|2/2
@@ -425,6 +440,9 @@ Le dieron **200 pesos**. Dio **1/10** en la colecta, ahorró **1/4** y gastó lo
 ? ¿Cuánto ahorró? | 200 ÷ 4 = **50**.
 ? ¿Cuánto le quedó para gastar? | 200 − 70 = **130**.
 A dar la décima parte se le llama **diezmo**. Abraham ya lo hacía hace casi cuatro mil años.
++m Un cuarto de doce
+Para sacar 1/4 de 12, reparte 12 entre **4**. Lo que le toca a cada niño es la respuesta.
+>sim tres reparte 12 4
 +o ¿Primero divido o primero multiplico?
 ! 3/4 de 20: 20 ÷ 3 × 4 | Los volteó. El de **abajo** parte; el de **arriba** toma.
 ¿Y 20 × 3 ÷ 4? También sale: 60 ÷ 4 = 15. Pero dividir primero deja números más **chiquitos**.
@@ -459,6 +477,9 @@ En 2008, el jamaicano **Usain Bolt** corrió 100 metros en **9.69** segundos. Al
 ? 1.4, 1.35 y 1.09, de menor a mayor | Con dos cifras: 1.40, 1.35, 1.09. Queda **1.09, 1.35, 1.4**.
 ? ¿Cuál es mayor: 0.3 o 0.27? | **0.3**: es 0.30.
 ? ¿Qué número está entre 4.5 y 4.6? | Muchos: 4.51, 4.52, … 4.59. ¡Y más!
++m Décimos en barras, centésimos en cubitos
+Arma **0.47**. Luego agrega cubitos hasta completar un décimo más.
+>sim tres bloques decimal 0.47
 +o Lo que se lee mal
 ! 0.15 es mayor que 0.4, porque 15 es mayor que 4 | Es 0.15 contra 0.**40**. Gana 0.4.
 ! 2.07 = 2.7 | El cero guarda la casa de los **décimos**. 2.07 es apenas poquito más que 2.
@@ -483,6 +504,9 @@ Siempre revisa tu cambio. No es ser desconfiado: el cajero también se puede equ
 + Dar el cambio sin restar
 Cuesta 39.20 y pagan con 50. **Camina** hacia adelante, como los cajeros:
 >tabla 👣 De… a…|🪙 Doy||39.20 → 39.50|0.30, una de 20 y una de 10 centavos||39.50 → 40.00|0.50||40.00 → 50.00|10.00||**en total**|**10.80**
++m Compras con centavos
+El punto separa los **pesos** de los **centavos**. Paga lo justo.
+>sim tres tiendita centavos
 +o El punto chueco
 ! 7.5 + 2.35 = 3.10 | Alineó por la **derecha**, como si fueran enteros. Es 7.**50** + 2.35 = **9.85**.
 ! 4 + 0.6 = 0.10 | El 4 es un entero: 4.0 + 0.6 = **4.6**.
@@ -515,6 +539,9 @@ La torre de Pisa se inclina solo **cuatro** grados… ¡y parece que se cae!
 >tarjetas ↩️ **Un cuarto** de vuelta: 90°|🔄 **Media** vuelta: 180°|⤴️ **Tres cuartos**: 270°|⭕ La vuelta **completa**: 360°
 Cuando un patinador dice «hice un **360**», dio una vuelta entera en el aire.
 ? Volteaste a la derecha cuatro veces de 90°. ¿Hacia dónde miras? | ¡Hacia donde **empezaste**! 90 × 4 = 360.
++m Mide la abertura
+Lee los grados en el transportador. ¿A partir de cuántos grados deja de ser agudo?
+>sim tres cocodrilo
 +o Lados largos, mismo ángulo
 ! Este ángulo es más grande porque sus rayas son más largas | Las rayas pueden medir un metro. El ángulo solo cuenta la **abertura**.
 ! Leí 120 y se ve chiquito | El transportador tiene **dos** filas de números. Si es agudo, es **60**.
@@ -651,6 +678,9 @@ Mide 9 metros de largo y 4 de ancho.
 ? ¿Cuánta **malla** para cercarlo? | Es la orilla: 9 + 4 + 9 + 4 = **26 m**.
 ? ¿Cuánto **pasto** para cubrirlo? | Es la superficie: 9 × 4 = **36 m²**.
 ? Cada metro de malla cuesta 45 pesos | 26 × 45 = **1 170** pesos.
++m Mismo perímetro, distinta área
+Prueba un corral de 6 × 2 y otro de 4 × 4. Llevan la **misma cerca**. ¿Y el pasto?
+>sim tres corral 6x4
 +o ¿Metros o metros cuadrados?
 ! El cuarto mide 12 metros de área | El área se cubre con **cuadrados**: 12 **m²**.
 ! Un cuadrado de 6 × 6 y uno de 3 × 12 tienen el mismo perímetro porque su área es igual | Las dos áreas son 36. Pero los perímetros son **24** y **30**.
@@ -684,6 +714,9 @@ Por eso un garrafón de 20 litros pesa como **20 kilos**. ¡Pide ayuda para carg
 +p ¿Quién decidió cuánto mide un metro?
 Antes, cada pueblo medía con su **vara**, y las varas no eran iguales. ¡Imagínate los pleitos! En 1791, unos sabios franceses midieron la Tierra: del polo al ecuador, y lo partieron en **diez millones** de partes. A una la llamaron **metro**. Ahora es igual para todos.
 Dios pide en la Biblia **pesas y medidas justas**. Medir bien también es ser honrado.
++m La báscula del mercado
+Escribe el peso de dos maneras: en kilos con gramos y en puros gramos.
+>sim tres balanza pesas
 +o Más grande el número, no la cosa
 ! 900 gramos es más que 2 kilos, porque 900 es mayor que 2 | Primero la **misma** unidad: 900 g contra 2 000 g.
 ! Compré 500 litros de refresco | Eran 500 **mililitros**. ¡Con 500 litros llenas dos tinas de baño!
@@ -710,6 +743,9 @@ La Misa empieza a las **10:30** y dura una hora y cuarto. No sumes todo junto: b
 En los camiones, los hospitales y los aviones, después de las 12 siguen con **13**.
 >tabla 🕐 Dice…|💡 Son…||13∶00|1 de la tarde||15∶30|3 y media de la tarde||18∶45|cuarto para las 7 de la noche||22∶00|10 de la noche||00∶00|medianoche
 Truco: si pasa de 12, **réstale 12**.
++m ¿Cuánto falta?
+Pon el reloj a la hora de ahorita. ¿Cuántos minutos faltan para la siguiente hora?
+>sim tres reloj minutos
 +o Las horas no son decimales
 ! 1.30 horas = 1 hora y 30 minutos | 1.**5** horas es una hora y media. La hora se parte en **60**, no en 100.
 ! 2∶40 + 35 minutos = 2∶75 | No hay minuto 75. Junta 60 y haz una hora: **3∶15**.
@@ -739,6 +775,9 @@ La línea punteada es el **eje de simetría**. Cada cuadrito queda a la **misma 
 Cada doblez en que las dos mitades **coinciden** es un eje.
 >tabla 🔷 Figura|🪞 Ejes||triángulo equilátero|3||cuadrado|4||rectángulo|2||rombo|2||pentágono regular|5||círculo|¡no se acaban!
 >simetria 🦋 mariposa|m Mateo|🍁 hoja
++m Doblar, recortar y abrir
+Así trabajan los artesanos del papel picado: con **una mitad** hacen toda la figura.
+>sim tres papelpicado
 +o La trampa del rectángulo
 ! La diagonal del rectángulo es un eje, porque lo parte en dos iguales | Las mitades **son** iguales, pero al doblar **no se enciman**. ¡Pruébalo con una hoja!
 ! El romboide tiene dos ejes | No tiene **ninguno**. Parece que sí, pero dóblalo y verás.
@@ -775,6 +814,9 @@ Jala las barras. ¿Puedes hacer que ganen dos al mismo tiempo?
 >barras =Barras: comparar|Perros 9|Gatos 6|Peces 3
 >lineas =Líneas: algo que cambia con el tiempo|Lun 18|Mar 21|Mié 25|Jue 22|Vie 20
 >pastel =Pastel: partes de un todo|Agua 6|Jugo 3|Leche 3
++m Tu propia encuesta
+Junta diez votos y pide tres preguntas seguidas.
+>sim tres torres
 +o La gráfica tramposa
 Las dos muestran lo **mismo**: Tienda A vendió 98 y Tienda B vendió 95.
 >antes Tramposa: 📈 Empieza en **94**|😱 ¡Parece que A vende **cuatro** veces más! || Honesta: 📊 Empieza en **0**|😐 Casi empataron
@@ -813,6 +855,9 @@ En la bolsa hay **8** canicas: 7 rojas y 1 azul.
 Si tiras dos dados y sumas, ¿qué número sale más? No todos tienen las mismas maneras:
 >barras =Maneras de formar cada suma|2 1|3 2|4 3|5 4|6 5|7 6|8 5|9 4|10 3|11 2|12 1
 El **7** gana: 1+6, 2+5, 3+4, 4+3, 5+2, 6+1. El 12 solo sale con **seis y seis**.
++m ¿Cuál es la moda?
+La torre más alta es la **moda**: el resultado que más se repite. Lanza cincuenta veces.
+>sim tres dados 2
 +o La moneda no tiene memoria
 ! Ya cayó águila cinco veces: ahora **toca** sol | La moneda no se acuerda de nada. Sigue siendo **mitad y mitad**.
 ! Soplé el dado y salió seis: funciona | Fue casualidad. Hazlo cien veces y verás.

@@ -115,7 +115,7 @@ function t3escena(el,o,arg){el.classList.add("tres");const W=360,H=o.alto||330,V
   if(mov){g+=dg*f;a+=da*f;r+=dr*f;c=c.map((v,i)=>v+(mC[i]-v)*f);su=true;q._oc=0}if(!toc&&!d0&&o.gira!==0&&!simCalm()&&!window.T3Q){mG+=dt*(o.gira||7);g+=dt*(o.gira||7);su=true;mov=true;q._oc=0}
   if(o.mueve&&!(window.T3Q&&q._m)){if(o.mueve(q.t,dt,q)!==false)su=true;q._m=1}
   if(su){su=false;const t0=performance.now();pinta();const ms=performance.now()-t0;if(!window.T3Q){lento=lento*.9+((ms>26||dt>.045)?1:0)*.1;if(lento>.7&&q.k>1){q.k=Math.max(1,q.k-.5);lento=0}}}});
- q.tira=()=>{esc&&esc.traverse(m=>{if(m.geometry)m.geometry.dispose();if(m.material&&m.material.map)m.material.map.dispose()})};el._t3=q;
+ q.tira=()=>{esc&&esc.traverse(m=>{if(m.geometry)m.geometry.dispose();for(const z of[].concat(m.material||[]))if(z.map)z.map.dispose()})};el._t3=q;
  /* suelta la memoria de los dibujos que ya se cerraron */T3VI=T3VI.filter(x=>x.el.isConnected||(x.tira(),false));T3VI.push(q);
  return q}
 SIM.tres={s:a=>{const o=T3[String(a).split(" ")[0]];return o?(typeof o.s==="function"?o.s(a):o.s||o.n||""):""},go(el,arg){const[n,...r]=arg.split(" "),o=T3[n];if(!o)throw new Error("no existe el dibujo 3D "+n);t3escena(el,o,r.join(" "))}};

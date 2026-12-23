@@ -13,6 +13,9 @@ Una mañana, Jesús le dijo a Pedro dónde echar la red. Alguien los contó uno 
 >pv 153
 Una centena, cinco decenas y tres sueltos.
 =3
++m Placas de cien
+Cada placa verde trae **cien** cubitos. Pon y quita placas y lee el número.
+>sim tres bloques 230 c3
 +o Los tres rebeldes
 Casi todos siguen la regla: **tres**cientos, **cuatro**cientos… Pero hay tres que no.
 ! cincocientos | **quinientos** (500)
@@ -44,6 +47,9 @@ Imagina que el signo es la boca de un pez con mucha hambre. Siempre se come al *
 De un lado hay 15. Del otro hay 8. ¿Cuánto le pones para que quede derecha?
 >balanza 8 + 7=15
 Le faltaban **7**. Eso es resolver una igualdad.
++m ¿Iguales o distintos?
+Si los dos platos valen lo mismo, la balanza queda **derecha**: eso es una **igualdad**.
+>sim tres balanza signos
 :v ⚖️ igualdad = los dos lados valen lo mismo; ≠ desigualdad = no valen lo mismo; 🐟 mayor que = es más grande; 🐜 menor que = es más chico
 #2m18
 =1 >recta 0..1000/100|*300|*700
@@ -59,6 +65,9 @@ Es la misma recta, pero vista de cerca. Entre dos números siempre cabe algo má
 El 370 vive entre el 300 y el 400. ¿A cuál casa llega primero?
 >recta 300..400/10|370>400:+30|370>300:−70|*370
 Al **400**: solo le faltan 30. Al 300 hay 70.
++m Saltos de cien
+Entre un nenúfar y el otro hay **cien** números escondidos. ¿Dónde caería el 450?
+>sim tres rana salta 100 0 1000
 +h La recta en el pasillo
 >prueba 🧵 un hilo largo, 📎 clips, 📄 papelitos|Pon el 0 en una punta y el 1000 en la otra.|¿Dónde va el 500? Dobla el hilo a la mitad.|Ahora pon el 250 y el 750.|Pídele a alguien que cuelgue el 620.||El 500 queda justo en medio.||Doblar a la mitad es la manera más exacta de encontrar el centro.
 :v ➡️ recta numérica = línea donde cada número tiene su lugar; 🦘 intervalo = lo que vale cada salto; 🎯 ubicar = encontrar el lugar
@@ -77,6 +86,9 @@ Tapa el último cero y ahí está la respuesta.
 Con las cifras **2**, **5** y **8** puedes formar seis números.
 >flujo **258**: el más chico|**285**|**528**|**582**|**825**|**852**: el más grande
 Para el mayor, pon la cifra más grande en las **centenas**.
++m Cada bloque en su columna
+Azules, **unidades**. Rojos, **decenas**. Verdes, **centenas**. Llega a diez en una columna y mira el cambio.
+>sim tres bloques 345 c3
 +h El juego del cajón
 >prueba 🎲 un dado, 📝 papel|Cada quien dibuja tres cajones: C, D y U.|Tira el dado y escribe el número en el cajón que quieras. ¡Ya no lo puedes mover!|Tiren tres veces.|Gana quien forme el número más grande.||¿Dónde conviene poner un 6? ¿Y un 1?||El lugar importa más que la cifra: un 2 en las centenas vale más que un 9 en las unidades.
 :v 🏠 valor posicional = lo que vale una cifra según su lugar; 🔢 cifra = cada dígito; 🥇 orden = unidades, decenas, centenas
@@ -157,6 +169,9 @@ No todas las series saltan igual. Mira esta.
 + Una torre que crece
 >picto =Cubos que necesito|🟦 Escalera de 1 1|🟦 Escalera de 2 3|🟦 Escalera de 3 6|🟦 Escalera de 4 10
 ¿Cuántos cubos para una de 5 escalones? 10 + 5 = **15**.
++m De diez en diez, pasando el 300
+¿Qué cifra cambia en cada salto? ¿Y cuál se queda **quieta**?
+>sim tres rana salta 10 200 400
 +h Serie de aplausos
 >prueba 👏 tus manos, 🦶 tus pies|Piensa una regla secreta: «+3».|Aplaude: 2, 5, 8, 11…|Los demás descubren la regla.|El que acierte inventa la siguiente.||¡También puedes ir hacia atrás!||Buscar reglas escondidas es lo que hacen los matemáticos todo el día.
 :v 📜 regla = lo que cambia de un número al siguiente; ↗️ creciente = que sube; ↘️ decreciente = que baja; ✌️ par = el que se puede hacer en parejas sin que sobre
@@ -171,6 +186,9 @@ Casi todos se hacen pegando dos piezas.
 + Sube al elevador
 La planta baja no es el primer piso. El **primero** es el que está arriba de ella.
 >capas 4.º piso: cuarto|3.er piso: tercero|2.º piso: segundo|1.er piso: primero|Planta baja: la entrada
++m Ocho corredores
+Primero, segundo, tercero… ¿quién llegó en **sexto** lugar?
+>sim tres carrera 8
 +o Se cortan antes del nombre
 **Primero** y **tercero** pierden la **o** cuando van pegaditos a un nombre masculino.
 ! Gané el primero lugar. | Gané el **primer** lugar.
@@ -239,6 +257,9 @@ Si te sabes el doble, te sabes **tres** sumas.
 :v 🧠 cálculo mental = resolver sin escribir; 👯 doble = dos veces lo mismo; 🧩 descomponer = partir un número para trabajar más fácil
 #2m27
 =1 >recta 60..100/10|64>70:+6|70>100:+30|*64
++m Lo que falta, pesa
+Complementar es encontrar la parte que falta para que los dos lados sean **iguales**.
+>sim tres balanza falta 2
 +o La trampa del 46
 Pregúntale a un adulto: «¿Cuánto le falta al 64 para 100?». Muchos dicen 46.
 ! 64 + 46 = 100 | 64 + 46 = **110**. ¡Te pasaste diez!
@@ -285,6 +306,9 @@ La barra nueva es el **1** que «llevas».
 **47 + 36**. El 47 es casi 50, y el 36 es casi 40. El resultado andará cerca de **90**.
 >flujo 47 → casi 50|36 → casi 40|50 + 40 = 90|🎯 El verdadero: **83**
 Si te sale 713, ¡ya sabes que algo anduvo mal!
++m Diez cubitos se hacen barra
+Avanza paso a paso y mira de dónde sale el **1 que llevas**.
+>sim tres bloques suma 28 35
 +o Encuentra el error
 ! 47 + 36 = 713 | Escribió el 13 completo. Las unidades solo dejan el **3** y llevan el 1: **83**.
 ! 47 + 36 = 73 | Olvidó sumar la que llevaba. Es **83**.
@@ -309,6 +333,9 @@ Solo **4** pasitos.
 + ¿Cuándo uso cada truco?
 >sino =Salto hacia atrás/Cuento la distancia|82 − 5|60 − 20|75 − 11||82 − 78|100 − 97|51 − 49
 Si quito poquito, voy hacia atrás. Si los números están cerca, mido.
++m La rana suma
+El primer número es la salida. El segundo dice **cuántos saltos**.
+>sim tres rana suma 9 6
 +h La recta de gis
 >prueba 🖍️ gis, 👣 tus pies|Dibuja en el patio una recta del 0 al 20.|Párate en el 7.|Alguien grita: «¡Más 6!», «¡Menos 4!».|Salta y di dónde quedaste.||¿Y si pides «menos 10» desde el 5?||Sumar es caminar hacia la derecha; restar, hacia la izquierda.
 :v 🦘 salto = lo que avanzas o retrocedes; 📏 distancia = cuánto hay entre dos números; ⏪ retroceder = ir hacia atrás
@@ -338,6 +365,9 @@ Luis dice que 80 − 34 = 56. ¿Le creemos? **Suma** para comprobar.
 + Desarma una decena
 >antes 52 así: 📏 5 decenas|🟦 2 unidades || 52 también así: 📏 4 decenas|🟦 12 unidades
 Es el **mismo** número, acomodado de otra forma. Ahora sí puedes quitar 7.
++m Romper una barra
+A 2 no le puedes quitar 7. Entonces se **rompe** una decena en diez unidades. Míralo.
+>sim tres bloques resta 52 27
 +o El error número uno
 ! 52 − 17 = 45 | Hizo 7 − 2 porque era más cómodo. ¡No se vale voltear! Es **35**.
 ! 60 − 24 = 44 | Tampoco: a 0 no le quito 4. Pido prestado: **36**.
@@ -362,6 +392,9 @@ Para encontrar el número escondido, haz el camino **de regreso**.
 Tenía algunas canicas, perdí 20 y me quedaron 15. ¿Cuántas tenía?
 >barra ?|20 perdidas|15 me quedan
 Se juntan las dos partes: 20 + 15 = **35**.
++m El signo = es una balanza
+A la izquierda hay una cuenta y a la derecha otra. ¿Qué número las deja **iguales**?
+>sim tres balanza falta 2
 +h Adivino tu número
 >prueba 🎩 cara de mago, 🧒 un amigo|Dile: «Piensa un número y no me lo digas».|«Súmale 10.»|«Ahora réstale el número que pensaste.»|«¡Te quedó… **10**!»||Funciona siempre, con cualquier número.||Sumó su número y luego lo quitó. Solo quedó lo que **tú** le agregaste. ¿Y si le pides sumar 25?
 :v ❓ incógnita = el número escondido; ⚖️ igualdad = los dos lados valen lo mismo; 🔄 inversa = la que deshace: suma y resta
@@ -426,6 +459,9 @@ Las dos dan **56**. ¿Cuál prefieres escribir?
 Una caja de huevos es una multiplicación.
 >arreglo 3x4 🥚
 No tienes que contarlos uno por uno: 3 filas de 4.
++m Filas iguales de pan
+Tres filas de cuatro conchas: 4 + 4 + 4, o sea **3 × 4**.
+>sim tres charola 3x4
 +h Caza de arreglos
 >prueba 📓 una libreta|Busca en tu casa cosas acomodadas en filas y columnas.|Escribe la multiplicación de cada una.|Encuentra al menos cinco.||Los mosaicos, la tableta de chocolate, los cajones, las teclas…||La gente acomoda las cosas en arreglos porque así se cuentan de un vistazo.
 :v ✖️ multiplicar = sumar grupos iguales; 🔢 factores = los números que se multiplican; 🎯 producto = el resultado; ▦ arreglo = filas y columnas iguales
@@ -447,6 +483,9 @@ Así puedes construir toda la tabla **sin memorizarla de golpe**.
 Cada moneda vale **$5**.
 >prop Monedas 1|2|3|4|5//Pesos 5|10|15|20|?
 ¿Cinco monedas? Son **$25**.
++m Suma la misma fila
+Toca «Cuenta por filas»: cada fila **suma otra vez** el mismo número.
+>sim tres charola 4x5
 :v 🔁 suma iterada = sumar siempre el mismo número; 🦘 saltos iguales = avanzar siempre lo mismo; ✖️ por = el signo de multiplicar
 #2m7
 =1
@@ -465,6 +504,9 @@ El cero dice: «no hay unidades sueltas».
 + La del 5 es la mitad de la del 10
 >tabla × 10|× 5||10 × 4 = 40|5 × 4 = 20||10 × 6 = 60|5 × 6 = 30||10 × 8 = 80|5 × 8 = 40
 ¿Cuánto es 5 × 9? La mitad de 90: **45**.
++m La tabla del 5 en charola
+Agrega filas de cinco en cinco y di el total antes de verlo.
+>sim tres charola 6x5
 +h Pelota de tablas
 >prueba ⚽ una pelota, 🧒 un compañero|Escojan una tabla: la del 5.|Avienta la pelota y di: «¡5 por 6!».|El que la atrapa contesta y la regresa con otra pregunta.|Si se equivocan, empiezan de nuevo.||¿Cuántas seguidas lograron?||Moverte mientras repasas hace que las tablas se te peguen mejor.
 :v 👯 doble = dos veces; 🖐️ de cinco en cinco = la tabla del 5; 🔟 decuplicar = multiplicar por 10
@@ -486,6 +528,9 @@ Con este truco no necesitas memorizar: solo **doblar dos veces**.
 Dicen que san Patricio usó un **trébol** para explicar la Santísima Trinidad: tres hojas, un solo trébol.
 >prop Tréboles 1|2|3|4//Hojas 3|6|9|?
 Cuatro tréboles: **12** hojas.
++m Gírala y te sabes otra
+Si ya sabes 4 × 7, al girar la charola también sabes **7 × 4**.
+>sim tres charola 4x7
 +h Palmas y rodillas
 >prueba 👏 tus manos|Cuenta del 1 al 30 en voz alta.|En cada número de la tabla del 3, aplaude en vez de decirlo.|Ahora con la del 4: golpea tus rodillas.|¿En cuáles haces las dos cosas?||En el 12 y en el 24 aplaudes **y** golpeas.||Esos números están en las dos tablas a la vez.
 :v ☘️ triple = tres veces; 👯 cuádruple = cuatro veces, el doble del doble; 🔄 orden de los factores = no cambia el producto
@@ -566,6 +611,9 @@ No le des dos a tu mejor amigo. Lo que no alcanza para todos es el **sobrante**.
 Repartir entre **dos** es sacar la mitad.
 >repartir 14/2 🍓
 La mitad de 14 es **7**. Y si juntas las dos mitades, regresas al 14.
++m Galletas para cinco
+Cambia el número de niños. Con **más** niños, ¿a cada uno le toca más o menos?
+>sim tres reparte 15 5
 +h Mesa para cuatro
 >prueba 🍽️ cuatro platos, 🫘 veinte frijoles|Reparte los frijoles de uno en uno.|¿Cuántos tocó a cada plato?|Quita un plato y reparte otra vez.|¿Qué pasó?||Con cuatro platos: 5 y no sobra. Con tres: 6 y sobran 2.||Entre **menos** personas, más le toca a cada una.
 :v 🍪 repartir = dar partes iguales; ⚖️ justo = a cada quien lo que le toca; 🥄 sobrante = lo que no alcanzó para todos
@@ -586,6 +634,9 @@ Dividir también es quitar grupos hasta llegar al cero.
 + Casos especiales
 >tabla ✏️ División|💡 ¿Por qué?||8 ÷ 1 = 8|un solo niño se queda con todo||8 ÷ 8 = 1|ocho niños, uno a cada quien||0 ÷ 5 = 0|no hay nada que repartir
 ? ¿Y 8 ÷ 0? | ¡No se puede! ¿Cómo repartes 8 dulces entre **nadie**?
++m Hacer bolsas iguales
+Dividir también es **agrupar**: ¿cuántas bolsas de tres salen?
+>sim tres reparte bolsas 12 3
 :v ➗ dividir = repartir o agrupar en partes iguales; 🔝 dividendo = lo que reparto; 👥 divisor = entre cuántos; 🎯 cociente = cuánto toca
 #2m38
 =1
@@ -622,6 +673,9 @@ Por eso da igual comerte **media** torta que **dos cuartos** de torta.
 + ¿Se vale o no se vale?
 >sino =Sí son mitades/No|🍞 Dos pedazos del mismo tamaño|📄 Hoja doblada con las orillas juntas||🍕 Un pedazo grandote y uno chiquito|🍫 3 cuadritos para mí y 5 para ti
 Si las partes no son iguales, no es un medio, aunque sean **dos** pedazos.
++m Medio pastel, un cuarto de pastel
+Corta en 4 y toma dos rebanadas. ¿A qué se parece?
+>sim tres pastel 2,4
 +h Doblar para partir
 >prueba 📄 una hoja cuadrada|Dóblala a la mitad y ábrela: ¿cuántas partes?|Dóblala dos veces y ábrela.|Pinta una parte de amarillo.|¿Y si la doblas tres veces?||Dos, cuatro… ¡ocho partes!||Cada doblez **duplica** las partes, y cada parte queda de la mitad.
 :v 🍕 entero = la cosa completa; ½ medio = una de dos partes iguales; ¼ cuarto = una de cuatro partes iguales
@@ -642,6 +696,9 @@ Te comiste 3 rebanadas de 8. ¿Qué parte **queda**?
 + Disfraces de un medio
 >fraccion 1/2|2/4|4/8
 Se ven distintos, pero valen **lo mismo**.
++m Tercios y octavos de verdad
+Compara el tamaño de una rebanada cuando cortas en **3** y cuando cortas en **8**.
+>sim tres pastel 3,8
 :v ⬇️ denominador = en cuántas partes iguales se partió; ⬆️ numerador = cuántas partes tomo; ⅛ octavo = una de ocho; 🎭 equivalentes = fracciones que valen igual
 #2m40
 =1 >fraccion 1/2|1/3|1/4|1/8
@@ -658,6 +715,9 @@ Si el número de abajo es el mismo, gana quien tiene **más pedazos**.
 Todas llenan la barra completa. Todas valen **1**.
 +m Compara tú
 >sim fracciones mas
++m ¿Cuál rebanada es más grande?
+Uno está cortado en tres y el otro en cuatro. Mira el tamaño antes de contestar.
+>sim tres pastel compara 1/3 1/4
 :v 📏 entre 0 y 1 = donde viven las fracciones de un entero; 🎂 entero = 2/2, 3/3, 4/4… valen 1; ⚖️ comparar = ver cuál es mayor
 #2m14
 =1
@@ -678,6 +738,9 @@ Querer no es malo. Pero primero va lo **necesario**.
 Cuando recibas dinero, repártelo.
 >tarjetas 🛒 Gastar: lo que necesito|🐷 Ahorrar: para algo grande|💛 Compartir: para quien tiene menos
 Jesús alabó a una viuda que dio **dos moneditas**: era todo lo que tenía.
++m Paga lo justo
+Hay varias formas de juntar la misma cantidad. ¿Con cuántas monedas lo logras?
+>sim tres tiendita monedas
 :v 💵 billete = dinero de papel o plástico; 🪙 moneda = dinero de metal; 🔄 cambio = lo que te regresan; 🐷 ahorro = dinero que guardas
 #2m41
 =1
@@ -694,6 +757,9 @@ Los adultos lo hacen en la tienda. ¡Ahora tú también sabes!
 Dos monedas de 50 centavos hacen **un peso**.
 >formula 🪙 50¢ + 🪙 50¢ = 💰 $1
 Un precio de **$12.50** se lee «doce pesos con cincuenta centavos».
++m Billetes de juguete
+Arma el precio con billetes de 200, 100, 50 y 20.
+>sim tres tiendita billetes
 +h La tiendita
 >prueba 🥫 latas y cajas vacías, 🏷️ etiquetas, 💵 billetes de papel|Pon precios de $10 a $200.|Uno vende y otro compra con $500.|El vendedor cuenta el cambio en voz alta.|Cambien de papel.||¿Alguien se quedó sin dinero?||Jugar a la tiendita es la mejor clase de sumas y restas.
 :v 🏷️ precio = lo que cuesta algo; 💵 denominación = cuánto vale un billete; 🪙 centavo = la centésima parte de un peso
@@ -711,6 +777,9 @@ Cada kilo cuesta $22. Pagas con $50.
 + Cambio de más
 >escena mercado|m@30"Señora, me dio diez pesos de más."|ma@68"¡Qué honrado! Gracias."
 Ese dinero no era tuyo. Devolverlo vale mucho más que diez pesos.
++m ¿Cuánto te regresan?
+Pagas con un billete más grande que el precio. Cuenta **desde el precio** hasta el billete.
+>sim tres tiendita cambio
 :v 💵 pago = lo que entrego; 🏷️ precio = lo que cuesta; 🔄 cambio = pago − precio; 🧠 redondear = usar un número cómodo que esté cerca
 #2m43
 =1
@@ -802,6 +871,9 @@ Unas tijeras gigantes y unas chiquitas pueden abrirse **igual**. El ángulo mide
 + El reloj hace ángulos
 >reloj 1:00=agudo|3:00=recto|5:00=obtuso
 ¿Y a las 9:00? ¡También es **recto**!
++m La boca del cocodrilo
+Mientras más abre la boca, más grande es el **ángulo**.
+>sim tres cocodrilo
 +h Ángulos con los brazos
 >prueba 🙆 tus brazos|Pon los dos brazos al frente y ve abriendo uno hacia arriba.|Párate cuando formen una esquina: recto.|Ciérralos un poco: agudo.|Ábrelos más: obtuso.||Pon los brazos totalmente derechos: ¡eso se llama ángulo **llano**!||La esquina de una hoja te sirve para revisar si es recto de verdad.
 :v 📐 ángulo = abertura entre dos líneas que se juntan; ∟ recto = como la esquina de una hoja; 🤏 agudo = más cerrado; 🙆 obtuso = más abierto
@@ -835,6 +907,9 @@ Hay figuras que se pueden doblar bien de **varias** maneras.
 + Simetría por todos lados
 >simetria ⛪ iglesia|🦀 cangrejo|🍁 hoja
 Dios hizo muchísimas cosas simétricas. ¡Tú, por fuera, también!
++m La mitad escondida
+Imagina la otra mitad del doblez. Escoge la figura y abre el papel.
+>sim tres papelpicado
 +h La mancha mágica
 >prueba 🎨 pintura, 📄 una hoja|Dobla la hoja y ábrela.|Pon gotas de pintura **solo de un lado**.|Ciérrala, aprieta y ábrela.||Apareció una mariposa, un monstruo… ¡lo que tú veas!||La pintura se copió igualita del otro lado del doblez.
 :v 🦋 eje de simetría = la línea por donde se dobla; ▦ cuadrícula = hoja de cuadritos; 📍 coordenadas = los dos números que dicen dónde está un punto
@@ -853,6 +928,9 @@ Para ir de la casa a la iglesia: 2 cuadras al **este** hasta el parque, y 2 al *
 + Símbolos que hablan
 Un plano no lleva dibujos con detalle, sino **símbolos**.
 >pares ✝️=iglesia|🏥=hospital|🅿️=estacionamiento|🧭=dónde está el norte
++m Norte, sur, este y oeste
+El robot solo camina con los **puntos cardinales**. Fíjate en la brújula.
+>sim tres robot cardinal
 +h El tesoro escondido
 >prueba 🎁 un «tesoro», 📄 papel|Esconde el tesoro en tu casa.|Dibuja un plano visto desde arriba, con puertas y muebles.|Escribe pistas: «Desde la puerta, 4 pasos al norte».|¡Que lo busquen!||¿Lo encontraron? Entonces tu plano es bueno.||Para dibujar un plano hay que imaginarse **volando** sobre la casa.
 :v 🧭 brújula = aparato que señala el norte; 🗺️ plano = dibujo de un lugar visto desde arriba; ➡️ croquis = plano sencillo hecho a mano
@@ -863,6 +941,9 @@ Si no traes regla, usa tu cuerpo. ¡Más o menos!
 >tabla 🧍 Parte|📏 Mide como…||el ancho de tu meñique|1 centímetro||tu mano bien abierta|15 centímetros||tu pie|20 centímetros||un paso largo de papá|casi 1 metro
 Mídete de verdad y corrige los números.
 =2
++m Mide desde el cero
+Mira dónde está la **punta** y lee el número de la regla.
+>sim tres regla
 +o Empieza en el cero
 ! Puse el lápiz en el 1 y terminó en el 9: mide 9. | No: mide **8**. Los centímetros empiezan en el **0**.
 ! Empecé en la orilla de la regla de madera. | Fíjate: a veces el 0 está un poquito **más adentro**.
@@ -891,11 +972,17 @@ Antes de comparar, ponlos en la **misma** medida.
 Tienes un listón de 75 cm. ¿Cuánto falta para el metro?
 >barra 100 cm|75 cm|?
 Faltan **25 cm**.
++m La regla tramposa
+Esta vez las cosas **no empiezan en el cero**. ¿Cómo sabes cuánto miden?
+>sim tres regla trampa
 +h El metro de papel
 >prueba 📄 diez tiras de cartulina de 10 cm, 📎 cinta|Pinta cinco tiras de rojo y cinco de amarillo.|Pégalas en fila, una de cada color.|Mide la mesa, la cama y a tu perro.||¡Hiciste un metro! Cada tira es un decímetro.||Diez decímetros hacen un metro: igual que diez decenas hacen una centena.
 :v 📏 decímetro = 10 centímetros; 🔄 convertir = decir la misma medida con otra unidad; 📐 unidad de medida = metro, centímetro, kilo, litro…
 #2m12
 =1
++m Pesa la fruta
+Agrega pesas hasta que la balanza quede derecha. Luego **suma** las pesas.
+>sim tres balanza pesas
 +o Lo grande no siempre pesa más
 >pares ≠ 🎈 Un globo: grande y ligero=🪨 Una piedra: chica y pesada|🛏️ Una almohada=🔨 Un martillo
 Para saber el peso no basta con **mirar**. Hay que cargar… ¡o usar la báscula!
@@ -932,6 +1019,9 @@ Si dejas la llave abierta mientras te lavas los dientes, se van unos **12 litros
 Una sandía pesa lo mismo que dos piñas. Una piña pesa **3 kg**.
 >balanza 🍉=🍍🍍
 ¿Cuánto pesa la sandía? 3 + 3 = **6 kg**.
++m Un litro, cuatro vasos
+Echa vasos de 250 mililitros y mira cómo sube el agua hasta **un litro**.
+>sim tres jarra
 :v ⚖️ kilogramo = para pesar; 🥛 litro = para medir líquidos; ½ medio kilo = la mitad de un kilo; ♻️ desperdiciar = gastar sin aprovechar
 #2m13
 =1 >esquema reloj
@@ -946,6 +1036,9 @@ El reloj da **dos** vueltas al día.
 >reloj 7:00=me levanto|2:00=comemos|8:30=rezo y a dormir
 Dibuja los tuyos.
 =3
++m En punto y media
+Mueve las manecillas y lee la hora en voz alta.
+>sim tres reloj medias
 +h Los nudillos saben
 ¿Qué meses tienen 31 días? ¡Lo traes en la **mano**!
 >prueba ✊ tu puño cerrado|Empieza en el primer nudillo: enero.|El huequito: febrero.|Nudillo: marzo. Huequito: abril…|Al llegar a julio, vuelve a empezar en el primer nudillo con agosto.||Los nudillos tienen 31. Los huequitos, 30… o menos.||Julio y agosto caen los dos en nudillo: los dos tienen 31.
@@ -960,6 +1053,9 @@ Ese año se llama **bisiesto**. El próximo es **2028**.
 >prop Número del reloj 1|2|3|4|5|6//Minutos 5|10|15|20|25|?
 En el 6 van **30** minutos. ¡Es la tabla del 5 disfrazada!
 =2
++m Un cuarto de vuelta
+La aguja larga avanza de **cuarto en cuarto**: 12, 3, 6 y 9.
+>sim tres reloj cuartos
 +o La chiquita también camina
 >reloj 3:00|3:30|3:55
 ! A las 3:30 la corta apunta justo al 3. | No: ya va **a la mitad** entre el 3 y el 4.
@@ -1006,6 +1102,9 @@ Hoy es **18** de diciembre. ¿Cuánto falta para Navidad?
 Un **pictograma** usa un dibujo por cada cosa.
 >picto =Vasos de limonada que vendí|🥤 Lunes 3|🥤 Martes 5|🥤 Miércoles 2
 ¿Qué día hizo más calor, según tú?
++m Votos que hacen torres
+Junta los votos de tu familia. Luego contesta las preguntas mirando las torres.
+>sim tres torres
 +o Lee antes de contestar
 ! La barra del pájaro es la más chiquita: nadie lo escogió. | Sí lo escogieron **2** niños. Mira el número, no solo el tamaño.
 ! No sé de qué es la gráfica. | Lee el **título**. ¡Siempre es lo primero!
@@ -1046,6 +1145,9 @@ Mientras más tiras, más se **emparejan** águila y sol.
 Sin ver, ¿qué color es más probable? **Verde**. ¿Puede salir amarilla? ¡Claro! Solo que es menos probable.
 +m Saca y anota
 >sim azar bolsa
++m Lánzalo cien veces
+Con pocos tiros, un número parece «con suerte». ¿Y con **cien**?
+>sim tres dados 1
 +h ¿Qué suma sale más?
 >prueba 🎲 dos dados, 📋 papel|Tira los dos dados y suma.|Pon un palito junto al resultado: del 2 al 12.|Hazlo 40 veces.||El **7** suele ganar.||Hay seis maneras de hacer 7 (1+6, 2+5, 3+4…) y una sola de hacer 2 (1+1). ¡No es suerte: son más caminos!
 :v 🎲 azar = lo que no podemos controlar; ✅ seguro = pasa siempre; 🚫 imposible = no pasa nunca; ⚖️ probable = que puede pasar

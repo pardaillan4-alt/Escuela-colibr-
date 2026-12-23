@@ -148,6 +148,9 @@ El exponente **es** el número de ceros. ¡Regalado!
 ? ¿Qué es mayor: 2⁵ o 5²? | 2⁵ = **32** y 5² = 25. Gana 2⁵.
 ? El área de un salón cuadrado de 6 m por lado | 6² = **36 m²**.
 ? ¿Qué número al cuadrado da 81? | El **9**.
++m Un cuadrado de pan
+Seis filas de seis forman un **cuadrado**: 6 × 6 = 6². Arma el cuadrado de 5 y el de 8.
+>sim tres charola 6x6
 +o Los dos errores de siempre
 ! 4² = 8 | Eso es 4 × **2**. 4² es 4 × **4** = 16.
 ! 2³ = 6 | No es 2 × 3. Es 2 × 2 × 2 = **8**.
@@ -298,6 +301,9 @@ Las **propias** viven entre 0 y 1. Las **impropias**, del 1 para allá. ¡No tie
 ? 3 2/5 | 3 × 5 + 2 = 17: **17/5**.
 ? 12/6 | 12 ÷ 6 = 2: **dos enteros** exactos.
 ? ¿Cuántos medios hay en 4 1/2? | **9** medios.
++m De impropia a mixta
+Mueve la barra: cada vez que se completa un pastel, sube el **entero**.
+>sim tres pastel mixto 11/4
 +o El signo invisible
 ! 2 1/3 quiere decir 2 × 1/3 | Entre el entero y la fracción hay un **más** que no se ve: 2 **+** 1/3.
 ! 5/5 es impropia, entonces vale más que uno | Vale **exactamente** uno.
@@ -334,6 +340,9 @@ Multiplica en **equis**. Si da lo mismo, son hermanas.
 ? 25/100 | Entre 25: **1/4**.
 ? 14/21 | Entre 7: **2/3**.
 ? 13/20 | Ya está: **irreducible**. El 13 es primo.
++m Un tercio disfrazado
+1/3, 2/6, 3/9, 4/12: ¿cambió la cantidad?
+>sim tres pastel igual 1/3
 +o Tachar no es simplificar
 ! 16/64: tacho los seises y queda 1/4 | ¡Salió bien de **casualidad**! Prueba con 13/39: tachas los treses y queda 1/9. Falso: es 1/3. Se **divide**, no se tacha.
 +p ¿Para qué simplificar?
@@ -392,6 +401,9 @@ Los peregrinos caminan a la Basílica. En la mañana recorrieron 1/2 del camino;
 ? ¿Cuánto llevan? | 3/6 + 2/6 = **5/6**.
 ? ¿Cuánto falta? | 6/6 − 5/6 = **1/6**.
 ? Si el camino mide 60 km, ¿cuántos kilómetros faltan? | 60 ÷ 6 = **10 km**.
++m Octavos con octavos
+Junta las rebanadas y simplifica si se puede.
+>sim tres pastel suma 3/8 3/8
 +o El error más famoso del mundo
 ! 1/2 + 1/3 = 2/5 | Sumó arriba y abajo. ¡Pero 2/5 es **menos** que 1/2! ¿Le agregué algo y se hizo más chico? Imposible.
 Antes de escribir el resultado, compáralo con la **mitad** y con el **entero**.
@@ -460,6 +472,9 @@ Un milésimo de segundo es menos de lo que tarda en apagarse un foco. ¡Y con es
 ? 0.5, 0.45 y 0.405, de menor a mayor | 0.500, 0.450, 0.405. Queda **0.405, 0.45, 0.5**.
 ? ¿Cuál está entre 1.2 y 1.3: 1.02, 1.25 o 1.35? | **1.25**.
 ? ¿Cuántos números hay entre 2.41 y 2.42? | 2.411, 2.412… ¡**infinitos**! Siempre puedes agregar otra cifra.
++m Hasta los milésimos
+Ahora el **cubo grande** vale uno. La placa es un décimo; la barra, un centésimo; el cubito, un **milésimo**.
+>sim tres bloques decimal 1.246
 +o Ceros buenos y ceros de adorno
 >sino =Cero que importa/Cero de adorno|📍 0.**0**7: guarda la casa de los décimos|📍 3.**0**5|📍 1**0**.4||🎀 0.7**0** = 0.7|🎀 3.5**00** = 3.5|🎀 **0**4.2 = 4.2
 ! 2.10 es mayor que 2.9 | 2.**1**0 contra 2.**9**0. Gana **2.9**.
@@ -706,6 +721,9 @@ No está mal **querer**. Está mal gastar en lo de la derecha cuando falta lo de
 Hace más de quinientos años, el franciscano **Luca Pacioli** escribió un libro de matemáticas donde enseñó a llevar las cuentas en dos columnas: lo que **entra** y lo que **sale**. Los contadores del mundo entero todavía lo hacen así. Era tan buen amigo de Leonardo da Vinci que Leonardo le dibujó las figuras de otro libro.
 >tabla 📥 Entra|📤 Sale||200 domingo|45 cuaderno||80 vendí galletas|30 ingredientes||**280**|**75**
 ? ¿Cuánto queda? | 280 − 75 = **205** pesos.
++m Da bien el cambio
+Eres quien atiende la tienda. Cuenta desde el precio hasta el billete.
+>sim tres tiendita cambio
 +o Se me fue sin darme cuenta
 Un refresco de 20 pesos diarios parece nada.
 >flujo 🥤 20 al día|📅 100 a la semana (cinco días)|🗓️ 400 al mes|🎄 Casi **4 000** en un año escolar
@@ -737,6 +755,9 @@ Truco: **c**omplementario, de **c**orner, la esquina. **S**uplementario, de **s*
 + Trazar con el transportador
 >esquema transportador
 >flujo ✏️ Trazo un lado con **regla**|🎯 Pongo el centro en la **orilla** del lado|0️⃣ El lado pasa por el **cero**|📍 Marco un punto en los grados que quiero|📏 Uno el vértice con el punto
++m Grados exactos
+Pide un reto: 45, 60 o 120 grados.
+>sim tres cocodrilo
 +o Dos filas de números
 ! Quería 40° y me salió uno enorme | Leíste la **otra** fila: trazaste 140°. Pregúntate antes: ¿debe ser más abierto o más cerrado que una esquina?
 +e En la vida
@@ -843,6 +864,9 @@ Une estos puntos en orden: (1, 1), (5, 1), (5, 4), (3, 6), (1, 4) y regresa.
 ? ¿Qué salió? | Una **casa**.
 ? ¿Qué punto le pondrías a la puerta? | Por ejemplo, (3, 1).
 ? Mueve toda la casa 2 lugares a la derecha. ¿Dónde queda (1, 1)? | En **(3, 1)**. Solo cambia la x.
++m Parejas ordenadas
+(C, 4) no es lo mismo que (D, 3). Manda al robot y compruébalo.
+>sim tres robot coord
 +o Se voltean facilísimo
 ! (3, 5) y (5, 3) son el mismo punto | Prueba en el plano: están en lugares **distintos**. El orden importa, como en tu dirección: calle 3, número 5 no es calle 5, número 3.
 +e Escalas
@@ -876,6 +900,9 @@ Un **hexágono** son seis triángulos iguales. La altura de cada uno se llama **
 ? Un papalote en forma de rombo: diagonales de 80 y 50 cm. ¿Cuánto papel lleva? | 80 × 50 ÷ 2 = **2 000 cm²**.
 ? El frente triangular de un techo: base de 8 m, altura de 3 m | 8 × 3 ÷ 2 = **12 m²**.
 ? Un jardín en trapecio: bases de 10 y 6 m, altura de 5 | (10 + 6) × 5 ÷ 2 = **40 m²**.
++m El corral y sus fórmulas
+P = 2 × (largo + ancho). A = largo × ancho. Cambia las medidas y **revisa** las dos.
+>sim tres corral 7x5
 +o Los tres errores del área
 ! Área del romboide = base × lado inclinado | Es base × **altura**. El lado inclinado es más largo que la altura.
 ! Triángulo: 8 × 3 = 24 | Olvidó el **÷ 2**. Son 12.
@@ -1073,6 +1100,9 @@ Con 10 tiradas sale cualquier cosa. Con **mil**, cada número se acerca a 1 de c
 +c Las cartas de Pascal
 En 1654, un jugador le preguntó a **Blas Pascal** cómo repartir el dinero si una partida se interrumpe. Pascal le escribió a su amigo **Fermat**, que era abogado. En esas cartas nació la **teoría de la probabilidad**.
 Ese mismo año, en noviembre, Pascal tuvo una experiencia de Dios tan fuerte que la escribió y la llevó **cosida** en su saco hasta que murió.
++m ¿Por qué sale tanto el 7?
+Hay seis formas de sumar 7 y solo una de sumar 2. Lanza y mira crecer la **montaña**.
+>sim tres dados 2
 +o El dado no debe nada
 ! Llevo 20 tiradas sin un 6: ya casi sale | El dado **no recuerda**. En la 21 la probabilidad sigue siendo 1/6.
 ! Sale o no sale: entonces es 50 % | Eso solo vale si las dos cosas son **igual** de fáciles. Que hoy caiga un meteorito en tu casa «sale o no sale»… ¡y no es 50 %!

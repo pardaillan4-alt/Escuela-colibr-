@@ -651,3 +651,4 @@ h1 .eng,h2 .eng{background:none;box-shadow:none;padding:0;color:inherit}
 /* botones con palabras en inglés debajo de los dibujos en 3D */
 .sim-g.acv{display:flex!important;flex-wrap:wrap;justify-content:center;gap:7px}.sim-g.acv button{flex:0 1 auto;font-size:16px;padding:7px 13px;grid-column:auto!important}.siz button{font-size:14px!important;padding:7px 2px!important}
 .gd-act button .eng,.sim-g button .eng{pointer-events:none}.acb .eng,.acg button .eng{background:rgba(255,255,255,.9)}
+.sim-g.num button{font-size:20px!important;letter-spacing:.2px}.sim-g.num.cinco button{font-size:16px!important}

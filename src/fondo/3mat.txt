@@ -13,6 +13,9 @@ Mira qué distinto pesa cada cifra. El **2** es un cubo gigante; el **6**, unas 
 +p ¿Por qué paramos a los nueve?
 Porque solo tenemos **diez** cifras, del 0 al 9. Cuando juntas diez de algo, ya no caben en su casa. Se mudan a la siguiente, convertidos en **uno**.
 >flujo 🟦 10 unidades = 1 decena|🟥 10 decenas = 1 centena|🟩 10 centenas = 1 millar
++m Un cubo de mil
+Diez placas de cien, una encima de otra, forman **un cubo de mil**.
+>sim tres bloques 1234 c4
 +o El cero también habla
 ! Seis mil cuarenta se escribe **640**. | Se escribe **6 040**. Faltaba el cero que cuida la casa de las centenas.
 ! Seis mil cuarenta se escribe **600040**. | Eso es escribir «seis mil» y luego «cuarenta» pegados. ¡Solo son cuatro cifras!
@@ -36,6 +39,9 @@ El mismo **4**, cada vez una casa más a la izquierda:
 Cada paso a la izquierda lo hace **diez veces** más grande.
 +p ¿Para qué me sirve esto?
 Para que nadie te engañe. Un anuncio dice «$1 999». Tus ojos ven el **1**, y crees que cuesta «mil y algo». Pero mira completo: ¡son casi **dos mil**!
++m Cuatro columnas
+Toca **+100** hasta juntar diez placas y mira nacer un millar.
+>sim tres bloques 2345 c4
 +h Precios al revés
 >prueba 🧾 un ticket o un folleto del súper, ✏️ lápiz|Escoge cinco precios de tres o cuatro cifras.|Escribe cuánto vale **cada** cifra.|Cambia de lugar dos cifras. ¿Sube o baja?||¿Qué precio cambió más?||El que cambió en la cifra de la **izquierda**. Esa es la que manda.
 
@@ -131,6 +137,9 @@ De 2 000 a 3 000 hay **1 000**. Hay 10 pedazos. Cada rayita vale **100**.
 +e ¿Dónde queda más o menos?
 Coloca el **4 950** en una recta de 0 a 10 000. ¿Cerca de qué número?
 ? ¿Del 4 000, del 5 000 o del 9 000? | Cerquita del **5 000**, un poquito antes. ¡Casi en la mitad de la recta!
++m De mil en mil
+Cada salto vale **mil**. ¿Entre cuáles dos nenúfares iría el 6 700?
+>sim tres rana salta 1000 0 10000
 +o Ojo con el principio
 ! La recta empieza en 6 000 y va de 100 en 100. La primera rayita es **100**. | La primera rayita **después** del 6 000 es 6 100.
 +h La cuerda de tender
@@ -173,6 +182,9 @@ Porque muchas veces **no hace falta** lo exacto. «¿Cuánta gente fue a la fies
 >lineas =De 2 en 2|1.º 2|2.º 4|3.º 6|4.º 8|5.º 10
 >lineas =El doble cada vez|1.º 2|2.º 4|3.º 8|4.º 16|5.º 32
 La primera camina. La segunda **corre**.
++m ¿Cuál se perdió?
+Descubre de cuánto son los saltos y encuentra el número que falta.
+>sim tres rana salta 50 0 600
 +h Serie con frijoles
 >prueba 🫘 un puño de frijoles|Pon 1 frijol. Al lado, 3. Al lado, 5. Al lado, 7.|¿Cuántos siguen?|Júntalos poco a poco y cuenta: 1, luego 1 + 3, luego 1 + 3 + 5…||¡Salen 1, 4, 9, 16!||Al sumar los **impares** en orden siempre salen los cuadrados. Los griegos lo descubrieron con piedritas.
 
@@ -198,6 +210,9 @@ Mira la tabla del **3**: caminan en diagonal. Ahora la del **9**:
 Un farol prende cada **4** segundos y otro cada **6**. ¿Cuándo prenden juntos?
 >tabla 💡 Cada 4|💡 Cada 6||4, 8, **12**, 16, 20, **24**|6, **12**, 18, **24**
 A los **12** segundos, y luego a los 24. Son múltiplos de los dos.
++m Los múltiplos del 3
+La rana solo pisa los **múltiplos de 3**. Los demás números se los salta.
+>sim tres rana salta 3 0 36
 +h Juego del ¡pum!
 >prueba 👥 tres o más personas|Siéntense en círculo y cuenten: 1, 2…|Cuando toque un múltiplo de **3**, en vez del número digan «¡pum!».|El que se equivoque sale.|Prueben con los múltiplos de 4.||«1, 2, ¡pum!, 4, 5, ¡pum!…»||Al rato ya no piensas en la tabla: la **sientes**, como un ritmo.
 :v 👯 par = que se puede partir en parejas; ☝️ impar = al que siempre le sobra uno; ✖️ múltiplo = resultado de la tabla de un número; 🤝 común = que es de los dos
@@ -260,6 +275,9 @@ Mucha gente adulta dice «el cincuenta aniversario». ¡Tú ya sabes decirlo **b
 + Trucos de cajero
 El cerebro ama los números redondos. **Redondea** y luego arregla.
 >tabla 🧠 Cuenta|💡 Piensa||399 + 256|400 + 256 = 656, quito 1: **655**||1 000 − 398|1 000 − 400 = 600, regreso 2: **602**||250 + 750|dos y medio + siete y medio: **1 000**||4 500 + 1 500|4 500 + 500 + 1 000: **6 000**
++m Llevar dos veces
+Se juntan diez unidades y se hace una barra. Se juntan diez barras y se hace una **placa**.
+>sim tres bloques suma 167 158
 +o ¿Dónde está el error?
 ! 3 456 + 289 = **6 346**, porque acomodé el 2 bajo el 3. | Se acomodan desde la **derecha**: unidades bajo unidades. Da **3 745**.
 ! 502 − 137 = **435**, porque a 7 le quité 2. | Siempre se resta lo de abajo a lo de **arriba**. Da **365**.
@@ -305,6 +323,9 @@ Quité uno antes, lo regresé después. ¡El mismo resultado!
 ¿Cuánto falta de 865 a 2 000? No restes: **avanza**.
 >recta 800..2000/100|865>900:+35|900>1000:+100|1000>2000:+1000
 35 + 100 + 1 000 = **1 135**. Así dan el cambio en las tiendas.
++m ¿Y si hay un cero?
+En 203 no hay decenas. Hay que romper **una centena** primero y luego una decena.
+>sim tres bloques resta 203 58
 +o Los ceros no se saltan
 ! 400 − 156 = **356**: como no hay unidades, pongo el 6. | De 0 no puedo quitar 6. Pido, y queda **244**.
 ? ¿Cómo compruebas 244? | 244 + 156 = 400 ✓
@@ -408,6 +429,9 @@ Truco: **5, 6, 7, 8** → 56 = 7 × 8. ¡En orden!
 + Parte el arreglo
 >areas 7x6=5+1
 7 × 5 = 35 y 7 × 1 = 7. Juntos: **42**.
++m Parte la charola
+¿Se te olvida 6 × 7? Pártela: cinco filas de 7, que son 35, y **una más**.
+>sim tres charola 6x7 parte
 +h Escalera al cielo
 >prueba 📄 papelitos, 📍 cinta, 🪜 una escalera de tu casa|Pega en cada escalón una multiplicación del 6 o del 7.|Para subir, tienes que **decir** el resultado.|Si fallas, regresas uno.|Cámbialas cada tercer día.||En dos semanas subirás corriendo.||Repetir poquito, **todos** los días, funciona mejor que estudiar dos horas el domingo.
 :v ✖️ factor = cada número que se multiplica; 🎯 producto = resultado de multiplicar; 2️⃣ duplicar = hacer el doble; 📅 semana = siete días
@@ -432,6 +456,9 @@ Porque sumar 9 es sumar **10 y quitar 1**. Cada vez, la decena sube uno y la uni
 ? ¿Y 135? | 1 + 3 + 5 = 9. ¡Sí! Es 9 × 15.
 + Todas las difíciles en una sola carta
 >tabla 😰 Las que más se olvidan|💡 Piensa||8 × 7 = 56|5, 6, 7, 8||8 × 8 = 64|«ocho por ocho, sesenta y cuatro, me quito el zapato»||9 × 6 = 54|5 + 4 = 9||9 × 8 = 72|7 + 2 = 9
++m Las difíciles, en dos partes
+Ocho filas de nueve son cinco filas de nueve y **tres** filas de nueve.
+>sim tres charola 8x9 parte
 +h Memorama de tablas
 >prueba 📄 24 tarjetas, ✏️ plumón|En doce escribe multiplicaciones del 8 y del 9.|En doce, los resultados.|Voltéalas y busquen parejas.|Al ganar un par, di la operación **al revés**: 56 ÷ 8 = 7.||¿Cuántas parejas sin equivocarte?||Decirla al revés te prepara para **dividir**. ¡Dos pájaros de un tiro!
 
@@ -454,6 +481,9 @@ Si hay tres números, junta primero los que den algo **fácil**.
 ? 25 × 3 × 4 | 25 × 4 = 100. 100 × 3 = **300**.
 +p ¿Y en la división también se puede voltear?
 **No.** 12 ÷ 3 = 4: doce galletas entre tres. Pero 3 ÷ 12: ¡tres galletas entre doce! No es igual. Tampoco en la resta. Solo se voltean la **suma** y la **multiplicación**.
++m El orden no importa
+Gira la charola. Cambiaron las filas y las columnas, pero **no el total**.
+>sim tres charola 4x6
 +o Partir bien
 ! 6 × 14 = 6 × 10 + **4** = 64 | El 6 multiplica a **los dos** pedazos: 60 + 24 = **84**.
 +h Tapete de cuadritos
@@ -510,6 +540,9 @@ Seis bolsas con 7 dulces **sueltos** son 42. Con 40 armo cuatro decenas. Quedan 
 + Prueba con el número redondo
 >tabla 🎯 Exacto|🔵 Estimado|👀 ¿Suena bien?||47 × 6 = 282|50 × 6 = 300|sí, cerquita||36 × 8 = 288|40 × 8 = 320|sí||63 × 4 = 2 412|60 × 4 = 240|¡**no**! Era 252
 La última se equivocó escribiendo el **12** completo, sin llevar.
++m Transformar para no sufrir
+Partir el 7 en 5 y 2 vuelve fácil la cuenta.
+>sim tres charola 7x8 parte
 +h La multiplicación de los frijoles
 >prueba 🫘 frijoles, 🥤 vasitos, 📄 papel|Haz 3 montones de **14**: un vasito con diez y cuatro sueltos.|Junta los sueltos: ¡son 12!|Cambia diez sueltos por **otro** vasito.|¿Cuántos vasitos? ¿Cuántos sueltos?||4 vasitos y 2 sueltos: **42**.||Lo que hiciste con las manos es **exactamente** lo que haces al «llevar 1».
 
@@ -548,6 +581,9 @@ Un salón tiene 8 filas de 6 bancas. **Cinco** están rotas. ¿Cuántas sirven?
 >flujo ✖️ 8 × 6 = 48 bancas en total|➖ 48 − 5 = 43|✅ Sirven **43**
 +p ¿Y si el problema trae números de más?
 «Doña Lupe, de **62** años, vende 7 paquetes de 24 estampas». ¿Para qué sirve el 62? ¡Para nada! Táchalo. En la vida real siempre hay datos que **sobran**.
++m Arreglos en filas y columnas
+Un arreglo se cuenta multiplicando. Arma uno de 40 conchas. ¿De cuántas formas se puede?
+>sim tres charola 5x8
 +h Tienda de combinaciones
 >prueba 👕 tres playeras, 👖 dos pantalones, 📷 un celular prestado|Predice: ¿cuántos conjuntos distintos salen?|Ármalos sobre la cama y tómales foto.|Ahora agrega **dos** gorras. ¿Cuántos serían?||3 × 2 = 6. Con gorras, 6 × 2 = **12**.||Con poquitas cosas salen muchísimas combinaciones. ¡Por eso no necesitas tanta ropa!
 
@@ -565,6 +601,9 @@ En las dos la respuesta es **4**. ¡Pero no son 4 de lo mismo!
 + Lo que sobra también cuenta
 >repartir 14/4 🍬
 ? Si sobran 2 dulces para 4 niños, ¿se podrían repartir? | Enteros no. Pero partidos a la **mitad**… ¡medio para cada uno!
++m Repartir en serio
+Pon 20 galletas para 4 niños. Después cambia los niños sin cambiar las galletas.
+>sim tres reparte 20 4
 +o El que sobra no puede ser más grande
 ! 17 ÷ 5 = 2 y sobran **7** | Con 7 todavía puedo dar uno más a cada uno. Es **3** y sobran **2**.
 +p ¿Por qué no se puede dividir entre cero?
@@ -607,6 +646,9 @@ Divide los números seguidos entre **4**. ¡Mira los residuos!
 Dan vueltas: 0, 1, 2, 3, 0, 1… Nunca llegan al 4. ¿Por qué? Porque con 4 ya armarías **otro** grupo.
 +p ¿Qué me dice un residuo de cero?
 Que quedó **exacto**. Y entonces el número es múltiplo: 12 es múltiplo de 4.
++m Las que sobran
+Catorce galletas para cuatro niños. ¿Alcanza para todos lo mismo? Mira el **residuo**.
+>sim tres reparte 14 4
 +h ¿Qué día será?
 >prueba 📅 un calendario, ✏️ lápiz|Hoy es martes, por ejemplo.|¿Qué día será en **30** días?|Divide 30 ÷ 7: son 4 semanas y sobran 2.|Avanza solo esos **2** días: jueves.|Compruébalo en el calendario.||¿Y en 100 días?||100 ÷ 7 = 14 y sobran 2. ¡También será **jueves**! Las semanas completas no cambian el día.
 
@@ -647,6 +689,9 @@ Mucha gente contesta «7 coches y sobran 2 personas». ¿Y esas dos se van **cor
 ? Hay que leer un libro de 65 páginas en una semana. | 65 ÷ 7 = 9, sobran 2. Nueve al día… y dos días leo **10**.
 +p ¿Cómo sé si divido o multiplico?
 >sino =Divido: sé el total/Multiplico: busco el total|🍪 Hay 48 galletas en 6 bolsas. ¿Cuántas en cada una?||🍪 Hay 6 bolsas de 8 galletas. ¿Cuántas en total?
++m ¿Cuántas bolsas necesito?
+Van cuatro galletas en cada bolsa. Si sobran, ¿qué harías con ellas?
+>sim tres reparte bolsas 18 4
 +h Organiza el paseo
 >prueba 👨‍👩‍👧 imagina que van 29 personas, 📄 papel|Van en coches de **5**. ¿Cuántos coches?|Llevan sándwiches en paquetes de **8**. ¿Cuántos paquetes para que alcance uno por persona?|Hay 3 equipos. ¿Cuántos en cada uno?||6 coches, 4 paquetes, y dos equipos de 10 y uno de 9.||En los tres sobraba… y en los tres hiciste algo **distinto** con lo que sobró.
 #3m8
@@ -662,6 +707,9 @@ Parece al revés: el 8 es más grande que el 2… ¡pero un octavo es más **chi
 +e Pedazos del mismo tamaño
 >fraccion 2/8|3/8|5/8
 Dos octavos más tres octavos son **cinco** octavos. Igual que dos manzanas más tres manzanas. El nombre del pedazo no cambia.
++m Sirve la fracción
+El número de **abajo** dice en cuántas partes cortas. El de **arriba**, cuántas tomas.
+>sim tres pastel 2,3,4,5,6,8
 +o El de abajo no se suma
 ! 2/8 + 3/8 = **5/16** | ¿Dieciseisavos? ¡Pero si nadie partió los pedazos otra vez! Es **5/8**.
 +m Hazlo con tus dedos
@@ -713,6 +761,9 @@ Entre todas las hermanas hay una con los números más **chiquitos**. Para encon
 ! 1/2 = (1 + 1)/(2 + 1) = 2/3 | ¡Medio pastel **no** es lo mismo que dos tercios! Solo se vale **multiplicar** o **dividir** los dos por el mismo número.
 +m Compruébalo
 >sim fracciones mas 2/4
++m Cortar más no es comer más
+Corta otra vez cada parte. Los números crecen, pero el pedazo es **el mismo**.
+>sim tres pastel igual 1/2
 +h Recetas para el doble
 >prueba 🥣 una taza medidora, 🍚 arroz o agua|Llena **1/2** taza y vacíala en un plato.|Llena dos veces **1/4** de taza y vacíala en otro.|Compara los montones.||¡Son iguales!||En la cocina, si no encuentras la taza de un medio, usas **dos** veces la de un cuarto. ¡Las abuelas saben fracciones equivalentes!
 
@@ -731,6 +782,9 @@ Pregunta: ¿es más o es menos que **la mitad**?
 + Para comparar las difíciles: hazlas parientes
 ¿Qué es más: **1/2** o **3/8**?
 >flujo Convierto 1/2 en octavos|1/2 = 4/8|4/8 > 3/8|✅ Gana 1/2
++m Dos pasteles frente a frente
+Tapa los números y decide solo **con los ojos**. Luego compáralas.
+>sim tres pastel compara 2/3 3/4
 +o El número grande engaña
 ! 1/8 es más que 1/4, porque 8 es más que 4. | ¿Prefieres un pastel para 8 personas o para **4**? A menos gente, más te toca.
 +c La hamburguesa que nadie quiso
@@ -744,6 +798,9 @@ Hace años, un restaurante de Estados Unidos vendió una hamburguesa de **un ter
 Tienen su lugar en la recta, **entre** los enteros.
 >rectal 0|1/4|*2/4|3/4|1
 ? ¿En cuántos **saltos** llego de 0 a 1? | En cuatro. Por eso cada salto es un **cuarto**.
++m La rana en los cuartos
+Entre el 0 y el 1 hay lugar para más números. Cada salto es de **un cuarto**.
+>sim tres rana frac 4
 +o Cuenta espacios, no rayitas
 ! De 0 a 1 hay cinco rayitas, entonces son **quintos**. | Cuenta los **espacios**: son cuatro. Son cuartos.
 =2
@@ -776,6 +833,9 @@ Porque es el **apellido** del pedazo. 2 _manzanas_ + 3 _manzanas_ = 5 _manzanas_
 ? 1 − 2/5 | 5/5 − 2/5 = **3/5**.
 +p ¿Y si los de abajo son distintos?
 1/2 + 1/4… no puedes sumar perros con gatos. Primero **conviértelos** en lo mismo: 1/2 = 2/4. Entonces 2/4 + 1/4 = **3/4**. Lo verás a fondo en cuarto grado, ¡pero ya le entendiste!
++m Rebanadas del mismo tamaño
+Se suman las rebanadas; el tamaño, que es el número de abajo, **no cambia**.
+>sim tres pastel suma 2/6 3/6
 +h Jarra de colores
 >prueba 🫙 un frasco recto, 📏 regla, 💧 agua con colorante, 🖊️ plumón|Marca el frasco en **8** partes iguales.|Llena hasta 3/8.|Agrega 2/8 más.|Lee dónde quedó.|Ahora quita 4/8.||3/8 + 2/8 = 5/8. Y 5/8 − 4/8 = **1/8**.||El agua sube y baja, pero las **rayitas** del frasco nunca se mueven. Ese es el denominador.
 
@@ -794,6 +854,9 @@ El **mixto** se entiende mejor. La **fracción** sirve mejor para hacer cuentas.
 ? 2 2/5 | 10 + 2 = **12/5**.
 + Los mixtos de todos los días
 >tarjetas 🥛 1 1/2 litros de leche|⏰ 2 1/4 horas de camino|🌮 3 1/2 kilos de masa|👟 Número 21 1/2 de zapato|👶 «Mi hermano tiene 4 años y medio»
++m Pasteles enteros y un pedazo
+Junta cuartos hasta completar un pastel… y sigue. Así nace un **número mixto**.
+>sim tres pastel mixto 7/4
 +o No pegues los números
 ! 2 1/4 = **21/4** | ¡El espacio importa! Dos enteros y un cuarto son **9/4**. Veintiún cuartos son más de cinco pizzas.
 +h Pasteles de plastilina
@@ -816,6 +879,9 @@ Cada niño come **3/4** de una jícama. Son **5** niños. ¿Cuántas jícamas co
 ¡Otra vez apareció lo del coche que sobra!
 +p ¿Cuándo una fracción es un número entero?
 Cuando el de arriba está en la **tabla** del de abajo: 12/4 = 3, 18/6 = 3, 10/10 = 1.
++m Más que un entero
+Con tercios, ¿cuántas rebanadas completan dos pasteles?
+>sim tres pastel mixto 8/3
 +h Doblones de papel
 >prueba 📄 cinco círculos de papel, ✂️ tijeras, 🎲 dos dados|Parte los círculos en **cuartos** y júntalos en un montón.|Tira los dos dados y suma: 7, por ejemplo.|Toma 7 cuartos y arma círculos.|Dilo de las dos formas: 7/4 y 1 3/4.||¿Con qué número salen justo dos círculos?||Con el **8**: 8/4 = 2. ¡Y con el 12, tres!
 
@@ -831,6 +897,9 @@ Igual que las decenas: cuando juntas 100, se **mudan** al otro lado del punto.
 >formula 80 ¢ + 40 ¢ = 120 ¢
 >formula 120 ¢ = $1.20
 ? $3.80 + $2.40 | Centavos: 80 + 40 = 120, o sea un peso con 20. Pesos: 3 + 2 + **1** = 6. Da **$6.20**.
++m Con centavos
+Dos monedas de 50 centavos hacen **un peso**. Paga lo justo.
+>sim tres tiendita centavos
 +o El .5 y el .50
 ! $3.5 son tres pesos con **5** centavos. | Son tres pesos con **50** centavos. Tres con cinco es $3.05.
 +e En la tienda
@@ -855,6 +924,9 @@ Hay 25 cuadritos de 100: **0.25**. ¡Y mira bien: es exactamente un **cuarto** d
 + Las casas después del punto
 >pv 3.47
 El 4 vale cuatro **décimos** y el 7, siete **centésimos**. Hacia la derecha, cada casa es diez veces más **chica**.
++m La placa vale uno
+Ahora la placa es **un entero**. La barra es un **décimo** y el cubito, un **centésimo**.
+>sim tres bloques decimal 1.35
 +o Más cifras no es más grande
 ! 0.8 es menos que 0.35, porque 35 es más que 8. | 0.8 son 80 cuadritos de cien. 0.35 son 35. ¡Gana **0.8**!
 ! 7/100 = **0.7** | 0.7 son siete **décimos**. Siete centésimos es **0.07**: el cero cuida la casa de los décimos.
@@ -935,6 +1007,9 @@ Párate en medio de una carretera recta (¡en una foto!). Las orillas **parecen*
 + La boca del cocodrilo
 Un ángulo no mide lo largo de las líneas. Mide qué tan **abierta** está la boca.
 >angulo 30=agudo|90=recto|120=obtuso|180=llano
++m Agudo, recto, obtuso y llano
+Abre la boca del cocodrilo y ponle nombre a cada ángulo.
+>sim tres cocodrilo
 +o El tamaño engaña
 ! Este ángulo es más grande porque sus lados son más **largos**. | Un cocodrilito con la boca muy abierta le gana a un cocodrilote con la boca cerrada. Solo importa la **abertura**.
 +m Abre y cierra
@@ -1044,6 +1119,9 @@ Si al **doblar** por la línea las dos mitades coinciden, es un eje de simetría
 >tabla 🔷 Figura|🪞 Ejes||triángulo escaleno|0||triángulo isósceles|1||rectángulo|2||triángulo equilátero|3||cuadrado|4||hexágono regular|6||círculo|infinitos
 ¿Viste el patrón? En los polígonos **regulares**, tantos ejes como lados.
 =2
++m El eje de simetría
+El doblez es el **eje**. ¿Qué figura sale del otro lado?
+>sim tres papelpicado
 +o La diagonal del rectángulo
 ! La diagonal es un eje de simetría del rectángulo. | Dobla una hoja por la diagonal: ¡**no** coinciden las puntas! Solo funciona en el cuadrado.
 +e Letras en el espejo
@@ -1119,6 +1197,9 @@ Los kilómetros no alcanzan. Los astrónomos usan **la distancia de la Tierra al
 Siempre se dice primero la **columna** (letra) y después la **fila** (número). Camina y luego sube.
 >plano 1,1=🏠|3,2=⛪|5,4=🌳|2,5=🏫
 ? ¿En qué lugar está la iglesia? | Avanza 3 y sube 2: **C2**, si las columnas se llaman A, B, C.
++m Letra y número
+Manda al robot a la casilla que te piden. Primero la **letra**, luego el **número**.
+>sim tres robot coord
 +o No es lo mismo B5 que E2
 ! «Es (5, 2)», pero lo busco subiendo 5 y avanzando 2. | Primero **avanza**, luego sube. Como un avión: corre por la pista y después despega.
 =2
@@ -1174,6 +1255,9 @@ Con **20** metros de cerca puedes hacer varios jardines. ¡Mira qué distinto ca
 ? Comprar alfombra | **Área**: cubre todo.
 ? Darle dos vueltas corriendo al parque | **Perímetro**, dos veces.
 ? Pintar una pared | **Área**.
++m La cerca y el pasto
+La cerca mide el **perímetro**. El pasto, el **área**. Cambia el corral y compara.
+>sim tres corral 5x3
 +h Mide tu cama
 >prueba 📏 cinta métrica, 📄 hojas de papel|Mide el largo y el ancho de tu cama.|Calcula el **perímetro**: ¿cuánto listón para la orilla?|Cúbrela con hojas de papel sin encimar.|¿Cuántas cupieron?||Eso es el **área**… medida en hojas.||Se puede medir área con lo que sea que **cubra**: hojas, mosaicos, tortillas. Los centímetros cuadrados solo son los más cómodos.
 :v 🐜 perímetro = lo que mide la orilla; 🟩 área = lo que mide la superficie; ⬛ centímetro cuadrado = cuadrito de un centímetro por lado; 🌱 superficie = la parte de arriba, lo que se cubre
@@ -1194,6 +1278,9 @@ Entre el 7 y el 8 hay **diez** espacitos. Si la punta llega a la tercera rayita 
 ? 4 m en centímetros | 4 × 100 = **400** cm.
 ? 6 cm y 5 mm en milímetros | 60 + 5 = **65** mm.
 ? 3 500 m en kilómetros | **3 km y 500 m**: tres y medio.
++m Centímetros y rayitas
+Cada centímetro trae **diez milímetros**. Lee primero el número y luego cuenta las rayitas.
+>sim tres regla mm
 +o ¿Qué unidad falta?
 ! La carretera mide 80 **metros**. | ¡Eso es media cuadra! 80 **kilómetros**.
 ! Mi lápiz mide 18 **metros**. | 18 **centímetros**. Con 18 metros escribirías desde la azotea.
@@ -1243,6 +1330,9 @@ Un rectángulo de 10 × 6 al que le **quitas** una esquina cuadrada… ¿tiene m
 El área bajó. El perímetro **no**. ¡Compruébalo con papel cuadriculado!
 +p ¿Quién lo usa?
 El que pone la cerca, el que cose un mantel, el que hace un marco, el que corre en la pista. Y tú, cuando le pones una tira de colores al periódico mural.
++m El perro da la vuelta
+Cuenta los metros que camina el perro por la orilla.
+>sim tres corral 6x2
 +h El hilo que mide todo
 >prueba 🧵 hilo, 📏 regla, 🍃 una hoja de árbol, 🖐️ tu mano|Rodea con hilo la orilla de la **hoja**.|Estíralo y mídelo.|Haz lo mismo con la silueta de tu mano.||¿Cuál tiene más perímetro?||Con regla no se pueden medir curvas. Con **hilo**, sí. Tu mano, aunque es chica, tiene muchísima orilla por los dedos.
 
@@ -1266,6 +1356,9 @@ Una hoja de árbol tiene orilla chueca. Haz esto:
 >flujo 🍃 Dibújala en papel cuadriculado|✅ Cuenta los completos: 14|🧩 Junta los pedazos: dos medios hacen uno|📋 De los cortados salen como 5|≈ Mide unos **19** cuadritos
 +p ¿Por qué se dice «al cuadrado»?
 Porque 5² es el área de un **cuadrado** de 5 por lado: 25. Los números y los dibujos son la misma cosa vista desde dos ventanas.
++m Cuadro por cuadro
+Primero cuéntalos. Después multiplica **filas por columnas**: ¿da lo mismo?
+>sim tres corral 4x4
 +h ¿Cuántas losetas?
 >prueba 📏 cinta métrica, 🟫 un piso con losetas, 📄 papel|Cuenta las losetas de un lado y del otro.|Multiplica para saber cuántas hay.|Mide una loseta. ¿Cuánto mide el cuarto?|Si cada caja trae 12, ¿cuántas cajas se necesitaron?||¡No olvides la caja que se queda a medias!||Acabas de hacer el **presupuesto** de un albañil.
 
@@ -1349,6 +1442,9 @@ _Kilo_ quiere decir **mil**. _Mili_, **una de mil partes**. ¡El único que no o
 ? Un jarabe trae 120 ml. El doctor recetó 5 ml tres veces al día. ¿Para cuántos días alcanza? | 15 ml al día. 120 ÷ 15 = **8** días.
 ? Una llave gotea 1 litro cada hora. ¿Cuánto en un día? | **24** litros. ¡Ciérrala bien!
 ? Hay 3 botellas de 600 ml. ¿Son más de 1 litro y medio? | 1 800 ml. **Sí**: más de 1 500.
++m Mililitros que suben
+Llena la jarra de 250 en 250. ¿Cuánto falta para el litro?
+>sim tres jarra
 +o El vaso alto engaña
 ! El vaso alto y flaquito tiene **más** agua. | Pasa el agua del vaso ancho al alto. ¡Es **la misma**! Tus ojos se fijan en la altura y se olvidan del ancho.
 +p ¿Y las medicinas?
@@ -1392,6 +1488,9 @@ En muchos lugares, los niños caminan una hora para traer agua en cubetas. Jesú
 ? 3/4 de tortillas | 250 × 3 = **750** g.
 ? 2 kilos y medio de naranjas | **2 500** g.
 ? El kilo de queso cuesta $160. ¿Cuánto cuestan 250 g? | Es un cuarto: 160 ÷ 4 = **$40**.
++m Kilos y gramos en la balanza
+Junta pesas hasta equilibrar. **Mil gramos** hacen un kilo.
+>sim tres balanza pesas
 +o Grande no es pesado
 ! La almohada pesa más que la plancha, porque es más grande. | ¡Cárgalas! La plancha es chica pero está **llena** de metal. La almohada está llena de aire.
 +p ¿Peso bruto y peso neto?
@@ -1412,6 +1511,9 @@ Para pasar de p. m. al reloj de 24 horas, **suma 12**. 3 + 12 = 15.
 + Salta de hora en hora
 ¿Cuánto hay de las 7:50 a las 8:35?
 >flujo ⏰ 7∶50|➕ 10 minutos: 8∶00|➕ 35 minutos: 8∶35|✅ 45 minutos
++m Minuto a minuto
+Los números azules dicen los **minutos**: van de cinco en cinco.
+>sim tres reloj minutos
 +o El tiempo no es decimal
 ! De 7:50 a 8:35: 835 − 750 = **85** minutos. | Las horas tienen **60**, no 100. Son **45** minutos.
 ! 1.5 horas es 1 hora con **50** minutos. | Es una hora **y media**: 1 hora con 30.
@@ -1490,6 +1592,9 @@ Contamos los años desde el nacimiento de **Jesús**. Lo de antes se cuenta haci
 ? Una bolsa con 5 rojas y 5 azules | Igual de probable: **mitad y mitad**.
 ? Una bolsa con 9 rojas y 1 azul | Roja es **muy** probable. Azul, 1 de 10.
 ? Sacar verde de esa bolsa | **Imposible**.
++m Primero adivina, luego lanza
+¿Cuántas veces saldrá el 6 en treinta tiros? Escribe tu número y compruébalo.
+>sim tres dados 1
 +h Encuesta en la mesa
 >prueba 📓 una libreta, 👨‍👩‍👧 tu familia, 🖍️ colores|Pregunta a diez personas: «¿Prefieres frío o calor?».|Marca con rayitas.|Haz la gráfica.|Antes de preguntarle a la **número once**, adivina qué dirá.||¿Le atinaste?||Las encuestas no adivinan lo que dirá **uno**. Pero sí dicen, más o menos, lo que dirán **muchos**.
 :v 📋 dato = cada respuesta o medida; 📊 gráfica = dibujo que muestra datos; 🎲 azar = que nadie puede saber de antemano; ⚖️ equiprobable = con la misma oportunidad
@@ -1527,6 +1632,9 @@ Antes de mirar las barras, mira el **lado izquierdo**: ¿de cuánto en cuánto v
 Cuatro panes dibujados **no** son cuatro: son 40.
 ? ¿Cuántos se vendieron el martes? | 6 × 10 = **60**.
 ? ¿Y si dibujan **medio** pan? | Vale la mitad: **5**.
++m Contesta mirando las torres
+Haz la encuesta y toca **Pregunta**. Las respuestas están en las torres.
+>sim tres torres
 +o Gráficas mentirosas
 ! «¡Ganamos por muchísimo!», y la escala empieza en 95. | Si el eje no empieza en **cero**, una diferencia chiquita se ve enorme. 98 contra 100 no es «muchísimo».
 + ¿Cuál dibujo conviene?
@@ -1557,6 +1665,9 @@ Con 8 rojas y 2 azules: roja, **8 de 10**. Azul, **2 de 10**. ¡La probabilidad 
 Tira dos y suma. Hay **una** forma de sacar 2 (1 y 1), pero **seis** de sacar 7.
 >barras =Formas de sacarlo|2 1|4 3|6 5|7 6|8 5|10 3|12 1
 ? Si apuestas frijoles, ¿a qué número le vas? | Al **7**.
++m La montaña de los dos dados
+Al sumar dos dados, unos números salen **mucho más** que otros. ¿Cuáles?
+>sim tres dados 2
 +o «Me toca porque me lo merezco»
 ! Ya perdí mucho; **ahora** sí voy a ganar. | El dado no sabe si perdiste. Tiene la misma oportunidad que al principio.
 ! Tengo un número de la suerte. | Ningún número tiene suerte. Y los cristianos **no** creemos en amuletos: confiamos en Dios.
