@@ -557,3 +557,4 @@ button.lh-pg svg{width:16px;height:16px}
 @media(max-width:360px){.kat{font-size:20px}.hut{font-size:18.500px}.pit{font-size:18px}.hvp>span{font-size:14.500px;padding:6px 8px 9px}}
 @media(prefers-reduced-motion:reduce){.dao>span{transition:none}}
 .gd-pista .gd-t .il{vertical-align:-6px}
+.sim-g.bicid{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px;width:100%;max-width:330px;margin:0 auto}.sim-g.bicid button{min-height:54px;padding:6px 0!important;justify-content:center;width:100%}.sim-g.bicid button svg{width:32px;height:32px}

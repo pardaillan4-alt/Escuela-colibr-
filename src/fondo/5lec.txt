@@ -1,0 +1,274 @@
+// Cuentos de 5.º
+#5l1
++ Antes de leer
+Dos mujeres en un cruce de caminos. Una ya no tiene **nada**. La otra podría irse a su casa.
+>escena trigal|ne.triste@28|rt.serio@52|or.triste@76
+? ¿Qué te haría quedarte con alguien que no puede darte nada a cambio? | Guarda tu respuesta. Al final la comparas con la de **Rut**.
+~1 Lejos de casa
+En tiempos de los **jueces** hubo hambre en Belén, y una mujer llamada **Noemí** se fue con su esposo y sus dos hijos a vivir a Moab, un país extranjero. Allí sus hijos se casaron con dos mujeres moabitas, Orfá y Rut.
+>flujo 🍞 No hay pan en Belén|🧳 Se van a Moab, otro país|💍 Los hijos se casan con Orfá y Rut|🕯️ Mueren el esposo y los dos hijos
+Con los años murieron el esposo de Noemí y también sus dos hijos. Noemí quedó **sola**, lejos de su tierra.
+? «Noemí» quiere decir **dulzura**. Al volver pidió que la llamaran «Mará», que quiere decir amarga. ¿Qué nos cuenta con eso? | Que estaba tan triste que ya no se reconocía ni en su nombre.
+~2 El cruce de caminos
+Cuando supo que en Belén había otra vez **pan**, Noemí decidió volver.
+>dialogo ne.triste[Noemí]: Regresen con sus familias. Ustedes son jóvenes y pueden **rehacer** su vida.|or.triste[Orfá]: …Adiós, madre.|ne.serio[Noemí]: Rut, mira: tu cuñada ya se fue. Vete tú también.|rt[Rut]: **No**.
+Orfá se despidió llorando, pero Rut se abrazó a ella y le dijo:
+>cita A donde tú vayas, iré yo; tu pueblo será mi pueblo y tu Dios será mi Dios. | Rut a Noemí, en Rut 1
++ ¿Orfá fue mala?
+>sino =Orfá/Rut|😢 Llora|👂🏽 Hace lo que le pidieron|🏠 Vuelve con los suyos||😢 Llora|🤝 Se abraza a Noemí|👣 Se va con ella
+? Entonces, ¿quién hizo **mal**? | Nadie. Orfá cumplió. Rut hizo **más** de lo que le tocaba. Hay cosas que nadie te puede exigir… y son las que más valen.
++ Las palabras de la familia
+>parejas =¿Quién es quién?|👵🏽 Suegra=La mamá de mi esposo|👰🏽 Nuera=La esposa de mi hijo|🖤 Viuda=A quien se le murió el esposo|🧳 Extranjera=Quien viene de otro país|⚖️ Juez=Quien guiaba al pueblo antes de los reyes
+~3 Lo que se les cae
+Llegaron a Belén al comenzar la **cosecha** de la cebada. Para que no les faltara comida, Rut salió a recoger las espigas que dejaban los segadores. Trabajó desde la mañana hasta la tarde en el campo de un hombre llamado **Booz**.
++p Una ley muy bonita
+Dios había mandado: «Cuando coseches, no regreses por lo que se te **cayó**. Será para el pobre, el huérfano, la viuda y el extranjero» (Levítico 19).
+? Rut era pobre, viuda **y** extranjera. ¿Por qué no darle mejor un costal ya lleno? | Porque así ella **trabajaba** y llevaba su pan con la frente en alto. Esa ley cuidaba el estómago y también la dignidad.
++m La orden secreta
+Booz preguntó quién era aquella joven tan trabajadora y, al saber cómo había cuidado a su suegra, ordenó a sus trabajadores que dejaran caer espigas **a propósito** para ella.
+>sim espigar
+? ¿Por qué no se lo dijo? | Para que ella no se sintiera menos. Ayudó **sin** que se notara.
+~4 De las lágrimas a la cuna
+Booz admiró la bondad de Rut y se **casó** con ella. Tuvieron un hijo, Obed, y Noemí lo cargaba lleno de alegría. Obed fue el **abuelo** del rey David.
+>flujo [rt] Rut y Booz|👶🏽 Obed|👨🏽 Jesé|👑 El rey David|✨ Mil años después: **Jesús**
+Así, una extranjera fiel entró en la familia de la que, muchos siglos después, nacería Jesús.
+>cita Tu nuera, que te ama, vale para ti más que siete hijos. | Las vecinas de Noemí
+? En ese tiempo, tener **siete** hijos era lo máximo. ¿Qué le están diciendo? | Que Rut valía más que lo máximo. Es una **exageración** hecha con cariño.
++ ¿Idea principal o detalle?
+>clasifica =Idea principal/Detalle|Rut fue fiel cuando nadie la obligaba=1|Era tiempo de cebada=2|Dios hizo algo enorme con una fidelidad chiquita=1|El campo era de Booz=2|Orfá regresó con su familia=2|El que ayuda de verdad cuida también la dignidad=1
+? ¿Cómo sabes cuál es la principal? | Quítala. Si el cuento se **desarma**, era la principal.
++ Detective de cuentos
+>pista ¿Qué frase prueba que Rut se quedó por **amor**, y no porque le conviniera?|Hubo hambre en Belén.|Orfá se despidió llorando.|+«Tu pueblo será mi pueblo».|Llegaron al comenzar la cosecha.||Noemí no tenía casa, ni dinero, ni hijos. Rut dejó **su** pueblo por ella.
++ Lee con la luz
+>karaoke 100,120,135|Orfá se despidió llorando, pero Rut se abrazó a ella y le dijo: A donde tú vayas, iré yo; tu pueblo será mi pueblo y tu Dios será mi Dios. / Llegaron a Belén al comenzar la cosecha de la cebada. / Rut salió a recoger las espigas que dejaban los segadores.
++m Tu abuela y tu cuarto
+>decide 🛏️ Tu abuela se va a vivir a tu casa. Le toca dormir en **tu** cuarto.|+🤗 Le hago lugar en el clóset y le pregunto qué necesita = «A donde tú vayas, iré yo». En chiquito, y en **tu** casa.|-📏 Pongo una cinta en el piso: de aquí para allá = Cabe la abuela. Lo que no cabe es ella en tu **corazón**.|-😤 Acepto, pero me quejo cada noche = Cumples, como Orfá. Te falta el abrazo.
++h A propósito
+>prueba 🍪 algo que te guste, 📅 una semana, 🤫 discreción|Cada día deja «caer» algo a propósito para alguien: la última galleta, el mejor asiento, el turno.|Que **no** se den cuenta.|Anota qué dejaste y qué cara pusieron.|El domingo, léelo.||¿Qué costó más?||Casi siempre, quedarse **callado**. Booz no presumió. Y mira cómo terminó la historia.
+:v ⚖️ jueces = jefes que guiaban a Israel antes de los reyes; 🌾 espiga = punta de la planta donde están los granos; 👨🏽‍🌾 segador = quien corta el trigo; 🔁 rehacer = volver a empezar
+
+#5l2
++ Antes de leer
+Llega un barco. Todos en el puerto se tapan la nariz y se alejan. Un hombre corre… **hacia** el barco.
+>escena muelle|js.corre@28|🧺@42,38|vr.serio@72|rn.serio@89
+? ¿Qué llevará en la canasta? ¿Y qué habrá **adentro** del barco? | Lee despacio. Es una historia dura, y también muy hermosa.
+~1 No eran mercancía
+Hace casi cuatrocientos años, al puerto de **Cartagena de Indias** llegaban barcos con personas traídas de África a la fuerza para ser vendidas como esclavas. Venían enfermas, con hambre y llenas de miedo, después de meses encerradas en la oscuridad del barco. Nadie las trataba como **personas**.
+>mundo z:-92,-24,34,24|+🌍@13.2;-8.8!b=Angola|+⛵@-28;-2|+⚓@-75.5;10.4!a=Cartagena
+? El título dice «barcos **tristes**». ¿Un barco puede estar triste? | No. La tristeza iba adentro. El autor se la pone al barco para que tú la **sientas**.
++o Que quede claro
+Muchos de los que hacían ese negocio se decían **cristianos**. Estaban haciendo algo gravísimo. Dios no hizo dueños de personas: hizo **hermanos**.
+~2 Primero, las manos
+Un sacerdote jesuita, **Pedro Claver**, había llegado de España. Cuando veía entrar un barco, corría al muelle con canastas de fruta, pan, agua y medicinas. Bajaba a las **bodegas**, donde el olor era terrible, y abrazaba a los enfermos.
+>flujo ⛵ Avisan: ¡viene un barco!|🏃🏽 Corre con sus canastas|🪜 Baja a la bodega|💧 Da agua y cura heridas|🗣️ **Después**, les habla
+? ¿Por qué no empezaba predicando? | Decía que hay que hablarles primero con las **manos** y luego con los labios. Un abrazo se entiende en cualquier idioma.
++ La voz de Andrés
+Llevaba **intérpretes** para hablarles en sus idiomas. Uno se llamaba Andrés Sacabuche. Era de Angola y también era esclavo.
+>dialogo ag.triste[Una mujer]: ¿Nos van a comer?|af[Andrés]: No tengas miedo, hermana. Yo también vine en un barco. Este hombre es **bueno**.|js.triste[Pedro]: Dile que Dios la conoce por su nombre.|ag.sorpresa[Una mujer]: ¿Hablas… mi **lengua**?
+? ¿Por qué necesitaba Pedro a Andrés? | Porque el cariño también hay que **decirlo**, y en el idioma del otro. Años después, Andrés contó ante un juez todo lo que había visto. Por él lo sabemos.
+~3 Una firma para siempre
+Pedro les enseñaba con **imágenes** que Dios los amaba, que Jesús había sufrido por ellos y que eran hijos de Dios con la misma **dignidad** que cualquiera. Muchos pedían el bautismo. Él firmó sus votos así:
+>cita Pedro Claver, esclavo de los esclavos negros para siempre. | 3 de abril de 1622
+? Podía escribir «amigo» o «maestro». ¿Por qué escogió **esclavo**? | Porque no quería ayudarlos desde arriba. Se puso **debajo**, a su servicio. Como Jesús al lavar los pies.
++ Dos maneras de mirar
+La misma persona, en el mismo muelle:
+>antes El comprador veía: 💰 Un precio|🔢 Un número|💪🏽 Dos brazos || Pedro veía: 📛 Un nombre|🩹 Una herida|💛 Un hermano
+~4 Cuarenta años
+Durante casi **cuarenta** años, Pedro visitó hospitales, cárceles y plantaciones. Defendía a los esclavos ante los dueños y pedía que los trataran con **justicia**.
+>tiempo 1610 ⛵ Llega a Cartagena|1622 ✍🏽 Firma: «esclavo para siempre»|1650 🛏️ Enferma: ya no puede ni comer solo|1654 🕯️ Muere: la ciudad pobre llena la iglesia|1888 ⭐ San Pedro Claver
+Cuando enfermó y quedó en cama, casi todos lo **olvidaron**. Pero al morir, la gente pobre de la ciudad llenó la iglesia para despedirlo. Hoy es patrono de los **derechos humanos** en Colombia.
+? ¿Hizo mal en gastar su vida en gente que «no podía devolverle nada»? | Al contrario. Jesús dijo: «Lo que hicieron por el más pequeño de mis hermanos, por **mí** lo hicieron».
++o Hoy también pasa
+Todavía hay quien **engaña** a niños y jóvenes para usarlos: les prometen un trabajo, dinero o una amistad por internet.
+>sino =Alerta/Haz esto|🤫 «No les digas a tus papás»|🎁 Regalos de un desconocido|📍 «Ven tú solo»||🗣️ Díselo hoy a tus papás|🚫 No vayas ni contestes|📞 Línea contra la Trata: 800 55 33 000
++ Detective de cuentos
+>pista ¿Qué frase prueba que Pedro los **defendía**, y no nada más los consolaba?|Corría al muelle con canastas.|Les enseñaba con imágenes.|+Pedía a los dueños que los trataran con justicia.|Al final casi todos lo olvidaron.||Consolar es bueno. Pero también hay que decirle al que hace daño: «eso está **mal**».
++ ¿Qué palabra falta?
+>huecos Bajaba a las [bodegas] del barco. / Llevaba [intérpretes] para hablarles en su idioma. / Les decía que tenían la misma [dignidad] que cualquiera. / Pedía que los trataran con [justicia].|plantaciones|mercancía
++ Lee con la luz
+>karaoke 100,120,135|Cuando veía entrar un barco, corría al muelle con canastas de fruta, pan, agua y medicinas. / Bajaba a las bodegas, donde el olor era terrible, y abrazaba a los enfermos. / Llevaba intérpretes para hablarles en sus idiomas.
++m El que huele feo
+>decide 👕 Un compañero trae siempre la misma ropa. Le pusieron un apodo. Nadie se sienta con él.|+🪑 Me siento a su lado y lo llamo por su **nombre** = Bajaste a la bodega.|-😶 Me da lástima, de lejos = La lástima mira. La **caridad** se acerca.|-😂 Uso el apodo, todos lo usan = Ya no ves a una persona. Ves una **etiqueta**.
++h Una canasta con nombre
+>prueba 🧺 una canasta o bolsa, 🍊 fruta, 💌 una tarjeta, 👩🏽 un adulto|Piensa en alguien enfermo o solo.|Averigua qué le **gusta**.|Escribe la tarjeta con su nombre.|Llévenla y quédense a platicar un rato.||¿Qué le gustó más?||Casi siempre, la **visita**. La fruta se acaba.
+:v ⛪ jesuita = sacerdote de la Compañía de Jesús; 🚢 bodega = parte de abajo del barco; 🗣️ intérprete = quien traduce lo que otro dice; ✍🏽 votos = promesas que se hacen a Dios; 🌱 plantación = campo enorme de un solo cultivo
+
+#5l3
++ Antes de leer
+¿Se puede ver **nacer** una montaña? Casi nadie, nunca. En Michoacán, una familia sí.
+>escena trigal|ca.sorpresa@30|iw.sorpresa@50|💨@74,56
+~1 Cuatro de la tarde
+El 20 de febrero de **1943**, en Michoacán, un campesino llamado Dionisio Pulido preparaba su tierra para sembrar maíz cerca del pueblo de **Paricutín**. Desde hacía días la tierra temblaba y se oían ruidos como truenos bajo el suelo.
+>dialogo ca.duda[Dionisio]: ¿Oíste? Truena… y no hay ni una **nube**.|iw.serio[Paula, su esposa]: Viene de abajo.|ca.sorpresa[Dionisio]: ¡El suelo está caliente! ¡Se está **abriendo**!
+De pronto, en medio de su parcela, se abrió una **grieta** de la que salía humo.
+~2 Una semana
+Dionisio y su esposa vieron cómo la tierra se **hinchaba** y lanzaba piedras y ceniza. Corrieron al pueblo a avisar. Al día siguiente ya había un cerro de varios metros. En una semana medía más de **cien** metros de alto.
+>sim tres paricutin
++ Los números del volcán
+>lineas =Altura en metros|Día 2 50|Día 7 106|Año 1 336|Año 9 424
+? ¿Cuándo creció **más rápido**? | En la primera semana. En un año subió 336 metros. En los ocho siguientes, solo 88 más.
+Había nacido un volcán, y los científicos del mundo vinieron a estudiarlo, porque nunca se había visto el nacimiento de un volcán desde el **primer día**.
++s ¿Por qué ahí?
+Debajo de esa región hay muchos caminitos de **magma**, la roca derretida. En vez de salir siempre por el mismo volcán, abre uno nuevo. Por eso alrededor hay más de **mil** conos chiquitos.
+>esquema volcan
+~3 Nueve años
+Durante **nueve** años el volcán arrojó lava y ceniza. Las familias de Paricutín y de San Juan **Parangaricutiro** tuvieron que dejar sus casas. La lava avanzó despacio y cubrió el pueblo de San Juan, pero se detuvo frente al **altar** de la iglesia.
+? ¿Por qué nadie murió por la lava? | Porque avanzaba más despacio que una persona caminando. Hubo tiempo de **salir**.
++ Lo que se llevó y lo que no
+>sino =La lava se llevó/No pudo con|🏠 Las casas|🌽 Las milpas|🛤️ Los caminos||⛪ La torre y el altar|🙏🏽 Su fe|🤝 Su unión
+Hoy todavía se ven la torre y el muro del templo saliendo de un mar de piedra **negra**.
+~4 Empezar de nuevo
+Los habitantes llevaron consigo la imagen del **Señor de los Milagros** y fundaron un pueblo nuevo, Nuevo San Juan Parangaricutiro.
+>escena pueblo|✝️@24,54|ca.carga@38|iw.carga@52|pa.carga@66|ma.carga@80|nc@92
+Fue en mayo de 1944. Caminaron **33 kilómetros** cargando la imagen, sus muebles y sus recuerdos. Trabajaron juntos, cuidaron sus **bosques** y salieron adelante.
+? ¿Qué cargarías tú si solo pudieras llevarte **una** cosa? | Ellos escogieron primero a Jesús. Lo demás se volvió a hacer.
+Hoy los visitantes caminan sobre la lava fría para ver las **ruinas** del templo y recordar cómo un pueblo supo empezar de nuevo con fe y unidad.
++ Dos maneras de contarlo
+El mismo volcán, en un periódico y en un cuento. ¿De dónde es cada frase?
+>clasifica =Reporte/Cuento|«Alcanzó 424 metros de altura»=1|«La tierra gruñía como un animal dormido»=2=Es una **comparación**: hace que lo sientas.|«Estuvo activo de 1943 a 1952»=1|«El maíz se despidió sin haber nacido»=2|«La lava cubrió dos pueblos»=1|«La torre se quedó de pie, como un dedo que apunta al cielo»=2
+? ¿Cuál es más **verdadero**? | Los dos. El reporte te dice qué pasó. El cuento, cómo se **sintió**.
++ Detective de cuentos
+>pista ¿Qué frase prueba que el pueblo no se **rindió**?|La tierra temblaba.|Vinieron científicos del mundo.|+Fundaron un pueblo nuevo.|La lava avanzó despacio.||Se les acabó el lugar. No se les acabó el **pueblo**.
++ Lee con la luz
+>karaoke 100,120,135|Desde hacía días la tierra temblaba y se oían ruidos como truenos bajo el suelo. / De pronto, en medio de su parcela, se abrió una grieta de la que salía humo. / La lava cubrió el pueblo de San Juan, pero se detuvo frente al altar de la iglesia.
++m Todo cambió
+>decide 📦 Tu familia se muda a otra ciudad. Extrañas tu casa, tu cancha, a tus amigos.|+🌱 Lloro un rato, y luego busco **un** amigo nuevo = Lo de atrás dolió. Lo de adelante se construye.|-🚪 No desempaco: esta no es mi casa = Los de San Juan tampoco querían irse. Pero **desempacaron**.|-😠 Culpo a mis papás cada día = A ellos también les duele. Cárguenlo **juntos**.
++h ¿Por qué la lava va despacio?
+>prueba 🍯 miel, 💧 agua, 🧴 champú, 📏 una charola inclinada, ⏱️ un reloj|Pon una cucharada de cada cosa en la orilla de arriba.|Inclina la charola y toma el tiempo.|¿Quién llega primero? ¿Quién al último?|Calienta la miel en agua tibia, con un adulto, y repite.||¿Qué pasó con la miel caliente?||Corrió más. Los líquidos espesos se llaman **viscosos**. La lava, al enfriarse, se vuelve cada vez más viscosa… hasta que se detiene.
+:v 🌽 parcela = pedazo de tierra para sembrar; 🕳️ grieta = abertura larga; 🌫️ ceniza = polvo que sale del volcán; 🏚️ ruinas = lo que queda de un edificio viejo
+
+#5l4
++ Antes de leer
+Imagina que nadie se va a enterar **nunca**. ¿Harías trampa?
+>escena patio|m.duda@40|📱@54,34|t.feliz@68="Conseguí las respuestas."
+? Contesta de verdad, aunque sea para ti. | Ahora lee. Andrés tampoco lo tenía tan **claro**.
+~1 La foto
+Faltaban dos días para el examen final de matemáticas y **Andrés** estaba preocupado: las fracciones no le entraban. En el recreo, un compañero le enseñó una foto en su celular:
+>dialogo t[El compañero]: Conseguí las **respuestas**. Si quieres, te las paso.|m.sorpresa[Andrés]: ¿Las del… examen?|t.feliz[El compañero]: Todos las van a usar. ¿Qué, te da miedo?|m.duda[Andrés]: Déjame pensarlo.
+? «Todos lo hacen». «¿Te da miedo?». ¿Eso son **razones**? | No. Son empujones. Fíjate: nunca dijo que estuviera **bien**.
+~2 El nudo
+Andrés sintió un **nudo** en el estómago. Con esas respuestas sacaría diez sin estudiar, y sus papás estarían **orgullosos**.
+>sino =A favor/En contra|🔟 Un diez fácil|😊 Mis papás contentos|🎮 No estudio||🤥 Es mentira|❓ Sigo sin entender|😰 ¿Y si se sabe?
+Pero también recordó lo que su mamá decía: «Una calificación dice lo que sabes; si es trampa, dice una **mentira**». Esa noche no podía dormir pensando qué hacer.
++p ¿Qué era ese nudo?
+Se llama **conciencia**. Es como una alarma que Dios puso en ti. Suena **antes**, para que alcances a frenar.
+>barras =¿Qué tan fuerte suena la alarma?|😌 Digo la verdad 5|😬 Copio una respuesta 60|😱 Compro el examen 95
+? ¿Y si uno la apaga muchas veces? | Cada vez suena más **bajito**. No porque esté bien, sino porque ya no la oyes.
+~3 Dos tardes
+Antes de dormir, **rezó**: «Jesús, ayúdame a escoger lo correcto». Al día siguiente le dijo a su compañero que no quería las respuestas.
++ ¿Cómo se dice que no?
+No hace falta un discurso. Escoge la tuya y dila en voz alta:
+>tarjetas 😌 «No, gracias. Prefiero mi siete»|🙂 «Mejor estudiamos juntos»|😅 «Mi mamá me lee la cara»|🚶🏽 «No». Y me voy
++m La pizza de su hermana
+Luego habló con su hermana mayor, que le explicó las fracciones con una **pizza** dibujada en una hoja. Estudiaron juntos dos tardes.
+>sim fracciones 3/8
+? ¿Qué hizo Andrés **además** de decir no? | Pidió ayuda. Decir «no» a la trampa y no estudiar tampoco servía.
+~4 Un ocho de verdad
+En el examen, Andrés sacó **ocho**. Algunos que usaron la trampa sacaron diez, pero la maestra **descubrió** lo que había pasado y tuvieron que repetir el examen.
+>tabla 📝|🔟 El diez de trampa|8️⃣ El ocho de Andrés||¿Qué dice?|una mentira|la verdad||¿Entiende?|no|sí||¿Cuánto dura?|dos días|toda la vida||¿Cómo duerme?|con miedo|en **paz**
+Andrés no sacó la calificación más alta, pero se sentía en paz: ese ocho era **suyo** de verdad. Y por fin entendía las fracciones.
+? ¿Y si la maestra **no** los hubiera descubierto? | El ocho seguiría siendo de verdad, y el diez, de mentira. Dios y tú sí saben.
++ ¿Cómo se fue sintiendo?
+>lineas =Paz de Andrés (de 0 a 10)|La foto 5|La noche 1|Dice que no 6|Estudia 7|Su ocho 10
+? ¿En qué momento empezó a **subir**? | Cuando dijo que no. Antes de saber su calificación.
++ ¿Chismoso o valiente?
+Andrés sabía quién vendía las respuestas. ¿Debía decirlo?
+>clasifica =Es chisme/Es ayudar|Cuento que un compañero lloró=1|Le digo a la maestra que venden el examen=2=Es para que nadie salga dañado, ni el que vende.|Digo quién sacó cinco, para reírnos=1|Aviso que a uno le están pegando=2|Repito un rumor=1|Le digo a él primero: «Eso está mal, ya párale»=2=Es lo que pide Jesús: primero, a solas.
+La diferencia es **para qué** lo dices.
++ Detective de cuentos
+>pista ¿Qué frase prueba que Andrés **ganó** más que una calificación?|Las fracciones no le entraban.|Algunos sacaron diez.|+Y por fin entendía las fracciones.|Tuvieron que repetir el examen.||El número se queda en la boleta. Lo que aprendió se va **con él**.
++ Lee con la luz
+>karaoke 100,120,135|Andrés sintió un nudo en el estómago. / Con esas respuestas sacaría diez sin estudiar, y sus papás estarían orgullosos. / Pero también recordó lo que su mamá decía: Una calificación dice lo que sabes; si es trampa, dice una mentira.
++m Copia y pega
+>decide 💻 Tienes que entregar una investigación mañana. En internet hay una ya hecha.|+📖 Leo tres páginas, cierro todo y lo escribo con mis palabras = Va a quedar menos bonita. Y va a ser **tuya**.|-📋 La copio y le cambio el título = Es la foto del celular, otra vez.|-🤖 Que la escriba una máquina, y le pongo mi nombre = Puedes pedirle que te **explique**. Si ella la escribe, el que aprendió no fuiste tú.
++h El diario de la alarma
+>prueba 📓 un cuaderno, 📅 siete días, ✏️ lápiz|Cada noche piensa: ¿sonó hoy mi alarma?|Escribe **cuándo** y qué hiciste.|Si le hiciste caso, dale gracias a Dios. Si no, pídele perdón.|Al séptimo día, léelo todo.||¿Suena más o menos que al principio?||Seguro **más**. No porque hagas más cosas mal, sino porque la estás oyendo mejor.
+:v 🪢 nudo en el estómago = sentirse muy nervioso; 🔔 conciencia = voz interior que nos dice qué está bien; 🏅 honradez = no mentir ni tomar lo ajeno; 😌 en paz = tranquilo por dentro
+
+#5l5
++ Antes de leer
+Una ventana abierta. Un hombre de rodillas. Afuera, dos que lo **espían**.
+>escena palacio|dn.hinca@50|am.serio@14|hb.senala@88
+? ¿Por qué no nada más **cerró** la ventana? | Muy buena pregunta. No la sueltes mientras lees.
+~1 No le encontraron nada
+**Daniel** era un joven judío que vivía en Babilonia, lejos de su tierra. Era tan sabio y honrado que el rey **Darío** pensaba ponerlo al frente de todo su reino. Los otros gobernadores sintieron envidia y buscaron una falta en él, pero no encontraron **ninguna**, porque Daniel trabajaba con honradez.
+>clasifica =¿Qué buscaron?/¿Qué hallaron?|🪙 ¿Robó?=1|✅ Cuentas claras=2|🤥 ¿Mintió?=1|📜 Todo por escrito=2|😴 ¿Es flojo?=1|🙏🏽 Reza tres veces al día=2=¡Ahí! Es lo único que hallaron. Y con eso hicieron la trampa.
+~2 Una ley con trampa
+Entonces **tramaron** un plan. Convencieron al rey de firmar una ley: durante treinta días, nadie podría rezar a ningún dios ni hombre, sino solo al **rey**. Quien desobedeciera sería arrojado al foso de los leones.
+>dialogo am.feliz[Un gobernador]: Majestad, ¡todos te admiramos! Firma aquí: que por treinta días solo te recen a **ti**.|ry.feliz[Darío]: ¿A mí? Qué amables…|am[Un gobernador]: Y ya sabes: lo que firma el rey no se puede **cambiar**. Ni tú.
+El rey firmó sin darse cuenta de la **trampa**.
+? ¿Con qué lo engañaron? | Con **halagos**. El orgullo le tapó los ojos.
+~3 Como siempre
+Daniel supo de la ley, pero fue a su casa, abrió la ventana que miraba hacia **Jerusalén** y, como siempre, se arrodilló tres veces al día para rezar y dar gracias a Dios.
+>tarjetas 🌅 En la mañana|☀️ Al mediodía|🌇 Al atardecer
+? Podía rezar en secreto treinta días, y ya. ¿Por qué **no** lo hizo? | Porque habría dicho, sin hablar: «El rey está por encima de Dios». Daniel no abrió la ventana para presumir. La dejó **como siempre**.
+Sus enemigos lo vieron y lo acusaron. El rey se puso muy triste, porque quería a Daniel, pero no podía cambiar su propia **ley**.
++p ¿Hay que obedecer todas las leyes?
+Casi todas, sí: cuidan a la gente. Pero si una ley manda algo **malo**, primero está Dios.
+>clasifica =Obedezco/No puedo obedecer|🚦 Alto en el semáforo=1|🙏🏽 Prohibido rezar=2|💧 No tirar agua=1|🤥 Acusa a un inocente=2|🎒 Usar uniforme=1|👶🏽 Hazle daño a un bebé=2
+~4 La noche del foso
+Arrojaron a Daniel al foso y **sellaron** la entrada con una piedra. El rey no durmió en toda la noche.
+>sim tres foso
+Al amanecer corrió al foso y gritó: «¡Daniel! ¿Tu Dios ha podido **salvarte**?». Daniel respondió: «Mi Dios envió a su ángel y cerró la boca de los leones».
+? Dos personas en la oscuridad: Daniel con los leones y el rey en su **cama**. ¿Quién durmió mejor? | El del foso.
++ Todo al revés
+El rey se llenó de alegría y ordenó que en todo su reino se **respetara** al Dios de Daniel.
+>causas 😒 Envidia|📜 Una ley con trampa|😌 Un rey halagado >> 🦁 Daniel al foso >> 👑 El rey conoce a Dios|📣 Todo el reino se entera
+Querían que nadie rezara. Terminaron haciendo que **todos** oyeran de Dios.
++ Dilo como te toque
+>dado «¡Daniel! ¿Tu Dios ha podido salvarte?»|😰 con angustia|🙏🏽 con esperanza|😢 llorando|😏 burlándose|📣 a todo pulmón|🥱 sin ganas
+? ¿Con cuáles queda bien, si el rey no **durmió**? | Con angustia, con esperanza y quizá con lágrimas. El texto te da la **pista** para actuarlo.
++ Detective de cuentos
+>pista ¿Qué dos palabras prueban que Daniel no rezaba **para** desobedecer?|Era sabio y honrado.|El rey firmó sin darse cuenta.|+Se arrodilló, como siempre, tres veces al día.|Sellaron la entrada con una piedra.||«**Como siempre**». No cambió nada. Eso fue lo valiente.
++ Lee con la luz
+>karaoke 100,120,135|Daniel supo de la ley, pero fue a su casa, abrió la ventana que miraba hacia Jerusalén y, como siempre, se arrodilló tres veces al día para rezar y dar gracias a Dios. / Al amanecer, el rey corrió al foso y gritó: ¡Daniel! ¿Tu Dios ha podido salvarte?
++m Tu ventana abierta
+>decide 🍔 Estás en un restaurante con tus primos. En tu casa siempre bendicen la comida.|+🙏🏽 La bendigo, en voz bajita, **como siempre** = Ni más fuerte ni más escondido. Eso es tener la ventana abierta.|-🙈 Hoy no, qué oso = Los leones no eran tan grandes, ¿verdad? Mañana puedes **volver** a abrirla.|-📣 La grito para que aprendan = Eso ya es para que te **vean**. A Daniel no le importaba el público.
++h Tres veces al día
+>prueba ⏰ tres alarmas, 📅 una semana, 🪟 una ventana|Pon una alarma en la mañana, otra al mediodía y otra en la noche.|Cuando suene, asómate a la ventana.|Dile a Dios **una** frase: «gracias», «ayúdame» o «te quiero».|Sigue con lo tuyo.||¿Cuánto tardaste en todo el día?||Menos de un **minuto**. Y sin darte cuenta, hiciste lo mismo que Daniel.
+:v 🕳️ foso = hoyo muy hondo; 🕸️ tramar = planear algo malo en secreto; 🔏 sellar = cerrar para que nadie abra; 🎈 halago = decir cosas bonitas, a veces para engañar
+
+#5l6
++ Antes de leer
+Todos quieren **salir** de esa isla. Un barco trae a un hombre que quiere quedarse.
+>escena molokai|dm.feliz@24|⛵@8,50|hb.triste.sentado@44|mb.triste@60
+~1 Un lugar sin salida
+En el siglo XIX, en las islas de **Hawái**, la lepra era una enfermedad sin cura. Para que no contagiaran a otros, el gobierno enviaba a los enfermos a una **península** aislada de la isla de Molokai, rodeada de acantilados y mar.
+>sim tres molokai
+Allí vivían sin médicos, sin casas buenas y casi sin **esperanza**.
+? ¿Por qué la llama «la isla de los **olvidados**», y no «de los enfermos»? | Porque lo que más dolía no era la lepra. Era que ya nadie se **acordaba** de ellos.
+~2 «Quiero ser uno de ellos»
+Un joven sacerdote belga, el padre **Damián**, pidió ir a vivir con ellos. Sabía que podía contagiarse, pero dijo: «Quiero ser **uno** de ellos».
+>mundo z:-168,2,24,68|+🏠@4.7;50.9!b=Bélgica|+⛵@-157;21.2!a=Molokai
+Al llegar encontró enfermos durmiendo en chozas, sin comida suficiente y tristes porque nadie los visitaba.
++ La primera noche
+Le habían dicho: «Por tu salud, no los **toques**. No comas con ellos».
+>dialogo hb.duda[Un enfermo]: ¿Y dónde va a dormir, padre?|dm[Damián]: Aquí, debajo de este **árbol**.|hb.sorpresa[Un enfermo]: ¿Y va a comer… de **nuestra** olla?|dm.feliz[Damián]: ¿Me sirves?
+? Comer de la misma olla. ¿Qué les estaba **diciendo**? | «No me das asco. Eres de mi familia».
+~3 Manos a la obra
+Damián se puso a **trabajar**. Con los enfermos que aún podían, construyó casas, una iglesia, un hospital y un orfanato para los niños. Curaba heridas, enseñaba a cultivar la tierra, organizaba un **coro** y celebraba la Misa cada día.
+>antes 1873: 🛖 Chozas de ramas|🤐 Silencio|🚱 Agua lejos || Unos años después: 🏠 Trescientas construcciones|🎶 Un coro|🚰 Agua con tubería
+Poco a poco, la isla de los olvidados se convirtió en una comunidad con **alegría**.
++s Un coro muy especial
+A algunos les faltaban dedos por la enfermedad. Cuentan que se sentaban **dos** a tocar un mismo órgano: entre los dos juntaban los dedos que hacían falta.
+>formula 🖐🏽 Sus dedos + 🖐🏽 Los de él = 🎶 **Una** canción
+~4 «Nosotros»
+Después de doce años, un día se le cayó agua hirviendo en el pie y no sintió **dolor**: se había contagiado. En la Misa del domingo empezó su homilía diciendo:
+>cita Nosotros, los leprosos… | El padre Damián, 1885
+? Siempre había dicho «hermanos». Ese día cambió **una** palabra. ¿Cuál, y por qué importa? | «**Nosotros**». Ya no hablaba de ellos: hablaba de sí mismo. Lo que pidió el primer día se había cumplido.
++ Una vida en cinco fechas
+>tiempo 1840 👶🏼 Nace en Bélgica|1873 ⛵ Molokai: tiene 33 años|1885 💧 No siente el agua hirviendo|1889 🕯️ Muere entre sus hermanos|2009 ⭐ San Damián de Molokai
+Siguió trabajando hasta el final. Murió en Molokai, entre sus hermanos. Hoy es santo y patrono de los enfermos que todos **rechazan**.
+? ¿Valió la **pena**? | Mahatma Gandhi, que no era cristiano, decía que el mundo tenía pocos héroes como el padre Damián. ¿Tú qué piensas?
++ ¿Y hoy?
+>sino =Antes/Hoy|💊 No había cura|🏝️ Los mandaban lejos|😨 Mucho miedo||💊 Se cura con pastillas|🏠 Viven en su casa|🧠 Se sabe que casi no se contagia
+Los médicos la llaman **enfermedad de Hansen**. Lo que todavía no se cura solo es el **rechazo**. Para eso no hay pastilla.
++ Detective de cuentos
+>pista ¿Qué frase prueba que Damián no fue nada más de **visita**?|Era un joven sacerdote belga.|La lepra no tenía cura.|+«Quiero ser uno de ellos».|Organizaba un coro.||Una visita trae cosas y se va. Él trajo su vida y se **quedó**.
++ Lee con la luz
+>karaoke 100,120,135|Un joven sacerdote belga, el padre Damián, pidió ir a vivir con ellos. / Sabía que podía contagiarse, pero dijo: Quiero ser uno de ellos. / Después de doce años, un día se le cayó agua hirviendo en el pie y no sintió dolor: se había contagiado.
++m Manchas en las manos
+>decide 🧤 Una compañera tiene la piel con manchas. No se contagia. Nadie le da la mano en el juego.|+🤝 Se la doy yo, sin hacer comentarios = Con **una** mano se rompe el cerco. Las demás vienen solas.|-😬 Me da cosa, me cambio de lugar = Ella lo notó. Lo nota **siempre**.|-🗣️ Digo: «¡Es que no se le puede tocar!» = Le acabas de construir su isla.
++h Un día de «nosotros»
+>prueba 📓 una libreta, 🔟 diez rayitas, 👂🏽 oído atento|Durante un día, oye cómo hablas de los demás.|Cada vez que digas «**esos**», «ustedes» o «los de allá», pon una rayita.|Cámbialo por «**nosotros**» y ve si cambia algo.||¿Qué cambió?||«Que recojan ellos» se vuelve «**recojamos**». Una palabra te mueve de lugar.
+:v 🏝️ península = tierra rodeada de agua por casi todos lados; ⛰️ acantilado = pared de roca junto al mar; 🏠 orfanato = casa para niños sin papás; ⛪ homilía = lo que explica el sacerdote en la Misa
