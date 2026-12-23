@@ -58,14 +58,14 @@ function ejMuneco(k,q,nina){const T=k.T,G=T3G,PI="#c98a5e",H=nina?"#3a2115":"#24
   if(o.an!==0){let X=0,Z=0,n=0,mn=9;const L=[];for(const g of m.c)if(g.n==="f"){v.setFromMatrixPosition(g.matrixWorld);k.raiz.worldToLocal(v);L.push([v.x,v.y,v.z]);mn=Math.min(mn,v.y)}for(const[x,y,z]of L)if(y<mn+.16){X+=x;Z+=z;n++}R.position.x+=p.x-X/n*(o.lado?0:1);R.position.z+=p.z-Z/n+.06}
   R.updateMatrixWorld(true);R.position.y+=p.j+.01-yy();m.oj.visible=!o.oj;m.oc.visible=!!o.oj};return m}
 /* piso de juego */
-function ejPiso(k,q){k.isla(4.3,"#9bd07a","#a9744a",.7);k.cil(2.25,2.25,.05,"#ffffff",0,0,0,60).cil(2.12,2.12,.055,"#5aa9e6",0,0,0,60).cil(1.5,1.5,.058,"#74bbef",0,0,0,60);for(const[x,z,s]of[[-3.4,-1.6,1.15],[3.5,-1.3,1.05],[-2.5,-3,1.3],[2.4,-3.1,1.2]])k.arbol(x,z,s,["#4fa65a","#5cb566"][x>0?1:0]);q.li=k.grupo(k=>{for(let i=0;i<9;i++)k.caja(.12,.012,.34,"#ffd45a",0,.06,-2+i*.5)})}
+function ejPiso(k,q,sin){k.isla(4.3,"#9bd07a","#a9744a",.7);k.cil(2.25,2.25,.05,"#ffffff",0,0,0,60).cil(2.12,2.12,.055,"#5aa9e6",0,0,0,60).cil(1.5,1.5,.058,"#74bbef",0,0,0,60);if(!sin)for(const[x,z,s]of[[-3.4,-1.6,1.15],[3.5,-1.3,1.05],[-2.5,-3,1.3],[2.4,-3.1,1.2]])k.arbol(x,z,s,["#4fa65a","#5cb566"][x>0?1:0]);q.li=k.grupo(k=>{for(let i=0;i<9;i++)k.caja(.12,.012,.34,"#ffd45a",0,.06,-2+i*.5)})}
 const ejPone=(q,U,s,u)=>{const e=EJ[s];q.ej=s;q.tt=0;q.camara(null,e.g||24);U.t(`**${e.n}.** ${e.t}`,u);q.sucio()};
 const EJB={cam:[13.2,24,12,[0,1.62,0]],cielo:["#8fd0f5","#eefaf0"],R:4.6,gira:0,amin:2,amax:62,luz:{amb:1.75,f:2.2,de:[4,9,7]},
  arma(k,q,a){ejPiso(k,q);const L=EJG[String(a).split(" ")[0]];q.ej=L?L[0]:EJ[a]?a:"marcha";q.tt=0;q.mu=[ejMuneco(k,q,0),ejMuneco(k,q,1)];q.gen=L&&["animales","equilibrio","calma"].includes(String(a).split(" ")[0])||/rana|canguro|colibri|avion|puntas|cielo|cuatro|estatua/.test(a)?1:0},
  mueve(t,dt,q){q.tt+=dt||0;const e=EJ[q.ej],u=((window.T3Q?t:q.tt)/e.T)%1;q.mu.forEach((m,i)=>m.R.visible=i===q.gen);q.mu[q.gen].pon(e.f(u),e);q.li.visible=!!e.li;q.uu=u;return true},
  encima(x,q,W,H){const e=EJ[q.ej];if(e.cu){const n=Math.floor(q.uu*8),a=n<4;q.letra(a?"Entra el aire":"Sale el aire",W/2,30,22,a?"#1d6fb8":"#7a3fa8");q.letra(String(n%4+1),W/2,64,34,a?"#1d6fb8":"#7a3fa8")}}};
 T3.rutina={...EJB,n:"Míralo y hazlo",s:a=>"Un muñeco te enseña cada ejercicio. Escoge uno y gíralo para verlo de todos lados.",t:" ",alto:356,
- ctr:a=>{const L=EJG[a]||EJG.calentamiento;return simSeg("e",L.map(s=>[s,EJ[s].n]),L[0]).replace('class="sim-g','class="sim-g fila ejb')+simSeg("g",[["g","👧🏽 👦🏽 Cambia de muñeco"]],"",1)},
+ ctr:a=>{const L=EJG[a]||EJG.calentamiento;return simSeg("e",L.map(s=>[s,EJ[s].n]),L[0]).replace('class="sim-g','class="sim-g tres')+simSeg("g",[["g","👧🏽 👦🏽 Cambia de muñeco"]],"",1)},
  listo(q,U,a){U.seg("e",s=>ejPone(q,U,s,1));U.seg("g",()=>{q.gen=1-q.gen;q.sucio()});ejPone(q,U,q.ej)}};
 T3.ejercicio={...EJB,n:"Así se hace",s:a=>EJ[a]?EJ[a].n+". "+gdPlain(EJ[a].t):"",t:" ",alto:330,listo(q,U){ejPone(q,U,q.ej)}};
 
