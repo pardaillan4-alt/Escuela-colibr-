@@ -1,11 +1,31 @@
 // Escuelita Colibrí: guarda la app para que funcione sin internet.
-// La página se pide primero a la red (para recibir actualizaciones) y, si no hay conexión, se usa la copia guardada.
-const CACHE = "colibri-v107";
+// Al abrir se pide a la red (para recibir actualizaciones). Si no hay conexión o tarda más de 4 segundos, se abre la copia guardada
+// y la nueva se termina de bajar por detrás; la página avisa cuando está lista (src/motor/version-nueva.js).
+const CACHE = "colibri-v108";
 const FOTOS = "colibri-fotos"; // las fotos se guardan aparte y no se borran al actualizar
 const VOZ = "colibri-voz"; // el programa de la voz natural (se guarda para usarla sin internet)
-const ARCHIVOS = ["./", "./index.html", "./manifest.webmanifest", "./iconos/icon-192.png", "./iconos/icon-512.png", "./iconos/apple-touch-icon.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting())); });
+const PAGINA = "./index.html";
+const ARCHIVOS = [PAGINA, "./manifest.webmanifest", "./iconos/icon-192.png", "./iconos/icon-512.png", "./iconos/apple-touch-icon.png"];
+self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS.map(u => new Request(u, { cache: "no-cache" })))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE && k !== FOTOS && k !== VOZ).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+
+async function abrir(e, r) {
+  const c = await caches.open(CACHE), vieja = await c.match(PAGINA), et = vieja && vieja.headers.get("etag");
+  if (vieja && self.navigator && navigator.onLine === false) return vieja;
+  // Se le dice al servidor qué versión hay guardada: si es la misma contesta «no ha cambiado» y no se gastan datos.
+  const red = fetch(r.url, { cache: et ? "no-store" : "no-cache", credentials: "same-origin", headers: et ? { "If-None-Match": et } : {} }).then(async res => {
+    if (res.status === 304 && vieja) return vieja;
+    if (!res.ok) throw new Error("respuesta " + res.status);
+    if (res.redirected) res = new Response(res.body, { status: 200, headers: res.headers });
+    await c.put(PAGINA, res.clone());
+    return res;
+  });
+  if (!vieja) return red;
+  e.waitUntil(red.catch(() => {}));
+  const res = await Promise.race([red.catch(() => null), new Promise(ok => setTimeout(ok, 4000, null))]);
+  return res || vieja;
+}
+
 self.addEventListener("fetch", e => {
   const r = e.request;
   if (r.method === "GET" && /^(images\.unsplash\.com|commons\.wikimedia\.org|upload\.wikimedia\.org)$/.test(new URL(r.url).hostname)) {
@@ -20,6 +40,8 @@ self.addEventListener("fetch", e => {
   }
   // La música se pide directo a la red (no se guarda: los archivos son grandes y se piden por partes).
   if (r.method !== "GET" || new URL(r.url).origin !== location.origin || r.url.endsWith(".pdf") || r.url.includes("/music/")) return;
+  // La página de la app
+  if (r.mode === "navigate" && /\/(index\.html)?$/.test(new URL(r.url).pathname)) { e.respondWith(abrir(e, r)); return; }
   e.respondWith(fetch(r).then(res => { if (res.ok) { const copia = res.clone(); caches.open(CACHE).then(c => c.put(r, copia)); } return res; })
-    .catch(() => caches.match(r).then(m => m || caches.match("./index.html"))));
+    .catch(() => caches.match(r).then(m => m || (r.mode === "navigate" ? caches.match(PAGINA) : Response.error()))));
 });

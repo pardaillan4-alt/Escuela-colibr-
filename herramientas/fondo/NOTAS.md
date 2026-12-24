@@ -167,7 +167,10 @@ Desde la raíz del repositorio. Hacen falta Node y Python con Playwright (`pip i
 | `python3 herramientas/pruebas/cuenta3d.py` | Lecciones con 3D por grado |
 | `bash herramientas/pruebas/verdup.sh` | Nombres repetidos entre archivos (rompen la página) |
 | `python3 herramientas/pruebas/err.py` | Abre la app y avisa si hay errores |
+| `python3 herramientas/pruebas/actualiza.py` | Prueba la app instalada: primera visita, versión nueva, red lenta y sin conexión |
+| `python3 herramientas/pruebas/rotulos.py -v` | Rótulos de escenas encimados |
+| `python3 herramientas/pruebas/muestra.py hoja.png oscuro graficos.txt` | Hoja de contacto de gráficos, en modo claro u oscuro |
 
-En una actividad de `escena.py` o `tresd.py`, `b:1` toca el segundo botón, `t:2` deja pasar dos segundos y `r:0=5` mueve el primer deslizador al 5.
+En `tresd.py`, `b:1` toca el segundo botón, `t:2` deja pasar dos segundos y `r:0=5` mueve el primer deslizador al 5.
 
-Al subir cambios, sube también el número de `CACHE` en `sw.js`: así los celulares que tienen la app instalada bajan la versión nueva.
+Al subir cambios, sube también el número de `CACHE` en `sw.js` **antes** de correr `./build.sh`: la página toma de ahí su número de versión, y así los celulares que tienen la app instalada bajan la nueva y avisan.

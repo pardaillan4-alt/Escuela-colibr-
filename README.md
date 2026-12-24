@@ -28,6 +28,7 @@ En total, 1 252 lecciones, además de los retos de cada unidad y los exámenes.
 - **Laboratorio:** todos los simuladores y modelos en 3D, juntos y por temas, para explorar sin abrir una lección.
 - **Inglés con historia:** las 68 lecciones siguen la amistad de Lucía y Mateo con Emma y Jack, sus vecinos de Irlanda, desde el primer «Hello!» hasta una presentación completa.
 - **Esperar a que termine la voz:** opción en la Zona de papás para que el botón «Siguiente» se active hasta que la voz acabe de leer.
+- **Aviso de versión nueva:** cuando hay cambios, la app instalada los baja sola y muestra «Hay una versión nueva» con un botón para abrirla (nunca a media lección). En la Zona de papás, «Versión de la app» dice qué versión tiene ese aparato y permite buscar otra. Si el internet está lento, a los 4 segundos se abre la copia guardada; si nada cambió, no se gastan datos.
 - **NIP para papás:** la Zona de papás se protege con un número secreto de cuatro cifras. Mientras no se cree, pide una multiplicación.
 
 ### Novedades de la versión 2 (noviembre de 2026)

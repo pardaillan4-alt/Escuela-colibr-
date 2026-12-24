@@ -7,7 +7,9 @@
      + Título      página nueva    +p ¿Por qué?   +c Cuento   +o Errores comunes   +s ¿Sabías que…?   +e Otro ejemplo   +h Haz la prueba   +m Muévelo tú (simulador)
      texto · - lista · * dato curioso · ! mal | bien · ? pregunta | respuesta · >gráfico
      :v 🦠 microbio = ser vivo muy chiquito; higiene = …      (página «Palabras nuevas») */
-const FDX={};function FONDO(D){for(const id in D)FDX[id]=(FDX[id]?FDX[id]+"\n":"")+D[id]}
+/* En la página los textos van como texto suelto (#fondo-lib) y se leen hasta que se abre la primera lección: así la app abre más rápido. */
+const FDX0={};let fdxL=0;function FONDO(D){for(const id in D)FDX0[id]=(FDX0[id]?FDX0[id]+"\n":"")+D[id]}
+Object.defineProperty(window,"FDX",{configurable:true,set(){},get(){if(!fdxL){fdxL=1;const s=document.getElementById("fondo-lib");if(s){s.textContent.split("\n").forEach(l=>{l=l.trim();if(l)try{FONDO(JSON.parse(l.slice(l.indexOf("(")+1,l.lastIndexOf(")"))))}catch(e){console.error("fondo",e)}});s.textContent=""}}return FDX0}});
 const FDK={p:["🤔","¿Por qué?"],c:["📖","Para imaginarlo"],o:["⚠️","¡Ojo!"],s:["✨","¿Sabías que…?"],e:["✏️","Otro ejemplo"],h:["🧪","Haz la prueba"],m:["🕹️","Muévelo tú"],v:["🔤","Palabras nuevas"],chk:["🎯","Alto"],f:["🔎","A fondo"]};
 function fdParse(txt){const out=[];let pg=null;const add=b=>{if(!pg){pg={k:"f",h:"",b:[]};out.push(pg)}const L=pg.b[pg.b.length-1],t=Object.keys(b)[0];if(L&&L[t]&&Array.isArray(b[t])&&"lor".includes(t))L[t].push(...b[t]);else pg.b.push(b)};
  for(let ln of String(txt).split("\n")){ln=ln.trim();if(!ln||ln.startsWith("//"))continue;let m;
