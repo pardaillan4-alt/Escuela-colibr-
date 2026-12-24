@@ -1597,6 +1597,9 @@ Lee una lata de atún: dice «contenido **neto**: 140 g». Es lo que pesa solo e
 +h Balanza de gancho
 >prueba 👕 un gancho de ropa, 🥤 dos vasos de papel, 🧵 hilo, 🪙 monedas|Cuelga un vaso de cada lado del gancho.|Cuelga el gancho de una puerta.|Pon una goma en un vaso.|Agrega monedas en el otro hasta que quede **parejo**.||¿Cuántas monedas pesa la goma?||Así se pesó durante miles de años. La **justicia** se dibuja con una balanza, porque a cada quien le da lo que le toca.
 
++ Pesa en casa con monedas
+Una moneda de 10 pesos pesa unos **10 gramos**. Con cinco de un lado ya tienes una pesa de 50 gramos. Arma esta balanza y pesa cosas chiquitas de tu casa.
+>taller balanza
 #3m52
 =1
 + Al minuto exacto

@@ -330,6 +330,9 @@ Quita las 10 que sobran: 40. Pártelas: **20** para Mateo y **30** para Lucía. 
 ? Tengo el triple de tu edad y juntos sumamos 48 | x + 3x = 48. 4x = 48. Tú, **12**; yo, 36.
 +h Te leo la mente
 >prueba 👥 alguien de tu casa, 📝 papel|Dile: «Piensa un número. No me lo digas».|«Multiplícalo por 2. Súmale **10**. Divide entre 2».|«Réstale el número que pensaste».|Tú, muy serio: «Te quedó… **5**».||¿Por qué siempre sale 5?||Con x se ve: 2x + 10; la mitad es x + 5; le quitas x… y queda **5**. Cambia el 10 por otro número e inventa tu propio truco.
++ Resuelve una ecuación con las manos
+Mete fichas en una bolsita sin que nadie vea cuántas. Eso es la **x**. Equilibra la balanza y ve quitando lo mismo de los dos lados: cuando la bolsita quede sola, ya sabes cuánto vale.
+>taller balanza
 :v ⚖️ ecuación = igualdad con un número escondido; ❓ incógnita = lo que no se sabe todavía; 🔓 despejar = dejar sola a la x; 🔁 operación inversa = la que deshace a otra
 
 // Operaciones y proporcionalidad

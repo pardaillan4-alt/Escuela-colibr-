@@ -57,7 +57,7 @@ ${feTeaser()}${prayerBox()}${reviewCard()}
 ${todayCard()}
 <div class="gradebar"><h2 class="sec">Materias de ${gName(g)}</h2><div class="gsw" role="group" aria-label="Grado">${GRADES.map(([n,t])=>`<button class="gbtn${n===g?" on":""}" data-act="grade" data-v="${n}" aria-pressed="${n===g}" aria-label="${t} grado">${t}</button>`).join("")}</div></div>
 ${subjGroups(g)}
-${typeof labCard==="function"?labCard():""}${retoCard(p)}`)}
+${typeof labCard==="function"?labCard():""}${typeof tallerCard==="function"?tallerCard():""}${retoCard(p)}`)}
 
 /* ---------- Pestaña Fe ---------- */
 function feView(){LS=null;TAB="fe";begin();const g=curG(),fe=gSubj(g).filter(s=>SFE.includes(skey(s))).sort((a,b)=>SFE.indexOf(skey(a))-SFE.indexOf(skey(b)));
@@ -74,7 +74,7 @@ const st=totalStars(p),lv=level(st),rc=racha(p),done=Object.values(p.prog).filte
 app(`<header class="vhead" style="--sc:var(--sun-d);--ss:var(--sun-s)"><span class="sic" aria-hidden="true">${TABICON.retos}</span><div><h1>Retos</h1><p>Juega un poquito cada día y mira cuánto has crecido.</p></div></header>
 <div class="stats"><div class="stat"><b>${st}</b><span>estrellas</span></div><div class="stat"><b>${done}</b><span>${done===1?"lección":"lecciones"}</span></div><div class="stat"><b>${rc}</b><span>${rc===1?"día seguido":"días seguidos"}</span></div><div class="stat wide"><b>${lv.name}</b><span>tu nivel</span></div></div>
 ${retoCard(p)}${reviewCard()||`<section class="reto rev done"><span class="sic sun" aria-hidden="true">${icon("star",30)}</span><div><h3>Repaso del día</h3><p>No tienes preguntas pendientes. Cuando falles alguna, aquí volverá para que la domines.</p></div></section>`}
-${typeof labCard==="function"?labCard():""}${typeof trazoCard==="function"?trazoCard():""}${typeof misionHomeCard==="function"?misionHomeCard():""}
+${typeof labCard==="function"?labCard():""}${typeof tallerCard==="function"?tallerCard():""}${typeof trazoCard==="function"?trazoCard():""}${typeof misionHomeCard==="function"?misionHomeCard():""}
 ${tal.length?`<h2 class="sec">Talleres</h2><div class="subjects">${tal.map(tileHTML).join("")}</div>`:""}
 <section class="reto" style="border-color:var(--rel)"><span class="sic" style="--sc:var(--rel)" aria-hidden="true">${SICON.lec}</span><div><h3>Cuaderno para imprimir</h3><p>Hojas de trabajo de ${gName(g)} grado para hacer con lápiz.</p></div><a class="btn" style="--sc:var(--rel)" href="${CUAD}Cuaderno-${g}o-primaria.pdf" target="_blank" rel="noopener">Abrir</a></section>`);scrollTo(0,0)}
 

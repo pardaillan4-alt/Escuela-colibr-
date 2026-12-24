@@ -428,6 +428,9 @@ A la izquierda hay una cuenta y a la derecha otra. ¿Qué número las deja **igu
 >sim tres balanza falta 2
 +h Adivino tu número
 >prueba 🎩 cara de mago, 🧒 un amigo|Dile: «Piensa un número y no me lo digas».|«Súmale 10.»|«Ahora réstale el número que pensaste.»|«¡Te quedó… **10**!»||Funciona siempre, con cualquier número.||Sumó su número y luego lo quitó. Solo quedó lo que **tú** le agregaste. ¿Y si le pides sumar 25?
++ La balanza que enseña el signo
+Esta balanza de cartón se equilibra solo cuando los dos lados valen **lo mismo**. Ármala y resuelve con fichas: 4 + ? = 7.
+>taller balanza
 :v ❓ incógnita = el número escondido; ⚖️ igualdad = los dos lados valen lo mismo; 🔄 inversa = la que deshace: suma y resta
 #2m5
 =1

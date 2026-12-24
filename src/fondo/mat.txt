@@ -157,6 +157,9 @@ La boca del signo se abre hacia el número **mayor**. Compruébalo con cubitos.
 +o Cuidado con estas trampas
 ! 9 es mayor que 12 porque 9 es un número grandote. | 12 tiene **una decena completa**. 9 no llega a diez. 12 > 9.
 ! El signo > siempre va así. | Se voltea según dónde esté el número mayor: 8 **>** 3, pero 3 **<** 8.
++ Haz tu propia balanza
+Con una caja de cartón puedes armar una balanza **que pesa de verdad**. En la ventana de la casita se asoma el signo: >, = o <.
+>taller balanza
 :v 🐊 mayor que = tiene más (>); 🐜 menor que = tiene menos (<); ⚖️ igual = vale lo mismo (=)
 #m4
 =1
@@ -702,6 +705,9 @@ Prueba números en la caja hasta que los dos platos queden **a la misma altura**
 ! 3 + 4 = ▢ + 2. Va 7. | Los dos lados deben valer igual. 3 + 4 = 7, y **5** + 2 = 7.
 +h Una balanza con un gancho
 >prueba 🧥 un gancho de ropa, 🥤 dos vasos iguales, 🧵 hilo, 🪙 monedas iguales|Cuelga un vaso de cada lado del gancho.|Pon 5 monedas de un lado y 3 del otro.|¿Cuántas faltan para que quede derecho?||Con **2** más se empareja: 3 + 2 = 5.||El signo = es justo eso: los dos lados parejos.
++ Una balanza de cartón
+Ármala con papá o mamá. Pon 5 fichas de un lado y 2 del otro. ¿Cuántas faltan para que se vea el signo **=**?
+>taller balanza
 :v ⚖️ igualdad = dos lados que valen lo mismo; ❓ incógnita = el número que no conocemos; 🧩 parte = un pedazo del todo
 #m27
 =1
@@ -1500,6 +1506,9 @@ No siempre pesa más lo más grande. Escoge y deja que la balanza decida.
 >sim tres balanza cosas
 +h Tus manos son balanza
 >prueba 🥫 una lata, 🍎 una manzana, 📕 un libro, 🧦 un calcetín|Toma una cosa en cada mano, con los brazos abiertos.|Cierra los ojos. ¿Cuál jala más?|Ordénalas de la más ligera a la más pesada.||Casi siempre aciertas, menos cuando pesan parecido.||Tus músculos sienten el peso. Para diferencias chiquitas necesitas una báscula.
++ Haz tu propia balanza
+Con cartón, estambre y un palito armas una balanza de verdad. ¿Qué pesa más: tu goma o tu sacapuntas? **Adivina** primero y después compruébalo.
+>taller balanza
 :v ⚖️ balanza = aparato que compara pesos; 🪨 pesado = que cuesta cargar; 🪶 ligero = que pesa poquito; 🧱 kilo = medida del peso
 #m34
 =1
@@ -1821,4 +1830,7 @@ Pedro le preguntó a Jesús: «¿Perdono hasta **siete** veces?». Jesús contes
 Los animales llegan al arca en parejas. Cuéntalos **de dos en dos**: 2, 4, 6, 8… Luego mueve la barra: ¿hasta qué número llegan los días de lluvia?
 >sim tres arcanoe
 ? Si suben cinco parejas, ¿cuántos animales son? | Diez.
++ Cuenta con el arca de cartón
+Ármala con papá o mamá y mete a los animales por parejas: 2, 4, 6, 8… Dentro iban también **ocho personas**: Noé, su esposa, sus tres hijos y sus tres nueras.
+>taller arca
 :v 📖 versículo = pedacito numerado de la Biblia; 👥 tribu = familia grande del pueblo de Israel; ♾️ símbolo = algo que representa otra cosa

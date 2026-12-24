@@ -214,6 +214,9 @@ Acuérdate de que es la firma de Dios en el cielo. Un arcoíris sale cuando el s
 +m Súbete al arca
 Mueve los **días** con tu dedo. ¿Cuándo empieza a flotar?
 >sim tres arcanoe
++ Haz el arca con cartón
+Con una caja puedes construir tu propia arca: con rampa, casa y animales **de dos en dos**. El arcoíris se pone hasta el final, cuando termina la lluvia.
+>taller arca
 :v ⛵ arca = barco muy grande y cerrado; 🌊 diluvio = lluvia enorme que inunda todo; 🤝 alianza = promesa de amor entre Dios y las personas
 #r17
 =1

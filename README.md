@@ -25,6 +25,7 @@ En total, 1 252 lecciones, además de los retos de cada unidad y los exámenes.
 - **Modelos en 3D en todos los grados:** nueve de cada diez lecciones de 1.º a 4.º y tres de cada cuatro de 5.º, 6.º e Inglés tienen al menos uno. Son más de 260 escenas que se giran con el dedo: el corazón, el cerebro, Tenochtitlan, el Coliseo, el volcán, los bloques de decenas y centenas, la Misa, la vida de Jesús, las escenas en inglés y muchas más.
 - **Más de 200 simuladores:** circuitos, palancas, fracciones, gráficas, circulación de la sangre, el año litúrgico, música, idiomas y otros.
 - **Actividades dentro de la lección:** ordenar, unir parejas, clasificar, decidir, encontrar la prueba en el texto, completar huecos, leer al paso de la luz, armar frases en inglés, conversar por turnos y grabarse.
+- **Taller de cartón:** proyectos para imprimir, recortar y armar con una caja: una balanza que pesa de verdad y enseña el signo (>, = o <) en su ventana, y el arca de Noé con rampa, animales de dos en dos y arcoíris. Se ven armarse en 3D paso por paso, se abren desde sus lecciones con el botón «Constrúyela» y sus plantillas están en PDF a tamaño real, a color y para colorear.
 - **Laboratorio:** todos los simuladores y modelos en 3D, juntos y por temas, para explorar sin abrir una lección.
 - **Inglés con historia:** las 68 lecciones siguen la amistad de Lucía y Mateo con Emma y Jack, sus vecinos de Irlanda, desde el primer «Hello!» hasta una presentación completa.
 - **Esperar a que termine la voz:** opción en la Zona de papás para que el botón «Siguiente» se active hasta que la voz acabe de leer.
@@ -135,6 +136,7 @@ src/grado1/*.js              ← temario de 1.º (fe.js agrega las páginas de f
 src/grado2/*.js              ← temario de 2.º
 src/grado3/*.js              ← temario de 3.º (las infografías van dentro de cada lección)
 src/infografias/*.js         ← infografías de 1.º y 2.º, y el código que las inserta
+src/taller/                  ← Taller de cartón: piezas, dibujos, armado en 3D y pantallas (se explica en herramientas/fondo/NOTAS.md)
 src/talleres/ingles-arte-y-educacion-fisica.js ← Inglés, Arte y Música y Educación Física (para todos los grados)
 src/talleres/biblioteca.js   ← cuentos, comprensión lectora y medición de palabras por minuto
 src/talleres/escribe-con-el-dedo.js ← trazo de letras con el dedo y dibujo libre
