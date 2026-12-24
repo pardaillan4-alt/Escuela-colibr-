@@ -8,11 +8,27 @@ Funciona en el navegador del teléfono, la tableta o la computadora, sin instala
 
 | Grado | Materias | Lecciones |
 |---|---|---|
-| 1.º | Matemáticas, Español, Ciencias Naturales, Historia y Geografía, Cívica y Valores, Religión Católica, Primera Comunión | 84 |
-| 2.º | Las mismas siete materias | 79 |
-| 3.º | Las mismas, con «Vida de fe» en lugar de Primera Comunión | 67 |
-| Todos | Inglés (3 niveles: el plan de cada grado usa su nivel), Arte y Música, Educación Física | 35 |
-| Cada grado | Biblioteca: 6 cuentos con comprensión lectora y medición de fluidez | 18 |
+| 1.º | Matemáticas, Español, Ciencias Naturales, Historia y Geografía, Cívica y Valores, Religión Católica, Primera Comunión y Biblioteca | 272 |
+| 2.º | Las mismas ocho materias | 213 |
+| 3.º | Las mismas, con «Vida de fe» en lugar de Primera Comunión | 207 |
+| 4.º | Matemáticas, Español, Ciencias Naturales, Historia y Geografía, Cívica y Valores, Religión Católica y Biblioteca | 135 |
+| 5.º | Matemáticas, Español, Ciencias Naturales, Geografía, Historia, Formación Cívica y Ética, Religión Católica, Historia de la Iglesia y Biblioteca | 174 |
+| 6.º | Las mismas nueve materias | 145 |
+| Todos | Inglés en 6 niveles (68), Arte y Música (11), Educación Física (6), Escuela de oración (6) y Camino a los sacramentos (15) | 106 |
+
+En total, 1 252 lecciones, además de los retos de cada unidad y los exámenes.
+
+### Novedades de la versión 3 (diciembre de 2026)
+
+- **Lecciones a fondo:** las 1 252 lecciones tienen ahora unas 16 páginas en promedio. Cada una explica con calma, da otro ejemplo, avisa de los errores comunes, cuenta un dato sorprendente, propone algo para hacer con las manos y trae un vocabulario. El niño puede dejar la lección a la mitad y seguir después donde se quedó.
+- **Dibujos que enseñan:** escenas con más de 130 personajes y casi 70 lugares, diagramas, mapas de México y del mundo, líneas del tiempo, esquemas del cuerpo, de plantas y de animales con sus partes señaladas, y modelos de matemáticas. Todos los emojis se dibujan dentro de la app, así que se ven igual en cualquier celular.
+- **Modelos en 3D en todos los grados:** más de 260 escenas que se giran con el dedo: el corazón, el cerebro, Tenochtitlan, el Coliseo, el volcán, los bloques de decenas y centenas, la Misa, la vida de Jesús, las escenas en inglés y muchas más.
+- **Más de 200 simuladores:** circuitos, palancas, fracciones, gráficas, circulación de la sangre, el año litúrgico, música, idiomas y otros.
+- **Actividades dentro de la lección:** ordenar, unir parejas, clasificar, decidir, encontrar la prueba en el texto, completar huecos, leer al paso de la luz, armar frases en inglés, conversar por turnos y grabarse.
+- **Laboratorio:** todos los simuladores y modelos en 3D, juntos y por temas, para explorar sin abrir una lección.
+- **Inglés con historia:** las 68 lecciones siguen la amistad de Lucía y Mateo con Emma y Jack, sus vecinos de Irlanda, desde el primer «Hello!» hasta una presentación completa.
+- **Esperar a que termine la voz:** opción en la Zona de papás para que el botón «Siguiente» se active hasta que la voz acabe de leer.
+- **NIP para papás:** la Zona de papás se protege con un número secreto de cuatro cifras. Mientras no se cree, pide una multiplicación.
 
 ### Novedades de la versión 2 (noviembre de 2026)
 
@@ -137,9 +153,17 @@ src/motor/sesiones-sin-repetir.js ← arma cada sesión sin preguntas repetidas 
 src/motor/profundizacion.js  ← aplica los bancos ampliados y arma preguntas a partir de las tablas de práctica
 src/banco/<materia>.txt      ← FUENTE editable: pizarrón, ejemplo resuelto, infografía, preguntas y tablas de cada lección
 src/banco/<materia>.js       ← lo mismo ya compilado (lo genera herramientas/banco/mkbanco.py; no se edita a mano)
-src/estilos/                 ← letras incrustadas (fuentes.css) y diseño de la versión 2 (diseno-v2.css)
+src/fondo/<materia>.txt      ← FUENTE editable de las lecciones a fondo (páginas, dibujos y actividades)
+src/fondo/<materia>.js       ← lo mismo ya compilado (lo genera herramientas/fondo/mkfondo.js; no se edita a mano)
+src/motor/graficos-*.js      ← los gráficos y actividades que se usan en las lecciones
+src/motor/esquemas*.js       ← dibujos con sus partes señaladas
+src/simuladores/*.js         ← simuladores planos y el Laboratorio
+src/tres/*.js                ← modelos en 3D (motor-3d.js es el motor; three-mini.js.txt, la biblioteca)
+src/estilos/                 ← letras incrustadas (fuentes.css), diseño de la versión 2 (diseno-v2.css) y de las lecciones a fondo
 src/fe/santos-calendario-*.js ← las 120 estampas del calendario litúrgico y sus imágenes
 herramientas/banco/          ← herramientas para escribir y compilar los bancos (ver abajo)
+herramientas/fondo/          ← herramientas y notas de las lecciones a fondo (NOTAS.md y CATALOGO.md)
+herramientas/pruebas/        ← programas que abren la app sola, la recorren y avisan si algo se ve mal
 ```
 
 ## Cómo agregar o cambiar contenido
@@ -164,6 +188,16 @@ L("2m6", "Título de la lección", [
 ```
 
 En las preguntas de opción múltiple, la respuesta correcta siempre va primero. La app revuelve las opciones al mostrarlas.
+
+### Lecciones a fondo (`src/fondo/`)
+
+Aquí están las páginas nuevas, los dibujos, las actividades y los modelos en 3D de cada lección. Cómo se escriben está explicado en [`herramientas/fondo/NOTAS.md`](herramientas/fondo/NOTAS.md), y la lista de personajes, lugares, simuladores y modelos, en [`herramientas/fondo/CATALOGO.md`](herramientas/fondo/CATALOGO.md).
+
+```bash
+node herramientas/fondo/mkfondo.js        # revisa y genera src/fondo/<materia>.js
+node herramientas/fondo/ilustraciones.js  # agrega los dibujos de los emojis nuevos
+./build.sh
+```
 
 ### Bancos de preguntas y profundización (`src/banco/`)
 
@@ -214,6 +248,19 @@ En iPhone, abre la dirección en Safari, toca **Compartir** y elige **Agregar a 
 ## Publicar con GitHub Pages
 
 En **Settings → Pages**, elige la rama `main` y la carpeta `/ (root)`. La app queda disponible en `https://pardaillan4-alt.github.io/Escuela-colibr-/` (con **E** mayúscula, igual que el nombre del repositorio).
+
+## Créditos de dibujos, mapas y programas
+
+| Qué | De quién | Licencia |
+|---|---|---|
+| three.js (modelos en 3D) | Autores de three.js | MIT |
+| Fluent UI Emoji (ilustraciones de los emojis, estilo plano) | © Microsoft | MIT |
+| Mapa de México por estados (`@svg-maps/mexico`) | Victor Cazanave | Creative Commons Atribución 4.0 (CC BY 4.0), adaptado |
+| Mapa del mundo (Natural Earth, por medio de `world-atlas`) | Natural Earth | Dominio público |
+| Símbolos musicales (Noto Music) | The Noto Project Authors | SIL Open Font License 1.1 |
+| Letras Grandstander y Andika | Tyler Finck; SIL International | SIL Open Font License 1.1 |
+
+Los personajes, escenas, esquemas, simuladores y modelos en 3D se hicieron para esta app.
 
 ## Créditos de la música
 

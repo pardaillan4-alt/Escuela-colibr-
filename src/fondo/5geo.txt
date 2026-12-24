@@ -211,7 +211,7 @@ Las pirámides de Egipto tienen unos **4 500 años**. Míralas por fuera y por d
 También hay **vivo**: el Día de Muertos, el mariachi, la charrería, la cocina mexicana.
 ~2 México, campeón de América
 México tiene más de **treinta y cinco** sitios. ¡Ningún otro país de América tiene tantos!
->mx *guanajuato!i=Guanajuato|*teotihuacan!d=Teotihuacan|*chichen!i=Chichén Itzá|*palenque!b=Palenque|*-113.3;27.8=Ballenas grises|*-107.95;30.37=Paquimé
+>mx *guanajuato!i=Guanajuato|*teotihuacan!b=Teotihuacan|*chichen!i=Chichén Itzá|*palenque!b=Palenque|*-113.3;27.8=Ballenas grises|*-107.95;30.37=Paquimé
 +m La viajera del papel de colores
 Uno de nuestros tesoros **vuela**. Acompáñala:
 >sim viaje monarca
