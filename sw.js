@@ -1,7 +1,7 @@
 // Escuelita Colibrí: guarda la app para que funcione sin internet.
 // Al abrir se pide a la red (para recibir actualizaciones). Si no hay conexión o tarda más de 4 segundos, se abre la copia guardada
 // y la nueva se termina de bajar por detrás; la página avisa cuando está lista (src/motor/version-nueva.js).
-const CACHE = "colibri-v110";
+const CACHE = "colibri-v111";
 const FOTOS = "colibri-fotos"; // las fotos se guardan aparte y no se borran al actualizar
 const VOZ = "colibri-voz"; // el programa de la voz natural (se guarda para usarla sin internet)
 const PAGINA = "./index.html";
