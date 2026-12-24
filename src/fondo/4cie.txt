@@ -138,6 +138,9 @@ Mientras más «sí» contestes, más lejos está de ser comida. No es pecado co
 ? Frijoles de la olla | Casi **fresco**: solo agua, sal y tiempo.
 ? Agua de jamaica hecha en casa | **Procesada**, y buena, si lleva poquita azúcar.
 ? Salchicha | **Ultraprocesada**, aunque sea de carne.
++m Del origen al plato
+Un alimento **fresco** casi no ha viajado ni ha cambiado. Escoge uno y cuenta cuántos pasos lo separan de la naturaleza.
+>sim tres origen
 +h Palomitas contra palomitas
 >prueba 🍿 maíz palomero, 🥘 olla con tapa y poquito aceite, 📦 una bolsa de palomitas de microondas, 👩‍🍳 un adulto|El adulto calienta el aceite con tres granos.|Cuando truenen, echen el resto y tapen.|Mientras, tú lee los **ingredientes** de la bolsa y cuéntalos.|Prueben las de la olla con una pizca de sal.||Las tuyas tienen **3** ingredientes. ¿Y las otras?||Dentro de cada grano hay una gotita de **agua**. Al calentarse se hace vapor, empuja… ¡y revienta!
 :v 🥬 fresco = casi como salió de la planta o el animal; 🧀 procesado = con pocos ingredientes agregados; 🍟 ultraprocesado = hecho en fábrica, con muchos ingredientes raros; 🌽 nixtamal = maíz cocido con cal
@@ -163,6 +166,9 @@ El doctor no está peleado con la abuela. Muchas veces **le hizo caso**, y luego
 No son medicina: ni un laboratorio ni el catecismo los apoya. Pasar un huevo no saca enfermedades. La Iglesia nos pide no poner nuestra confianza en la magia, porque engaña y nos aleja de Dios.
 >flujo 🤒 Estoy enfermo|🙏 Rezo y pido ayuda a Dios|👨‍⚕️ Voy al médico|💊 Hago lo que me dice
 Dios también cura a través de las **manos** de los médicos. Muchos santos lo fueron: san Lucas, san Cosme, san Damián y san José Moscati.
++m Un pueblo que curaba
+En 1540, Tata Vasco levantó un pueblo alrededor de una **enfermería**. Ahí se juntaron los remedios de aquí y los de Europa. Recórrelo.
+>sim tres pueblohospital
 +h Mi herbario
 >prueba 🌿 ramitas de cinco plantas que tu mamá conozca, 📰 periódico, 📚 libros pesados, 📓 un cuaderno|Pon cada ramita entre dos hojas de periódico.|Encima, los libros. Espera **una semana**.|Pégalas en tu cuaderno.|Escribe el nombre, dónde la hallaste y para qué la usa tu familia.||¿Quién de tu casa sabía más?||Hace casi quinientos años, Martín de la Cruz hizo esto mismo. Así se **guarda** lo que saben los abuelos.
 :v 📖 códice = libro antiguo hecho a mano; ⚖️ dosis = cantidad exacta de una medicina; ☠️ tóxico = que envenena; 🌿 herbario = colección de plantas secas
@@ -423,6 +429,9 @@ De noche es al **revés**: la arena se enfría primero y el aire sopla hacia el 
 ? El techo de la cocina está más caliente que el piso. | **Convección**: el aire caliente sube.
 ? Me calienta la fogata, aunque sople el aire para el otro lado. | **Radiación**.
 ? Las papas dan vueltas en el caldo que hierve. | **Convección**.
++m ¿A dónde se va el calor?
+El calor siempre viaja de lo **caliente** a lo frío, nunca al revés. Mueve la temperatura y piensa: ¿quién le está dando calor a quién?
+>sim tres termometro
 +h La serpiente que baila
 >prueba 📄 papel, ✂️ tijeras, 🧵 hilo, 💡 una lámpara de mesa, 🧑 un adulto|Dibuja una espiral como caracol y recórtala.|Hazle un hoyo en el centro y cuélgala del hilo.|Sostenla **30 cm arriba** de la lámpara prendida, sin que toque.||¡La serpiente **gira** sola!||El foco calienta el aire, el aire sube y empuja la espiral. Es la convección, que no se ve… pero mueve cosas.
 :v 🥄 conducción = calor que pasa tocándose; ♨️ convección = calor que viaja con el agua o el aire; ☀️ radiación = calor que viaja sin tocar; 🧶 aislante = que frena el calor

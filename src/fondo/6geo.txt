@@ -214,6 +214,9 @@ No. Dicen cosas distintas, y dos cosas contrarias no pueden ser verdad al mismo 
 ! «No me hables de Dios» | «No quiero platicar de eso hoy. Gracias por contarme.»
 +m La mesa de los cuatro
 >decide 🍽️ En tu equipo hay una niña judía que no come jamón, y llevaste tortas de jamón.|-🤷🏽 Pues que se lo quite = Para ella no es un gusto: es una **promesa** a Dios.|+🥪 Le hago una de queso y le pregunto por qué = Jesús tampoco comía cerdo, ¿sabías? Era **judío**.|😅 Me burlo tantito, de cariño = Lo sagrado del otro no es material para chistes. Tampoco lo tuyo.
++m Un edificio, tres historias
+Fue la catedral más grande del mundo, luego mezquita, luego museo y otra vez **mezquita**. Pocas piedras han oído rezar a tanta gente.
+>sim tres santasofia
 +h Las preguntas de Francisco
 >prueba 👥 alguien de otra religión que conozca tu familia, 📝 tres preguntas, 👩🏽 mamá o papá|Con tus papás, prepara tres preguntas: ¿cómo rezan?, ¿cuál es su fiesta más alegre?, ¿qué les enseñaron de niños?|Escucha **sin** discutir.|Si te pregunta de la tuya, cuéntale. ¿Sabes explicar por qué vas a Misa?|Den las gracias.||¿Cuál te costó más: preguntar o explicar?||Casi siempre **explicar**. San Pedro aconseja estar «siempre listos para dar razón de su esperanza… con mansedumbre y respeto». El que no conoce su fe, se asusta con las ajenas.
 :v 🕍 sinagoga = casa de oración de los judíos; 🕌 mezquita = casa de oración de los musulmanes; 🤝 ecumenismo = buscar la unidad de los cristianos; 🕊️ libertad religiosa = derecho a creer sin que nadie te obligue
@@ -242,6 +245,9 @@ En 1962 dos países estuvieron a punto de usar bombas atómicas. Meses después,
 Si falta una, el techo se cae. Pío XII ya lo había dicho: «Nada se pierde con la paz. Todo puede perderse con la guerra».
 +m El nuevo del salón
 >decide 🎒 Llega Amira. Huyó de una guerra. Cuando truena un cohete, se mete debajo de la mesa.|-😂 Me da risa = Para ella no es un cohete. Es **aquella** noche.|+🤲 Me agacho junto a ella y espero = No tienes que decir nada. Eso se llama **compañía**.|🗣️ Le pregunto qué le pasó = Quizá algún día te cuente. Hoy no. Que ella escoja cuándo.
++m Una familia que tuvo que huir
+Poco después de esta noche, José despertó a María de madrugada: había que **escapar** a Egipto. Jesús fue un niño refugiado.
+>sim tres belen
 +h El tratado de los hermanos
 >prueba 📜 papel, 🖊️ pluma, 👥 dos que pelean seguido, 🧑 un mediador|Cada uno escribe **tres** cosas que le molestan del otro… y una que admira.|El mediador lee en voz alta empezando por la que **admira**.|Escriban un tratado de tres artículos, con qué pasa si alguien lo rompe.|Fírmenlo y péguenlo.||¿Cuánto duró?||Los tratados de verdad también se rompen, y se vuelven a firmar. Lo que cambia la historia no es que dure para siempre: es que la próxima vez haya **a dónde regresar**.
 :v 🏃🏽 refugiado = quien huye a otro país para salvarse; 📝 asilo = protección que da un país; 🏥 ayuda humanitaria = comida, techo y medicinas en una emergencia; 🕊️ tregua = parar de pelear un tiempo

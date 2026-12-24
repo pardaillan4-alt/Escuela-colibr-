@@ -351,6 +351,9 @@ Hace más de 1,600 años san Cirilo enseñaba a hacer con las manos **un trono**
 +o La Hostia no se guarda
 Jamás se lleva en la bolsa ni se le da a otro. Si ves que alguien se la guarda, dile al sacerdote. No es un recuerdito: es **Jesús**.
 >sino =Con amor/Nunca|🙏 Comulgar ahí mismo|🤫 Volver en silencio||👖 Guardarla en la bolsa|🏠 Llevarla a casa|🗣️ Platicar en la fila
++m Antes de comulgar, salúdalo
+La lamparita **roja** avisa que Jesús está en casa. Abre el sagrario, mira a quien se arrodilla y haz lo mismo.
+>sim tres sagrario
 +h El ensayo
 >prueba ⚪ un círculo de papel, 👨 papá o mamá|Fórmense con las manos juntas.|Papá dice: «El Cuerpo de Cristo».|Tú contestas «Amén» en voz clara.|Ensaya primero en la boca y luego en la mano.||Ya no tendrás nervios.||El cuerpo aprende el camino para que el corazón esté **libre**.
 :v ⏰ ayuno eucarístico = no comer una hora antes de comulgar; ✨ en gracia = sin pecado mortal; 🙏 devoción = amor y respeto a Dios
@@ -478,6 +481,9 @@ A las doce suenan las campanas. En el campo, la gente dejaba el azadón y se qui
 Todavía con los ojos medio cerrados, dile:
 >cita Jesús, te doy mi día: mis juegos, mi tarea y mi cansancio. Acompáñame. | Para rezar al despertar
 Desde ese momento, **todo** lo que hagas bien se convierte en oración. ¡Hasta lavarte los dientes!
++m La oración más corta
+Dura cinco segundos y cabe en tu mano. La **señal de la cruz** abre y cierra todo: el día, la comida, el viaje. Hazla con él, despacio.
+>sim tres signcross es
 :v 💧 sacramental = signo sagrado que nos ayuda a rezar; 🍀 superstición = creer que una cosa da suerte; 🔔 Ángelus = oración que recuerda el sí de María
 #2pc21
 =1
@@ -518,6 +524,9 @@ Algunos niños esperan sentir fuegos artificiales. Jesús llega **en silencio**,
 + Al revés que la comida
 >antes La comida: 🍎 Se convierte en parte de ti || Jesús: 🍞 Tú te vas pareciendo a Él
 Así lo explicaba san Agustín hace 1,600 años. Cada Comunión te hace un poquito más **parecido a Jesús**.
++m Recorre el lugar
+Ese día vas a estar **nervioso**. Ayuda conocer el camino. Busca el ambón, el altar y el sagrario, y di qué pasa en cada uno.
+>sim tres iglesia
 +h Una carta para ese día
 >prueba ✉️ una hoja y un sobre, 🖍️ colores|Escríbele a Jesús lo que quieres decirle.|Cuéntale tres cosas que agradeces y una que te cuesta.|Llévala en la bolsa ese día.|Guárdala. Ábrela dentro de un año.||Verás cuánto has crecido por dentro.||Las palabras se escapan con los nervios. ¡El papel las guarda!
 =4
@@ -543,6 +552,9 @@ Escoge a alguien que rece, que vaya a Misa y que te quiera bien.
 Jesús dijo: «Cuando hagas una fiesta, invita a los **pobres**». ¿A quién nunca invitan?
 >escena casa|m.saluda@20"¡Pase, don Chuy!"|ao@44|🍲@60,40|ma@76|l@90
 Puedes apartar una parte de tus regalos o de la comida para quien no tiene.
++m La mejor fiesta del mundo
+Un cuarto prestado, pan, vino y los amigos. No hubo globos ni salón. Y aun así, esa **cena** se hace presente en cada Misa.
+>sim tres cena
 +h Mis recuerditos
 >prueba 📄 tarjetas de cartulina, 🖍️ colores, 🎀 un listón|Dibuja una Hostia y un cáliz en cada tarjeta.|Escribe: «Hoy recé por ti».|Y ese día, reza de verdad por cada invitado.||Es el recuerdo que nadie tira.||Un regalo hecho con tus manos lleva un pedacito de **tu tiempo**.
 :v 🤝 padrino = quien te acompaña en la fe; 📖 misal = libro con las oraciones de la Misa; 🎁 recuerdo = algo que nos ayuda a no olvidar
@@ -563,6 +575,9 @@ Pues… vuelves a empezar. Los santos no son los que nunca se caen: son los que 
 >tabla 🔎 Qué hace|💡 Cuándo||🕯️ Lleva los cirios|al empezar y en el Evangelio||🏺 Acerca el vino y el agua|en las ofrendas||🔔 Toca la campana|en la Consagración||🪣 Ayuda a lavar las manos del padre|antes de la Plegaria
 >escena templo|pm@50|m.carga@30|🕯️@40,40|t.carga@72|🔔@62,26
 Muchos sacerdotes empezaron así, de niños, ayudando en el **altar**.
++m Un lugar para tu cita
+Un plan necesita hora y **lugar**. Arma aquí tu rincón de oración y luego cópialo en tu casa, aunque sea en una repisa.
+>sim tres rincon
 +h Mi tarjeta de compromiso
 >prueba 📇 una tarjeta, 🖍️ colores|Escribe: «Jesús, con tu ayuda, yo voy a…».|Escribe solo **tres** cosas.|Fírmala y pégala junto a tu cama.|Cada primero de mes, revísala con tus papás.||Se cumple mejor lo que se escribe.||Un plan pequeño que cumples vale más que uno enorme que olvidas.
 :v 🍇 vid = la planta de las uvas; 🤝 compromiso = promesa que voy a cumplir; 🔔 monaguillo = quien ayuda en el altar

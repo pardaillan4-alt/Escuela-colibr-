@@ -332,6 +332,9 @@ Haces un favor a dos personas. Cada una hace un favor a otras dos.
 Pagar impuestos no compra una **vecina**. El gobierno puede poner una cama de hospital; no puede sentarse a platicar con el que está en ella. Por eso Jesús no preguntará «¿pagaste impuestos?», sino «estuve enfermo, ¿me **visitaste**?».
 +m «¿Para qué, si lo vuelven a ensuciar?»
 >decide 🧹 Sábado de limpiar la barranca. Tu mejor amigo dice que es inútil.|-🛋️ Tiene razón, me quedo = El lunes los dos se quejan del **olor**.|+🧤 Voy, y le guardo unos guantes = A las once llega. «Nomás a ver». Se queda hasta el final.|😤 Lo regaño por flojo = Ahora sí tiene un pretexto para no ir.
++m Participar es más que votar
+El voto dura un minuto. Lo que sigue dura **años**. Haz la votación y piensa: ¿qué le toca hacer al que ganó? ¿Y a ti?
+>sim tres urna
 +h Una biblioteca en la banqueta
 >prueba 📦 una caja de madera o plástico, 📚 diez libros, 🎨 pintura, 👩🏽 permiso de tus papás|Decora la caja. Protégela de la lluvia.|Letrero: «Llévate uno, **deja** uno».|Ponla en la entrada de tu casa o de la parroquia.|Apunta cada semana cuántos hay.||¿Se los robaron todos?||Al principio bajan. Luego, si alguien la cuida, empiezan a **subir**. En el mundo hay más de cien mil cajitas así. La gente trata bien lo que ve bien tratado.
 :v 🤝 sociedad civil = ciudadanos que se organizan; 🪜 subsidiariedad = que resuelva el más cercano que pueda; 🙋🏽 voluntario = quien ayuda sin cobrar; 📋 consulta = preguntarle a la gente antes de decidir
@@ -388,6 +391,9 @@ Samuel era un niño que dormía en el Templo. Una noche oyó su nombre tres vece
 >decide 🏫 Secundaria, día uno. Un niño come solo, viendo su torta como si fuera interesantísima.|-🚶🏽 Paso de largo: tampoco conozco a nadie = Mañana son dos comiendo solos.|+🥪 «¿Está ocupado? ¿De qué es tu torta?» = Así han empezado las mejores **amistades** del mundo.|📱 Saco el celular para verme ocupado = El truco lo usan los dos. No funciona.
 + Lo que te llevas
 >tarjetas 💛 Que vales por ser **tú**, no por tus notas|🗣️ Que hablando se arreglan más cosas que gritando|⚖️ Que tus derechos llegan hasta los del otro|🙋🏽 Que «alguien debería» se dice **yo**|✝️ Que no vas **solo**
++m Lo que te llevas puesto
+San Pablo describió el equipo de un cristiano como si fuera el de un soldado. Vístelo, pieza por pieza. ¿Cuál vas a **necesitar** más el año que entra?
+>sim tres armadura
 +h Graduación en la sala
 >prueba 📜 cartulinas, 🎀 un listón, 📸 una foto, 🎂 algo rico|Haz tu diploma. Escribe tres cosas que aprendiste que **no** vienen en los libros.|Haz otro para tu mamá, tu papá o quien te enseñó: «Por seis años de **paciencia**».|Entréguenlos de pie, con aplausos.|Cada quien dice una sola palabra.||¿Quién lloró primero?||Casi nunca es el alumno. Enseñarle a alguien es darle pedacitos de tu **vida**, uno cada día. Hoy los viste todos juntos, de pie, en la sala, con un listón.
 :v 🎓 graduarse = terminar una etapa; 🦞 crisis = momento en que algo te queda chico; 🙏🏽 gratitud = darse cuenta de lo que otros te dieron; 📣 llamado = lo que Dios te pide a ti

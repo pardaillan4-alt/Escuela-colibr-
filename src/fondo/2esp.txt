@@ -67,6 +67,10 @@ Si te comes la **l** o la **r**, dices otra cosa.
 ! El señor es p**robe**. | El señor es po**bre**.
 ! Comí una co**cr**eta. | Comí una **cr**o**qu**eta.
 ! Pasta den**tr**ífica. | Pasta den**tí**f**r**ica.
++m Palmadas con trampa
+Da **una** palmada por sílaba. Cuidado con las trabadas: tr, fl, br, gl… van juntas en la misma palmada.
+>sim tres palabras silabas
+? ¿Cuántas palmadas lleva «tigre»? | Dos: ti-gre.
 +h El tren de las trabadas
 >prueba 📄 once tarjetas|Escriban una sílaba en cada una: bla, bra, cla, cra, fla, fra, gla, gra, pla, pra, tra.|Pónganlas boca abajo.|Por turnos, volteen una.|Digan una palabra que la tenga.|Si la dices bien, te quedas la tarjeta.||Gana el tren con más vagones.||La lengua necesita gimnasia: entre más la mueves, más clara habla.
 :v 🤝 sílaba trabada = la que lleva dos consonantes juntas antes de la vocal; 🔤 consonante = letra que no es vocal; 👅 pronunciar = decir los sonidos de una palabra
@@ -88,6 +92,9 @@ El sonido es el mismo. Solo cambió el traje para que la **e** lo pueda usar.
 +s Palabras viajeras
 Casi todas las palabras con **k** llegaron de muy lejos.
 >tarjetas 🥝 kiwi: de Nueva Zelanda|🥋 karate: de Japón|🐨 koala: de Australia|⚖️ kilo: de Grecia
++m ¿Con C o con Q?
+Casa, queso, conejo. El mismo sonido, con dos **trajes**. Y ojo: «cerdo» y «cebra» llevan C, pero suenan como S.
+>sim tres palabras letra C,Q
 +h Cacería en la cocina
 >prueba 📝 una hoja con tres columnas|Titula las columnas: **c**, **qu** y **k**.|Abre la alacena y el refrigerador.|Busca cosas para cada columna.|Escríbelas.||Café, coco, cuchara, queso, mantequilla, kétchup…||Las palabras de las cosas que tocas se te quedan mejor en la memoria.
 :v 🤫 letra muda = la que se escribe y no suena; 👗 dígrafo = dos letras que suenan como una, por ejemplo **qu**; 🌍 extranjera = que viene de otro país
@@ -109,6 +116,9 @@ No siempre hay regla. Pero estas pistas ayudan mucho.
 =3
 + Lee en voz alta
 >leer La gelatina gigante|Jacinto hizo una gelatina gigante.|La gente del edificio la quería probar.|Gina llegó en jeans y con traje de gimnasia.|El jueves se la comieron junto al jardín.|¡Quedó una página entera de fotos!
++m Las dos voces de la G
+Gato y gallina llevan la G **suave**. Jirafa y jitomate llevan J. ¿Cuál te piden?
+>sim tres palabras letra G,J
 :v 😤 sonido fuerte = el que raspa la garganta; 🔹 diéresis = los dos puntitos de la ü; 🧠 memoria visual = recordar cómo se ve una palabra
 #2e19
 =1
@@ -128,6 +138,10 @@ En «agua» la **u** ya sonaba. Al crecer, los puntitos le dicen: «¡No te call
 ! El pinguino nada. | El ping**ü**ino nada. Sin puntitos se leería «pinguino», como «guiso».
 ! La güitarra es nueva. | La **gui**tarra es nueva. Aquí la u **no** suena.
 ! Se me antoja un aguita de limón. | Se me antoja un ag**üi**ta de limón.
++m La U guardaespaldas
+En **guitarra** hay una U que no suena: solo cuida a la G. Tócala y di su nombre sin que se oiga la U.
+>sim tres instrumentos cuerda
+? ¿Y en «pingüino»? | Ahí la U sí suena. Por eso lleva sus dos puntitos.
 :v 🔹 diéresis = los dos puntitos; 🤫 u muda = la que se escribe y no suena; 📏 lengüeta = tira delgada, como la del zapato
 #2e10
 =1
@@ -149,6 +163,9 @@ Fíjate: con **p** pusimos **m**. ¡La regla se cumple hasta aquí!
 ! La canpana suena. | La ca**mp**ana suena.
 ! Te imvito a comer. | Te i**nv**ito a comer.
 ! Mi mamá conpró pan. | Mi mamá co**mp**ró pan.
++m La campana tiene un secreto
+Ca**mp**ana lleva M antes de la P. Ta**mb**or lleva M antes de la B. Mira por qué esta es la campana más famosa de México y deletréala.
+>sim tres campana
 +h La cadena
 >prueba 👨‍👩‍👧 la familia sentada en círculo|Uno dice una palabra con **mp**.|El siguiente, una con **mb**.|El siguiente, una con **nv**.|El que se equivoca hace una sentadilla.||¡Cada vuelta es más difícil!||Buscar palabras rápido hace que la regla se vuelva automática.
 :v 👄 labial = sonido que se hace con los labios; ↔️ prefijo = pedacito que se pone al principio y cambia el significado; 🎁 envidia = tristeza por el bien de otro
@@ -175,6 +192,9 @@ Siempre con **b**. También «yo i**b**a, tú i**b**as, nosotros í**b**amos».
 ! Ella caminava. | Ella camina**b**a.
 ! Boy a mi casa. | **V**oy a mi casa.
 ! A comido pan. | **Ha** comido pan. Si ayuda a otro verbo, lleva h.
++m La letra que no habla
+Huevo, hueso, hoja, helado, hospital. La **H** no suena, pero si se te olvida, la palabra queda incompleta. ¿Quién empieza con ella?
+>sim tres palabras letra H,B,V
 :v 🤫 h muda = se escribe, no suena; 🕰️ -aba = así terminan los verbos que cuentan cómo era antes; 🏳️ asta = el palo de la bandera
 #2e21
 =1 >tabla ➕ Las dos|✨ Juntas||saca + puntas|✏️ sacapuntas||cumple + años|🎂 cumpleaños||salva + vidas|🛟 salvavidas||rompe + cabezas|🧩 rompecabezas
@@ -188,6 +208,10 @@ La **r** se hace **doble** para no perder su fuerza.
 + Uno o muchos: ¡igual!
 Muchas palabras compuestas no cambian en plural. Solo cambia el artículo.
 >pares **un** paraguas ☂️=**dos** paraguas ☂️☂️|**el** abrelatas 🥫=**los** abrelatas|**un** cumpleaños 🎂=**tres** cumpleaños
++m Un juego con nombre compuesto
+En el norte de México, al avión le dicen **bebeleche**: bebe + leche. ¿Cuántos pies van en cada cuadro?
+>sim tres bebeleche
+? ¿Qué otros juegos y juguetes tienen un nombre hecho de dos palabras? | Por ejemplo, rompecabezas y saltacuerda.
 +h Inventor de palabras
 >prueba 📝 papelitos en dos montones|En el primero escribe acciones: lava, saca, come, busca, guarda.|En el segundo, cosas: calcetines, galletas, sueños, mocos, nubes.|Saca uno de cada montón y júntalos.|Dibuja para qué sirve tu invento.||¡Un **buscacalcetines**! ¡Un **guardasueños**!||Así nacieron muchas palabras: alguien inventó una cosa y necesitó un nombre.
 :v 🧩 palabra compuesta = la que se forma con dos; 🧱 simple = la que no se puede separar en dos palabras; ⚡ pararrayos = aparato que atrapa los rayos para que no caigan en la casa
@@ -211,6 +235,10 @@ Casi siempre los parientes comparten la misma letra.
 ¿Sabes de dónde viene **compañero**? De dos palabras antiguas que quieren decir «**con**» y «**pan**». Tu compañero es quien **comparte el pan** contigo.
 >formula 🤝 con + 🍞 pan = 👫 compañero
 Piensa en eso la próxima vez que lleves lunch… ¡o que vayas a Misa!
++m La familia del queso
+Queso, quesito, quesadilla, quesería… Haz la torta y busca otra familia: la del **pan**.
+>sim tres pasos torta
+? ¿Cuántas palabras de la familia de «pan» encontraste? | Panadero, panadería, panecillo, panera, empanizar…
 :v 🌱 raíz = la parte que comparten; 👪 familia de palabras = las que vienen de la misma raíz; 🍂 terminación = la parte final, que cambia
 #2e3
 =1
@@ -228,6 +256,9 @@ Pones **des-** o **in-** y, ¡listo!, lo contrario.
 + Virtudes y sus contrarios
 ¿De qué lado quieres estar?
 >pares ≠ 💛 generoso=🤏 egoísta|🌱 humilde=🦚 soberbio|😌 paciente=😤 desesperado|✅ sincero=🤥 mentiroso|💪 trabajador=🦥 flojo
++m Exagera con la jirafa
+Alta, más alta, **altísima**. Toca los botones y di en voz alta lo contrario: baja, más baja, bajísima.
+>sim tres oracion grados
 +h La liga
 >prueba 🧵 una liga o un resorte|Alguien dice una palabra: «frío».|Si dices un **sinónimo** («helado»), acerca tus manos.|Si dices un **antónimo** («caliente»), estira la liga.||Manos juntas: se parecen. Manos lejos: son contrarias.||Hacerlo con el cuerpo te ayuda a no confundir los dos nombres.
 :v 🟰 sinónimo = palabra que significa casi lo mismo; ↔️ antónimo = palabra que significa lo contrario; 🌱 humilde = que no se cree más que los demás
@@ -247,6 +278,10 @@ La **cebra** se pasó por poquito: la **r** va después de la **o**.
 + Una palabra, tres vidas
 >tarjetas 🪑 banco: para sentarse|🏦 banco: donde guardan dinero|🐟 banco: muchos peces juntos
 En el diccionario verás los números **1**, **2**, **3**. Lee todos y elige el que va con tu oración.
++m En orden de diccionario
+Para encontrar una palabra hay que saberse el abecedario. Toca los dibujos en **orden alfabético**.
+>sim tres palabras abc
+? Si dos palabras empiezan igual, ¿en qué te fijas? | En la segunda letra. Y si también es igual, en la tercera.
 +h Mi diccionario personal
 >prueba 📓 una libreta con índice, 🖍️ colores|Cada semana escoge tres palabras nuevas.|Escribe qué significan **con tus palabras**.|Haz un dibujo.|Úsalas en una plática de la cena.||En un año tendrás ¡más de 150 palabras!||Una palabra es tuya de verdad cuando la **usas** tres o cuatro veces.
 :v 📕 diccionario = libro que explica las palabras; 🧩 contexto = lo que está alrededor de una palabra; 🔢 acepción = cada uno de sus significados
@@ -265,6 +300,9 @@ El español es muy flexible: puedes empezar por lo que quieras **destacar**.
 Eso es lo que hace un buen estudiante: no repite como perico, **explica**.
 >flujo 👀 Leo despacio|📕 Tapo el texto|🗣️ Lo digo como yo hablo|✅ Reviso que no falte nada
 ? «Las abejas transportan el polen de flor en flor.» Dilo a tu modo. | Por ejemplo: «Las abejas se llevan el polvito amarillo de una flor a otra».
++m Dilo sin palabras
+Mira al muñeco y di lo mismo de tres maneras: «está feliz», «anda contento», «**no cabe de gusto**». Ahora inténtalo con las otras caras.
+>sim tres verbos emo happy,sad,angry,tired,scared
 +h El eco distinto
 >prueba 👨‍👩‍👧 dos o más personas|Uno dice una frase: «Tengo mucha hambre».|El otro la dice **igual pero diferente**: «Me ruge la panza».|El siguiente busca otra: «¡Me comería un caballo!».||¿Cuántas formas encontraron?||Entre más maneras tengas de decir algo, mejor te vas a entender con todos.
 :v 🟰 sinónimo = significa casi lo mismo; 🔄 parafrasear = decir algo con mis propias palabras; 🎩 cortés = amable y respetuoso
@@ -279,6 +317,9 @@ Eso es lo que hace un buen estudiante: no repite como perico, **explica**.
 +p ¿De dónde vienen?
 Los refranes pasan de boca en boca durante **siglos**. Nadie sabe quién dijo muchos de ellos. Otros vienen de la **Biblia**.
 >pares ☀️ «No hay nada nuevo bajo el sol»=📖 Eclesiastés|🌱 «Se cosecha lo que se siembra»=📖 san Pablo|🦯 «Un ciego guiando a otro ciego»=📖 Jesús
++m Refranes con animales
+«Camarón que se duerme, se lo lleva la corriente». Los refranes están llenos de animales. Mira cómo se mueve cada uno e **inventa** un refrán con él.
+>sim tres andar
 +h Cazador de refranes
 >prueba 📓 una libreta, 👵 una persona mayor|Pregúntale: «¿Qué refranes decía tu mamá?».|Escríbelos tal como te los diga.|Pídele que te cuente **cuándo** los usaba.|Dibuja uno al pie de la letra. ¡Quedará chistosísimo!||Vas a oír historias que no conocías.||Los refranes guardan la sabiduría de tu familia. Si nadie los escribe, se pierden.
 :v 💬 refrán = consejo corto que dice la gente; 🖼️ al pie de la letra = exactamente lo que dicen las palabras; 🧠 sabiduría = saber vivir bien
@@ -322,6 +363,10 @@ Con **-ista** no cambia: **el** dentista, **la** dentista. Lo dice el artículo.
 ¿Cómo se llamará tu oficio? ¡A lo mejor todavía **no existe**!
 + Todos valen
 >dialogo t.duda: ¿Cuál trabajo es el más importante?|pa: Imagina una semana sin el señor de la basura.|t.sorpresa: ¡Guácala!|pa: Todo trabajo honrado sirve a los demás. Salúdalo por su nombre.
++m Muchos oficios en una barra
+Detrás de un chocolate hay muchos **oficios**: quien siembra, quien seca, quien muele, quien vende. Síguelos.
+>sim tres chocolate
+? ¿Cómo se llama quien hace chocolate? ¿Y su tienda? | Chocolatero y chocolatería.
 :v 🧰 oficio = el trabajo que alguien sabe hacer; 🎶 organillero = quien toca el organillo en la calle; 🙌 honrado = que trabaja sin engañar
 #2e11
 =1 >tabla 📏 Normal|🐣 Chiquito||casa|cas**ita**||perro|perr**ito**||león|leon**cito**||flor|flor**ecita**||pan|pan**ecito**
@@ -471,6 +516,10 @@ Las **siglas** se forman con la primera letra de cada palabra. Así ahorramos es
 ! Angel y Oscar juegan. | **Á**ngel y **Ó**scar juegan.
 ! AFRICA | **Á**FRICA
 ! EL PAPA VINO A MEXICO | EL PAPA VINO A M**É**XICO
++m Nombres propios en el mapa
+Toca los estados y di sus nombres. Todos van con **mayúscula**, porque son nombres propios: Oaxaca, Sonora, Yucatán.
+>sim tres mexico
+? ¿Y la palabra «estado»? | Con minúscula. Es un nombre común.
 +h Patrulla de letreros
 >prueba 📷 un celular o 📓 una libreta|En la calle, busca letreros con errores.|Busca mayúsculas sin acento o nombres con minúscula.|Anótalos y escribe la forma correcta.||¡Hay muchísimos!||Tus ojos se entrenan para notar lo que otros no ven.
 :v ⭐ nombre propio = el de una persona, lugar o mascota; 🏷️ nombre común = el que sirve para todos los de su clase; 🔠 siglas = las iniciales de un nombre largo
@@ -490,6 +539,9 @@ Son las mismas tres palabras. Léelas y oye cómo cambian.
 + Palabras que preguntan
 Cuando preguntan, llevan **acento**.
 >pares ≠ ¿**Qué** comes? ❓=Dice **que** come. 💬|¿**Dónde** está? ❓=La casa **donde** vivo. 🏠|¿**Cuándo** vienes? ❓=**Cuando** llueve, me mojo. 🌧️
++m Señales de tránsito
+La **coma** es la luz amarilla: bajas la velocidad. El **punto** es la roja: te detienes. Practica aquí y luego lee un cuento igual.
+>sim tres semaforo
 +h El mismo cuento, tres voces
 >prueba 📖 un cuento corto|Léelo sin ninguna pausa. ¡Uf!|Léelo parando en cada coma y cada punto.|Léelo otra vez, exagerando las preguntas y las emociones.||¿En cuál se entendió mejor?||Los signos son las **instrucciones** que dejó el escritor para que lo leas como él lo oía.
 :v ⏸️ pausa = descanso cortito al leer; ❓ interrogación = los signos para preguntar; ❗ exclamación = los signos de la emoción
@@ -527,6 +579,10 @@ Un buen verbo te deja **oír** al personaje.
 >tarjetas 🤫 susurró|📣 gritó|❓ preguntó|💬 contestó|😤 reclamó|🎉 exclamó
 + Globos y rayas
 >tabla 💬 En la historieta|📖 En el cuento||El globo señala quién habla|El narrador dice quién habla||Vemos su cara|Leemos cómo lo dijo||🔤 MAYÚSCULAS si grita|«gritó»
++m Se abre el telón
+En el teatro casi todo son **diálogos**. Mira la obra y fíjate en cómo cambia la voz cuando habla otro personaje.
+>sim tres teatro rey
+? Escribe algo que haya dicho un personaje. ¿Con qué signo empieza? | Con el guion largo: —
 +h Del celular al cuento
 >prueba 📱 un celular para grabar, 📝 papel|Graba una plática de un minuto en la comida.|Escúchala por pedacitos.|Escríbela con rayas de diálogo.|Agrega quién habló y cómo.||Descubrirás que hablamos con frases **cortitas**.||Los escritores escuchan mucho a la gente para que sus personajes suenen de verdad.
 :v — guion largo = la raya que anuncia que alguien habla; 🎙️ narrador = la voz que cuenta la historia; 💬 diálogo = plática entre personajes
@@ -567,6 +623,9 @@ Para **preguntar**: separado y con acento. Para **contestar**: junto y sin acent
 + Mis decisiones también tiran fichas
 >tabla 🤔 Si yo…|➡️ Entonces…||digo la verdad|confían en mí||cuido mis cosas|me duran||grito en la mesa|todos se ponen de malas||perdono|recupero a un amigo
 Antes de actuar, piensa en la **última** ficha.
++m Detective de causas
+Cada peligro de esta cocina es una **causa** que todavía no tiene consecuencia. Encuéntralos y di: «Si nadie lo arregla, entonces…».
+>sim tres peligros
 :v 🌱 causa = por qué pasa algo; 🍎 consecuencia = lo que pasa después; 🔗 conector = palabra que une ideas
 #2e34
 =1
@@ -624,6 +683,9 @@ Porque cada uno representa una **manera de ser**. Es más fácil ver un defecto 
 + ¿Fábula o parábola?
 >tabla 🐢 Fábula|✝️ Parábola||Personajes: animales que hablan|personas y cosas de la vida||Quién las contaba: Esopo y otros|Jesús||Qué enseña: un consejo para vivir|cómo es el amor de Dios
 * Cuentan que **Esopo** vivió en Grecia hace unos 2,600 años y que fue esclavo. Sus cuentos le dieron la libertad.
++m La carrera más famosa
+En la fábula, la liebre perdió por **presumida**. Aquí corren otros animales. Ponles un defecto y una virtud… ¡y ya tienes tu fábula!
+>sim tres carrera 5
 +h Mi propia fábula
 >prueba 📝 papel, 🖍️ colores|Escoge la moraleja: «Compartir da más alegría que tener».|Escoge dos animales muy diferentes.|Piensa en un problema entre ellos.|Escribe el final y pon la moraleja.||¡Ya eres fabulista!||Los que escriben fábulas empiezan **por el final**: primero deciden qué quieren enseñar.
 :v 🐢 fábula = cuento corto con animales y una enseñanza; 💡 moraleja = la enseñanza del final; 🐜 constancia = seguir sin rendirse
@@ -641,6 +703,10 @@ Nosotros sabemos que a la Luna la hizo Dios. Pero la leyenda enseña algo muy bu
 +p ¿Por qué los inventaban?
 Porque veían un mundo **enorme** y se preguntaban quién lo había hecho. Buscaban a Dios, aunque todavía no lo conocían.
 >dialogo t.duda: ¿Eran mentirosos?|ab: No, mi niño. Contaban cuentos para explicar lo que no entendían.|t: ¿Y quién les contó la verdad?|ab: Llegó el Evangelio. Y a Juan Diego, la misma Virgen le habló **en su idioma**.
++m La ciudad donde nacieron los dioses
+Cuando los mexicas encontraron Teotihuacan, ya estaba vacía. Era tan grande que imaginaron un **mito**: ahí, en una hoguera, nacieron el Sol y la Luna.
+>sim tres teotihuacan
+? ¿Quién la construyó de verdad? | Un pueblo mucho más antiguo que los mexicas. Todavía se estudia quiénes eran.
 +h Noche de leyendas
 >prueba 🔦 una linterna, 🫖 algo calientito|Apaguen la luz y siéntense en círculo.|El que tiene la linterna cuenta una leyenda de su pueblo.|Pásenla al siguiente.||¿Qué leyendas conocen tus abuelos?||Las leyendas viven mientras alguien las **cuenta**.
 :v 🌋 leyenda = historia que mezcla lugares reales con fantasía; 🌎 mito = historia antigua que explica el origen de algo; 🗣️ tradición oral = lo que se cuenta de boca en boca
@@ -665,6 +731,9 @@ Ese mismo día su tío **sanó**.
 En los cuentos no quedan pruebas. Aquí **sí**.
 >sino =Una leyenda/Guadalupe|❓ No se sabe quién fue|✨ Hay cosas imposibles de revisar||📜 Hay escritos muy antiguos|🧥 La tilma sigue ahí|😇 La Iglesia declaró santo a Juan Diego en 2002
 La tela de la tilma normalmente dura unos **20 o 30 años**. ¡Esta tiene casi 500!
++m Sube al cerro con Juan Diego
+Acompáñalo en el camino, paso por paso. Busca el momento de las **rosas** y el de la tilma.
+>sim tres tepeyac
 :v 🧥 tilma = manto que usaban los indígenas; ⛪ ermita = capilla pequeña; 🌹 Tepeyac = el cerro de las apariciones; 👑 obispo = sacerdote que cuida a toda una diócesis
 #2e38
 =1 >esquema historieta
@@ -702,6 +771,9 @@ En un poema, una cosa puede ser **otra**.
 El rey David tocaba el arpa y le cantaba a Dios. Uno de sus poemas empieza así:
 >cita El Señor es mi pastor, nada me falta. | Salmo 23
 Lleva unos **3,000 años** cantándose.
++m El arpa de David
+El rey David componía **salmos**: poemas para cantarle a Dios. Toca las cuerdas y busca el que diga cómo te sientes hoy.
+>sim tres arpa
 +h Apréndetelo de memoria
 >prueba 📖 el poema del colibrí|Lee los dos primeros versos tres veces.|Tápalos y dilos.|Agrega otros dos.|Recítalo en la cena, de pie.||En dos días te lo sabes.||Lo que aprendes de memoria se queda contigo **toda la vida**. Pregúntale a tu abuela.
 :v 📏 verso = cada renglón de un poema; 🧩 estrofa = grupo de versos; 🎵 rima = sonido igual al final; 🎤 recitar = decir un poema en voz alta
@@ -739,6 +811,10 @@ Los locutores de radio hacen esto **todos los días** antes de trabajar.
 >tabla 👂 Oigo…|🛒 Es…||🎙️ «¡Tamales oaxaqueños!»|el de los tamales||🔔 una campana|el camión de la basura||💨 un silbido largo y triste|el carrito de camotes||🎶 una flautita que sube y baja|el afilador de cuchillos||📢 «Se compran colchones, refrigeradores…»|el del fierro viejo
 + Un pregón que venda
 >partes 📣 El pregón|Llama: «¡Marchanta, venga!»|Ofrece: «¡Elotes tiernos!»|Antoja: «¡Con limón y chilito!»|Rima: «¡Calentitos, para los más chiquitos!»
++m ¡Pásele, pásele!
+Este puesto está muy callado. Escoge una fruta y hazle su **pregón**: con ritmo, con rima y con ganas.
+>sim tres stand fruit es
+* Uno para empezar: «¡Naranjas dulces, naranjas buenas, de las que quitan todas las penas!».
 +h La tiendita
 >prueba 🍎 frutas o juguetes, 🏷️ papelitos con precios|Monta tu puesto.|Inventa un pregón que rime.|Pasea por la casa gritándolo.|Cobra y da el cambio.||¿Quién vendió más?||Un buen pregón se oye, se entiende y **antoja**. La buena publicidad dice la verdad.
 :v 👅 trabalenguas = frase difícil de decir rápido; 📣 pregón = lo que gritan los vendedores; 🎙️ locutor = quien habla en la radio
@@ -758,6 +834,9 @@ Nadie escribe perfecto a la primera. ¡Ni los famosos!
 Las primeras letras, leídas hacia abajo, forman una palabra. ¿Cuál es?
 >leer Acróstico|**M**amá del Cielo, / **A**cuérdate de mí; / **R**osa sin espinas, / **I**lumina mi casa, / **A**brázame a ti.
 Haz uno con **tu nombre** y regálaselo a alguien.
++m Un banco de rimas en 3D
+Lee los nombres en voz alta. ¿Cuáles terminan **igual**? Apúntalas en tu banco de rimas y escribe dos versos con ellas.
+>sim tres palabras rima
 +h Poema de cinco dedos
 >prueba ✋ tu mano, 📝 papel|Pulgar: ¿qué ves por la ventana?|Índice: ¿a qué se parece?|Medio: ¿qué sonido hace?|Anular: ¿qué te hace sentir?|Meñique: un deseo.||Cinco renglones: ¡ya tienes un poema!||No todos los poemas riman. Lo que todos tienen es una **mirada**.
 :v ✏️ borrador = el primer intento; 🌟 versión final = la que ya está corregida; 🖼️ imagen poética = comparar algo con algo bello; 🔤 acróstico = poema con una palabra escondida
@@ -797,6 +876,9 @@ Llaman a tu mamá y no está. ¡Tú eres el secretario!
 Si no conoces a quien llama, **no** le digas que estás solo ni des tu dirección.
 + Contestar es buena educación
 >pares ✅ «¡Gracias! Ahí estaré.»=😊 ya cuentan contigo|🙅 «Gracias, no puedo. ¡Que te diviertas!»=🤝 no se enojan|😶 No contestar=😕 no saben cuánta comida hacer
++m ¿Qué le quitas a la carta?
+Un **recado** es una carta chiquita. Mira la carta completa y decide qué se queda: a quién, qué le dices y quién firma.
+>sim tres carta
 :v 💌 invitación = texto para pedir a alguien que venga; 📌 recado = mensaje corto; ✅ confirmar = avisar si vas a ir
 #2e16
 =1
@@ -847,6 +929,9 @@ Cualquiera puede escribir en internet. Revisa antes de creer, y siempre con tus 
 + Notas cortitas
 No copies todo. Escribe solo las palabras **importantes**.
 >antes El texto: 📄 El ajolote vive en los canales de Xochimilco y puede volver a formar una pata si la pierde || Mis notas: ✏️ ajolote → Xochimilco → regenera patas
++m Pregúntale al libro
+Antes de leerlo todo, averigua si te sirve: mira el **título**, la portada y la contraportada. Toca cada parte.
+>sim tres libro
 +h Investigador por un día
 >prueba 📓 una libreta, ❓ una pregunta tuya|Escribe algo que siempre has querido saber.|Busca la respuesta en **dos** lugares distintos.|¿Dicen lo mismo?|Cuéntaselo a tu familia y di dónde lo encontraste.||Si dos fuentes buenas coinciden, puedes confiar.||Los científicos y los periodistas hacen exactamente lo mismo.
 :v 📚 fuente = de donde sacas la información; 📑 índice = lista de temas con su página; ✏️ nota = lo importante, en pocas palabras
@@ -862,6 +947,9 @@ No copies todo. Escribe solo las palabras **importantes**.
 Las **filas** van acostadas. Las **columnas** van paradas, como las de un templo.
 >tabla 🧒 Niño|🍎 Lunes|🍌 Martes||Ana|2|1||Beto|0|3||Caro|1|1
 ¿Cuántas frutas comió Beto el martes? Busca su **fila**, y luego la **columna** del martes. ¡Donde se cruzan!
++m Tus datos, en torres
+Haz la encuesta familiar y muéstrala así. Al exponer, señala la torre **más alta** y la más baja, y di por qué crees que quedaron así.
+>sim tres torres
 +h Encuesta familiar
 >prueba 📋 una hoja, ✏️ lápiz|Pregunta a diez personas: «¿Cuál es tu fruta favorita?».|Pon una rayita por cada respuesta.|Haz la tabla con los totales.|Dibuja la gráfica y preséntala en la cena.||¡Ya hiciste una investigación completa!||Con una tabla ves en un segundo lo que en palabras te tomaría una página.
 :v 🎤 exponer = explicar un tema frente a otros; ➡️ fila = línea acostada de una tabla; ⬇️ columna = línea parada de una tabla; 📊 registrar = anotar datos
@@ -878,6 +966,9 @@ Un **hecho** se puede comprobar. Una **opinión** es lo que alguien piensa.
 Hay noticias **falsas**. Antes de repetirla:
 >flujo 🤔 ¿Suena increíble?|🔎 ¿Quién lo dice?|📰 ¿Lo dicen otros periódicos serios?|✋ Si no estoy seguro, no la comparto
 Repetir una mentira también es **mentir**, aunque no la hayas inventado.
++m Las seis preguntas del volcán
+Qué, quién, cuándo, dónde, cómo y por qué. Mira lo que pasó en Michoacán en 1943 y **contesta** las seis.
+>sim tres paricutin
 +h Reportero en casa
 >prueba 🎤 una cuchara como micrófono, 📓 libreta|Busca una noticia en tu casa: «El gato durmió en la lavadora».|Entrevista a los testigos.|Contesta las seis preguntas.|Ponle un titular que llame la atención.||Lee tu noticiero en la cena.||Un buen reportero pregunta mucho y **no inventa** nada.
 :v 📰 noticia = texto que cuenta algo que acaba de pasar; 🔠 titular = el título de la noticia; ✅ hecho = lo que se puede comprobar; 👀 testigo = quien vio lo que pasó
@@ -894,6 +985,9 @@ Ella es una biblioteca. Haz preguntas que **no** se contesten con sí o no.
 >lista 🏡 ¿Cómo era la casa donde naciste?|🎲 ¿A qué jugabas?|😅 ¿Cuál fue tu travesura más grande?|💒 ¿Cómo conociste a mi abuelo?|🙏 ¿Quién te enseñó a rezar?
 + No todo lo que pasó es importante
 >sino =Sí lo pongo/No hace falta|👶 Dónde y cuándo nació|💡 Qué hizo por los demás|😢 Qué dificultades venció||👕 De qué color era su camisa|🍞 Qué desayunó un martes
++m Vidas en el retablo
+Cada santo de este retablo es una **biografía**. Toca a uno y apunta tres datos: dónde vivió, qué hizo y por qué lo recordamos.
+>sim tres retablo jovenes
 +h La línea de mi vida
 >prueba 📜 una tira larga de papel, 📷 fotos, 🖍️ colores|Marca un punto por cada año que tienes.|Pregunta a tus papás qué pasó en cada uno.|Pega fotos o dibujos.|Deja espacio al final… ¡falta mucho!||Verás que en pocos años ya pasaron muchísimas cosas.||Dios va escribiendo tu historia contigo, **un día a la vez**.
 :v 📘 biografía = la vida de alguien contada por otro; 📔 autobiografía = la vida contada por uno mismo; 🌟 legado = lo bueno que alguien nos dejó
@@ -912,6 +1006,9 @@ Nadie gritó, nadie se burló, y los dos **aprendieron** algo.
 + No todo es cuestión de gustos
 >tabla 🍦 Gusto|🔬 Hecho|❤️ Bien y mal||«El mango es más rico que la piña»|«El mango es una fruta»|«Robarse mangos está mal»||Cada quien|Se comprueba|Es verdad para todos
 En los gustos, cada quien. Pero que mentir o lastimar está **mal** no depende de lo que yo opine.
++m Un cartel para los botes
+Juega primero. Luego piensa: ¿qué **cartel** ayudaría a que nadie se equivoque de bote en tu casa?
+>sim tres basura
 +h Campaña en casa
 >prueba 📄 cartulina, 🖍️ plumones|Piensa qué hace falta en tu casa: ¿apagar luces?, ¿bajar la tapa?|Escribe un mensaje de **cinco** palabras o menos.|Haz un dibujo grande.|Pégalo donde se necesita.||Revisa en una semana si funcionó.||Los mejores carteles no regañan: **invitan**.
 :v 🪧 cartel = mensaje grande para avisar o convencer; 💭 opinión = lo que yo pienso; 🧱 argumento = la razón que doy; 👂 respeto = escuchar aunque piense distinto

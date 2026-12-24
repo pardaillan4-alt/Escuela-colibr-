@@ -305,6 +305,9 @@ Había una ley preciosa: al cosechar, no levantes lo que se te **cae**. Es para 
 Perdió la fuerza, la vista y la libertad. Ciego y preso, por fin **rezó**. Ese día hizo más que en toda su vida.
 +p ¿Por qué Dios escoge a los chiquitos?
 Una extranjera viuda. Un miedoso. Una mujer en tiempos en que no las escuchaban. San Pablo lo explica: Dios escoge lo **débil** para que se vea que la fuerza es suya. Un foco apagado no presume. Uno prendido tampoco debería: la luz viene del **cable**.
++m Unas murallas que se cayeron solas
+Antes de los jueces, el pueblo entró a la tierra prometida. ¿Con qué armas ganó en Jericó? Con ninguna: con trompetas y **confianza**.
+>sim tres jerico
 +h La antorcha escondida
 >prueba 🔦 una linterna o vela de pilas, 🏺 una bolsa de papel o caja, 🌑 un cuarto oscuro, 👨‍👩‍👧 tu familia|Cada quien esconde su luz dentro de una bolsa.|Apaguen todo. Guarden silencio.|A la señal, **rompan** las bolsas y griten al mismo tiempo.|Vean cómo se llena el cuarto.||¿Verdad que parecen muchos más?||La luz solo salió cuando el cántaro se **rompió**. A veces Dios nos deja «rompernos» un poquito, para que se vea la luz de adentro.
 :v ⚖️ juez = en la Biblia, líder enviado por Dios; 🌾 espigar = recoger lo que se cayó en la cosecha; 🏺 cántaro = jarrón de barro; 👵 suegra = mamá del esposo o la esposa

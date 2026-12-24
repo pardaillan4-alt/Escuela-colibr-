@@ -74,6 +74,9 @@ Cuando un valor se te vuelve costumbre se llama **virtud**.
 + Jesús es el mejor ejemplo
 >pares 🤝 Respeto=👧 hablaba con todos, también con los niños|🫶 Solidaridad=🍞 dio de comer a quienes tenían hambre|💗 Perdón=✝️ perdonó desde la cruz|🙏 Gratitud=🌅 daba gracias a su Padre
 ! Ser bueno es para que me vean y me feliciten. | Hago el bien aunque nadie me vea. Dios sí lo ve, y mi corazón también.
++m Un árbol que se nota
+Los valores son como los frutos: por ellos se conoce al **árbol**. Mira cada uno. ¿Cuál has dado tú esta semana?
+>sim tres frutos
 :v 🧭 valor = algo bueno que guía mi forma de actuar; 💪 virtud = una buena costumbre que ya se me hizo fácil; 🙏 gratitud = reconocer y agradecer lo que recibo
 #v9
 =1
@@ -116,6 +119,10 @@ Mira a tu alrededor en el recreo. ¿Hay alguien solo? Tal vez es nuevo, habla di
 Una pelea no rompe una amistad si sabes arreglarla.
 >flujo 😠 Nos enojamos|😌 Nos calmamos: cada quien por su lado|🗣️ Hablamos: «no me gustó que…»|💗 Nos perdonamos|⚽ Volvemos a jugar
 ! Si no haces lo que digo, ya no eres mi amigo. | Un amigo no obliga ni amenaza. Si algo está mal, digo que no, aunque se enoje.
++m El que sí se paró
+Dos pasaron de largo. El tercero, que ni lo conocía, se portó como **amigo**. Mira lo que hizo, paso por paso.
+>sim tres samaritano
+? ¿Con quién podrías portarte así tú? | Con el que juega solo, con el nuevo, con el que está triste.
 :v 🤝 amistad = cariño entre personas que se buscan y se ayudan; 🙋 convivir = estar con otros en paz; 💗 leal = que no te abandona ni te traiciona
 #v11
 ~1 La honestidad
@@ -135,6 +142,9 @@ La **confianza** se construye despacio y se rompe rápido. ¿Conoces el cuento d
 Decir la verdad no es lastimar. La verdad se dice **con cariño**.
 >pares 😖 «Tu dibujo está feo»=🎨 «Me gusta el color; al perro le falta la cola»|😖 «Cantas horrible»=🎵 «Si practicas más, te va a salir»
 ? ¿Guardar una sorpresa es mentir? | No. Guardar el secreto de una fiesta sorpresa es algo bonito que pronto se sabrá. En cambio, un secreto que te hace sentir mal **sí** debes contarlo.
++m Prende la luz
+La mentira vive a oscuras. Cuando dices la verdad, se prende la **luz** en un cuarto de tu corazón. Recorre los cinco.
+>sim tres casacorazon
 :v ✅ honesto = que dice la verdad y no toma lo ajeno; 🤝 confianza = estar seguro de que el otro no te va a engañar; 📜 falso testimonio = decir una mentira sobre alguien
 #v12
 =1
@@ -153,6 +163,9 @@ Un día Pedro le preguntó a Jesús: «¿Cuántas veces tengo que perdonar? ¿Ha
 + Perdonar no es dejarse lastimar
 Si alguien te pega o te hace daño **una y otra vez**, perdonarlo no significa quedarte callado. Aléjate y cuéntale a un adulto.
 ! Si perdono, quiere decir que no me importa. | Perdono **porque me importa** estar en paz. Y también puedo pedir que no lo vuelva a hacer.
++m Un papá que corre
+El hijo se fue y lo gastó todo. Regresó con un perdón bien ensayado. ¿Qué hizo su papá al verlo de **lejos**?
+>sim tres regreso
 :v 💗 perdonar = dejar el enojo y no vengarse; 🩹 reparar = arreglar el daño que hice; 🎒 rencor = guardar el enojo por mucho tiempo
 #v4
 ~1 ¿Qué es un conflicto?
@@ -174,6 +187,9 @@ Piensen varias ideas antes de escoger. La mejor es la que a **los dos** les pare
 >sino =Lo arreglo hablando/Llamo a un adulto|🎲 Quién empieza el juego|🖍️ Un color prestado|🪑 Quién se sienta aquí||👊 Si alguien pega|😨 Si me amenazan|🔁 Si pasa todos los días
 Avisar cuando alguien está en peligro **no es ser chismoso**: es ser valiente.
 ? ¿Qué es un chisme entonces? | Es contar algo de otro para que lo regañen o para reírse de él. Avisar es para **ayudar**.
++m ¿Qué estará sintiendo?
+Antes de contestar enojado, mírale la **cara** al otro. ¿Está triste? ¿Tiene miedo? Adivina y dilo con sus palabras: «Tú te sientes…».
+>sim tres verbos emo angry,sad,scared,tired,calm
 :v ⚡ conflicto = problema entre personas que quieren cosas distintas; 🗣️ diálogo = hablar y escuchar por turnos; 🤝 acuerdo = lo que los dos deciden y cumplen
 #v5
 ~1 Los niños tienen derechos
@@ -192,6 +208,9 @@ Son como las dos piernas: si solo usas una, te caes.
 Hay niños que tienen que trabajar en vez de ir a la escuela, o que se van a dormir con hambre. Eso **no es justo**.
 >lista 🙏 Reza por ellos|🍞 No tires la comida|👕 Regala ropa y juguetes en buen estado|🤝 Trata bien a todos los niños que conozcas
 ? ¿Cuál es el primer derecho de todos? | La **vida**. Todos tenemos derecho a vivir, desde que estamos en la panza de mamá hasta que somos muy viejitos.
++m Cada quien hace su parte
+En la casa de Nazaret todos tenían **tareas**. Hasta Jesús. Toca los puntos y busca en qué ayudaba cada uno.
+>sim tres nazaret
 :v 📜 derecho = lo que toda persona necesita y merece; ✅ responsabilidad = lo que me toca hacer; ⚖️ justo = que a cada quien se le da lo que necesita y le toca
 #v6
 ~1 ¿Para qué sirven las reglas?
@@ -235,6 +254,9 @@ Había muchísima gente con hambre y solo un **niño** llevaba comida: cinco pan
 Lo que compartes con Jesús siempre alcanza.
 + Ayudar sin presumir
 >sino 🤫 Ayudar en silencio|🙂 Preguntar qué necesita|🎁 Dar algo en buen estado||📸 Ayudar solo para la foto|😒 Ayudar de malas|🗑️ Regalar cosas rotas
++m Que alcance para todos
+Hay 12 galletas y llegaron 4 niños. Repártelas parejo. ¿Y si llega **otro** niño? Agrégalo y vuelve a repartir: compartir es hacerle lugar.
+>sim tres reparte 12 4
 +h La caja de compartir
 >prueba 📦 una caja, 🧸 juguetes y ropa en buen estado|Elige tres cosas buenas que ya no usas.|Límpialas y ponles un moñito.|Llévalas con tus papás a la parroquia o a una casa hogar.||Tu cuarto queda más ordenado y otro niño estará feliz.||Al dar descubres que no necesitabas tantas cosas para estar contento.
 :v 🤲 compartir = dar a otros de lo mío; 🫶 solidario = que ayuda a quien lo necesita; 😒 egoísta = que solo piensa en sí mismo
@@ -255,6 +277,9 @@ A un abuelito le temblaban las manos y rompía los platos. Sus hijos, enojados, 
 >dialogo pa: ¿Qué haces, hijo?|t: Un plato de madera, papá, para cuando tú seas viejito.|pa.triste: …
 Los papás se pusieron a llorar. Esa noche, el abuelo volvió a comer con todos en la mesa.
 ! Los viejitos ya no sirven para nada. | Una persona vale por ser hija de Dios, no por lo que puede hacer. Y los abuelos nos enseñan muchísimo.
++m El árbol de los abuelos de Jesús
+Jesús también tuvo abuelos, bisabuelos y **tatarabuelos**. Súbete a este árbol y búscalos: hay un pastor que llegó a rey. Sin ellos no habría historia.
+>sim tres jese
 :v 🎖️ honrar = querer y respetar con palabras y obras; 🧓 anciano = persona de muchos años; 🦉 sabiduría = saber vivir bien, que se aprende con los años
 #v14
 =1

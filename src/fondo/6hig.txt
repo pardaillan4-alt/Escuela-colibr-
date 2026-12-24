@@ -326,6 +326,9 @@ Eso le dijo a su hermana Rosa cuando las sacaron del convento. Murieron las dos 
 1941. Los nazis se llevan de los hospitales a los enfermos y a las personas con discapacidad, y ya no vuelven. Todos lo saben. Nadie habla. El obispo **Von Galen** sube al púlpito.
 >dialogo ob.serio[Von Galen]: ¿Vale la vida de una persona solo mientras **produce**?|ob.serio[Von Galen]: ¡Pobres de nosotros cuando seamos viejos!
 Todos esperaban que lo mataran. No se atrevieron. Veintiún días después, Hitler ordenó **parar**; siguieron a escondidas, pero ya no igual. ¿Cómo se enteró toda Alemania, si no había ni un periódico libre?
++m Un aviso en plena guerra
+Era 1917 y Europa llevaba tres años matándose. Una Señora les pidió a tres niños rezar el Rosario **por la paz**. Mira la historia.
+>sim tres fatima
 +h Copia prohibida
 >prueba ✏️ lápiz, 📄 hojas, ⏱️ reloj, 👨‍👩‍👧 dos personas más|Copia a mano un párrafo de diez renglones. Mide cuánto tardas.|Dale tu copia a dos personas. Cada una hace otras **dos**.|Calcula: 1, 2, 4, 8, 16… ¿En cuántas vueltas se pasa de **mil**?||¿Cuántas te dieron?||En la vuelta **diez** ya son más de mil hojas nuevas. Así corrió el sermón: copiado de noche y pasado de mano en mano. Los soldados lo leyeron en el frente. Unos estudiantes, la Rosa Blanca, se animaron por él.
 +c La raya blanca

@@ -486,6 +486,9 @@ Mismo empujón, otra pista. Misma pista, más carga. Compara y **saca conclusion
 :v 💪 fuerza = empujón o jalón; 🍎 gravedad = la fuerza que nos jala hacia la Tierra; 🧤 fricción = la que frena cuando algo se talla; ⚖️ palanca = barra que ayuda a levantar cosas pesadas
 #3c19
 =1
++m El que sube y baja
+El líquido del termómetro se hincha con el calor y sube por el tubito. Eso es **dilatarse**. Llévalo del congelador a la sopa.
+>sim tres termometro
 +h La moneda bailarina
 >prueba 🍾 una botella de vidrio vacía, 🪙 una moneda, 💧 agua|Mete la botella una hora al refrigerador.|Sácala, moja la boca y tápala con la moneda.|Abrázala con las dos manos, sin moverla.|Espera un minuto.||¡Clic, clic! La moneda **salta** sola.||Tus manos calentaron el aire de adentro. Al calentarse se hizo más grande y empujó la moneda para salir.
 + Dilatación en la calle

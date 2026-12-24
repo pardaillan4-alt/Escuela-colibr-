@@ -30,6 +30,9 @@ El colibrí dio **gracias a Dios** por el jardín.
 >karaoke 20,30,45|Un colibrí vivía en un jardín. / Era pequeño y verde. / Volaba muy rápido de flor en flor. / Un día vio una flor triste. / No tenía agua.
 +m ¿Y tú?
 >decide 🪴 La planta del salón está toda caída. Nadie se ha dado cuenta.|+💧 Le echo tantita agua y le aviso a la maestra = Eres el **colibrí** de tu salón.|-🙈 No es mi planta = La flor tampoco era del colibrí.|-🌊 Le vacío la cubeta = ¡Se ahoga! Mejor gota por gota.
++m Una flor por dentro
+El colibrí mete el pico hasta el fondo. ¿Qué hay ahí? Gira la **flor** y toca sus partes.
+>sim tres flor
 +h Un colibrí con tu mano
 >prueba 🖐🏽 tu mano, 🎨 pintura verde, 📄 una hoja, 🖍️ colores|Pinta tu mano de verde y estámpala en la hoja.|El pulgar es la **cabeza**: ponle un ojo y un pico largo.|Los otros dedos son las **plumas**.|Dibújale una flor roja enfrente.||¿Por qué el pico es tan largo?||Para llegar al fondo de la flor. Ahí está el **néctar**, que es agua dulce. Con un pico corto se quedaría con hambre.
 :v 💧 rocío = gotitas que amanecen en las hojas; 🌺 pétalo = cada hojita de color de una flor; 🐦 pico = la boca de los pájaros
@@ -100,6 +103,9 @@ Sobraron doce canastas. ¡Cuéntalas!
 >karaoke 20,30,45|Mucha gente escuchaba a Jesús junto al lago. / Un niño tenía cinco panes y dos peces. / Se los dio a Jesús. / ¡Comieron todos!
 +m En el recreo
 >decide 🥪 Tu amiga olvidó su lonche. Tú traes una torta.|+✂️ La parto a la mitad = Dos medias tortas y dos amigas **contentas**. ¡Se siente más rica!|-🙈 Me volteo para que no me vea = Tu torta sabe raro cuando alguien te mira con hambre.|-😋 Me la como rápido = Tú quedaste lleno. Ella no. El niño del cuento lo hizo **al revés**.
++m Reparte los panes
+Jesús partió los panes y alcanzó para todos. Aquí hay 15 galletas y 5 niños. **Repártelas** parejo.
+>sim tres reparte 15 5
 +h Parte la tortilla
 >prueba 🫓 una tortilla, 🖐🏽 tus manos limpias, 🍽️ un plato|Pártela a la mitad. ¿Cuántos pedazos tienes?|Pon los dos juntos y pártelos otra vez.|Otra vez. Y otra. Cuenta.||¿Alcanza para toda tu familia?||2, 4, 8, 16… Hay más pedazos, pero cada vez más **chiquitos**. El pan de Jesús no se hizo chiquito: todos quedaron llenos. ¡Eso solo lo hace **Dios**!
 :v 🧺 canasta = cesto para cargar comida; 🎁 generoso = que comparte lo suyo; ✨ milagro = algo maravilloso que hace Dios
@@ -133,6 +139,9 @@ El pueblo le dio comida cada día. El lobo entraba a las casas como un perro gra
 >karaoke 20,30,45|En un pueblo había un lobo feroz. / San Francisco fue a buscarlo. / Le dijo: Hermano lobo, no hagas daño. / El lobo bajó la cabeza. / ¡Se hicieron amigos!
 +m El niño que empuja
 >decide 😠 Hay un niño nuevo. En el recreo empuja a todos. Nadie quiere jugar con él.|+⚽ «¿Quieres jugar? Pero sin empujar» = Hiciste un **trato**, como san Francisco. Avísale también a tu maestra.|-👊🏽 Lo empujo más fuerte = Ahora hay **dos** lobos en el patio.|-🏃🏽 Corro cada vez que lo veo = Está bien cuidarte. Pero él sigue solo. Cuéntaselo a un adulto.
++m El cuento, en 3D
+Toca «Empieza» y cuenta tú lo que pasa en cada momento. ¿Cuándo le da el lobo la **pata**?
+>sim tres lobo
 +h El trato de mi casa
 >prueba 📄 una hoja, 🖍️ dos colores, 👧🏽 tu hermano o un amigo, 🎨 pintura para el dedo|Piensen en algo por lo que siempre pelean.|Con un color, dibuja lo que **tú** prometes.|Con el otro, lo que promete el otro.|Firmen con su huella.||¿Funcionó?||Si se rompe, no lo tiren: **platiquen** otra vez. El lobo vivió dos años en paz con el pueblo. Cuando murió, todos lloraron.
 :v 🐺 feroz = muy bravo; 🕊️ paz = cuando nadie quiere pelear; 🤝 trato = lo que dos prometen cumplir
@@ -162,6 +171,9 @@ Antes de irse, rezan juntas un misterio del **rosario**. La abuela le hace una c
 >huecos Lupita visita a su [abuela] los [domingos]. / Le lee un [cuento] y riega las [plantas].|lunes|lobo
 + Lee con la luz
 >karaoke 20,30,45|Lupita visita a su abuela los domingos. / Lupita le lee un cuento. / Luego le ayuda a regar sus plantas. / Antes de irse, rezan juntas.
++m Reza con ellas
+Lupita y su abuela rezan un **misterio** cada domingo: un Padrenuestro y diez avemarías. Busca las diez cuentas que van juntas.
+>sim tres rosario
 +h Los ojos de la abuela
 >prueba 📄 papel encerado, 📖 un cuento, 👩🏽 un adulto|Pon el papel delante de tus ojos, **sin** pegarlo a tu cara.|Trata de leer el cuento.|Trata de servir un vaso de agua, con ayuda.|Quítalo.||¿Qué sentiste?||Así ven algunos abuelos. No es que no quieran leer: es que ven **borroso**. Ahora ya sabes para qué sirven tus ojos: ¡para prestárselos!
 +m La abuela repite

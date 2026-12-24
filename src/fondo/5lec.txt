@@ -89,6 +89,9 @@ Todavía hay quien **engaña** a niños y jóvenes para usarlos: les prometen un
 >karaoke 100,120,135|Cuando veía entrar un barco, corría al muelle con canastas de fruta, pan, agua y medicinas. / Bajaba a las bodegas, donde el olor era terrible, y abrazaba a los enfermos. / Llevaba intérpretes para hablarles en sus idiomas.
 +m El que huele feo
 >decide 👕 Un compañero trae siempre la misma ropa. Le pusieron un apodo. Nadie se sienta con él.|+🪑 Me siento a su lado y lo llamo por su **nombre** = Bajaste a la bodega.|-😶 Me da lástima, de lejos = La lástima mira. La **caridad** se acerca.|-😂 Uso el apodo, todos lo usan = Ya no ves a una persona. Ves una **etiqueta**.
++m El barco que los trajo
+Los barcos de esclavos llegaban a Cartagena llenos de dolor. San Pedro Claver salía a recibirlos con fruta y agua. Recorre una nave más antigua, de los tiempos de **Colón**.
+>sim tres carabela
 +h Una canasta con nombre
 >prueba 🧺 una canasta o bolsa, 🍊 fruta, 💌 una tarjeta, 👩🏽 un adulto|Piensa en alguien enfermo o solo.|Averigua qué le **gusta**.|Escribe la tarjeta con su nombre.|Llévenla y quédense a platicar un rato.||¿Qué le gustó más?||Casi siempre, la **visita**. La fruta se acaba.
 :v ⛪ jesuita = sacerdote de la Compañía de Jesús; 🚢 bodega = parte de abajo del barco; 🗣️ intérprete = quien traduce lo que otro dice; ✍🏽 votos = promesas que se hacen a Dios; 🌱 plantación = campo enorme de un solo cultivo

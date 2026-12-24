@@ -48,6 +48,7 @@ const LABS=[
  ["tres zaqueo", "🌳", "Zaqueo en el árbol", ["¿Por qué se subió?", "¿Cuánto devolvió?"]],
  ["tres sembrador", "🌱", "El sembrador", ["¿Qué pasó en las piedras?", "¿Qué tierra quieres ser?"]],
  ["tres samaritano", "🫏", "El buen samaritano", ["¿Quiénes pasaron de largo?", "¿Qué gastó el samaritano?"]],
+  ["tres lobo", "🐺", "El hermano lobo", ["¿Qué quería el lobo en realidad?", "¿Qué prometió cada quien?"]],
  ["tres oveja", "🐑", "Encuentra a la oveja", ["¿Dónde se escondió?", "¿Qué hace el pastor al hallarla?"]],
  ["tres regreso", "🏠", "El hijo que volvió", ["¿Quién corrió?", "¿Qué le pusieron al hijo?"]],
  ["tres tabor", "☀️", "La Transfiguración", ["¿Quiénes platican con Jesús?", "¿Qué dijo la voz de la nube?"]],

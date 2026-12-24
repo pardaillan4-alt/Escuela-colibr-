@@ -91,6 +91,10 @@ Mira **una sola** vez, y solo la cifra vecina: un 4. Me quedo.
 >recta 36000..37000/100/500|*36500
 + ¿Cuándo sí y cuándo no?
 >sino =Se vale redondear/Necesito el exacto|🏟️ Cuánta gente fue al partido|🛣️ Cuántos kilómetros faltan|🛒 Si me alcanza el dinero||💊 La dosis de una medicina|🎂 Tu fecha de nacimiento|📞 Un número de teléfono
++m De mil en mil
+¿El 6 480 está más cerca del 6 000 o del 7 000? Pon a la rana en el 6 000 y calcula **a ojo** dónde caería.
+>sim tres rana salta 1000 0 10000
+? Redondéalo al millar. | 6 000, porque 480 no llega a la mitad.
 +h Adivina mi número
 >prueba 📄 papel, ✏️ lápiz, 👥 dos personas|Uno piensa un número del 10 000 al 99 999 y lo escribe a escondidas.|El otro pregunta: «¿Es mayor que 50 000?». Solo se contesta **sí** o **no**.|Sigue partiendo a la mitad: ¿mayor que 75 000?…|Cuenta cuántas preguntas usó.||¿Lo encontró en menos de veinte?||¡Sí! Cada pregunta tira la **mitad** de los números. Con 17 preguntas se puede encontrar cualquiera entre cien mil. Así buscan las computadoras.
 :v ⬆️ mayor que = >; ⬇️ menor que = <; 🎯 redondear = cambiar por el número «redondo» más cercano; 🤏 aproximado = que no es exacto, pero se acerca
@@ -186,6 +190,9 @@ Casi diez. Casi cien. Multiplica por el redondo y **quita** lo que sobra.
 +p ¿Y al dividir?
 Al revés: todos se recorren a la **derecha**. 4 500 ÷ 100 = 45. Por eso cien pesos entre diez niños son diez pesos, y ni tuviste que pensar.
 >formula 4 500 ÷ 100 = 45
++m Las cifras se mudan
+El punto no se mueve. Son las **cifras** las que se cambian de casa: un lugar por cada cero. Prueba con 72 y con 3.45.
+>sim recorre
 +h Carrera de ceros
 >prueba 📄 dos juegos de tarjetas del 1 al 9, 🎲 un dado, ⏱️ un reloj|Voltea dos tarjetas: 7 y 6.|Tira el dado: 1 o 2, un cero para una; 3 o 4, un cero para cada una; 5 o 6, **tres** ceros en total.|Por ejemplo: 70 × 60. ¡El primero que lo diga gana las cartas!|Comprueben con calculadora.||¿Cuánto es 700 × 60?||7 × 6 = 42 y tres ceros: **42 000**. Con solo saberte las tablas ya puedes multiplicar **miles** de cabeza.
 :v 0️⃣ factor = cada número que se multiplica; 🎯 producto = el resultado; 🔗 asociar = juntar primero los que convienen

@@ -60,6 +60,10 @@ Lo que está antes del espacio se lee y se le dice «**mil**»: _setenta y dos_ 
 +o Se escapó un cero
 ! Veinte mil quince = **20 15**. | Después del espacio siempre van **tres** cifras: 20 **015**.
 ! Diez mil = **1 000**. | Diez mil = **10 000**. Mil lleva tres ceros; diez mil, cuatro.
++m Saltos de mil en mil
+La rana sale del 0 y cada nenúfar vale **mil** más. Cuando dé diez brincos habrá llegado a la primera decena de millar.
+>sim tres rana salta 1000 0 10000
+? ¿Dónde está después de siete brincos? ¿Cuántos le faltan para 10 000? | En el 7 000. Le faltan tres.
 +h El cuentakilómetros
 >prueba 🚗 el tablero de un coche, 📓 una libreta, 🧑 un adulto|Pide que te enseñen cuántos kilómetros ha recorrido el coche.|Escríbelo y léelo en voz alta.|Di cuánto vale cada cifra.|Apúntalo otra vez dentro de una semana.||¿Cuántos kilómetros avanzó?||Solo resta: el número nuevo **menos** el viejo.
 :v 🏟️ decena de millar = diez mil; 🔢 cinco cifras = números del 10 000 al 99 999; 😮‍💨 periodo = grupo de tres cifras; 🚗 odómetro = aparato que cuenta los kilómetros
@@ -81,6 +85,10 @@ Los valores **posicionales** se suman y dan el número. Los absolutos no: 3 + 3 
 ? En 70 000 | **70 000**. ¡Diez mil veces más que en el primero!
 + ¿Cuántas veces más grande?
 >flujo 7|70: diez veces más|700: cien veces más|7 000: mil veces más
++m El mismo 3, cuatro tamaños
+Aquí hay cuatro treses. El **valor absoluto** de todos es 3. Pero míralos: ¿ocupan lo mismo en la mesa? Ese es su **valor posicional**.
+>sim tres bloques 3333 c4
+? ¿Cuánto vale cada 3, de izquierda a derecha? | 3 000, 300, 30 y 3.
 +h Dictado de ladrón
 >prueba 📄 papel, ✏️ lápiz, 👥 dos personas|Uno escribe un número de cinco cifras sin enseñarlo.|Da pistas solo con valores: «Tengo un 5 que vale cinco mil».|El otro va llenando su número.|Al final comparen.||¿Quedó igual?||Si faltó una pista, ese lugar lleva **cero**. ¡El cero nunca avisa!
 
@@ -101,6 +109,10 @@ Del 16 al 29 es **una** palabra. Del 31 en adelante, tres.
 Fíjate en los acentos: _diecis**é**is_, _veintid**ó**s_, _veintitr**é**s_ y _veintis**é**is_.
 +p ¿Cuándo tengo que escribirlos con letra?
 En los **cheques** y en los recibos: «$2 350, dos mil trescientos cincuenta pesos». Así nadie puede agregarle un cero a escondidas.
++m Cuatro mil setenta y dos
+Es el 4 072. Al leerlo no se menciona ninguna centena, porque no hay: su lugar está **vacío**. El cero lo cuida.
+>sim tres bloques 4072 c4
+? ¿Qué número sale si le agregas tres placas de cien? | El 4 372.
 +h El cheque de la alegría
 >prueba 📄 papel, 🖍️ colores|Haz un cheque con dibujos.|Escribe: «Páguese a mi abuelita la cantidad de **10 250** abrazos».|Escribe la cantidad con letra: diez mil doscientos cincuenta.|Fírmalo y entrégalo.||¿Cuánto tardará en cobrarlos todos?||A diez abrazos al día, son 1 025 días. ¡Casi **tres** años!
 
@@ -120,6 +132,9 @@ Tienes que pagar **$2 300**. ¿Con qué billetes?
 ? 600 + 8 000 + 3 | **8 603**. ¡Venían en desorden!
 +p ¿Cuántas decenas hay en 4 560?
 No es 6. El 6 son las que quedaron **sueltas**. Tapa el último cero con el dedo: quedan **456** decenas. Para centenas, tapa dos cifras: 45.
++m Desarma y vuelve a armar
+2 648 = 2 000 + 600 + 40 + 8. Quita las barras de diez, una por una. ¿Cómo cambia la descomposición?
+>sim tres bloques 2648 c4
 +h Descompón tu año
 >prueba 📅 el año en que naciste, 📄 papel, ✏️ lápiz|Escríbelo descompuesto: 2 000 + …|Ahora el de tu mamá y el de tu abuelo.|¿Cuáles empiezan con 1 000 + 900?||¿Qué cifra cambió entre tu abuelo y tú?||Casi siempre cambia la de los **millares**: en el año 2000 pasó algo que solo pasa cada mil años.
 
@@ -162,6 +177,10 @@ El **45** es la punta. Del 45 para arriba, resbalas al 50. Del 44 para abajo, re
 Porque muchas veces **no hace falta** lo exacto. «¿Cuánta gente fue a la fiesta?» «Como **doscientas** personas». Nadie contesta «197».
 +o No te comas la primera ronda
 ! 999 es mayor que 1 000, porque tiene puros nueves. | Primero cuenta **cuántas cifras** hay. El de cuatro siempre le gana al de tres.
++m ¿A cuál centena rueda?
+La rana salta de diez en diez, del 300 al 400. Llévala al **360**. ¿Está más cerca del 300 o del 400? Eso es redondear a la centena.
+>sim tres rana salta 10 300 400
+? ¿Y el 350, que queda justo a la mitad? | Por acuerdo, se redondea hacia arriba: 400.
 +h Guerra de cuatro cartas
 >prueba 🃏 una baraja sin figuras, 👥 dos personas|Cada quien saca cuatro cartas.|Acomódalas para formar el número **más grande** posible.|Volteen al mismo tiempo.|El mayor se lleva las ocho cartas.||Ahora jueguen a que gane el **menor**.||Para el mayor, las cartas altas van a la izquierda. Para el menor, ¡al revés!
 :v 📏 comparar = ver cuál es mayor; 🔵 redondear = cambiar por el número redondo más cercano; ≈ aproximado = casi igual; 📊 ordenar = poner del menor al mayor o al revés
@@ -237,6 +256,10 @@ Separa el número en decenas y unidades, y tradúcelo por partes.
 ? El reloj de la iglesia dice **IX** | Las nueve.
 +p ¿Por qué ya no hacemos cuentas con ellos?
 Porque no tienen **cero** ni casas. ¡Intenta sumar XLVIII + LXXVI en columna! Los números que usamos nacieron en la India, los trajeron los árabes a Europa… y con ellos todo es más fácil.
++m Hasta el C
+Escribe el **XL**, el **XC** y el **C**. Luego intenta el 99 como IC. ¡No te va a dejar! La I solo se le resta a la V y a la X.
+>sim romanos
+? Entonces, ¿cómo se escribe el 99? | XCIX: 90 y 9.
 +h Romanos de palillos
 >prueba 🥢 palillos o popotes|Forma el XI. Quita **un** palillo y que sea X.|Forma VI. Cambia de lugar uno y que sea IV.|Haz tu edad y la de tus papás.|Forma el año de una fiesta: LXXX.||¿Cuál número hasta el cien lleva más palillos?||El **LXXXVIII**: 88. ¡Cuéntalos!
 
@@ -260,6 +283,9 @@ Con nombres de mujer lleva una **a**: la 3.ª fila, la _tercera_.
 + ¿Dónde se usan los grandes?
 >tarjetas 🎓 Quincuagésimo aniversario de la escuela: 50 años|🏃 Lugar centésimo en el maratón|📜 Artículo vigésimo de una ley|⛪ Domingo trigésimo tercero del Tiempo Ordinario
 Mucha gente adulta dice «el cincuenta aniversario». ¡Tú ya sabes decirlo **bien**!
++m Hasta el octavo lugar
+Ocho animales, ocho ordinales. Narra la carrera: «En **séptimo** lugar llegó…».
+>sim tres carrera 8
 +h Desfile de ordinales
 >prueba 🧸 treinta cosas: carritos, piedras o botones, 📄 papelitos|Fórmalas en una fila larguísima.|Ponle letrero a la 10.ª, a la 20.ª y a la 30.ª.|Que alguien diga: «¡Vigésima quinta!».|Corre a tocarla.||¿Cuántas acertaste?||Vigésima **quinta**: busca la 20 y cuenta cinco más.
 
@@ -303,6 +329,9 @@ Antes de sumar, **estima**. Es tu cinturón de seguridad.
 Si te hubiera salido 1 701, sabrías que algo anda **mal**.
 +p ¿Hasta cuánto se puede «llevar»?
 Al sumar dos números, lo más que puedes juntar en una casa es 9 + 9 + 1 = **19**. Por eso, con dos números, nunca llevas más de 1.
++m Una barra que se hace placa
+Mira despacio lo que significa «llevar». Diez cubitos se cambian por una barra. Diez barras se cambian por una **placa**. Con los millares pasa igual.
+>sim tres bloques suma 167 158
 +h El boleto de la feria
 >prueba 🧾 tres tickets viejos, ✏️ lápiz, 📄 papel|Redondea cada total y **adivina** la suma.|Suma exacto en columna.|¿Por cuánto le fallaste?|Que otra persona adivine también.||Gana quien haya estado más cerca.||Los buenos tenderos adivinan casi perfecto. ¡Llevan **miles** de sumas de práctica!
 
@@ -348,6 +377,10 @@ Una de estas está **mal**. ¡Descúbrela sin hacerlas todas!
 ? 6 000 − 2 450 = 4 550 | Sumo: 4 550 + 2 450 = 7 000. **Mal**: da **3 550**.
 +p ¿Y si me da flojera revisar?
 A todos. Pero piensa en quien hace las cuentas de una **medicina**, de un puente o de un avión. Revisar no es desconfiar de ti: es cuidar a los demás. Hacer bien las cosas chiquitas también es amar.
++m Prueba que no hubo trampa
+Resuelve 203 − 58 paso a paso. ¿Cómo sabes que está bien? **Deshaz** la resta: lo que quedó más lo que quitaste debe dar lo que había.
+>sim tres bloques resta 203 58
+? Haz la comprobación. | 145 + 58 = 203. Está bien.
 +h El supervisor
 >prueba 📄 una hoja, 🖍️ un plumón rojo, 👥 dos personas|Uno escribe cinco sumas ya resueltas, con **dos** equivocadas a propósito.|El otro las encuentra y las corrige.|Cambien de papel.||¿Con qué prueba las descubriste más rápido?||Casi siempre con la **última cifra**: tarda dos segundos.
 
@@ -368,6 +401,9 @@ Llevas **$500**. Quieres un libro de $187, una pelota de $129 y un juego de $96.
 +p ¿Siempre conviene redondear?
 No. Si vas a **pagar**, redondea hacia **arriba**: más vale que sobre. Y si es la dosis de una medicina, ¡**nunca** redondees!
 >sino =Con un aproximado basta/Tiene que ser exacto|👥 ¿Cuánta gente cabe?|🚗 ¿Cuánto falta para llegar?|🍲 ¿Cuánto arroz pongo?||💊 Una medicina|💵 El cambio de la tienda|⚽ El marcador
++m Calcula a ojo
+Mira cada recipiente y di cuánto crees que le cabe. Después compruébalo. Verás que tu ojo **mejora** con la práctica.
+>sim tres jarra cuanto
 +h Frasco de adivinos
 >prueba 🫙 un frasco con frijoles, 📄 papelitos, 👨‍👩‍👧 tu familia|Que cada quien **estime** cuántos hay y lo escriba.|Cuenten los frijoles de una tapita.|¿Cuántas tapitas caben en el frasco? Multipliquen.|Cuenten todos para comprobar.||¿Quién quedó más cerca?||Contar un pedacito y multiplicar es lo que hacen los científicos para saber cuántas **estrellas** hay.
 
@@ -387,6 +423,9 @@ Una escuela juntó **1 850** latas. Regaló 675 a un asilo y 480 a un comedor. �
 ? ¿Se podía hacer de otra forma? | Sí: 1 850 − 675 = 1 175, y luego 1 175 − 480 = 695. ¡Igual!
 +o Contesta lo que te preguntan
 ! 1 348 − 586 = 762. **762**. | Falta decir **qué** son: «Hay 762 **niños**». Un número solo no contesta nada.
++m Paga con billetes
+Los precios crecieron. ¿Cuáles billetes juntas para pagar **exacto**? Antes de tocar, di la suma en voz alta.
+>sim tres tiendita billetes
 +h Problemas de mi familia
 >prueba 📓 una libreta, 👨‍👩‍👧 tu familia, 🧾 datos de verdad|Pregunta: ¿cuánto se gastó de luz este mes?, ¿y el pasado?|Escribe un problema con esos números.|Que lo resuelva un **adulto**.|Tú revisa con la operación contraria.||¿Lo hizo bien?||Quien inventa un buen problema lo entiende **mejor** que quien solo lo resuelve.
 
@@ -406,6 +445,9 @@ Si lo doy a **$4**, no gano ni pierdo. Si lo doy a $10, gano **$6** en cada uno.
 **No.** El que trabaja merece ganar. Lo malo es abusar: cobrar de más porque el otro tiene sed. Un precio **justo** es el que a ti te gustaría pagar.
 + Decidan el destino
 >arbol =💰 $180 de ganancia|⛪ Para otros: ⛪ la parroquia, 🍲 un comedor|🌱 Para seguir: 🍋 comprar limones otra vez|🎉 Para el equipo: 🍦 una nieve
++m Atiende el puesto
+Ya decidieron el precio. Ahora toca lo más nervioso: dar bien el **cambio**. Si das de más, se te va la ganancia. Si das de menos, no es justo.
+>sim tres tiendita cambio
 +h ¡Ahora de verdad!
 >prueba 🍋 lo de tu lista, 📄 un cartel, 🪙 cambio en monedas, 🧑 un adulto|Calculen el costo de cada vaso.|Decidan el precio **justo**.|Anoten cada venta con una rayita.|Al final cuenten el dinero y resten el costo.||¿Ganaron lo que calcularon?||Casi nunca sale igual: se rompe un vaso, sobra hielo. Por eso los negocios apuntan **todo**.
 
@@ -504,6 +546,10 @@ Quítalos, multiplica, **devuélvelos**.
 +o Ni de más ni de menos
 ! 60 × 50 = **300** | Se perdió un cero: 6 × 5 = 30, y regreso **dos**: **3 000**.
 ! 25 × 100 = **250** | Por cien son **dos** ceros: **2 500**.
++m Las cifras se mudan
+Al multiplicar por 10, cada cifra se muda **un lugar** a la izquierda. Escoge el 72 y toca × 10. Luego × 100.
+>sim recorre
+? ¿Qué aparece en los lugares que quedaron vacíos? | Ceros, que cuidan el lugar.
 +h El palacio de los ceros
 >prueba 📄 tarjetas con números, 0️⃣ diez tarjetitas con cero|Pon la tarjeta «7».|Alguien dice «¡por cien!».|Pon rapidísimo los ceros que faltan.|Ahora «¡entre diez!»: quita uno.||¿Qué pasa si te dicen «entre mil» y no hay tres ceros?||¡Ahí nacen los **decimales**! Los conocerás muy pronto.
 
@@ -523,6 +569,9 @@ Sin calcular exacto: ¿**38 × 6** o **42 × 5**?
 ! 47 × 3: 7 × 3 = 21, llevo 2. Luego 4 + 2 = 6, y 6 × 3 = 18. Da **181**. | Primero multiplica, **después** suma: 4 × 3 = 12, más 2 = 14. Da **141**.
 +p ¿Para qué si hay calculadora?
 Porque la calculadora hace **exactamente** lo que le pides, aunque te equivoques de tecla. Si tú estimas, la descubres. Quien no sabe, le cree todo.
++m Cuatro cuartos en un terreno
+Cada cuarto es una multiplicación fácil. Al final se suman los **cuatro**.
+>sim multiplica 23x14
 +h Metros de listón
 >prueba 📏 una cinta métrica, 📄 papel, ✏️ lápiz|Mide el largo de la mesa en centímetros: por ejemplo, 86.|¿Cuánto listón necesitas para darle **4** vueltas a lo largo?|Calcúlalo por partes y en columna.|Compruébalo sumando 86 cuatro veces.||80 × 4 = 320 y 6 × 4 = 24. Son **344** cm.||Tres caminos, el mismo resultado. Si no coinciden, hay un error que cazar.
 
@@ -563,6 +612,9 @@ El cero multiplicado da cero… **pero** recibe lo que llevabas.
 ? Un kilo de camarón cuesta $285. ¿Cuánto cuestan 3 kilos? | 285 × 3 = **$855**.
 ? Un avión lleva 189 pasajeros. ¿Cuántos en 5 viajes? | 189 × 5 = **945**.
 ? Un año tiene 365 días. ¿Cuántos días tiene un niño que cumple 9 años? | 365 × 9 = 3 285, más unos **dos** por los bisiestos: ¡3 287!
++m Parte la charola
+Cuando una multiplicación se ve difícil, se parte. Toca «Pártela» y resuelve los dos pedazos. Con las de tres cifras se hace **lo mismo**, pero en tres pedazos.
+>sim tres charola 8x9 parte
 +h Los pasos de una semana
 >prueba 👣 tus pies, 📓 libreta|Cuenta cuántos pasos das de tu cuarto a la cocina.|¿Cuántas veces lo haces al día? Multiplica.|Ahora multiplica por **7** días.||Con 24 pasos y 8 viajes son 192 al día… y 192 × 7 = **1 344** a la semana.||¡Sin salir de tu casa ya caminaste más de una **cuadra** diaria!
 
@@ -627,6 +679,10 @@ Por eso, si te sabes las tablas, ¡**ya** sabes dividir y no te habías dado cue
 ? ▢ ÷ 6 = 5 | Al revés: 5 × 6 = **30**.
 + Casos chistosos
 >tabla 🤡 Operación|💡 ¿Por qué?||9 ÷ 9 = 1|a cada uno le toca uno||9 ÷ 1 = 9|todo para mí solo||0 ÷ 9 = 0|no hay nada que repartir
++m Junta y reparte
+Un corral de 4 por 6 tiene 24 cuadros. Si los 24 se reparten en 4 filas, tocan 6. La división **deshace** lo que la multiplicación hizo.
+>sim tres corral 6x4
+? Escribe las cuatro cuentas de esta familia. | 4 × 6 = 24 · 6 × 4 = 24 · 24 ÷ 4 = 6 · 24 ÷ 6 = 4
 +h Triángulos de cartón
 >prueba 📄 cartulina, ✂️ tijeras, 🖍️ plumón|Recorta diez triángulos.|En la punta de arriba escribe el producto: 48. Abajo, 6 y 8.|Tapa una esquina y enséñaselo a alguien.|Que diga el número escondido.||¿Cuál tapaste cuando preguntaste una división?||Si tapas el de **abajo**, es división. Si tapas el de **arriba**, multiplicación. ¡Un solo cartón sirve para las cuatro!
 
@@ -670,6 +726,9 @@ Cada vuelta tiene cuatro pasos: **divido, multiplico, resto, bajo**.
 +o Cuando no alcanza
 En 156 ÷ 3, el 1 es muy chiquito para repartirlo entre 3. Entonces **junta** dos cifras: 15.
 ! 156 ÷ 3 = **0**52 | El cero del principio no se escribe: **52**.
++m Billetes que se cambian
+Así se ve la galera por dentro. Primero se reparten los de cien; los que no alcanzan se **cambian** por monedas de diez, y se sigue.
+>sim divide 84/4,157/6,608/3
 +h Reparte billetes de verdad
 >prueba 💵 billetes de juguete de $10 y monedas de $1, 👥 tres muñecos|Pon 7 billetes de $10 y 2 monedas: $72.|Reparte los billetes entre los 3: dos a cada uno.|**Sobra** un billete. Cámbialo por diez monedas.|Ahora tienes 12 monedas. Repártelas: 4 a cada uno.||Cada uno tiene $24.||¡Eso es la galera! «Bajar la siguiente» es **cambiar** el billete y juntarlo con las monedas.
 :v 🏠 galera = la casita de la división; ➗ dividendo = lo que va adentro; 👥 divisor = lo que va afuera; ⬇️ bajar = traer la siguiente cifra
@@ -737,6 +796,10 @@ Un cuarto de **10** canicas: 10 ÷ 4 no da exacto, y las canicas no se parten. U
 En la Biblia, la gente le ofrecía a Dios **un décimo** de su cosecha: 1/10. De 50 costales, ¿cuántos eran?
 >formula 50 ÷ 10 = 5 costales
 Era su manera de decir: «Todo me lo diste **Tú**».
++m Corta y toma
+Corta el pastel en cuartos y toma tres rebanadas: son tres cuartos de **un** pastel. Con canicas es igual: haces cuatro montones y tomas tres.
+>sim tres pastel 2,3,4,6
+? ¿Cuánto es ¾ de 12 canicas? | Cuatro montones de 3. Tomas tres montones: 9.
 +h Fracciones de mi cajón
 >prueba 🧦 los calcetines de tu cajón, 📄 papel|Cuenta cuántos pares tienes: 12, por ejemplo.|¿Cuántos son **blancos**? Escríbelo como fracción: 4/12.|¿Cuántos tienen dibujos?|¿Cuántos ya te quedan chicos? ¡Regálalos!||4 de 12 es lo mismo que 1 de cada **3**.||Acabas de encontrar una fracción **equivalente**. La siguiente lección se trata de eso.
 
@@ -960,6 +1023,10 @@ Ponle un **cero** al que tiene menos cifras. No cambia su valor y todo queda par
 ! 5 + 0.4 = **0.9** | El 5 no tiene punto a la vista, pero ahí está: **5.0**. Da **5.4**.
 +p ¿Cómo sé si está bien?
 Redondea a enteros. 15.50 + 8.25 es casi 16 + 8 = 24. Si te da 98, el punto se te **fue** de paseo.
++m También hay monedas de cincuenta centavos
+Un precio como $7.50 es un número decimal que usas todos los días. Paga lo justo, y no revuelvas los pesos con los **centavos**.
+>sim tres tiendita centavos
+? ¿Cuánto son $3.50 y $4.50 juntos? | $8.00. Dos medios pesos hacen un peso.
 +h La cuenta del mercado
 >prueba 🧾 un ticket del súper, ✏️ lápiz, 📄 papel|Tapa el total.|Escoge **cuatro** productos y súmalos con el punto alineado.|Redondea y compara.|Destapa y revisa.||¿Cuánto fallaste al redondear?||Los adultos hacen esto mientras empujan el carrito. ¡Ya puedes ser el **contador** de la familia!
 
@@ -999,6 +1066,9 @@ Mide la **distancia** entre ellas en dos lugares. Si es igual, nunca se juntará
 ? ¿Cuál tiene secantes que no son perpendiculares? | La **X**.
 +p ¿Y si parecen juntarse a lo lejos?
 Párate en medio de una carretera recta (¡en una foto!). Las orillas **parecen** tocarse en el horizonte. No es cierto: es la _perspectiva_. Las cosas lejanas se ven chiquitas. Los pintores la usan para que un cuadro parezca hondo.
++m La ciudad desde arriba
+Sube la barra. Busca un par de calles **paralelas** y otro de **perpendiculares**. ¿Hay alguna que cruce chueca? Esa sería **secante**, pero no perpendicular.
+>sim tres plano
 +h Dibuja una ciudad
 >prueba 📏 regla y escuadra, 📄 papel, 🖍️ colores|Traza cuatro calles **paralelas**.|Traza tres **perpendiculares** a ellas.|Agrega una avenida **secante**, atravesada.|Dibuja la iglesia donde se cruzan dos perpendiculares.||¿Cuántas manzanas se formaron?||Muchas ciudades de México se trazaron así hace quinientos años: como un **tablero** con la plaza y la iglesia en el centro.
 
@@ -1044,6 +1114,10 @@ Un triángulo puede tener **dos** apellidos: «rectángulo isósceles» es media
 +p ¿Cualquier tres palitos forman un triángulo?
 **No.** Prueba con 2, 3 y 9: los chicos no alcanzan a tocarse. Los dos lados cortos juntos tienen que medir **más** que el largo.
 >sino =Sí se puede/No se puede|✅ 4, 5 y 6: 4 + 5 = 9, más que 6|✅ 3, 3 y 5||❌ 2, 3 y 9: 2 + 3 = 5|❌ 4, 4 y 8: se acuestan
++m Jala las esquinas
+Mueve los vértices y mira cómo cambia el nombre. ¿Puedes hacer uno que sea **isósceles** y **rectángulo** al mismo tiempo?
+>sim triangulo
+* Mueve lo que quieras: los tres ángulos juntos siempre suman 180°.
 +h Junta sus tres esquinas
 >prueba 📄 un triángulo de papel **cualquiera**, ✂️ tijeras|Pinta cada esquina de un color.|Arráncalas.|Pégalas juntas, punta con punta.||¡Forman una línea **recta**!||Una línea recta es un ángulo de 180 grados. Por eso los ángulos de todo triángulo, chico o grande, flaco o gordo, suman **180**.
 :v 📐 equilátero = con tres lados iguales; 👖 isósceles = con dos lados iguales; 🦯 escaleno = con todos sus lados distintos; 📏 base = lado en el que se apoya
@@ -1065,6 +1139,9 @@ Un triángulo puede tener **dos** apellidos: «rectángulo isósceles» es media
 ? Todos mis lados son distintos y ninguno es paralelo. | **Trapezoide**. ¡Hasta los raros tienen nombre!
 + Las dos diagonales
 Une las esquinas opuestas. En el cuadrado y en el rectángulo miden **lo mismo**. En el rombo, una es más larga. Los albañiles miden las diagonales de un cuarto: si son iguales, ¡está **a escuadra**!
++m Un cuadrilátero que cambia de nombre
+Jala las esquinas. ¿En qué momento deja de ser rectángulo y se vuelve **trapecio**?
+>sim cuadri
 +h El marco que se cae
 >prueba 🥢 cuatro popotes iguales, 🧵 hilo|Pasa el hilo por los cuatro y amárralo.|Forma un **cuadrado**.|Empújalo de lado.|¿En qué se convirtió?||¡En un **rombo**!||Los lados siguen iguales. Lo que cambió fueron los **ángulos**. Ponle una diagonal con otro popote: ya nadie lo tumba.
 
@@ -1086,6 +1163,10 @@ Todos sus lados y **todos** sus ángulos son iguales. Mientras más lados tiene,
 ? Un octágono regular mide 9 cm por lado. ¿Cuánto mide su orilla? | 8 × 9 = **72** cm.
 +p ¿Por qué el balón de futbol tiene hexágonos y pentágonos?
 Con puros hexágonos, quedaría **plano**, como un piso. Al meter 12 pentágonos, la piel se curva y se cierra en una bola. El balón clásico tiene **20** hexágonos y **12** pentágonos: 32 pedazos.
++m Polígonos que hacen cuerpos
+Estos cinco cuerpos son famosos: todas sus caras son polígonos **regulares** e iguales. Gíralos y busca triángulos, cuadrados y pentágonos.
+>sim tres poliedros
+? ¿Cuál tiene caras de cinco lados? | El dodecaedro: doce pentágonos.
 +h Mosaico de la cocina
 >prueba 📄 cartoncillo, ✂️ tijeras, 🖍️ colores|Recorta un molde de hexágono, otro de cuadrado y otro de pentágono.|Marca muchos iguales, uno junto a otro.|¿Cuáles cubren la hoja **sin** dejar huecos?||Los cuadrados y los hexágonos sí. Los pentágonos regulares, ¡no!||Las abejas lo saben: con **hexágonos** no desperdician ni un pedacito de cera.
 
@@ -1148,6 +1229,9 @@ El **tangram** nació en China. Con sus siete piezas haces gatos, barcos, cisnes
 Para medir cosas **raras**. ¿Cuánto mosaico lleva un cuarto en forma de L? Lo partes en dos rectángulos, mides cada uno y sumas.
 >barra 16 cuadros|12 de un rectángulo|4 del otro
 Al cambiar los pedazos de lugar, la **superficie** nunca cambia.
++m Armado con cubos
+Cuatro o cinco cubos hacen muchas figuras. Imagina primero cómo se ve de **frente**, de **lado** y de **arriba**. Luego toca y compruébalo.
+>sim tres vistas
 +h Fabrica tu tangram
 >prueba 📄 un cuadrado de cartulina de 20 cm, 📏 regla, ✂️ tijeras|Traza una diagonal y corta: dos triángulos grandes.|Parte **uno** a la mitad: ya tienes las dos piezas mayores.|Del otro, dobla la punta de la esquina recta hacia el lado largo y corta: sale el triángulo mediano.|Lo que queda, un trapecio, pártelo en cuadrado, romboide y dos triángulos chicos.|Arma una casa.||¿Te quedaron **siete**?||Si revuelves las piezas y vuelves a armar el cuadrado, ¡ya eres maestro!
 
@@ -1231,6 +1315,9 @@ Si el coche avanza unos 70 km en una hora, ¿cuánto tardas? 35 es la **mitad** 
 >barras =Miles de habitantes|San Pedro 12|Santa Ana 27|San Juan 8|El Carmen 19
 ? ¿Cuántos viven en los cuatro? | 12 + 27 + 8 + 19 = 66: **66 000** personas.
 ? ¿Cuál tiene más del triple que San Juan? | **Santa Ana**: 8 × 3 = 24, y tiene 27.
++m Las regiones de México
+Tu región tiene vecinas. Gira el mapa, toca cada una y piensa: ¿en qué se parece a la tuya? ¿En qué es **distinta**?
+>sim tres mexico regiones
 +h Guía turístico por un día
 >prueba 🗺️ un mapa, 📏 regla, 📄 una hoja doblada en tres, 🖍️ colores|Escoge tres lugares bonitos de tu región.|Mide en el mapa y calcula los kilómetros.|Haz un **folleto**: dibujo, distancia y por qué vale la pena.|Incluye una iglesia o capilla y su año.||¡Dáselo a tus papás!||¿A cuál irán primero? Un número convence más que un «está cerquita».
 
@@ -1309,6 +1396,10 @@ Todo mide 12. Un pedazo, 7. El otro es 12 − 7 = **5**.
 ? El punto M está justo a la **mitad** de un segmento de 14 cm. | Cada pedazo mide **7** cm. M se llama _punto medio_.
 +p ¿Cómo encuentro la mitad sin medir?
 **Dobla** el papel hasta que las dos puntas se toquen. El doblez pasa por el punto medio. ¡Exacto y sin regla!
++m Mide hasta los milímetros
+Un segmento empieza en una punta y termina en la otra. Mídelos con cuidado: entre un centímetro y otro hay **diez** milímetros.
+>sim tres regla mm
+? Un segmento mide 45 mm y otro 35 mm. ¿Cuánto miden juntos? | 80 mm, que son 8 cm.
 +h La ruta del caracol
 >prueba 📄 papel, 📏 regla, 🖍️ plumón|Dibuja una espiral cuadrada: 1 cm, 2 cm, 3 cm… hasta 8 cm.|En cada esquina da vuelta a la derecha.|¿Cuánto caminó el caracol en total?||1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = **36** cm.||Truco: junta el primero con el último: 1 + 8, 2 + 7, 3 + 6, 4 + 5. ¡Son cuatro **nueves**! 4 × 9 = 36.
 
@@ -1425,6 +1516,10 @@ _Kilo_ quiere decir **mil**. _Mili_, **una de mil partes**. ¡El único que no o
 ? ¿Cuántos minutos son 3 horas? | 3 × 60 = **180**.
 ? ¿Cuántos gramos son 1 kilo y medio? | 1 000 + 500 = **1 500** g.
 ? Una botella de 600 ml y otra de 400 ml | **1 litro** exacto.
++m Pesas en la balanza
+¿Cuánto pesa? Pon pesas del otro lado hasta que quede **derechita**. Suma las pesas y lo sabrás.
+>sim tres balanza pesas
+? Mil gramos son… | Un kilo.
 +h La receta de la abuela
 >prueba 🍚 una receta de tu casa, ⚖️ una báscula, 🥛 una taza medidora, ⏰ un reloj|Busca en la receta los **gramos**, los **mililitros** y los **minutos**.|Mide un ingrediente de cada uno.|Calcula a qué hora hay que empezar para comer a las 2.|¡Cocínenla!||¿Salió a tiempo?||En la cocina usas las tres medidas a la vez. Cocinar bien es, en parte, saber **matemáticas**.
 :v ⏰ minuto = sesenta segundos; ⚖️ gramo = lo que pesa un clip; 🥛 mililitro = unas veinte gotas; 🔢 kilo = mil
@@ -1471,6 +1566,9 @@ Más de la **mitad** de ti es agua. Está en tu sangre, en tus lágrimas y hasta
 + No todos abren una llave
 En muchos lugares, los niños caminan una hora para traer agua en cubetas. Jesús dijo que ni un **vaso de agua fresca**, dado por amor, se queda sin recompensa.
 ? Si una familia trae 4 cubetas de 10 litros al día, ¿cuántos litros son a la semana? | 40 × 7 = **280** litros. ¡Tú los gastas en dos baños largos!
++m Un litro en vasos
+Llena la jarra y repártela. ¿Cuántos vasos salen de **un litro**? Con ese dato puedes convertir en litros los vasos que apuntaste.
+>sim tres jarra
 +h Mi cartel del agua
 >prueba 📓 una tabla de siete días, 🖍️ colores, 📄 cartulina|Marca una gotita por cada vaso que tomes.|Al final haz tu gráfica.|Calcula cuántos **litros** fueron.|Haz un cartel: «Yo tomé ___ litros de agua».|Agrega una manera de no desperdiciarla.||¿Qué día tomaste menos? ¿Por qué?||Al apuntar, te das **cuenta**. Solo con eso, casi todos empiezan a tomar más.
 :v 📊 promedio = lo que tocaría si fuera parejo todos los días; 💧 hidratarse = darle agua al cuerpo; 📋 registro = apuntar datos en orden; 🥛 capacidad = lo que cabe en un recipiente
@@ -1546,6 +1644,9 @@ Un año es bisiesto si se puede dividir entre **4**: 2024, 2028, 2032.
 + El papa que quitó diez días
 El calendario antiguo contaba un poquito de más cada año, y ya iba **diez** días atrasado. En 1582 el papa **Gregorio XIII** lo arregló: la gente se acostó el jueves 4 de octubre… ¡y despertó el viernes **15**!
 * Esa noche murió santa **Teresa de Jesús**. Por eso su fiesta es el 15 de octubre.
++m ¿Qué día cayó?
+Escribe una fecha y te dice qué día de la semana fue. Busca el día en que **naciste** y el cumpleaños de alguien de tu familia.
+>sim diasemana
 +h El calendario de mi familia
 >prueba 📅 12 hojas, 🖍️ colores, 👨‍👩‍👧 tu familia|Haz una hoja para cada mes, con sus días.|Marca cumpleaños, santos y fiestas de la Iglesia.|Calcula cuántos días faltan para el **siguiente** cumpleaños.|Cuélgalo en la cocina.||¿Qué mes tiene más fiestas?||Quien apunta las fechas no se le **olvida** felicitar. Es una manera de querer.
 
@@ -1570,6 +1671,10 @@ Porque el **primer** siglo fue del año 1 al 100. Esos años no tienen centenas,
 Contamos los años desde el nacimiento de **Jesús**. Lo de antes se cuenta hacia atrás.
 >tiempo 753 a. C. 🐺 Fundan Roma|Año 1 ⭐ Nace Jesús, más o menos|476 🏛️ Cae Roma|1492 ⛵ Colón llega a América|2026 🙋 Tú
 ? Entre el 753 antes de Cristo y el 476 después, ¿cuántos años pasaron, más o menos? | Se **suman**: 753 + 476 = 1 229.
++m ¿A qué siglo se va?
+Mueve la barra de los años. Fíjate en el 1900 y en el **1901**: ¿cambia el siglo?
+>sim siglos 1531
+? ¿Por qué el año 2000 todavía era del siglo XX? | Porque los siglos empiezan en 1, no en 0. El siglo XXI empezó en 2001.
 +h La línea de los cien años
 >prueba 📄 una tira de papel de 100 cm, 📏 regla, 🖍️ colores, 👵 tus abuelos|Cada **centímetro** es un año.|Marca el año de hoy en la orilla derecha.|Marca cuándo naciste tú, tus papás y tus abuelos.|Agrega algo que pasó en el país.||¿Cuántos centímetros llevas vividos **tú**?||Ocho o nueve. Y mira todo el espacio que falta por **llenar**.
 :v 🔟 década = diez años; 💯 siglo = cien años; 🏰 milenio = mil años; 🖐️ lustro = cinco años
@@ -1616,6 +1721,10 @@ En matemáticas, la **moda** es lo que más se repite. Si una zapatería sabe qu
 +e La moda y el total
 ? Tallas: 21, 22, 22, 23, 22, 21, 24 | Moda: **22**, sale tres veces.
 ? Dados: 3, 5, 3, 6, 5, 1 | Dos modas: el **3** y el **5**.
++m Cien lanzamientos
+Lanza el dado muchas veces. Cada torre es una **frecuencia**: cuántas veces ha salido ese número. ¿Cuál es la moda?
+>sim tres dados 1
+* Con pocos lanzamientos gana cualquiera. Con muchos, las torres se van emparejando.
 +h Letras campeonas
 >prueba 📖 una página de un libro, 📓 libreta, ✏️ lápiz|Escoge cinco renglones.|Haz una tabla con las vocales: a, e, i, o, u.|Pon una rayita por cada una que encuentres.|¿Cuál es la **moda**?||¿Ganó la **a** o la **e**?||En español casi siempre ganan esas dos. Los espías lo usaban para descifrar mensajes secretos: ¡el símbolo más repetido casi seguro era una **e**!
 

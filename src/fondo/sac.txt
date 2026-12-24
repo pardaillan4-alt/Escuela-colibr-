@@ -62,6 +62,9 @@ En la noche, un buen propósito se contesta con **sí** o con **no**.
 +c «Levántate otra vez»
 Hace 1 600 años vivía en el desierto de Egipto un monje viejito, **Sisoes**. Un día llegó a verlo otro monje, muy avergonzado.
 >dialogo jb.triste[El joven]: Padre, me caí. ¿Qué hago?|vb[Sisoes]: Levántate.|jb.triste[El joven]: Ya me levanté. Y me volví a caer.|vb[Sisoes]: Pues levántate otra vez.|jb.duda[El joven]: ¿Y hasta cuándo?|vb.feliz[Sisoes]: Hasta el último día. Que la muerte te encuentre **levantándote**.
++m El camino de regreso
+Mira al hijo que se fue. Hay un momento en que se **arrepiente** y decide volver. ¿Cuál es su propósito? Dilo con tus palabras.
+>sim tres regreso
 +h Siete palomitas
 >prueba 📄 una tarjeta, ✏️ lápiz, 📅 siete días, 🧲 un imán|Escribe UNA sola cosa: «Cuando pase ___, voy a ___».|Pégala donde la veas: el espejo, el refri.|Cada noche ponle ✔️ o ✖️. Sin pretextos y sin drama.|El domingo, cuenta.||¿Salieron las siete?||Casi nunca. ¿Hay **una** más que la semana pasada? Entonces hay fiesta. Los hábitos se hacen como las veredas en el pasto: a fuerza de pasar por el mismo lugar.
 :v ❤️ contrición = dolor de haber ofendido a Dios, por amor; 🌧️ atrición = dolor por miedo al castigo; 📌 propósito = lo que decido cambiar; 🪤 ocasión = persona, lugar o cosa que me deja a un paso de caer
@@ -112,6 +115,9 @@ Hay veces que sales volando. Otras sales igual… y con hambre. El perdón no es
 Y a la orilla, un letrero: **prohibido pescar**.
 +m Recién perdonado
 >decide 🪁 Sales feliz de confesarte. En la puerta está Beto, el que te rompió el papalote. Ni siquiera se ha disculpado.|-😤 Que pida perdón él primero = A ti te acaban de perdonar **todo** hace tres minutos. ¿Ya se te olvidó?|+🤝 «Ya estuvo, Beto. ¿Hacemos otro?» = Le pasaste lo que acababas de recibir. Así trabaja el perdón: **rueda**.|-🙄 Me hago el que no lo vi = El papalote ya está roto. Que no se rompan dos cosas.
++m Una fiesta por una
+Noventa y nueve estaban a salvo. El pastor salió por la que **faltaba**. Búscala tú. Así se pone Él cuando te confiesas.
+>sim tres oveja
 +h Pan dulce de confesión
 >prueba 🥐 pan dulce, ⛪ un sábado de confesiones, 👨‍👩‍👧 tu familia, ☕ chocolate|Vayan juntos a confesarse.|Nadie pregunta nada de lo de nadie.|Al salir, compren pan dulce y siéntense a comerlo.|Háganlo **costumbre**.||¿Por qué con pan dulce?||Porque en la historia del hijo pródigo, el papá no lo puso a barrer. Mandó hacer una **fiesta**, con música y baile. Está en la Biblia.
 :v ✅ penitencia = oración u obra buena para sanar y reparar; 🪵 reparar = arreglar, en lo posible, el daño; 🕊️ misericordia = amor que no se cansa de perdonar; 🗓️ precepto = lo mínimo que la Iglesia nos pide
@@ -207,6 +213,9 @@ Mientras lo que recibiste parece pan, Él está ahí: diez minutos, un cuarto de
 «Amén» no quiere decir «fin». Es hebreo: «así es, lo **firmo**». San Agustín les decía a los recién bautizados: «Sean lo que ven, y reciban lo que **son**»: el Cuerpo de Cristo.
 +o ¿Y si se me cae?
 Respira. No pecaste: fue un **accidente**. No la patees ni salgas corriendo. Quédate quieto y avísale al padre. Él sabe qué hacer.
++m Míralo antes de recibirlo
+El mismo que está en el sagrario viene a ti. Ábrelo despacio. Quédate un ratito **callado** y dile algo tuyo.
+>sim tres sagrario
 +h Ensayo con galletas
 >prueba 🍪 galletas delgaditas, 👩🏽 alguien de tu casa, 🪞 un espejo, 🕯️ silencio|Son galletas, no hostias: es **ensayo**.|Tu mamá dice: «El Cuerpo de Cristo». Tú contestas fuerte: «**Amén**».|Practica las dos maneras: en la boca y en la mano.|Regresa a tu silla y quédate un minuto callado.||¿Para qué ensayar?||Para que ese día las manos ya sepan qué hacer, y tú puedas pensar solo en **Él**.
 :v 🍞 Hostia = el pan de la Misa; consagrada, es Jesús; 🙇🏽 reverencia = saludo con el cuerpo; 🧎🏽 acción de gracias = platicar con Jesús después de comulgar; 🤲🏽 ministro = quien da la Comunión
@@ -320,6 +329,9 @@ Pregúntale a tu abuela. Cuando ella se confirmó, el obispo le dio… ¡una **c
 El día de tu Bautismo eras un bultito dormido, y otros contestaron **por ti**. Hoy contestas tú. Es la misma pregunta, con otra voz.
 +o ¿Solo puede el obispo?
 Es lo normal, porque es sucesor de los **apóstoles**. También puede darle permiso a un sacerdote. Y si alguien está en peligro de muerte, cualquier sacerdote lo confirma, aunque sea un bebé. En las Iglesias católicas de **Oriente** lo hacen el mismo día del Bautismo.
++m El primer viento
+Estaban encerrados y con miedo. ¿Qué se oyó? ¿Qué se vio? Lo que pasó ese día es lo que recibes en tu **Confirmación**.
+>sim tres cenaculo
 +h El olor que se queda
 >prueba 🫒 tres gotas de aceite de oliva, 🌼 una gota de perfume, ✋🏽 el dorso de tu mano, 👃🏽 tu nariz|Mézclalos en una tapita. Es aceite común, no crisma.|Pon una gota en tu mano y frótala.|Enjuágate con pura agua y vuelve a oler.|Saluda de mano a alguien.||¿Se quitó?||No del todo: el aceite se **mete**. Y quien te saludó ya huele a ti. San Pablo dice que somos «el buen olor de Cristo».
 :v 🫒 santo crisma = aceite perfumado que consagra el obispo; ✋🏽 imposición de manos = gesto de los apóstoles para pedir el Espíritu; 👑 ungir = poner aceite santo; 📜 renovar = volver a decir con ganas nuevas
@@ -344,6 +356,9 @@ Hay quien piensa que es la **graduación**, y ya nadie lo vuelve a ver. Es al re
 >tarjetas 🎶 El coro|🍲 El comedor de los que no tienen|🏥 Visitar enfermos|👧🏽 Ayudar en el catecismo
 +m Con dulzura y respeto
 >decide 🗣️ En el recreo dicen: «La Iglesia es puro cuento». Varios se ríen. Tú estás confirmado.|-😡 «¡Ignorantes!» = Ganaste el grito y perdiste a la gente. San Pedro pedía contestar con **dulzura** y respeto.|+🙂 «¿Por qué lo dices? Yo sí creo» = Preguntar no es rajarse. Uno se quedó después de los demás. Quería **saber**.|-😶 Me volteo y me amarro la agujeta = Tenías las velas puestas, y no las subiste.
++m Lo que se espera de ti
+Un padrino no pregunta por tus calificaciones. Pregunta por tus **frutos**. Recorre los doce y escoge uno para trabajarlo este mes.
+>sim tres frutos
 +h Una carta a mi padrino
 >prueba ✉️ una hoja y un sobre, ✏️ tu mejor letra, 📮 su dirección|Cuéntale tres cosas: qué te gusta de tu fe, qué te cuesta y qué le quieres pedir.|Invítalo a algo **concreto**: ir juntos a Misa el próximo domingo.|Mándasela. De papel, no por mensaje.||¿Qué te contestó?||Muchos padrinos creen que ya nadie los necesita. Tu carta les recuerda que el encargo es de por **vida**.
 :v 🤝 padrino = quien responde por ti en la fe; 📖 catequesis = clases y vida para conocer a Jesús; 😇 patrono = santo que escoges como amigo y modelo; 🔥 compromiso = lo que prometes y cumples

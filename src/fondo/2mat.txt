@@ -112,6 +112,10 @@ También 300 = 150 + 150, y 300 = 100 + 100 + 100. ¿Se te ocurre otra?
 +o El error más común
 ! 600 + 8 = 6008 | 600 + 8 = **608**. No pegues los números: ponlos en su lugar.
 ! 200 + 50 = 20050 | 200 + 50 = **250**
++m Desármalo con las manos
+El 456 ya está desarmado: cada montón dice cuánto **vale** de verdad. ¿Cuánto valen las placas? ¿Y las barras?
+>sim tres bloques 456 c3
+? Quita las 5 barras. ¿Qué número queda? | El 406. El cero cuida el lugar de las decenas.
 :v 🧩 descomponer = separar un número en lo que vale cada cifra; 📜 notación desarrollada = el número escrito como suma; 0️⃣ cero = guarda el lugar vacío
 #2m21
 =1 >recta 454..458/1|456>457:+1|456>455:−1|*456
@@ -128,6 +132,10 @@ Antes del 500 está el **499**. No el 400, ni el 599.
 >recta 495..505/1|500>499:−1|*500
 ! El antecesor de 500 es 400. | Es **499**. Solo se quita **uno**.
 ! El sucesor de 709 es 7010. | Es **710**.
++m La rana cruza el 300
+Está parada en el 290. Llévala hasta el **299** y piensa antes de saltar: ¿qué número sigue?
+>sim tres rana 290 310
+? ¿Quién es el antecesor del 300? ¿Y el sucesor del 309? | El 299 y el 310.
 :v ⬅️ antecesor = el que va justo antes (−1); ➡️ sucesor = el que va justo después (+1); 🔁 consecutivos = números que van seguidos
 #2m2
 =1
@@ -147,6 +155,10 @@ De menor a mayor: 138 < 183 < 318 < 381.
 +o No te dejes engañar
 ! 599 es mayor que 601, porque tiene nueves. | **601** es mayor. ¡Manda la centena!
 ! 820 es menor que 802, porque el 0 está al final. | **820** es mayor: tiene 2 decenas y el otro ninguna.
++m Una placa vale más que nueve barras
+Arma el 305 y después el 298. El 298 tiene más piezas en la mesa, y aun así **pierde**. ¿Por qué?
+>sim tres bloques 305 c3
+? ¿Qué se compara primero? | Las centenas. El 305 tiene tres placas y el 298 solo dos.
 +h Guerra de números
 >prueba 🃏 cartas del 1 al 9|Cada jugador recibe tres cartas y forma un número.|Los dos lo enseñan al mismo tiempo.|El mayor se lleva las cartas.|Cambio: ahora gana el **menor**.||¿Acomodaste bien tus cartas?||Para ganar el mayor, tu carta más grande va en las centenas. Para ganar el menor, la más chica.
 :v ↗️ creciente = de menor a mayor; ↘️ decreciente = de mayor a menor; 🤝 empate = cuando son iguales y hay que mirar la siguiente cifra
@@ -215,6 +227,9 @@ Muchos creen que de las **manos**: un dedo, una mano abierta y dos manos cruzada
 >pares ☝️ un dedo=I|🖐️ una mano=V|🙌 dos manos=X
 + ¿Dónde los ves hoy?
 >tarjetas 🕰️ En relojes antiguos|⛪ En los Papas: León XIV|📜 En los siglos: el XXI|👑 En los reyes: Carlos V
++m Escribe del I al XX
+Toca las letras. Haz el **IV**, el **IX**, el **XIV** y el **XIX**. ¿Qué tienen en común? En todos hay una I que **resta**.
+>sim romanos
 +h El palillo que se mueve
 >prueba 🥢 palillos|Forma con palillos: VI.|Mueve **un solo** palillo para que valga 4.|Ahora forma XI y mueve uno para que valga 9.||VI se vuelve IV. XI se vuelve IX.||No cambiaste las piezas: solo el **lugar**. ¡También aquí el lugar importa!
 :v 🏛️ número romano = el que usaban en la antigua Roma; 🕰️ siglo = cien años; ✋ V = cinco; 🙌 X = diez
@@ -235,6 +250,10 @@ Con tres números, junta primero a los que hacen **10**.
 7 + 5 + 3 parece difícil. Pero 7 + 3 = 10, y 10 + 5 = **15**. ¡Listo!
 + Ahora tú
 >tabla ✏️ La suma|💡 Junto primero…|✅ Total||8 + 6 + 2|8 + 2 = 10|16||9 + 7 + 1|9 + 1 = 10|17||4 + 5 + 6|4 + 6 = 10|15
++m Dale la vuelta al corral
+Pon el largo en 5 y el ancho en 3. Ahora al revés: largo 3 y ancho 5. ¿Cambió el número de cuadros de pasto?
+>sim tres corral 5x3
+* En la suma y en la multiplicación, el orden no cambia el resultado. Las ovejas comen igual.
 :v 🔄 conmutativa = se puede cambiar el orden; ➕ sumando = cada número que se suma; 🎯 suma o total = el resultado
 #2m26
 =1
@@ -252,6 +271,10 @@ Para 47 + 25, deja el 47 quieto y parte el 25 en **20** y **5**.
 + Dobles y casi dobles
 Si te sabes el doble, te sabes **tres** sumas.
 >tabla 👯 Doble|➕ Casi doble||25 + 25 = 50|25 + 26 = 51||40 + 40 = 80|40 + 42 = 82||15 + 15 = 30|15 + 14 = 29
++m Saltos de diez
+Sumar decenas es dar saltos largos. Para 30 + 40, la rana sale del 30 y da **cuatro** brincos.
+>sim tres rana salta 10 0 200
+? ¿A dónde llegas desde el 80 con cinco brincos? | Al 130.
 +h Un minuto
 >prueba ⏱️ un reloj, 👨‍👩‍👧 alguien que pregunte|Durante un minuto te dictan sumas: 30 + 40, 25 + 10, 60 + 9…|Contesta sin papel.|Cuenta cuántas acertaste.|Repite mañana y supera tu marca.||En una semana notarás la diferencia.||Tu cerebro guarda los caminos que más usas. ¡Entre más practicas, más anchos se hacen!
 :v 🧠 cálculo mental = resolver sin escribir; 👯 doble = dos veces lo mismo; 🧩 descomponer = partir un número para trabajar más fácil
@@ -291,6 +314,10 @@ No perdiste nada: tienes lo mismo, pero **más ordenado**.
 + Paso a paso
 >col 38+45
 Si no tienes ábaco, dibuja varillas y puntitos.
++m Diez se cambian por una
+Pon el 128 y súmale 5 en las unidades, cuenta por cuenta. Mira qué pasa cuando se juntan **diez**.
+>sim abaco 128 c4
+? ¿Qué número quedó? | El 133. Diez unidades se volvieron una decena.
 +h Fabrica el tuyo
 >prueba 🟫 una base de plastilina, 🥢 tres palillos de brocheta, 🥣 cereal con hoyito|Clava los tres palillos en fila.|Escribe C, D y U.|Forma el 126 metiendo aros de cereal.|Súmale 35.|¿Se llenó una varilla? ¡Cambia diez por uno!||Al final te comes las cuentas.||Al mover las cuentas con tus dedos, entiendes de verdad qué es «llevar».
 :v 🧮 ábaco = tablero con varillas y cuentas para calcular; 🎒 llevar = cambiar diez por una de la siguiente varilla; 🔵 cuenta = cada bolita
@@ -357,6 +384,10 @@ Las decenas también estaban vacías. Entonces le pedimos a la **centena**.
 + Detective de restas
 Luis dice que 80 − 34 = 56. ¿Le creemos? **Suma** para comprobar.
 >flujo 56 + 34 = 90|¿Dio 80? ❌ No|80 − 34 = **46**|46 + 34 = 80 ✅
++m Rompe una barra
+No se pueden quitar 6 cubitos si solo hay 3. Entonces se rompe una barra: salen **diez** cubitos nuevos. Toca «Siguiente paso».
+>sim tres bloques resta 43 16
+? ¿Cómo compruebas que 27 está bien? | Con la suma: 27 + 16 = 43.
 :v 🏦 pedir prestado = cambiar una de la izquierda por diez; ✅ comprobar = revisar con otra operación; 🔄 operación inversa = la que deshace a la otra
 #2m4
 =1 >col 52-17
@@ -420,6 +451,10 @@ Dos caminos, el mismo resultado. ¡Buena forma de comprobar!
 No busques palabritas: **imagina** la historia.
 + ¿Tiene sentido?
 >sino =Puede ser/¡Revisa otra vez!|En el autobús van 40 personas.|Me quedaron $15.||En mi salón hay 340 niños.|Pagué $50 y me dieron $80 de cambio.
++m Ármalo antes de resolverlo
+«Mamá horneó 36 galletas y mi tía trajo 27». ¿Cuántas hay? Los bloques te enseñan qué pasa con las **sueltas**.
+>sim tres bloques suma 36 27
+? ¿Cuántas galletas hay? | 63. Las 13 sueltas hicieron una decena y sobraron 3.
 :v 📖 dato = lo que el problema me dice; ❓ pregunta = lo que quiero saber; 🧠 operación = suma, resta… lo que voy a hacer
 #2m32
 =1
@@ -440,6 +475,10 @@ No intentes hacer todo junto. Un paso a la vez.
 Quien inventa problemas, los entiende mejor.
 >doc 📝 Mi problema|Había: 20 galletas en el plato|Primero: mi hermano se comió 6|Después: mi abuela trajo 10 más|Pregunta: ¿Cuántas hay ahora?
 20 − 6 = 14, y 14 + 10 = **24**. ¡Ahora haz uno de tus juguetes!
++m Compra y espera tu cambio
+Aquí hay dos pasos: primero ves cuánto **cuesta**, y luego calculas cuánto te **regresan**. Don Chucho espera.
+>sim tres tiendita cambio
+* Para no equivocarte, cuenta desde el precio hasta lo que diste, como si subieras una escalera.
 :v 🪜 paso = cada operación, en orden; 🗑️ dato de más = información que no necesito; 🗺️ plan = decidir qué hago primero
 #2m6
 =1 >grupos 3x4 🍎
@@ -551,6 +590,10 @@ Cuando los dos números son iguales, el arreglo forma un **cuadrado** perfecto.
 Extiende las dos manos. Para 9 × 4, **baja el cuarto dedo**.
 >tabla ✋ Dedos antes|🖐️ Dedos después|✅ Resultado||9 × 4: 3|6|36||9 × 2: 1|8|18||9 × 7: 6|3|63
 Los de antes son las decenas. Los de después, las unidades.
++m Una charola para cada cuenta
+Cada casilla de la tabla es una charola. Esta es la de 6 × 7. Cambia las filas y las columnas y hazme la de **8 × 4**.
+>sim tres charola 6x7
+? Gírala. ¿A cuál otra cuenta se parece 8 × 4? | A 4 × 8. Las dos dan 32.
 +h Bingo de tablas
 >prueba 📄 cartones de 3 por 3, 🫘 frijolitos|Cada quien escribe nueve resultados de las tablas.|Alguien saca dos cartas y dice: «¡3 por 6!».|Si tienes el 18, pon un frijol.|Gana quien llene una línea.||¿Qué números salen más?||El 12, el 18 y el 24 salen de varias multiplicaciones: ¡conviene ponerlos en tu cartón!
 :v ▦ fila = va acostada; ⬇️ columna = va parada; 🟦 cuadrado de un número = multiplicarlo por sí mismo; ↘️ diagonal = de esquina a esquina
@@ -575,6 +618,10 @@ Siete cajas de diez: **70** lápices.
 Hoy un niño ayuda a **1** amigo. Mañana cada uno ayuda a otro: ya son 2. Y así cada día.
 >barras =¿Cuántos ayudan?|Día 1 1|Día 2 2|Día 3 4|Día 4 8|Día 5 16|Día 6 32
 ¡En menos de una semana son **32**! Así se contagia el bien.
++m El doble en la charola
+Dos filas iguales: eso es el **doble**. Agrega otra fila y ya tienes el **triple**.
+>sim tres charola 2x7
+? ¿Cuánto es el doble de 7? ¿Y el triple? | 14 y 21.
 :v 👯 doble = × 2; ☘️ triple = × 3; 0️⃣ nulo = que vale cero; 🪞 idéntico = que queda igual
 #2m36
 =1
@@ -593,6 +640,10 @@ Se parecen, ¡pero no son iguales!
 Un rosario tiene 5 misterios. En cada uno rezamos 10 avemarías.
 >prop Misterios 1|2|3|4|5//Avemarías 10|20|30|40|?
 5 × 10 = **50** avemarías. ¡Ya casi las sabías contar!
++m Filas de ovejas
+«Hay 4 filas y en cada una caben 6 cuadros de pasto». La palabra **cada** avisa que se multiplica. Compruébalo contando.
+>sim tres corral 6x4
+? ¿Cuántos cuadros son? | 24, porque 4 × 6 = 24.
 +h Problemas con patas
 >prueba 🐾 imaginación, 📝 papel|Una gallina tiene 2 patas y un perro 4.|¿Cuántas patas hay en 3 perros? ¿Y en 6 gallinas?|En un corral hay 2 perros y 3 gallinas: ¿cuántas patas?|Inventa uno con arañas (¡8 patas!).||3 perros: 12. Seis gallinas: ¡también 12! El corral: 8 + 6 = **14**.||En el corral hay grupos distintos: multiplicas por separado y luego sumas.
 :v 📦 grupo = conjunto de cosas juntas; 🔑 «cada» = la palabra que avisa de grupos iguales; ✖️ factor = cada número que multiplico
@@ -657,6 +708,10 @@ Primero parte en **4**. Luego toma **3** de esas partes.
 ! 14 ÷ 4 = 3 coches, y sobran 2. | ¿Dejamos a 2 niños en la banqueta? ¡No! Se necesitan **4 coches**.
 >repartir 14/4 🧒
 Después de calcular, **piensa** en la historia.
++m Reparte y descubre el tercio
+Son 18 galletas entre 3 niños. Lo que le toca a cada uno es **un tercio** de 18.
+>sim tres reparte 18 3
+? ¿Y dos tercios de 18? | Lo de dos niños juntos: 12.
 :v ½ mitad = una de 2 partes iguales; ⅓ tercio = una de 3; ¼ cuarto = una de 4; 🚗 redondear hacia arriba = pedir uno más para que nadie se quede fuera
 #2m10
 =1
@@ -793,6 +848,10 @@ Solo el **segmento** se puede medir.
 Una hormiga quiere llegar al azúcar.
 >barras =Pasos de la hormiga|Derecho 8|Dando vueltas 14
 Entre dos puntos, lo más corto **siempre** es un segmento de recta.
++m El robot camina derecho
+Este robot solo sabe caminar en **línea recta**. Cada pedacito, de una vuelta a la otra, es un **segmento**: tiene principio y fin.
+>sim tres robot
+? Llévalo a la meta y cuenta los segmentos de su camino. ¿Se puede con menos vueltas? | Prueba. El mejor camino es el que tiene menos vueltas.
 +h El hilo estirado
 >prueba 🧵 un hilo, 📌 dos objetos|Pon el hilo entre los dos objetos, haciendo curvas.|Estíralo sin mover los objetos.|¿Cuánto hilo sobró?||Al estirarlo se volvió una línea recta… y sobró hilo.||La recta es el camino más corto. Por eso los albañiles usan un hilo **tenso** para hacer paredes derechas.
 :v ➖ línea recta = la que no se dobla; 〰️ línea curva = la que se dobla; •—• segmento = pedazo de recta con dos extremos; 📍 extremo = punta
@@ -803,6 +862,9 @@ Imagina que las líneas siguen y siguen, hasta otra ciudad.
 >tarjetas 🛤️ Las vías: nunca se cruzan|📓 Los renglones: nunca|🪜 Los lados de la escalera: nunca|✂️ Las tijeras abiertas: ¡sí!
 Las **paralelas** siempre guardan la misma distancia. Si se separaran, el tren se caería.
 =2
++m Las calles desde un globo
+Sube la barra hasta ver el pueblo desde arriba. Dos calles que nunca se juntan son **paralelas**. Las que hacen esquina son **perpendiculares**.
+>sim tres plano
 +h La esquina mágica
 Con esta herramienta descubres perpendiculares en toda la casa.
 >prueba 📄 cualquier pedazo de papel|Dóblalo por donde quieras.|Dóblalo otra vez, haciendo que la orilla doblada caiga **sobre sí misma**.|¡Ya tienes una esquina recta!|Ponla en las esquinas de la mesa, la puerta y el libro.||Si encaja perfecto, son perpendiculares.||No importa la forma del papel: ese doblez siempre da un **ángulo recto**.
@@ -836,6 +898,9 @@ Si pusieras un **espejo** en esa línea, verías la figura completa.
 >venn Rectángulo: 2 lados largos; 2 lados cortos||Los dos: 4 lados; 4 esquinas rectas||Cuadrado: 4 lados iguales
 Hay un secreto: un cuadrado es un rectángulo **muy parejo**.
 =2 >fig equilatero: 3 lados iguales|isosceles: 2 lados iguales|escaleno: ninguno igual
++m Tres sombras, tres figuras
+Una misma cosa se ve distinta de frente, de lado y de arriba. Antes de tocar un botón, di qué figuras vas a ver.
+>sim tres vistas
 +h El triángulo que no se aplasta
 >prueba 🥢 siete palillos, 🟢 bolitas de plastilina|Arma un cuadrado con 4 palillos.|Empújalo de una esquina: ¿qué pasa?|Arma un triángulo con 3 palillos.|Empújalo también.||El cuadrado se aplasta. ¡El triángulo no se mueve!||Un triángulo **no puede cambiar de forma**. Por eso están hechos de triángulos los puentes, las grúas y los techos.
 =3
@@ -1087,6 +1152,10 @@ Hoy es **18** de diciembre. ¿Cuánto falta para Navidad?
 ¿En qué lugar pones **tu** cumpleaños?
 + ¿Cuántas semanas tiene un año?
 >tabla 🗓️ En un…|📏 hay…||semana|7 días||mes|4 semanas y unos días||año|12 meses||año|52 semanas y 1 día
++m El otro calendario
+El año de la Iglesia no empieza en enero: empieza con el **Adviento**. Dale una vuelta completa y nombra sus tiempos en orden.
+>sim tres anio
+? ¿Qué tiempo viene justo antes de la Pascua? | La Cuaresma, y al final de ella la Semana Santa.
 +h Mi propio calendario
 >prueba 📄 una hoja, 📏 regla, 🖍️ colores|Haz una tabla de 7 columnas: una por día.|Pregunta en qué día empieza el mes.|Escribe los números.|Marca los domingos y las fiestas de tu familia.||¿Cuántos domingos tiene este mes?||Todos los meses tienen por lo menos **cuatro**. ¡Algunos tienen cinco!
 :v 📅 calendario = tabla con los días del año; 🔁 semana = 7 días; 🗓️ fecha = día, mes y año; 📌 víspera = el día anterior
@@ -1127,6 +1196,10 @@ En total: 4 + 7 + 5 = **16**. En febrero leí 3 más que en enero.
 Cuando algo cambia con el **tiempo**, se usa una gráfica de línea.
 >lineas =Temperatura de la semana|Lun 18|Mar 20|Mié 22|Jue 21|Vie 17
 Subió hasta el miércoles y luego bajó. ¿Qué día sacaste el suéter?
++m Una gráfica que crece
+Haz la encuesta en tu casa: ¿cuál es tu fruta favorita? Un cubo por cada voto. La gráfica se arma **sola** mientras preguntas.
+>sim tres torres
+? ¿Cuántas personas votaron en total? ¿Cómo lo sabes? | Se suman los cubos de todas las torres.
 +h Coches por la ventana
 >prueba 🪟 una ventana, 📋 papel|Anota los colores: blanco, negro, rojo, gris, otro.|Mira la calle durante 10 minutos.|Un palito por cada coche.|Haz la gráfica.||¿Cuál color ganó?||Repite otro día. Si vuelve a ganar el mismo, ¡descubriste algo de tu calle!
 :v ✏️ conteo = contar con rayitas; 🔢 frecuencia = cuántas veces aparece algo; 📋 registro = donde anoto mis datos; 📈 gráfica de línea = muestra cómo cambia algo

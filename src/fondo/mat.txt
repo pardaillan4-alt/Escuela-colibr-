@@ -124,6 +124,10 @@ Empiezo en 12 y cuento: 13, 14, 15, 16, **17**.
 + Un mundo sin números
 Imagina que hoy desaparecen todos los números. ¿Qué pasaría?
 >causas 🚫 No hay números >> 🤯 Todo se revuelve >> ⏰ No sabes a qué hora es Misa|🏠 El cartero no encuentra tu casa|💊 El doctor no sabe cuánta medicina dar|⚽ Nadie sabe quién ganó
++m El número que ordena
+Uno de los trabajos del número es decir quién llegó **primero**, quién segundo y quién tercero. Toca «¡Arrancan!» y narra la carrera como en la tele.
+>sim tres carrera 4
+? Si el perro llegó en tercer lugar, ¿cuántos llegaron antes que él? | Dos: el primero y el segundo.
 +h Cazador de números
 >prueba 📝 hoja y lápiz|Busca diez números en tu casa.|Escribe junto a cada uno: cuenta, ordena, mide o código.|Enséñaselos a tu familia.||Casi siempre ganan los que **miden**: el reloj, la báscula, los precios.||Las personas inventaron los números para ponerse de acuerdo.
 :v ☎️ código = número que sirve de nombre; 📏 medir = saber qué tan largo, pesado o lleno es algo; 🥇 ordenar = decir quién va primero y quién después
@@ -249,6 +253,9 @@ Un reloj de iglesia tiene la manecilla corta en **VIII** y la larga en **XII**.
 VIII = 5 + 1 + 1 + 1 = **8**. ¡Son las ocho!
 +p ¿Por qué ya no los usamos para hacer cuentas?
 Porque los romanos **no tenían el cero** y sumar era un lío. Intenta: XIV + VIII. ¿Ves? Con 14 + 8 es mucho más fácil.
++m Escríbelos tú
+Toca las letras y mira cuánto vale lo que escribes. Haz el **VII**, luego el **IX** y al final el **XII**, el de las doce en punto.
+>sim romanos
 :v 🏛️ romanos = pueblo antiguo que gobernó desde Roma; ⏳ siglo = cien años; 🔤 símbolo = dibujo o letra que representa algo
 #m19
 =1
@@ -273,6 +280,10 @@ La barra de 10 ya está en parejas. Los 4 sueltos, también. ¡Par!
 En muchas calles, las casas de un lado tienen números **pares** y las de enfrente, **impares**.
 >escena calle|🏠@16,60=12|🏠@44,60=14|🏠@72,60=16
 ? Si buscas el número 15, ¿está de este lado? | No. 15 es impar: hay que buscarlo **enfrente**.
++m Reparte entre dos
+Dos hermanos y un plato de galletas. Si alcanza parejo, el número es **par**. Si sobra una solita, es **impar**.
+>sim tres reparte 7 2
+? Prueba con 8, con 9 y con 10. ¿Con cuál queda una galleta sin dueño? | Con el 9. Es impar.
 :v 👯 par = se puede hacer parejas y no sobra; 🧍 impar = siempre sobra uno; 🔚 última cifra = el número del final
 #m20
 =1
@@ -292,6 +303,10 @@ No. Adivinar es decir cualquier cosa. Estimar es **pensar con pistas**.
 Llegan 18 personas a la posada. Hay dos filas de 10 sillas.
 >marco 10+10
 Dos filas de 10 son 20. 18 es **menos** que 20. ¡Sí alcanzan y sobran 2!
++m ¿Como cuántas conchas hay?
+Mira la charola **sin contar** y di un número. Luego cuenta por filas y ve qué tan cerca quedaste.
+>sim tres charola 5x6
+* En estimar no gana quien le atina exacto. Gana quien se **acerca**.
 +h El frasco misterioso
 >prueba 🫙 un frasco, 🫘 frijoles o pasta|Llena el frasco hasta la mitad.|Cada quien escribe su estimación.|Cuéntenlos en montones de 10.|Gana el que se acercó más.||La segunda vez todos se acercan mucho más.||Tu ojo aprende con la práctica, como quien tira a gol.
 :v 👀 estimar = decir más o menos cuántos hay; 🎯 aproximado = cercano, no exacto; ✅ comprobar = revisar si estuvo bien
@@ -429,6 +444,10 @@ Con 4, 4 y 8 la familia es más chiquita: solo hay **una** suma y **una** resta.
 >enlace 8=4+4
 4 + 4 = 8 y 8 − 4 = 4. ¡Es la familia de los gemelos!
 ! 5 − 8 = 3 también es de la familia. | En la resta, el número **mayor** (el todo) va primero: 8 − 5 = 3.
++m Llena y vacía
+Toca «Siguiente paso»: 7 y 3 llenan el cartón. Ahora imagina que quitas los 3 que acabas de poner. ¿Cuántos quedan? La resta **deshace** la suma.
+>sim tres huevera suma 7 3
+? Con el 7, el 3 y el 10 salen cuatro cuentas. ¿Cuáles son? | 7 + 3 = 10 · 3 + 7 = 10 · 10 − 3 = 7 · 10 − 7 = 3
 :v 👨‍👩‍👧 familia de operaciones = sumas y restas con los mismos tres números; ↩️ contraria = operación que deshace a la otra
 #m7
 =1
@@ -472,6 +491,10 @@ Te quedan **poquitas** por practicar.
 +e Usa la tabla al revés
 También sirve para **restar**. ¿Cuánto es 8 − 5?
 >flujo 👉 Me paro en la fila del 5|➡️ Camino hasta encontrar el 8|⬆️ Miro hacia arriba: dice 3|🎉 8 − 5 = 3
++m La rana viaja por la tabla
+Párate en el 6 y da 5 saltos. Donde caes está el mismo número que en la casilla donde se cruzan el 6 y el 5.
+>sim tres rana suma 6 5
+? ¿Y si empiezas en el 5 y das 6 saltos? | Caes en el mismo lugar: el 11.
 :v ➡️ fila = línea acostada; ⬇️ columna = línea parada; ↘️ diagonal = línea inclinada que va de esquina a esquina
 #m45
 =1
@@ -650,6 +673,10 @@ Si no hay amigos del 10, busca un **doble**: 4 + 5 + 4 → 8 + 5 = 13.
 Beto tiene una moneda de $5, una de $2 y otra de $5. ¿Cuánto tiene?
 >dinero 5|5|2
 Junto los dos cincos: 10. Y 2 más: **$12**.
++m Sumaste tres sin darte cuenta
+Mira cómo se resuelve 8 + 7. La huevera parte el 7 en **2 y 5**: con el 2 llena el cartón y aparte pone el 5. O sea que hizo 8 + 2 + 5. ¡Tres números!
+>sim tres huevera suma 8 7
+* Por eso conviene cazar primero el **10**: lo demás se suma solito.
 :v 🎯 total = todo junto; 🔟 amigos del 10 = dos números que suman diez; 🔀 orden = cuál va primero
 #m26
 =1
@@ -693,6 +720,10 @@ Un carpintero no usa el martillo para todo. Tú tampoco.
 >pares 🔨 7 + 7=dobles|🪛 7 + 8=casi dobles|🔧 9 + 5=suma 10 y quita 1|📏 2 + 9=empieza en el mayor|🧲 6 + 3 + 4=caza al 10
 +p ¿Contar con los dedos está mal?
 ¡Claro que no! Los dedos son tu primera calculadora. Pero cuando te sepas los trucos, los dedos te van a parecer **lentos**.
++m El 9 pide uno prestado
+Toca «Siguiente paso» y mira el truco con huevos. Al 9 le falta **uno** para ser 10. Se lo regala el otro número.
+>sim tres huevera suma 9 6
+? Hazlo en tu cabeza: 9 + 4. | El 4 le da uno. Queda 10 + 3, que es 13.
 +h Un minuto al día
 >prueba ⏱️ un reloj, 🎴 una baraja|Voltea dos cartas y súmalas de cabeza.|Cuenta cuántas sumas haces en un minuto.|Apunta tu marca.|Mañana trata de ganarte a ti mismo.||En una semana haces casi el doble.||Un poquito **cada día** funciona mejor que mucho un solo día.
 :v 🧠 cálculo mental = hacer cuentas en la cabeza; 🛠️ truco = camino corto que siempre funciona; ⚡ casi doble = un doble y uno más
@@ -717,6 +748,10 @@ Pregúntate: ¿podría pasar de verdad?
 En el altar había 6 velas. Doña Mari puso 4 más. Luego se apagaron 2. ¿Cuántas están encendidas?
 >recta 0..12/1/2|6>10:+4|10>8:−2|*8
 6 + 4 = 10, y 10 − 2 = **8 velas encendidas**.
++m El problema de la balanza
+De un lado hay un número. Del otro, uno que **falta**. Para que quede derechita, los dos lados deben pesar igual. ¿Qué le pones?
+>sim tres balanza falta 1
+* Muchos problemas son esto mismo: algo falta, y tú lo encuentras.
 :v 📖 problema = historia con una pregunta de números; 🔢 dato = número que ya sé; ❓ pregunta = lo que tengo que averiguar
 #m50
 =1
@@ -735,6 +770,9 @@ En la canasta de la colecta había 5 monedas. Pusieron 3 y luego otras 4.
 >recta 0..12/1/2|5>8:+3|8>12:+4|*12
 5 + 3 = 8, y 8 + 4 = **12 monedas**.
 ? Inventa tú: ¿qué historia cuenta 8 + 6? | Por ejemplo: «En el nacimiento había 8 pastores y mi abuelita puso 6 más. Ahora hay 14 pastores».
++m Agregar es avanzar
+La rana estaba en el 6 y le **agregaron** 7 saltos. ¿A dónde llegó? En los problemas de agregar siempre hay un antes y un después.
+>sim tres rana suma 6 7
 :v 🤝 juntar = unir dos grupos que ya existen; ➕ agregar = poner más a un grupo; 🎯 total = cuántos hay al final
 #m51
 =1
@@ -753,6 +791,10 @@ Conozco las **dos partes**: las junto. ¡Tenía **10**! Aunque la historia dice 
 Iban 15 personas en el camión. En la parada bajaron 6. ¿Cuántas siguen?
 >recta 0..20/1/5|15>10:−5|10>9:−1|*9
 Siguen **9 personas**. Compruebo: 9 + 6 = 15. ✅
++m Quitar es regresar
+En el camión iban 12 personas y se bajaron 5. La rana lo cuenta con saltos **hacia atrás**.
+>sim tres rana resta 12 5
+? ¿En qué número se detiene? | En el 7. Quedan siete personas.
 :v ➖ quitar = sacar de un grupo; 🧩 separar = ver cada clase por su lado; 🧮 quedan = lo que hay después de quitar
 #m28
 =1
@@ -774,6 +816,10 @@ Las dos veces la clave es el **3**: la diferencia.
 La planta de Sofía mide 12 centímetros y la de Toño, 7.
 >compara 🌱 Sofía 12|🌱 Toño 7|? 
 12 − 7 = **5**. La de Sofía mide 5 centímetros **más**. La de Toño, 5 centímetros **menos**.
++m ¿Cuánto falta para empatar?
+Pregunta en tu casa por la fruta favorita y pon los cubos. ¿Cuál torre quedó más alta? ¿Cuántos cubos le faltan a la más chaparrita para **alcanzarla**?
+>sim tres torres
+? Una torre tiene 7 y la otra 4. ¿Cuántos cubos hay que ponerle a la chica para que empaten? | Tres, porque 4 + 3 = 7.
 :v 📊 comparar = ver en qué son iguales o diferentes; 📏 diferencia = lo que uno tiene de más; ⚖️ igualar = hacer que tengan lo mismo
 #m9
 =1
@@ -846,6 +892,10 @@ Hasta el 30 van juntos. Del 31 en adelante, separados.
 Tengo 7 decenas y 2 unidades. ¿Quién soy?
 >pv 72
 ¡Soy el **72**, setenta y dos!
++m Arma el número que oyes
+Pídele a alguien que te dicte un número: «cuarenta y seis». Ármalo con barras de diez y cubitos.
+>sim tres bloques 46
+* «Cuarenta» son cuatro barras. La **y** junta las barras con los cubitos.
 :v 🔤 con letra = escrito con palabras; 🔢 con número = escrito con cifras; 🔗 y = une las decenas con las unidades
 #m43
 =1
@@ -888,6 +938,10 @@ Hace miles de años no había papel barato ni calculadoras. Los comerciantes de 
 + Suma en el ábaco: 34 + 25
 >tabla 🧮|🔟 Decenas|🔹 Unidades||Pongo 34|3|4||Agrego 25|+2|+5||Quedan|**5**|**9**
 34 + 25 = **59**.
++m Un ábaco que se mueve
+Este ábaco tiene el 34. Súmale 25 tocando las varillas: cinco cuentas más en las unidades y dos en las decenas.
+>sim abaco 34 c3
+? ¿Qué número quedó? | El 59.
 +h Haz tu ábaco
 >prueba 🥢 dos palitos, 🧱 plastilina, 🥣 cereal de aritos|Clava los dos palitos en la plastilina.|El de la derecha son unidades y el otro decenas.|Pon aritos para formar el 23.|Agrega 14. ¿Qué número quedó?||Quedan 3 y 7: ¡el **37**!||Ver y tocar las cuentas ayuda a entender el valor de cada lugar.
 :v 🧮 ábaco = herramienta con cuentas para calcular; 🥢 varilla = cada palito del ábaco; 🔄 cambiar = canjear diez por uno del lugar siguiente
@@ -911,6 +965,10 @@ Su sucesor es el **100**. ¡Se estrenan las dos casas y aparece una nueva: las *
 Tu abuelita te leyó hasta la página 59. Mañana empiezan en la que sigue. ¿Cuál es?
 >recta 55..65/1/5|59>60:+1|*60
 ¡La **60**! ¿Y cuál leyeron antes de la 59? La 58.
++m Un salto atrás, un salto adelante
+Lleva a la rana hasta el **49** y espérate. ¿Qué número sigue? Fíjate: cuando las unidades llegan a 9, empieza otra decena.
+>sim tres rana 40 60
+? ¿Quién es el sucesor del 59? ¿Y el antecesor del 50? | El 60 y el 49.
 :v ⬅️ antecesor = el que está justo antes; ➡️ sucesor = el que está justo después; 🔄 cambio de decena = de 39 a 40
 #m10
 =1
@@ -979,6 +1037,10 @@ Con cuatro flechas viajas por toda la tabla.
 13, 23, 33, 43… todos terminan en 3 porque solo les agregas **decenas**. Las unidades ni se enteran.
 >bloques 23
 >bloques 33
++m Baja un renglón de un brinco
+En la tabla del 100, bajar un renglón es sumar **diez**. Aquí la rana hace lo mismo: 0, 10, 20, 30…
+>sim tres rana salta 10 0 100
+? ¿Cuántos brincos necesita para llegar al 70? | Siete.
 +h El rompecabezas del 100
 >prueba 📄 una tabla del 100, ✂️ tijeras|Copia o imprime la tabla del 100.|Recórtala en 8 pedazos con formas raras.|Ármala otra vez sin ver.||Para acomodar cada pieza usas las flechas: +1 y +10.||Armarla te enseña dónde vive cada número.
 :v 💯 tabla del 100 = los números del 1 al 100 en filas de diez; ⬇️ columna = números que terminan igual; ➡️ fila = números de la misma decena
@@ -1050,6 +1112,10 @@ En la recta se acomodan solos: 19, 34, 56, 71.
 >dinero 1|1|1|1|1|1
 >dinero 10|10
 6 pesos contra **20** pesos. No gana quien tiene más monedas, sino quien tiene más **valor**.
++m Que hablen los bloques
+¿Quién es mayor, el 28 o el 71? El 28 presume mucho su 8. Arma los dos, uno después del otro, y cuenta cuántas **barras** lleva cada uno.
+>sim tres bloques 28
+* Primero se miran las decenas. Las unidades solo deciden cuando hay empate.
 :v 🥇 mayor = el más grande; 📈 de menor a mayor = del más chico al más grande; 📉 de mayor a menor = del más grande al más chico
 #m11
 =1
@@ -1073,6 +1139,10 @@ En la parroquia hay **67 sillas**.
 ¿Como cuánto da **38 + 21**? 38 es casi 40, y 21 es casi 20. Debe dar **como 60**.
 >col 38+21
 ¡59! Muy cerca de 60: seguro está bien.
++m Cada quien con los suyos
+Toca «Siguiente paso». Las barras se juntan con las barras y los cubitos con los cubitos. Por eso un 2 de las decenas nunca se suma con un 4 de las unidades.
+>sim tres bloques suma facil 34 25
+? ¿Cuántas barras y cuántos cubitos quedaron? | Cinco barras y nueve cubitos: 59.
 :v 🟦 columna de unidades = la de la derecha; 🟥 columna de decenas = la de la izquierda; 🔍 estimar = calcular más o menos
 #m48
 =1
@@ -1188,6 +1258,10 @@ Porque unas piezas caben en otras. ¡Haz la prueba!
 +c La leyenda del azulejo roto
 Cuentan que en China un hombre llevaba un azulejo cuadrado al emperador. Se le cayó y se rompió en **siete pedazos**. Al tratar de armarlo salieron un gato, un barco, una casa… ¡Al emperador le encantó!
 =4
++m Dobla, corta y abre
+El papel está doblado a la mitad y ya tiene un corte. ¿Es de líneas **rectas** o **curvas**? Adivina qué figura va a salir y ábrelo.
+>sim tres papelpicado
+* Cada corte aparece dos veces, uno de cada lado, como en un espejo.
 +h Dibuja con reglas
 >prueba 📏 regla, ✏️ lápiz, 🥣 un plato|Con la regla dibuja una casa: solo rectas.|Con el plato dibuja un sol: una curva.|Agrega montañas en zigzag.||¡Un paisaje con los tres tipos de líneas!||Todo lo que ves se puede dibujar combinando rectas y curvas.
 :v ➖ recta = línea que no se dobla; 〰️ curva = línea que se va doblando; ⚡ quebrada = rectas unidas en zigzag; 🧩 tangram = rompecabezas de siete piezas
@@ -1224,6 +1298,10 @@ Junto al ratón es **grande**. Junto a la vaca es **pequeño**.
 >flujo 👀 Busco el más pequeño de todos|1️⃣ Lo pongo primero|👀 De los que quedan, otra vez el más pequeño|2️⃣ Lo pongo después|🔁 Sigo hasta acabar
 +o Alto no es lo mismo que grande
 ! Un poste es más **grueso** que un árbol porque es más alto. | Alto es hacia **arriba**. Grueso es qué tan **gordito** está. Un poste alto puede ser delgado.
++m Chiquito y grandote
+Es la misma cosa en tres tamaños. Busca la **grandota**, la mediana y la **chiquita**.
+>sim tres palabras tamanos
+* La de en medio es grande junto a la chiquita, y chica junto a la grandota. ¡Depende de con quién la compares!
 +h La fila de los lápices
 >prueba 🖍️ cinco lápices o crayolas de distinto tamaño|Ponlos parados en la mesa, todos desde la misma línea.|Ordénalos del más corto al más largo.|Pide que alguien quite uno y adivina cuál era.||Se forma una escalera.||Todos deben empezar en la **misma línea**: si no, te engañan.
 :v 📊 comparar = ver en qué se parecen y en qué no; 🪵 grueso = que ocupa mucho de lado a lado; 🌿 delgado = finito
@@ -1241,6 +1319,10 @@ Camina por la orilla: recorres un lado y llegas a una esquina, otro lado y otra 
 =3
 + Figuras que hablan
 >pares 🛑 Alto=octágono: 8 lados|⚠️ Precaución=triángulo o rombo|🐝 Panal=hexágono: 6 lados|⚽ Balón=pentágonos y hexágonos
++m Figuras que son caras
+Las figuras planas también viven en los cuerpos: son sus **caras**. Gira cada uno y búscalas. ¿Ves cuadrados? ¿Triángulos? ¿Círculos?
+>sim cuerpos cubo,prisma,piramide,cilindro
+? ¿Cuántos lados y cuántos vértices tiene cada triángulo de la pirámide? | Tres lados y tres vértices.
 +h Figuras con palillos
 >prueba 🥢 palillos, 🟠 bolitas de plastilina|Usa palillos como lados y bolitas como vértices.|Arma un triángulo, un cuadrado y un pentágono.|Cuenta palillos y bolitas.||¡Siempre usas el mismo número!||Cada palillo necesita una bolita para unirse con el siguiente.
 :v 📏 lado = línea recta de la orilla; 📍 vértice = punta donde se juntan dos lados; 🛑 octágono = figura de ocho lados
@@ -1295,6 +1377,10 @@ No. Algunas dejan huecos.
 >sino =Encajan sin huecos/Dejan huecos|🟦 cuadrados|🔺 triángulos|⬡ hexágonos, como el panal||⚪ círculos|⭐ estrellas solas
 Por eso el piso de tu casa tiene **cuadrados** y no círculos.
 =3
++m Una greca de cuentas
+Un collar es como una greca redonda: hay un pedacito que se repite y se repite. ¿Qué cuenta sigue?
+>sim tres collar 2
+* Di el pedacito en voz alta, como canción. Cuando vuelva a empezar, ya lo encontraste.
 +h Diseña tu greca
 >prueba 📄 hoja cuadriculada, 🖍️ colores|Pinta 4 cuadritos con una forma: ese es tu pedacito.|Repítelo igualito hasta terminar el renglón.|Haz otro renglón volteado.||¡Una franja digna de un palacio!||Repetir con orden crea belleza. Los artesanos lo saben desde hace siglos.
 :v 〰️ greca = franja con un dibujo que se repite; 🟦 mosaico = figuras que cubren todo sin dejar huecos; 🏛️ Mitla = zona arqueológica zapoteca en Oaxaca
@@ -1317,6 +1403,10 @@ El lápiz empieza en **0** y termina en **7**: mide 7 centímetros.
 +o Cuidado al medir
 ! Empiezo a medir desde el 1. | Empiezo desde el **0**. Si no, me sale uno de más.
 ! Una pluma es más pesada porque es más larga que una canica. | Largo y pesado son **cosas distintas**. La canica pesa más.
++m Clips, uno tras otro
+Pon clips **pegaditos**, sin huecos y sin encimarlos, hasta llegar a la punta. Luego mide lo mismo con bloques.
+>sim tres regla clips
+? ¿Por qué no salió el mismo número? | Porque un clip y un bloque no miden igual. Si la medida es más chica, se necesitan más.
 :v 📏 medir = comparar con una medida; ✋ cuarta = la mano abierta, del pulgar al meñique; 📐 centímetro = medida pequeña igual para todos
 #m54
 =1
@@ -1381,6 +1471,10 @@ Los niños de primero miden más de 1 metro. Si mides 1 metro con 18 centímetro
 Mamá necesita 3 decímetros de listón. ¿Cuántos centímetros son?
 >prop Decímetros 1|2|3//Centímetros 10|20|?
 Son **30 centímetros**.
++m Del cero a la punta
+Mide cada cosa con la regla. Fíjate siempre en dos lugares: dónde **empieza** y dónde **termina**.
+>sim tres regla
+* Diez centímetros juntos son un **decímetro**: más o menos lo ancho de la mano de un adulto.
 +h Haz tu metro
 >prueba 📏 una regla de 10 o de 30 cm, 🧵 un cordón, ✂️ tijeras, 🖍️ plumón|Mide 100 centímetros de cordón y córtalo.|Pon una marca cada 10 cm.|Busca cosas que midan justo un metro.||La mesa, el ancho de una puerta, tu cama…||Con tu metro puedes medir lo que la regla no alcanza.
 :v 📏 metro = 100 centímetros; 🖐️ decímetro = 10 centímetros; 🛣️ kilómetro = 1 000 metros
@@ -1492,6 +1586,10 @@ Porque un domingo **resucitó Jesús**. Los cristianos lo celebramos desde hace 
 Hoy es miércoles 10. La cita es en una semana. ¿Qué día es?
 >recta 8..20/1/2|10>17:+7 días|*10=hoy|*17=cita
 ¡Miércoles **17**! Una semana después siempre es el **mismo día**.
++m El año es una rueda
+La Iglesia también tiene su calendario, y es redondo. Gíralo y busca dos fiestas: ¿dónde está la **Navidad**? ¿Y la **Pascua**?
+>sim tres anio
+* Cada color avisa en qué tiempo estamos. Y todos los domingos son fiesta.
 :v 📅 calendario = tabla con los días del año; 🔁 semana = siete días; 🌙 mes = de 28 a 31 días; 🎂 año = doce meses
 #m14
 =1
@@ -1508,6 +1606,10 @@ Hoy es miércoles 10. La cita es en una semana. ¿Qué día es?
 Cuando juegas, una hora parece un ratito. Cuando esperas en el doctor, ¡parece eterna! Pero el **reloj** siempre camina igual. Por eso medimos con él y no con lo que sentimos.
 +e Lee estos relojes
 >reloj 3:00=Tres en punto|7:30=Siete y media|10:00=Diez en punto
++m Pon tú la hora
+Mueve las manecillas hasta las **8**, la hora de empezar a estudiar. Luego hasta las **2**, la hora de comer. Mira cómo cambia el cielo.
+>sim tres reloj horas
+? ¿Cuántas horas pasaron de las 8 a las 2? | Seis horas.
 +h Un minuto de verdad
 >prueba ⏱️ un reloj con segundero|Cierra los ojos cuando alguien diga «ya».|Levanta la mano cuando creas que pasó un minuto.|Vean cuánto pasó en realidad.||¡Casi todos la levantan antes!||Un minuto son **60 segundos**. Contar «mil uno, mil dos…» te ayuda.
 :v 🕐 manecilla = aguja del reloj; ⏱️ minuto = sesenta segundos; ⏰ hora = sesenta minutos; 🌞 día = veinticuatro horas
@@ -1605,6 +1707,10 @@ Compro un cuaderno de $12 y un lápiz de $5. Pago con $20.
 Primero junto: 12 + 5 = **17**. Luego resto: 20 − 17 = **$3** de cambio.
 +o Revisa siempre
 ! Pagué $13 con $20 y me dieron $17. | 20 − 13 = **7**. ¡Te dieron de más! Lo **honrado** es regresarlo.
++m Paga lo justo
+Don Chucho ya te dijo el precio. Junta monedas hasta que dé **exacto**. Casi siempre hay más de una manera.
+>sim tres tiendita monedas
+? ¿Cómo pagas $7 con solo dos monedas? | Con una de $5 y una de $2.
 +h La tiendita en casa
 >prueba 🥫 latas y frutas, 🏷️ papelitos con precios, 🪙 monedas de juguete|Ponle precio a cada cosa, menos de $20.|Uno vende y otro compra.|El vendedor cuenta el cambio en voz alta.|Cambien de papel.||¡Suman y restan sin darse cuenta!||Jugar es la mejor forma de practicar.
 :v 🏷️ precio = lo que cuesta algo; 🔄 cambio = lo que pagué menos el precio; 🧮 presupuesto = el dinero que tengo para gastar
@@ -1625,6 +1731,9 @@ El **pato** nada, vuela ¡y camina! Entonces usamos dos círculos que se encuent
 ! Separo así: los rojos, los grandes y los que ruedan. | Revolviste tres reglas. Un juguete rojo, grande y que rueda, ¿dónde va? Usa **una** regla.
 + Clasificamos todos los días
 >pares 🧦 La ropa limpia=por persona|🗑️ La basura=orgánica e inorgánica|🛒 El súper=por tipo de producto|📚 La biblioteca=por tema
++m Cada cosa en su bote
+Separar la basura es **clasificar** todos los días. La regla es una sola: ¿de qué está hecho?
+>sim tres basura
 +h Ordena un cajón
 >prueba 🧸 una caja de juguetes|Vacíala en el piso.|Escoge una regla y separa en grupos.|Cuenta cuántos hay en cada uno.|Guarda todo por grupos.||¡Cuarto ordenado! Y ahora sabes qué tienes más.||Clasificar ayuda a encontrar las cosas rápido.
 :v 🧺 clasificar = juntar lo que se parece; 📏 regla o criterio = en qué me fijo para separar; 🤝 en común = lo que tienen igual
@@ -1708,4 +1817,8 @@ En la Biblia algunos números dicen algo más que una cantidad.
 >pares 3️⃣ tres=la Trinidad; al tercer día resucitó|7️⃣ siete=completo, perfecto|1️⃣2️⃣ doce=el pueblo de Dios: 12 tribus, 12 apóstoles|4️⃣0️⃣ cuarenta=tiempo de prepararse: diluvio, desierto, Cuaresma
 +c ¿Cuántas veces perdono?
 Pedro le preguntó a Jesús: «¿Perdono hasta **siete** veces?». Jesús contestó: «No siete, sino **setenta veces siete**». ¡Eso son 490! Quería decir: perdona **siempre**, sin llevar la cuenta.
++m De dos en dos
+Los animales llegan al arca en parejas. Cuéntalos **de dos en dos**: 2, 4, 6, 8… Luego mueve la barra: ¿hasta qué número llegan los días de lluvia?
+>sim tres arcanoe
+? Si suben cinco parejas, ¿cuántos animales son? | Diez.
 :v 📖 versículo = pedacito numerado de la Biblia; 👥 tribu = familia grande del pueblo de Israel; ♾️ símbolo = algo que representa otra cosa

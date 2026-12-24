@@ -372,6 +372,9 @@ Dios **no manda** a nadie al infierno por gusto. Él quiere que todos se salven.
 + Como la semilla
 San Pablo explicó la resurrección del cuerpo con una semilla: se entierra algo pequeño y seco… ¡y sale una planta hermosa!
 >flujo 🌰 La semilla se entierra|⏳ Parece que terminó todo|🌱 Brota|🌻 ¡Mucho más bella que antes!
++m Una escalera hasta el Cielo
+Jacob se durmió con la cabeza en una piedra y soñó con una **escalera** que llegaba al Cielo. Ángeles subían y bajaban. Dios le dijo: «Yo estoy contigo».
+>sim tres jacob
 :v 💛 alma = la parte espiritual de mí, que no muere; ⚖️ juicio = encuentro del alma con Dios al morir; 🌅 resurrección de la carne = nuestros cuerpos volverán a vivir
 #pc4
 =1
@@ -411,6 +414,9 @@ Dios creó el mundo en seis días y el séptimo **descansó**. Los cristianos ce
 >ciclo =Mi domingo|⛪ Misa|🍽️ Comida en familia|⚽ Juego y descanso|💌 Visito a alguien
 +p ¿Y si un domingo no puedo ir?
 Si estás enfermo, si de verdad no hay Misa cerca o si alguien necesita que lo cuides, **no es pecado**. Jesús conoce tu corazón. Pero no ir por flojera o por ver la tele sí es falta grave cuando ya eres grande y depende de ti.
++m La primera tabla
+Moisés bajó con dos tablas. En la primera están los **tres** que hablan de amar a Dios. Tócalos y dilos con tus palabras.
+>sim tres sinai
 :v ❤️ adorar = reconocer que solo Dios es Dios; 🗣️ en vano = sin respeto o sin necesidad; ⛪ santificar = hacer que un día sea para Dios
 #pc29
 =1
@@ -517,6 +523,9 @@ Si no pasa los tres, mejor **me lo guardo**.
 + ¿Un secreto es mentira?
 >sino =Secreto bueno/Secreto malo|🎁 Una fiesta sorpresa|🤐 Algo que un amigo te confió||😨 Algo que te da miedo o te hace sentir mal|✋ Alguien te lastima y te dice «no le digas a nadie»
 Los secretos malos **siempre** se cuentan a un adulto de confianza. Eso no es chisme: es cuidarte.
++m Busca el octavo
+Toca el número **8** y léelo despacio. Luego juega a «¿Cuál cumplió?». Decir la verdad casi siempre sale por ahí.
+>sim tres sinai
 :v 🗣️ chisme = contar cosas de otros sin necesidad; 😈 calumnia = inventar algo malo de alguien; ⚖️ falso testimonio = decir mentiras que dañan a otro
 #pc5
 =1 
@@ -704,6 +713,9 @@ Jesús está invitado y les da **fuerza** para quererse en las buenas y en las m
 Dios tiene un sueño para ti. Se llama **vocación**.
 >arbol =Mi vocación|💍 Matrimonio: 👨‍👩‍👧 papá o mamá|🙏 Sacerdocio: ⛪ padre|🕊️ Vida consagrada: 📿 religiosa, 🥖 fraile
 Todavía no tienes que saberlo. Solo pregúntale de vez en cuando: «Jesús, ¿qué quieres de mí?».
++m Tres chorros de la fuente
+De los siete canales, busca los de hoy: la **Unción**, el **Orden** y el **Matrimonio**. ¿A quién le toca cada uno?
+>sim tres fuente
 :v 🫒 Unción = sacramento que da fuerza a los enfermos; 💍 alianza = promesa para siempre de los esposos; 📣 vocación = el llamado de Dios a cada quien
 #pc9
 =1
@@ -825,4 +837,7 @@ Tu amistad con Jesús está **recién sembrada**. Si nadie la riega, se seca.
 + Mi pacto con Jesús
 Escribe esto en una hoja, fírmalo y guárdalo junto a la foto de tu Primera Comunión:
 >doc Mi pacto con Jesús|Cada mañana: te saludo antes de levantarme|Cada domingo: te recibo en la Misa|Cada mes: te pido perdón en la confesión|Cada día: hago una obra buena sin presumir|Firma: tu amigo para siempre
++m Una rama pegada
+Jesús es el tronco. Tú, la rama. Toca «Rezar y comulgar» y mira qué pasa. ¿Y con un pecado grave? ¿Cómo **vuelve** la savia?
+>sim tres vid
 :v 🌱 perseverar = seguir aunque cueste; 🤲 obra de misericordia = ayudar al cuerpo o al alma de alguien; 🤝 compromiso = promesa que voy a cumplir

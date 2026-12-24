@@ -17,6 +17,9 @@ Brinca de rama en rama. Empiezas un Padre Nuestro y acabas pensando en el futbol
 =3
 +m Hoy no estoy de humor
 >decide 😡 Estás furioso con tu hermano. Es hora de rezar.|-😇 Rezo bonito, como si nada = A Dios le llegó un **disfraz**. Tú te quedaste afuera.|+😤 «Señor, estoy furioso. Y no tengo ganas de perdonar» = Eso sí es platicar. Los salmos están llenos de oraciones **enojadas**.|-🚪 Hoy no rezo: así no se puede = Justo hoy era cuando más falta te hacía.
++m Un rincón para platicar
+Orar se puede en cualquier parte. Pero un amigo merece un **lugar**. Pon cada cosa y piensa para qué te ayuda.
+>sim tres rincon
 +h Una silla para Él
 >prueba 🪑 una silla, 🚪 un cuarto tranquilo, ⏱️ tres minutos|Pon una silla vacía frente a ti.|Siéntate y acuérdate: Él está **ahí**. No lo ves, como no ves el aire.|Cuéntale tu día en voz baja, como a un amigo.|Quédate callado un ratito.||¿Se siente raro?||Un poquito, al principio. Santa Teresa decía que rezar es eso: **platicar** muchas veces, a solas, con quien sabemos que nos ama.
 :v 🙏🏽 orar = platicar con Dios; 📿 oración vocal = la que ya tiene palabras, como el Padre Nuestro; 💛 oración del corazón = la que inventas tú; 🎵 salmo = poema de la Biblia para rezar
@@ -64,6 +67,9 @@ Es una batalla muy antigua (Éxodo 17). Mientras **Moisés** reza con las manos 
 Jesús también pidió, en el Huerto, que le quitaran lo que venía. Y terminó así: «Que se haga tu **voluntad**». Eso no es rendirse. Es confiar.
 + ¿Cuál es cuál?
 >clasifica =🌟 Adorar/😔 Perdón/🎁 Gracias/🙋🏽 Pedir|«Dios mío, qué grande eres»=1|«Cuida a mi tía en su viaje»=4|«Perdóname: hoy contesté feo»=2|«¡Qué rico estuvo el mango!»=3|«Santo, santo, santo»=1|«Dale trabajo a mi papá»=4|«Hoy metí gol. ¡Es tuyo!»=3|«Ten piedad de mí»=2
++m Cuatro maneras de tocar
+Hay salmos para **alabar**, para dar gracias, para pedir ayuda y para pedir perdón. Toca las cuerdas y busca uno de cada uno.
+>sim tres arpa
 +h La mano que reza
 >prueba ✋🏽 tu mano, 🖊️ una pluma, ⏱️ un minuto|**Pulgar**, el que está más cerca: reza por los que viven contigo.|**Índice**, el que señala: por los que te enseñan y te curan.|**Medio**, el más alto: por los que mandan.|**Anular**, el más débil: por los enfermos y los que están solos.|**Meñique**, el más chico: por ti.||¿Por qué tú hasta el final?||Porque cuando llegas al meñique ya se te **acomodó** el corazón. Y lo que ibas a pedir quizá cambió de tamaño.
 :v 🌟 adoración = amar a Dios por ser quien es; 🎁 acción de gracias = reconocer sus regalos; 🙋🏽 petición = pedir por mí; 🤝 intercesión = pedir por otros
@@ -109,6 +115,9 @@ Antes de arrancar, el chofer acomoda el **volante**. Diez segundos. Después cue
 >decide 🛏️ Ya te tapaste, ya apagaste la luz. Te acuerdas de que no rezaste.|-😴 Mañana rezo el doble = Nadie come el doble el martes por no haber comido el lunes.|+🌙 Ahí mismo: «Gracias por…, perdón por…, cuida a…» = Tres frases, desde la almohada. Le **bastan**.|-😰 Me levanto a rezar todo desde el principio, asustado = Dios no pasa **lista**. Con cariño, no con susto.
 +o Si comes fuera de casa
 ¿Te da pena bendecir la mesa en un restaurante? Hazlo **chiquito**: la señal de la cruz, despacio, y un «gracias» por dentro. A lo mejor el de junto llevaba años sin acordarse.
++m Un día entero con Él
+Mueve la barra desde que sale el sol hasta la noche. Detente en tres momentos: al **levantarte**, antes de comer y antes de dormir. ¿Qué le dices en cada uno?
+>sim tres reloj dia
 +h Tres cuerditas
 >prueba 🧵 un hilo verde, 🧵 uno rojo, 🧵 uno azul, 🛏️ tu cama, 📅 una semana, 🤫 un minuto|Amárralos en la cabecera.|Al acostarte, toca el **verde**: algo bueno de hoy. Gracias.|Toca el **rojo**: algo que estuvo mal. Perdón.|Toca el **azul**: algo para mañana. Ayúdame.||¿Cuál te costó más?||Al principio, casi siempre el rojo. Luego descubres que el difícil es el **verde**: hay tantas cosas buenas que no sabes cuál escoger.
 :v 🌅 ofrecimiento = regalarle a Dios el día antes de estrenarlo; 🍽️ bendecir = pedir que Dios haga bien; 🌙 examen de la noche = repasar el día con Él; 🏫 seminario = la escuela de los futuros sacerdotes

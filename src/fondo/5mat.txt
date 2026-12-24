@@ -253,6 +253,9 @@ Porque el residuo es «lo que ya no alcanza para una ronda más». Si repartes e
 + De memoria: cuántos hay en…
 >tabla 🔎 Pregunta|➗ Cuenta|🎯 Respuesta||¿Cuántas semanas tiene un año?|365 ÷ 7|52 y sobra 1 día||¿Cuántas docenas hay en 500?|500 ÷ 12|41 y sobran 8||¿Cuántas horas son 1 000 minutos?|1 000 ÷ 60|16 y sobran 40 min
 Por ese **1** que sobra, tu cumpleaños cae cada año un día después en la semana.
++m Billetes que se cambian
+Así se ve una división por dentro: lo que no alcanza se **cambia** por algo más chico y se sigue repartiendo. Con dos cifras es igual.
+>sim divide 608/3,238/5,157/6
 +h Detective de precios
 >prueba 🛒 dos productos con muchas piezas: servilletas, bolsas, galletas, 🧮 calculadora, 📓 papel|Anota el precio en **centavos** (45 pesos = 4 500).|Divide entre el número de piezas.|Compara dos marcas o dos tamaños.|Escribe cuál conviene y por cuánto.||¿Te sorprendió?||A veces el paquete «familiar» sale **más caro** por pieza. El que sabe dividir no se deja engañar por las letras grandes.
 :v 🎯 cociente = resultado de la división; 🍪 residuo = lo que sobra; 🔁 cociente equivalente = no cambia si multiplico los dos por lo mismo
@@ -283,6 +286,9 @@ No busques palabras mágicas. Busca la **historia**.
 ? Un tinaco tiene 1 100 litros. Se gastan 180 al día. ¿Para cuántos días alcanza? | 1 100 ÷ 180 = 6 y sobran 20: **6 días**.
 ? Don Beto compró 40 kilos de mango a 18 pesos y los vendió a 30. ¿Cuánto ganó? | En cada kilo gana 12: 40 × 12 = **480** pesos.
 ? Una familia ahorra 350 al mes. ¿Cuánto le falta para 5 000 después de un año? | 350 × 12 = 4 200. Le faltan **800**.
++m Compra, paga y recibe
+En una sola compra hay varias operaciones: sumar los precios, **restar** y contar el cambio. Hazlo sin papel.
+>sim tres tiendita cambio
 +h Escribe el tuyo
 >prueba 🧾 un ticket del súper o un recibo, 📓 cuaderno, 👥 alguien que lo resuelva|Inventa una historia con datos **reales** del ticket.|Haz una pregunta que necesite **dos** operaciones.|Agrega un dato que sobre.|Resuélvelo tú primero en otra hoja y dáselo a alguien.||¿Entendió tu pregunta a la primera?||Escribir un buen problema es más difícil que resolverlo. El que sabe **hacerlos** ya no les tiene miedo.
 :v 🧾 dato = lo que ya sé; ❓ incógnita = lo que quiero saber; 🗺️ estrategia = el plan para resolverlo; ✅ verificar = revisar que tenga sentido
@@ -647,6 +653,10 @@ Para el concreto de un piso, el albañil usa **1** bote de cemento, **2** de are
 ! Agregué 2 a cada uno: 3 : 1 es igual que 5 : 3 | Las proporciones se hacen **multiplicando**, no sumando.
 +p ¿Por qué tu cara es bonita?
 Los pintores estudian razones. De la punta de tu barba al codo… Mira: abre los brazos. De mano a mano mides casi lo mismo que de **pies a cabeza**. Tu pie mide como tu antebrazo. El que nos hizo usó **proporciones**.
++m Si creces al doble…
+Agranda el cubo al **doble** de lado. ¿La cara crece al doble? ¿Y el volumen? ¡Aquí las proporciones dan sorpresas!
+>sim tres crece
+? Con el lado al doble, ¿cuántas veces crece el volumen? | Ocho veces: 2 × 2 × 2.
 +h Mídete
 >prueba 📏 cinta métrica o listón, 📓 papel, 👨‍👩‍👧 tu familia|Mide de mano a mano con los brazos abiertos, y tu altura.|Divide uno entre el otro.|Mide tu pie y tu antebrazo (del codo a la muñeca).|Hazlo con un adulto y con un bebé.||¿Dio cerca de 1?||¡Casi exacto! En los bebés, la **cabeza** es la cuarta parte del cuerpo; en los adultos, la octava. Tu razón va cambiando mientras creces.
 :v ⚖️ razón = comparación de dos cantidades con «por cada»; 🟰 proporción = dos razones iguales; ✖️ extremos y medios = los que se multiplican en equis

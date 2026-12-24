@@ -90,6 +90,9 @@ Porque es lo que tarda la Tierra en dar **una vuelta completa alrededor del Sol*
 >formula 🌍 Una vuelta al Sol = 📅 1 año: 365 días
 + De más chiquito a más grande
 >piramide =Medidas del tiempo|⏰ Día: 24 horas|🗓️ Semana: 7 días|🌙 Mes: 30 o 31 días|🌍 Año: 12 meses|📜 Siglo: 100 años
++m La rueda de las fiestas
+Los meses vuelven cada año, como una rueda. La de la Iglesia tiene **colores**. Gírala y encuentra la Navidad y la Pascua.
+>sim tres anio
 :v 📅 calendario = tabla con los días, semanas y meses del año; 🎂 aniversario = día en que se cumple un año más de algo; 📜 siglo = cien años
 #h14
 =1 >lista 🪀 Balero y yoyo: para probar tu puntería y tu pulso|🌀 Trompo: se enreda con un cordón y se lanza para que baile|🎯 Lotería: «¡El que le cantó a san Pedro: el gallo!»|🔵 Canicas: gana quien saca más del círculo|🪢 Cuerda y avión: para saltar con ritmo
@@ -130,6 +133,9 @@ Pregunta a tus papás **por qué te pusieron tu nombre**. ¡Tiene una historia!
 + Mañanitas, pastel y piñata
 Cada familia tiene sus costumbres. Lo que se repite de padres a hijos se llama **tradición**.
 >sino =Lo que hace bonita una fiesta/Lo que la echa a perder|🎶 Cantar juntos|🤝 Invitar al que está solo|🙏 Dar gracias||😠 Pelear por los dulces|🎁 Pensar solo en los regalos|🗑️ Desperdiciar la comida
++m La piñata tiene un secreto
+Sus siete picos son los siete **pecados capitales**. La venda es la fe; el palo, la fuerza de Dios. ¿Y los dulces? Las cosas buenas del Cielo. ¡Dale!
+>sim tres pinata
 :v 🎉 celebrar = hacer fiesta por algo importante; 👫 padrinos = quienes prometen ayudar a cuidar la fe de un ahijado; 🌺 tradición = costumbre que pasa de padres a hijos
 #h4
 =1
@@ -196,6 +202,9 @@ Hace cien años, la mayoría de los mexicanos **no sabía leer**. Hoy, casi todo
 + Cuido mi escuela
 >sino 🧹 Dejar limpio mi lugar|👋 Saludar a todos|📚 Cuidar los libros|🙋 Levantar la mano||✏️ Rayar las mesas|🗣️ Burlarme de alguien|🏃 Correr en las escaleras
 Cuida también tus **palabras**. Si alguien molesta a un compañero, no te rías: acompáñalo y avísale a un adulto.
++m Una escuela de hace quinientos años
+Los frailes enseñaban en los **conventos**: a leer, a cantar, a pintar. Busca el atrio, donde se juntaban todos los niños.
+>sim tres mision
 :v 🏫 fundar = empezar una escuela, una ciudad o algo que va a durar; 🧑‍🏫 maestro rural = maestro que enseña en el campo; 📚 libro de texto = libro para estudiar en la escuela
 #h12
 =1
@@ -378,6 +387,9 @@ Cada lengua guarda cuentos, canciones, nombres de plantas y una forma de ver el 
 No son cosa del pasado: viven hoy, trabajan, estudian y usan celular, y además conservan su lengua, su ropa y sus fiestas.
 >tarjetas 🧵 Bordan: huipiles de colores|🏺 Modelan: ollas de barro|🌽 Siembran: la milpa|🩹 Curan: con plantas|🎶 Tocan: música muy antigua
 ! Los que hablan una lengua indígena hablan «dialecto» y saben menos. | Son **lenguas** completas, con sus propias reglas, igual que el español. Nadie vale menos por su idioma.
++m Un país de muchas voces
+Toca los estados. En casi todos se habla alguna lengua **indígena**: maya en Yucatán, zapoteco en Oaxaca, tarahumara en Chihuahua.
+>sim tres mexico
 :v 🗣️ lengua indígena = idioma de los pueblos que ya vivían aquí antes de los españoles; 🌽 náhuatl = la lengua de los mexicas; 🧵 huipil = blusa bordada de las mujeres indígenas
 #h19
 =1

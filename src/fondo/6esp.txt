@@ -41,6 +41,9 @@ Una ficha dice de dónde salió la idea. Es la dirección para que otro pueda ir
 Si lo haces con el libro **abierto**, te salen sus palabras, no las tuyas.
 +p ¿Y a quién le importa?
 Imagina que haces un dibujo toda la tarde. Tu compañero le borra tu nombre y le pone el suyo. Le ponen diez. ¿Duele? Citar es decir: «esto lo pensó **ella**; esto, yo». El séptimo mandamiento también cuida las ideas.
++m Resume una ciudad
+Recorre Tenochtitlan. Luego escribe tres versiones: un **resumen**, una **paráfrasis** y una **cita** textual de lo que dice alguno de los rótulos.
+>sim tres tenochtitlan
 +h El resumen de un minuto
 >prueba 📰 un artículo corto, ⏱️ reloj, 👨‍👩‍👧 dos personas|Léelo y ciérralo. Cuéntalo en **un minuto**.|Ahora en **veinte** segundos.|Ahora en **cinco**.|Pregunta a los que oyeron: ¿de qué trataba?||¿Qué fue lo que sobrevivió?||Lo que quedó en los cinco segundos es la **idea principal**. Lo de veinte es el resumen. Lo demás eran ejemplos: sirven mucho, pero no cargan el techo.
 +m Tarea a las diez de la noche
@@ -239,6 +242,9 @@ Un buen reportaje tiene **de los tres**. Si solo tiene uno, cojea.
 Pregúntate tres cosas antes de publicar: ¿es **verdad**? ¿Le sirve a alguien? ¿Lastimo a un inocente? El periodista tiene un poder enorme. Con una foto puede salvar un bosque… o arruinarle la vida a una familia. El octavo mandamiento va en la mochila.
 +m El dato que no cuadra
 >decide 📊 Tu reportaje dice «hay cien perros en la calle». Al contar, te salen **treinta y uno**. Con cien suena mejor.|-💯 Le dejo cien, nadie va a contar = Un señor contó. Ya no le creyeron **nada**, ni lo que era cierto.|+3️⃣ Pongo treinta y uno, y digo cómo los conté = «Los contamos el martes, de seis a siete». Eso se llama **credibilidad**, y tarda años en juntarse.
++m Reportero en Fátima
+Había periodistas en ese campo. Mira la secuencia completa y arma tu reportaje: la entrada, **dos testigos** y un dato que verificarías.
+>sim tres fatima
 +h Reportaje de tu cuadra
 >prueba 🎒 cuaderno y pluma, 📷 cámara, 👨‍👩‍👧 un adulto, 🗓️ una semana|Escoge algo que pase en tu cuadra y **nadie** pregunte: ¿por qué esa casa está vacía? ¿Quién plantó ese árbol?|Habla con una persona que lo **vivió** y con una que lo sepa.|Toma tres fotos y un dato con número.|Empieza tu texto con una **escena**, no con «Hoy les voy a hablar de…».||¿Qué descubriste?||Que cada cuadra tiene una historia que se va a **perder** si nadie la pregunta. Tú ya la preguntaste.
 :v 🎒 reportaje = investigación a fondo, con muchas voces; 🗣️ testimonio = lo que cuenta quien lo vivió; 🧾 fuente = de dónde salió cada dato; 🔍 verificar = comprobar antes de publicar

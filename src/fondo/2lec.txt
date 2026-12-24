@@ -33,6 +33,9 @@ Lo llevó a una posada y lo cuidó toda la noche. Al día siguiente pagó al due
 >karaoke 45,60,80|Pasó un sacerdote, lo vio y siguió de largo. / Después pasó otro hombre importante, y tampoco se detuvo. / Entonces llegó un samaritano, alguien de otro pueblo. / Sintió compasión y le curó las heridas.
 +m En la banqueta
 >decide 🚲 Un niño del otro equipo, el que ayer les ganó, se cayó de la bici. Le sale sangre de la rodilla.|+🩹 Voy, lo ayudo a sentarse y llamo a un adulto = Fuiste **prójimo**. Los equipos se acaban en la cancha.|-🙄 «Que lo ayuden los suyos» = Eso mismo dijeron los dos primeros.|-📱 Le tomo video = Lo viste, como todos. Pero no te **acercaste**.
++m Baja por el camino
+Un camino con muchas curvas y muchas piedras. Toca para ver quién pasa y qué hace **cada uno**.
+>sim tres samaritano
 +h El botiquín del samaritano
 >prueba 📦 una caja, 🩹 curitas, 🧼 jabón, 👩🏽 un adulto|Junten curitas, gasas y un jabón chiquito.|Peguen en la tapa los teléfonos de **emergencia**.|Practiquen: lavar, secar y tapar un raspón.|Pónganla donde todos la encuentren.||¿Y el aceite y el vino?||En ese tiempo el vino servía para **limpiar** y el aceite para que no ardiera. Hoy sabemos algo mejor: agua y jabón.
 :v 💛 compasión = me duele lo que te duele, y hago algo; 🤝 prójimo = el que está cerca y me necesita; 🏠 posada = casa donde duermen los viajeros
@@ -111,6 +114,9 @@ Jesús le contestó: «Hoy ha llegado la **salvación** a esta casa».
 >karaoke 45,60,80|Zaqueo quería ver a Jesús, pero era muy bajito. / Entonces corrió y se subió a un árbol. / Jesús pasó, miró hacia arriba y dijo: / Zaqueo, baja pronto, porque hoy me quedaré en tu casa.
 +m El que nadie escoge
 >decide 🎒 Van a hacer equipos. A Rubén nadie lo escoge, porque el año pasado agarraba lápices ajenos.|+🙋🏽 «Rubén, ven con nosotros» = Lo llamaste por su **nombre**. A veces la gente cambia cuando alguien le cree.|-🤭 Me río bajito = Otra vez no hay **lugarcito** para Zaqueo.|-🗣️ «¡Con ese no, es ratero!» = Dijiste lo mismo que los de Jericó.
++m Encuentra a Zaqueo
+Tanta gente no lo deja ver. ¿Dónde se subió? Y sobre todo: ¿quién lo **vio** a él?
+>sim tres zaqueo
 +h ¿Qué se ve desde arriba?
 >prueba 🪑 una silla firme, 👩🏽 un adulto que te sostenga, 📄 dos hojas, 🖍️ colores|Siéntate en el piso y dibuja lo que ves.|Súbete a la silla, de la mano del adulto, y dibuja **otra vez**.|Compara los dibujos.||¿Qué cambió?||No cambió el cuarto: cambiaste **tú** de lugar. Zaqueo se subió para ver a Jesús. Y desde allá arriba vio, por primera vez, su propia vida.
 :v 🪙 impuesto = dinero que se paga al gobierno; 🗣️ murmurar = hablar mal en voz bajita; 🌳 sicomoro = árbol de ramas bajas, fácil de trepar
@@ -192,6 +198,9 @@ La gente guardó la media capa en una iglesita. En latín, «capita» es **capel
 >karaoke 45,60,80|Una noche de invierno, Martín vio a un pobre casi sin ropa. / Todos pasaban sin mirarlo. / Martín sacó su espada, cortó la capa en dos y le dio la mitad. / Esa noche soñó con Jesús.
 +m Dos chamarras
 >decide 🧥 Tienes dos chamarras. Tu vecino llega a la escuela tiritando, en puro suéter.|+🎁 Le platico a mi mamá y le damos una = No te quedaste sin nada, y él ya no **tiembla**. Mitad y mitad.|-🤐 Me da pena decirle algo = Puede ser delicado. Por eso ayuda un **adulto**: hay maneras de dar sin que el otro se apene.|-🙄 Que se compre una = Quizá no puede. Eso pensaban los que pasaban por la puerta.
++m Toca a alguien y ayúdalo
+Martín partió su capa a la mitad. En esta plaza también hay alguien con **frío**. Búscalo.
+>sim tres obras
 +h ¿Media capa calienta?
 >prueba 🧦 dos calcetines, 🫙 dos frascos con agua tibia, ⏱️ quince minutos, 👩🏽 un adulto|Forra un frasco con los **dos** calcetines.|Deja el otro sin nada.|A los quince minutos, toca el agua.|Ahora pon **uno** a cada frasco y repítelo.||¿Qué pasó la segunda vez?||Los dos guardaron **algo** de calor. Con toda la capa uno se salvaba y otro se helaba. Con media y media, llegaron los dos a la mañana.
 :v 🧣 capa = manto que se amarra al cuello; ⚔️ soldado = quien sirve en un ejército; 🎁 generoso = que da aunque le cueste
@@ -227,6 +236,9 @@ Tomás entendió lo que dice Jesús: el **Reino de Dios** es como la semilla de 
 >karaoke 45,60,80|Pasó una semana y no se veía nada. / Tomás quería escarbar para ver la semilla. / Su papá le dijo: Ten paciencia, Dios trabaja en silencio. / Un día salió un tallito verde.
 +m ¡Otra vez me salió mal!
 >decide 🎸 Llevas dos semanas practicando la guitarra. Todavía suena feo.|+🎵 Practico diez minutos más, cada día = Las raíces crecen **antes** que las ramas.|-😤 La guardo: no sirvo para esto = Escarbaste la semilla.|-⏩ Practico tres horas hoy, y ya = Nadie riega una planta con toda el agua del **mes**.
++m La espera de Tomás, en rápido
+Día por día, el frijol hace mucho antes de que se note. Avanza los días y busca qué sale **primero**: ¿la raíz o las hojas?
+>sim tres frijol
 +h Tu propia espera
 >prueba 🌱 semillas de mostaza o de chía, 🧻 una servilleta mojada, 🍽️ un plato, 📅 diez días|Pon las semillas en la servilleta. Mantenla **húmeda**.|Dibuja lo que ves cada día, aunque no veas nada.|Usa una lupa.|El día diez, enséñale a alguien tus dibujos.||¿Cuántos dibujos salieron iguales?||Los primeros dos o tres. Y sin embargo, ahí adentro pasaba **todo**. Guarda esa hoja para el día que creas que no avanzas.
 :v 🌱 mostaza = planta de semilla chiquitita y picosita; ⏳ paciencia = saber esperar sin enojarse; 🪺 nido = la cama de los pájaros

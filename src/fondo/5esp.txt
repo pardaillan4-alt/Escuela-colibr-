@@ -44,6 +44,9 @@ Los refranes no se olvidan porque tienen truco:
 >decide 🐢 Tu hermana quiere aprender guitarra en un día y ya está llorando.|+🐢 «Poco a poco se va lejos» = Perfecto: la **anima** a seguir despacio.|-🦐 «Camarón que se duerme…» = Ese es para flojos. Ella no está dormida: ¡está **desesperada**!|🎸 «Zapatero a tus zapatos» = Le estás diciendo que lo **deje**. ¿Eso querías?
 +c El fraile de los refranes
 Fray **Bernardino de Sahagún** juntó también los refranes de los mexicas. Uno dice: «**Resbaloso** es el suelo de la tierra». Lo usaban cuando alguien muy bueno de pronto fallaba. Quinientos años después, todavía se entiende.
++m Haz tu fábula en la granja
+Escoge dos animales que no se parezcan en nada. Ponlos a discutir. El **refrán** del final debe caber en diez palabras.
+>sim tres zoo farm es
 +h Fábula de tu casa
 >prueba 📄 papel, 🖍️ colores, 🐜 dos animales, 🎲 un dado|Tira el dado: 1 hormiga, 2 burro, 3 zopilote, 4 iguana, 5 perro callejero, 6 pulpo. Tira **dos** veces.|Escoge un defecto para uno (presumido, flojo, metiche).|Escribe ocho líneas: se encuentran, hay un problema, uno aprende.|Termina con una moraleja… o con un refrán de tu **abuela**.||¿A quién se parecía tu animal?||¡A alguien que conoces! Esa es la magia de Esopo. Nadie se ofende, porque «es solo un burro»… y todos entienden.
 :v 🦊 fábula = relato corto con moraleja; 💡 moraleja = la enseñanza; 🗣️ refrán = dicho popular; 🎭 sentido figurado = lo que quiere decir, más allá de las palabras
@@ -66,6 +69,10 @@ En la Ciudad de México llora por sus hijos; en el campo, asusta a los borrachos
 En la Biblia no hay un dios que pelea con otros por hacer el mundo. Hay **uno solo**, que lo hace por amor. Por eso el Génesis no es un mito más.
 +c Los que las salvaron
 **Andrés Henestrosa** no hablaba español a los quince años: hablaba **zapoteco**. Apenas lo aprendió, escribió las leyendas que le contaba su mamá en Ixhuatán. Se llama _Los hombres que dispersó la danza_. Si él no las escribe, se pierden.
++m El mito del Quinto Sol
+Los mexicas contaban que en Teotihuacan un dios humilde se echó a la hoguera y se volvió **Sol**. Recorre el lugar donde lo imaginaron.
+>sim tres teotihuacan
+* Un mito intenta explicar el mundo. Nosotros creemos que el Sol lo hizo Dios. Aun así, estos relatos antiguos merecen respeto.
 +h El cazador de leyendas
 >prueba 🎙️ una grabadora o libreta, 👵 la persona más grande que conozcas, 🌙 una noche|Pídele: «Cuénteme una historia de espantos de **su** pueblo».|No la interrumpas. Pregunta al final: ¿dónde?, ¿quién se la contó?|Escríbela como te la dijo, con **sus** palabras.|Subraya con verde lo que sí existe y con morado lo que no.||¿Se te erizó la piel?||A lo mejor nadie la había escrito **nunca**. Las leyendas viven en la boca de la gente: cuando muere quien las cuenta y nadie escuchó, mueren también.
 :v 👻 leyenda = historia de un lugar, con partes reales y fantásticas; 🌞 mito = relato que explica el origen de algo; 🗣️ tradición oral = lo que pasa de boca en boca; ✨ fantasía = lo que no puede pasar
@@ -89,6 +96,9 @@ No todos venden cosas. Hace unos cuarenta años, un anuncio repetía: «**Gota a
 +p ¿Por qué me lo ponen a mí?
 Porque a los niños les cuesta distinguir un juego de un anuncio… y porque **convencen** a sus papás. Hay videos donde un niño abre juguetes: ¡le **pagan** por eso! Es un anuncio disfrazado.
 >decide 🎮 Tu youtuber dice: «¡Este jueguito es lo máximo, descárguenlo ya!».|-⬇️ Lo descargo: él no miente = A lo mejor le pagaron. Busca si dice «**publicidad**» o «patrocinado».|+🔍 Busco qué dicen otros y le pregunto a mi mamá = Tardaste cinco minutos y nadie te **manejó**.|🤷 Todos los anuncios son mentira = Tampoco. Algunos informan cosas útiles. Hay que **preguntar**, no tapar los oídos.
++m Diseña el empaque
+De la vaina a la barra hay mucho trabajo. Escribe un anuncio que cuente la **verdad** y que aun así dé ganas.
+>sim tres chocolate
 +h Un anuncio sin mentiras
 >prueba 🥕 una verdura que nadie quiera, 📄 cartulina, 🖍️ colores, 🎵 una rima|Inventa un **eslogan** de menos de ocho palabras.|Usa dos adjetivos y una comparación… que sean **ciertos**.|Pon un dato comprobable, con su fuente.|Pégalo en el refri. En la cena, cuenta cuántos se la comen.||¿Funcionó?||Muchas veces **sí**. Las mismas herramientas sirven para vender basura o para antojar un betabel. La herramienta no es buena ni mala: depende de quién la usa y de si dice la **verdad**.
 :v 📢 eslogan = frase corta que se queda en la cabeza; 🎯 persuadir = convencer; 🤝 anuncio social = pide un cambio, no una compra; 💵 patrocinado = que le pagaron por decirlo
@@ -136,6 +146,9 @@ A los 58 años, su mamá vivía tranquila en el campo. Él le pidió ayuda con s
 Esa escena dice más que diez fechas.
 +p ¿Pongo también sus defectos?
 Sí. Los santos no nacieron con la aureola puesta. De niño, Juan daba **puñetazos** a los que decían groserías. Si solo cuentas lo bonito, parece de yeso, y nadie puede imitar a una estatua.
++m Una vida en bicicleta
+El padre Pro repartía la Comunión en bici, con la policía atrás. Juega una noche de su vida y luego escribe un **párrafo** de su biografía.
+>sim tres bici
 +h Biografía de alguien vivo
 >prueba 👵 una persona de tu familia, 📓 cinco preguntas, 📷 una foto|Pregunta: ¿dónde naciste?, ¿qué querías ser de niño?, ¿cuál fue tu día más difícil?, ¿y el mejor?|Haz su línea del tiempo con cinco fechas.|Escribe media página **empezando** por una escena.|Léesela.||¿Qué hizo cuando la oyó?||Muchos **lloran**. Casi nadie ha oído su propia vida contada por otro. Le acabas de regalar un espejo.
 :v 📖 biografía = la vida de alguien contada por otro; 🪞 autobiografía = contada por uno mismo; 📅 cronológico = en el orden del tiempo; 🎁 legado = lo que alguien deja a los demás
@@ -160,6 +173,9 @@ Nadie. O más bien, no se nota.
 En 1751, **Denis Diderot** y sus amigos quisieron juntar en libros todo lo que se sabía. Salieron **veintiocho** tomos con dibujos de cómo hacer pan, relojes y zapatos. Tardaron más de veinte años. Hoy cabe en tu bolsa… pero sigue haciendo falta saber **preguntar**.
 +o Copiar no es investigar
 ! Copié tres páginas, ya acabé mi trabajo | ¿Lo entendiste? Cierra el libro y **cuéntaselo** a alguien. Lo que puedas decir sin ver, eso sabes. Eso escribe.
++m Organiza lo que sabes
+Toca los números y apunta cada parte en una **ficha**. ¿En qué orden las pondrías para que se entienda cómo funciona?
+>sim tres locomotora
 +h El experto de diez minutos
 >prueba 📚 un libro de tu casa, ⏱️ reloj, 🗂️ tres tarjetas, 🙋 una pregunta rara|Haz una pregunta que de verdad te dé **curiosidad**.|Diez minutos: busca, llena tres fichas con tus palabras y la página.|Cierra el libro. Acomoda las tarjetas.|Explica el tema a tu familia en **un** minuto.||¿Qué fue lo más difícil?||Dejar **fuera** cosas interesantes. Investigar no es juntar mucho: es escoger lo que contesta tu pregunta.
 :v 🔑 palabra clave = la que lleva directo a la información; 🗂️ ficha = tarjeta con una idea y su fuente; 🔗 nexo = palabra que une ideas; 🔬 impersonal = que no dice quién habla
@@ -185,6 +201,9 @@ Sigue las flechas y sale una oración: «La Tierra **realiza** movimientos **que
 Si subrayas toda la página, es como no subrayar **nada**. Regla: una idea por párrafo, y con lápiz. Pregúntate: «Si solo pudiera guardar una línea, ¿cuál sería?».
 +c El libro que cabía en un avemaría
 Un sacerdote predicó dos horas. Al salir, un campesino le dijo a su mujer, que se había quedado en casa: «Dijo que Dios nos quiere y que nos **portemos** como hijos». ¡Dos horas en once palabras! Ese señor sabía resumir.
++m Un mapa para el corazón
+Haz un mapa conceptual con lo que ves: «corazón» al centro, cuatro **ramas** y un verbo en cada flecha: *recibe*, *empuja*, *lleva*.
+>sim tres corazon
 +h El resumen que encoge
 >prueba 📖 una página de tu libro, 📄 tres papelitos, ✂️ paciencia|Resúmela en **30** palabras. Cuéntalas.|Ahora en **15**.|Ahora en **cinco**.|Dale los cinco a alguien: ¿entendió de qué trata?||¿Cuál costó más?||El de cinco. Un escritor le dijo a un amigo: «Perdona que la carta sea tan larga: no tuve tiempo de hacerla **corta**». Resumir es pensar más, no menos.
 :v 🗺️ mapa conceptual = conceptos unidos con palabras de enlace; 🔗 proposición = dos conceptos y su enlace que se leen como oración; ✂️ resumen = lo esencial, con mis palabras; 🌳 jerarquía = orden de lo general a lo particular
@@ -209,6 +228,9 @@ Las dos caben en un periódico. Lo malo es **disfrazar** una de otra.
 En **1541**, un temblor y un alud destruyeron la ciudad de Guatemala. Un impresor de México, **Juan Pablos**, publicó una hoja contándolo: «Relación del espantable terremoto…». ¡Fue la primera noticia impresa en América! Todavía no existían los periódicos.
 +m El reportero honesto
 >decide 📸 Escribes sobre una pelea en el recreo. Tu amigo la empezó.|-🤐 Pongo «empezó una pelea», sin decir quién = No mentiste… pero **escondiste**. El lector merece saberlo.|+✍️ Escribo lo que vi y le pregunto a los dos = Así trabaja un periodista: con **varias** fuentes y sin favoritos.|🔥 Exagero para que la lean más = Te leerán hoy. Mañana ya no te **creerán**.
++m El taller donde nació el periódico
+Sin esta máquina no habría noticias en papel. Imprime una hoja y piensa: ¿qué noticia pondrías en la **primera plana** de hoy?
+>sim tres imprenta
 +h Noticiero de la cocina
 >prueba 📄 una hoja doblada, 🖍️ colores, 📷 un dibujo, 🕵️ tus ojos|Escoge algo que pasó **hoy** en tu casa.|Contesta las seis llaves en una lista.|Escribe el titular (en presente), la entrada y tres líneas más.|Entrevista a un testigo y pon **sus** palabras entre comillas.||¿Quedó en primera plana?||«Desaparece la última concha; el perro, principal sospechoso». Cualquier cosa puede ser noticia si respondes bien las seis preguntas. Y si dices la **verdad**.
 :v 📢 titular = el título de la noticia; 📋 entrada = el primer párrafo, con lo esencial; 💬 cita = las palabras exactas de alguien; 🔺 pirámide invertida = lo más importante primero
@@ -231,6 +253,9 @@ Algunas familias tienen hijos disfrazados, porque unos vienen directo del **lat�
 ? ¿Entonces «lácteo» qué será? | De **leche**: queso, yogur, crema.
 +p ¿Puedo inventar palabras?
 ¡Claro! Así nacieron muchas. De _Google_, «**googlear**». De _taco_, «taquiza», «taquero», «tacotento». Mientras la raíz y el sufijo se entiendan, la gente la adopta… o no.
++m Palabras que nacen de «volcán»
+Volcánico, volcanólogo, volcancito, revolcar… ¡No, esa no! Toca las partes y junta la **familia** completa.
+>sim tres volcan
 +h La fábrica de palabras
 >prueba 🗂️ quince tarjetas, 🖍️ tres colores, 🎲 suerte|Cinco **rojas** con prefijos: re-, des-, in-, sub-, anti-.|Cinco **azules** con raíces: libro, dulce, flor, zapato, hoja.|Cinco **verdes** con sufijos: -ero, -ería, -ito, -oso, -ado.|Saca una de cada color y léela. ¿Existe? Si no, ¡**defínela**!||¿Cuál inventaste?||«Antizapatoso: que no soporta usar zapatos». Aunque no exista, ¡todos la entienden! Eso prueba que cada pieza tiene un **significado** propio.
 :v 🌱 raíz = la parte que guarda el significado; ⬅️ prefijo = pieza que va antes; ➡️ sufijo = pieza que va después; 👨‍👩‍👧 familia de palabras = las que comparten raíz
@@ -255,6 +280,9 @@ En 1938, en Estados Unidos, la radio transmitió un cuento como si fuera **notic
 No es solo tu culpa. Está **diseñado** así: colores, sonidos, videos que empiezan solos. Muchos ingenieros trabajan para que te quedes un minuto más. Saberlo ya te da **poder**.
 >barras =Horas en una semana|Pantallas 21|Leer 1|Jugar afuera 4|Platicar en familia 3
 ? ¿Cómo se vería **tu** gráfica? | Hazla. Es un buen espejo.
++m De boca en boca
+Así viaja una noticia que nadie revisó. Cámbiale **una** palabra al principio y mira cómo llega al final.
+>sim rumor
 +h Un día en blanco y negro
 >prueba 📵 una tarde, 📋 papel, 👨‍👩‍👧 tu familia, 🎲 juegos|Pónganse de acuerdo: de cuatro a ocho, **nadie** usa pantallas. Los adultos tampoco.|Apunten cada vez que alguien quiso agarrar el teléfono.|¿Qué hicieron en lugar de eso?|En la cena, digan qué extrañaron y qué **ganaron**.||¿Quién sufrió más?||¡Casi siempre un **adulto**! La primera hora se hace eterna. La tercera, a nadie le importa. El aburrimiento es la puerta de la imaginación: hay que aguantar tantito en el quicio.
 :v 📡 medio de comunicación = lo que lleva un mensaje a muchas personas; 🔍 verificar = comprobar si es cierto; 📤 viral = que se comparte muchísimo; 🧠 crítico = que piensa antes de creer
@@ -407,6 +435,9 @@ Si alguien usa una, ya se quedó **sin** ladrillos.
 ¡Entonces **ganaste**! Saliste sabiendo más. Santo Tomás empezaba siempre escribiendo los argumentos **en contra** de lo que él pensaba, lo mejor que podía. Si no puedes explicar la idea del otro, todavía no la entiendes.
 +c La pregunta de Abraham
 Abraham debatió con Dios. «¿Y si hay cincuenta justos en la ciudad? ¿Y si hay cuarenta? ¿Y si hay **diez**?». Dios no se enojó. A él le gusta que pensemos y que pidamos por los demás.
++m Que gane la razón, no el grito
+Se vota después de **escuchar** los argumentos. Haz la votación y luego defiende la opción que perdió, como si fuera la tuya.
+>sim tres urna
 +h Cambia de silla
 >prueba 🪑 dos sillas, ⏱️ reloj, 📄 un tema: «¿Tarea los fines de semana?»|Siéntate en la silla A: un minuto **a favor**.|Cámbiate a la B: un minuto **en contra**. ¡En serio!|Pide a alguien que diga qué argumento fue el más fuerte.|Escribe tu opinión: ¿sigue igual?||¿Cuál silla te costó?||La que no pensabas. Defender lo contrario no te hace traidor: te hace **justo**. Ahora tu opinión tiene raíces, no solo ganas.
 :v 🙋 postura = lo que pienso sobre un tema; 🧱 argumento = razón que apoya mi postura; 🎙️ moderador = quien ordena el debate; 🤡 falacia = razón tramposa
@@ -429,6 +460,9 @@ De memoria, **solo** el principio y el final. En medio, lleva tarjetas con palab
 **Demóstenes** era tartamudo y tenía la voz débil. Practicó en la playa, con **piedritas** en la boca, gritando más fuerte que las olas. Fue el mejor orador de Grecia. Moisés también decía «soy torpe de lengua». Y mira.
 + ¿Y si me preguntan algo que no sé?
 >decide 🙋 Una niña levanta la mano y te pregunta algo que no investigaste.|-🤥 Invento cualquier cosa = Si alguien sabe, pierdes **toda** la confianza.|+🤝 «Buena pregunta. No lo sé: lo busco y te digo mañana» = Así contestan los **científicos**.|😳 Me pongo rojo y digo que ya acabé = Pasa. La próxima, prepara tú tres preguntas posibles.
++m Expón con las manos ocupadas
+Los nervios bajan cuando tienes algo que enseñar. Escoge tres partes del **volcán**, gira el modelo y explícalas en un minuto.
+>sim tres volcan
 +h Tres ensayos distintos
 >prueba 🪞 un espejo, 🧸 tres peluches, 👵 una persona de verdad, ⏱️ reloj|Ensayo 1, al **espejo**: mira tus manos.|Ensayo 2, a los **peluches**: mira a cada uno.|Ensayo 3, a alguien que te quiera: pídele **una** cosa buena y **una** por mejorar.|Mide el tiempo cada vez.||¿Cambió el tiempo?||Casi siempre el primero es rapidísimo. Al tercero ya **respiras**. Nadie nace sabiendo exponer: los que lo hacen fácil, ensayaron cuando no los veías.
 :v 🎣 anzuelo = lo que engancha al público; 🗂️ guion = el orden de lo que diré; 🗣️ orador = quien habla en público; 🖼️ apoyo visual = imagen que ayuda a entender
@@ -545,6 +579,9 @@ Prueba del **vistazo**: enséñaselo a alguien tres segundos y tápalo. ¿Qué r
 **Florence Nightingale** cuidaba soldados en una guerra. Se dio cuenta de que morían más por la **suciedad** que por las balas. Escribió informes que nadie leía. Entonces hizo un dibujo con pétalos de colores. ¡La reina lo entendió en un minuto! Y limpiaron los hospitales. Un buen diseño salva vidas.
 +o Cuidado con lo que afirmas
 ! «El 90 % de los niños no duerme bien» | ¿**Quién** lo dice? Pon la fuente chiquita en la contraportada. Un folleto sin fuentes es un rumor con dibujos.
++m Un tríptico para tu parroquia
+Recorre la iglesia y escoge **seis** lugares, uno por cada cara del tríptico. ¿Qué le dirías a alguien que entra por primera vez?
+>sim tres iglesia
 +h Un tríptico que sirva de verdad
 >prueba 📄 hojas, ✂️ regla, 🖍️ colores, 🦟 un tema útil: mosquitos o primeros auxilios|Escoge algo que le sirva a **tu** colonia o a tu parroquia.|Haz el borrador doblado. Haz la prueba del vistazo.|Pásalo en limpio.|Pide permiso para dejar diez copias donde la gente **espera**: el consultorio, la tortillería.||¿Alguien lo tomó?||Escóndete tantito y observa. Ver a un desconocido leer algo que **tú** escribiste es una emoción rara. Así empieza todo escritor.
 :v 📄 tríptico = hoja doblada en tres; 🔘 viñeta = puntito que marca cada idea; 🎯 portada = lo primero que se ve; 📚 fuente = de dónde salió el dato
@@ -572,6 +609,9 @@ Lo que subes se copia. Aunque lo borres, alguien pudo guardarlo. Prueba de la **
 **Carlo Acutis** aprendió solo a programar cuando era niño. Jugaba videojuegos, pero se puso una regla: **una** hora a la semana. Hizo una página con todos los milagros eucarísticos del mundo. Decía: «Todos nacen como originales, pero muchos mueren como **fotocopias**». Murió a los quince años. Es santo desde **2025**.
 +m ¿Qué haces?
 >decide 😰 Viste algo muy feo en el celular. Te da pena contarlo.|-🤐 Me lo guardo = Pesa más cada noche. Y **no** fue tu culpa.|+🗣️ «Mamá, vi algo y me siento mal» = Quizá te abrace antes de decir nada. Contarlo le quita la **mitad** del peso.|🗑️ Borro el historial = No lo saca de tu cabeza. Y tus papás no podrán protegerte.
++m Lo que sale no regresa
+Un rumor en internet corre igual, pero miles de veces más rápido. Prueba a **detenerlo**: ¿en qué punto de la cadena alcanzas?
+>sim rumor
 +h El trato familiar
 >prueba 📄 una hoja, 🖊️ plumas, 👨‍👩‍👧 toda la familia, 🧲 un imán|Escriban juntos: ¿a qué horas sí?, ¿en qué lugares **no** (la mesa, la cama)?|¿Quién autoriza las aplicaciones?|Una regla para los **adultos** también.|Fírmenlo todos y pónganlo en el refri. Revísenlo en un mes.||¿Cuál regla rompieron primero?||No importa: se platica y se ajusta. Lo valioso no es el papel. Es que ya quedó claro que puedes ir con ellos **antes**, durante y después de un problema.
 :v 🗯️ ciberacoso = molestar a alguien por Internet una y otra vez; 🔑 contraseña = llave secreta; 👤 perfil falso = alguien que finge ser otro; 👣 huella digital = todo lo que dejas en Internet

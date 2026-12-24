@@ -284,6 +284,9 @@ Un buen lector también **juega** con el cuento.
 ? Si la carta no llega, ¿valió menos lo que hizo? | No. Dios la vio el **domingo**, antes de cualquier carta.
 +m Tu cochinito
 >decide 🎮 Juntaste para un videojuego. A un compañero se le quemó la casa.|+💛 Doy una parte y espero un poco más por el juego = No tienes que darlo todo. Tienes que dar con **amor**.|-🤐 No digo nada, para que nadie me pida = Nadie te iba a obligar. Pero ya lo **sabes**.|-📸 Doy diez pesos y lo publico = ¿Fue para él, o para los «me gusta»?
++m Junta moneda por moneda
+La alcancía de Sofía se llenó así, de poquito en poquito. ¿De cuántas maneras puedes juntar el **precio exacto**?
+>sim tres tiendita monedas
 +h Dibuja una carta
 >prueba 📄 papel, 🖍️ colores, ✉️ un sobre, 👩🏽 un adulto|Piensa en alguien que ayudó a tu familia.|Escribe **qué** hizo y cómo te sentiste.|Haz un dibujo.|Mándala, o llévala tú.||¿Para qué escribirla?||Sofía no necesitaba la carta para hacer el bien. Pero ¡cómo le **alegró** el corazón! Dar las gracias también es dar.
 :v 🐷 alcancía = donde se guardan monedas; 🌊 inundación = cuando el agua tapa calles y casas; 🧺 colecta = lo que se junta para ayudar; 🎁 limosna = lo que se da al que lo necesita

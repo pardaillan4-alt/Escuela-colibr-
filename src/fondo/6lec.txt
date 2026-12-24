@@ -50,6 +50,9 @@ En el texto hebreo del libro de Ester, la palabra **Dios** no aparece ni una sol
 >karaoke 115,130,150|Había una ley terrible: quien se presentara ante el rey sin ser llamado podía morir. / Ester pidió a todos los judíos que ayunaran y rezaran tres días por ella. / Después se vistió de reina y entró al salón del rey, con el corazón temblando.
 +m A ti sí te hace caso
 >decide 👑 El más popular del salón se burla de un niño. Es tu amigo. A **ti** sí te oye.|+🗣️ Lo jalo aparte: «Ya párale, le duele» = Estabas en ese lugar «para un momento **como este**».|-🤐 Mejor no me meto: ¿y si luego sigue conmigo? = Es el miedo de Ester. Ella pidió que rezaran… y entró.|-😅 Me río, pero por dentro no = Él solo vio que te **reíste**.
++m Un reino antiguo por dentro
+Ester vivió en un palacio de Persia, no lejos de aquí. Recorre este **zigurat** de Mesopotamia, donde los reyes se creían vecinos de los dioses.
+>sim tres zigurat
 +h Mi momento como este
 >prueba 📓 una hoja, ✏️ lápiz, 🙏🏽 un ratito en silencio|Haz dos columnas. En una: «Lo que **tengo**» (un talento, un lugar, un amigo).|En la otra: «Quién lo **necesita**».|Une con una flecha.|Escoge una y hazla esta semana.||¿Qué descubriste?||Que nada de lo que tienes es solo para **ti**. Ni una corona.
 :v 📜 decreto = orden escrita de quien gobierna; ☠️ exterminar = acabar con todos; 👑 cetro = bastón de mando de un rey; 🆘 auxilio = ayuda
@@ -99,6 +102,9 @@ Este texto se lee **despacio**. No es una carrera.
 >karaoke 90,110,125|Uno de ellos, Franciszek Gajowniczek, gritó: ¡Mi esposa! ¡Mis hijos! / Entonces el número 16670 salió de la fila y dijo: / Soy un sacerdote católico. Quiero morir en lugar de él.
 +m Un paso al frente, chiquito
 >decide 🏐 Rompieron un vidrio entre cuatro. Van a castigar solo a **Beto**, que ni jugó.|+🙋🏽 Doy un paso: «Fui yo también» = Así se empieza. Con un vidrio, no con la vida.|-🤐 Me quedo en la fila = Beto está oyendo quién **habla**. Y quién no.|-🗣️ Digo los nombres de los otros tres = ¿Y el tuyo?
++m La fuerza de los débiles
+En la celda del hambre, el padre Kolbe rezaba y cantaba con los demás. ¿Con qué armas? Viste al muchacho y busca el **escudo**.
+>sim tres armadura
 +h Nombres, no números
 >prueba 📓 una libreta, 👂🏽 cinco saludos|Piensa en cinco personas que ves y no sabes cómo se llaman: el de la basura, la señora de la tienda…|Preséntate: «Hola, soy **…**. ¿Y usted?».|Escribe sus nombres.|Mañana salúdalos **por** su nombre.||¿Qué cara pusieron?||A todos nos gusta existir para alguien. Decir un nombre es lo **contrario** de poner un número.
 :v 🏠 refugiado = quien huye para salvar su vida; ⛓️ campo de concentración = prisión enorme donde los nazis encerraban y mataban; 🧱 búnker = cuarto cerrado bajo tierra; ⭐ canonizar = declarar santo
@@ -292,6 +298,9 @@ Un buen discurso tiene tres partes. Este es muy corto y las tiene:
 >karaoke 115,130,150|Puso una tabla sobre dos cajas, acomodó sus libros y colgó un letrero hecho a mano: Biblioteca del mercado. Lee aquí. Gratis. / Al principio solo se acercaron dos niños. Doña Carmen les leía en voz alta mientras despachaba. / Mi primera escuela fue un rincón del mercado, entre naranjas y libros.
 +m Tengo una idea, pero…
 >decide 💡 Quieres enseñar a dibujar a los niños de tu cuadra. No tienes salón, ni mesa, ni nada.|+🖍️ Pongo un letrero en mi puerta: sábado a las once = Si llega **uno**, ya empezó.|-⏳ Mejor cuando tenga todo listo = Doña Carmen seguiría esperando.|-😔 ¿Y si no viene nadie? = Puede pasar. Al primero le vino **dos**.
++m Del copista a la biblioteca
+Hubo un tiempo en que un libro costaba lo que una casa. Mira la máquina que hizo posible una **biblioteca** en cualquier mercado.
+>sim tres imprenta
 +h El libro viajero
 >prueba 📖 un libro que ya leíste, 📝 una hoja pegada adentro, ✏️ un lápiz|Escribe en la hoja: «Este libro **viaja**. Léelo, pon tu nombre y pásalo».|Pon tu nombre y una frase: qué te gustó.|Dáselo a alguien.|En un mes, pregunta por dónde anda.||¿Volvió?||Ojalá con muchos nombres. Y si no volvió… es que alguien lo está **leyendo**.
 :v 👵🏽 jubilada = quien ya terminó sus años de trabajo; 🛒 despachar = atender a los clientes; 🎁 donar = dar sin cobrar; 🎓 graduarse = terminar una carrera

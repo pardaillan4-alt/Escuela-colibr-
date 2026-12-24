@@ -199,6 +199,9 @@ El cuento no dice «era valiente». Lo **muestra**.
 >karaoke 85,100,115|La bautizaron el Domingo de Pascua con el nombre de Kateri, que es Catalina. / Entonces Kateri caminó cientos de kilómetros por bosques y ríos hasta una misión donde vivían otros cristianos. / Allí rezaba en la capilla y ponía cruces de madera en el bosque para rezar.
 +m El domingo hay partido
 >decide ⚽ El equipo juega el domingo, justo a la hora de Misa. Es la final.|+⛪ Busco Misa el sábado en la tarde o más temprano, y juego = Kateri buscó el **camino**. Casi siempre hay uno.|-🤷🏽 Por un domingo no pasa nada = A la cita más importante de la semana la dejaste **esperando**.|-😠 Le echo la culpa a mis papás = Ellos te están enseñando qué va **primero**.
++m Antes de que abrieran
+Dicen que Kateri llegaba a la capilla de **madrugada**, aunque hubiera nieve, y esperaba afuera a que abrieran. Busca aquí lo que ella iba a ver.
+>sim tres sagrario
 +h Tu cruz del bosque
 >prueba 🪵 dos ramitas, 🧶 estambre, 🪴 una maceta o el jardín|Cruza las ramas y amárralas en forma de **equis** con el estambre.|Clávala donde la veas todos los días.|Cada vez que pases, dile algo a Jesús. Aunque sea «hola».||¿Para qué sirve una cruz ahí?||Para **acordarte**. Kateri puso la suya donde recogía leña. ¿Dónde pasas tú más tiempo?
 :v 🌲 mohawk = pueblo indígena de Norteamérica; 🦠 viruela = enfermedad muy grave que ya no existe, gracias a la vacuna; ⛪ misión = pueblo donde los misioneros enseñan la fe; [lirio] lirio = flor blanca, señal de pureza
