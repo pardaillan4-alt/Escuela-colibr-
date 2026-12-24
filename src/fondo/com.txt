@@ -31,7 +31,7 @@ Las tres Personas hacen todo juntas, porque son un solo Dios.
 =4
 +c San Agustín y el niño de la playa
 Cuentan que san Agustín caminaba por la playa tratando de entender la Trinidad. Vio a un niño que llevaba agua del mar a un hoyito con una concha.
->escena playa|ob@26=San Agustín|m.senala@56"¡Voy a meter todo el mar aquí!"|🐚@80,30
+>escena playa|ob@18=San Agustín|m.senala@62"¡Voy a meter todo el mar aquí!"|🐚@86,30
 —¡Eso es imposible! —le dijo Agustín.
 —Más imposible es que tú metas a Dios **completo** en tu cabeza —contestó el niño.
 + La Trinidad está en mi día
@@ -241,7 +241,7 @@ El viacrucis es caminar **junto** a Él. No hay prisa.
 Los apóstoles estaban muertos de miedo. Después de verlo, dieron **la vida** por decir que era cierto.
 +c Los dos amigos de Emaús
 Dos discípulos caminaban tristes. Un desconocido se les unió y les explicó la Biblia. Al llegar, lo invitaron a cenar. ¡Cuando **partió el pan** lo reconocieron!
->escena campo|hb.triste@20|hb.triste@36"¿Quién será?"|je.saluda@58=Jesús|🏠@88,64
+>escena campo|hb.triste@12|hb.triste@27"¿Quién será?"|je.saluda@60=Jesús|🏠@88,64
 Por eso sabemos que a Jesús lo encontramos en el **pan partido**: la Misa.
 =2
 +p ¿Por qué se fue al Cielo?

@@ -59,7 +59,7 @@ Pon los huevos **uno por uno** y di el número en voz alta. ¿Qué pasa cuando n
 =1
 + Los puntos siempre se acomodan igual
 Por eso los reconoces: el 5 es el 4 con uno **en medio**, y el 6 son dos filas de tres.
->grupos 2x3 ⚫
+>grupos 2x3 🔴
 Dos filas de 3 son 6. ¡Ya lo viste sin contar!
 =2
 + El 5 es tu ancla

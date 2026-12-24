@@ -385,7 +385,7 @@ Entra, dobla la rodilla y **quédate** un ratito.
 =1
 + Tarsicio y el tesoro
 Roma, hace unos 1,770 años. Estaba **prohibido** ser cristiano. Tarsicio, un muchacho, llevaba la Eucaristía escondida a los que estaban en la cárcel.
->escena israel|jb.carga@34=Tarsicio|jb@60"¿Qué escondes? ¡Enséñanos!"|jb@76
+>escena israel|jb.carga@22=Tarsicio|jb@62"¿Qué escondes? ¡Enséñanos!"|jb@80
 Le pegaron para que la soltara. No la soltó. Prefirió dar su vida antes que dejar que se burlaran de **Jesús**. Hoy es patrono de los monaguillos.
 + Imelda no quería esperar
 Imelda vivía con unas monjas en Bolonia, Italia. Le decían: «Todavía eres muy chica para comulgar». Un día, mientras rezaba, una Hostia quedó **brillando** sobre ella. El sacerdote entendió y le dio la Comunión.
