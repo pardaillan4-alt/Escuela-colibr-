@@ -1,9 +1,10 @@
 /* ========= Sincronización: refrescar la pantalla abierta cuando llega avance de otro equipo, y unir todos los datos del niño ========= */
-const VIEW={fn:null,args:[]};
-["home","subj","planView","porta","boleta","albumView","litCal","gospelView","feView","retosView"].forEach(n=>{const f=globalThis[n];if(typeof f!=="function")return;globalThis[n]=function(...a){VIEW.fn=n;VIEW.args=a;return f.apply(this,a)}});
+const VIEW={fn:null,args:[],n:-1};
+["home","subj","planView","porta","boleta","albumView","litCal","gospelView","feView","retosView"].forEach(n=>{const f=globalThis[n];if(typeof f!=="function")return;globalThis[n]=function(...a){VIEW.fn=n;VIEW.args=a;const r=f.apply(this,a);VIEW.n=PANT.n;return r}});
 {const _old=syncRefresh;syncRefresh=function(){try{if(MODE==="parents")return parents();drawTop();
+ /* Taller, laboratorio y demás pantallas que no están en la lista de arriba se dejan como están: antes regresaban solas a Inicio */
  /* Si el niño está a la mitad de una lección, examen o dibujo, no se interrumpe: se verá al terminar */
- if(LS||["trazo","ora","mis","prac"].includes(MODE)||!VIEW.fn)return;const y=scrollY;globalThis[VIEW.fn](...VIEW.args);scrollTo(0,y)}catch(e){try{_old()}catch(x){}}}}
+ if(LS||["trazo","ora","mis","prac"].includes(MODE)||!VIEW.fn||VIEW.n!==PANT.n)return;const y=scrollY;globalThis[VIEW.fn](...VIEW.args);scrollTo(0,y)}catch(e){try{_old()}catch(x){}}}}
 {const _mp=mergeProfiles;mergeProfiles=function(L,R,del){const out=_mp(L,R,del);try{const all=[...(R||[]),...(L||[])];out.forEach(m=>{all.filter(p=>p&&p.id===m.id).forEach(p=>{
  if(p.act){m.act=m.act||{};for(const[d,v]of Object.entries(p.act))m.act[d]=Math.max(m.act[d]||0,v)}
  if(p.retoD)m.retoD=[...new Set([...(m.retoD||[]),...p.retoD])].sort().slice(-60);

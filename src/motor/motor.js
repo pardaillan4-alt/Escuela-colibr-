@@ -171,7 +171,9 @@ function visText(v){if(!v)return"";if(v.t==="info")return" "+infoText(v);if(v.t=
 
 /* ========= Vistas ========= */
 let SAY=[],LS=null,X=null,GATE=null,PCONF=null,MODE="";
-const app=h=>{$("#app").innerHTML=h};
+/* PANT.n cuenta las pantallas dibujadas: la sincronización lo usa para saber si la que se ve es la que ella puede redibujar */
+const PANT={n:0};
+const app=h=>{PANT.n++;$("#app").innerHTML=h};
 const CROSS=`<svg viewBox="0 0 40 40" width="18" height="18" aria-hidden="true"><path d="M17 4h6v9h9v6h-9v17h-6V19H8v-6h9z" fill="currentColor"/></svg>`;
 const PRAYER="Ven, Espíritu Santo, llena los corazones de tus fieles y enciende en ellos el fuego de tu amor. Envía tu Espíritu, Señor, y todo será creado, y renovarás la faz de la tierra. Amén.";
 const begin=()=>{SAY=[];MODE="";drawTop();try{speechSynthesis.cancel()}catch(e){}};
