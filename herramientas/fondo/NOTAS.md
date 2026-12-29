@@ -200,3 +200,10 @@ Desde la raíz del repositorio. Hacen falta Node y Python con Playwright (`pip i
 En `tresd.py`, `b:1` toca el segundo botón, `t:2` deja pasar dos segundos y `r:0=5` mueve el primer deslizador al 5.
 
 Al subir cambios, sube también el número de `CACHE` en `sw.js` **antes** de correr `./build.sh`: la página toma de ahí su número de versión, y así los celulares que tienen la app instalada bajan la nueva y avisan.
+
+## Evaluaciones variadas y 5 estrellas (`src/motor/evaluaciones-variadas.js`)
+- Cada evaluación tiene hasta 10 preguntas. A lo que ya salía se le mezclan tipos nuevos que se arman solos: unir (`m`), completar (`h`), escribir (`w`), formar palabra (`b`), «¿está bien?» (`r`), tocar todos (`u`) y ordenar fechas (`ord`).
+- Salen de `:v` (palabras nuevas), de las **negritas** en frases completas, de las tablas `QK`/`QP` y de `>tiempo` con años. Una lección nueva con `:v` y negritas ya queda cubierta.
+- Estrellas: 5 = 9 a 10, 4 = 8, 3 = 6 y 7, 2 = 4 y 5, 1 = menos. Se guardan en `prog[id].s5`, `cal` (mejor), `uc` (última) y `lv5`; `stars` sigue en escala de 3 por los aparatos con versión anterior. Para mostrar, siempre `e5(r)`.
+- Los nombres de Dios y de la Virgen nunca salen como opción equivocada en «completa la frase» (`EVDIV`).
+- Prueba: `python3 herramientas/pruebas/evalua.py [carpeta-de-fotos]`.

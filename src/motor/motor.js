@@ -88,8 +88,8 @@ const allLessons=s=>s.units.flatMap(u=>u.ls);
 function nextLesson(s,p){p=(p||me()).prog;return allLessons(s).find(l=>!(p[l.id]&&p[l.id].done))}
 function nextAfter(s,id){const ls=allLessons(s),i=ls.findIndex(l=>l.id===id);return ls[i+1]||null}
 function subjProg(s,p){p=p||me();const ls=allLessons(s);return{d:ls.filter(l=>p.prog[l.id]&&p.prog[l.id].done).length,t:ls.length}}
-function totalStars(p){p=p||me();return Object.values(p.prog).reduce((a,x)=>a+(x.stars||0),0)+(typeof trazoStars==="function"?trazoStars(p):0)}
-const LV=[[0,"Huevito"],[10,"Pichón"],[30,"Colibrí volador"],[70,"Colibrí veloz"],[130,"Colibrí arcoíris"],[200,"Colibrí dorado"]];
+function totalStars(p){p=p||me();return Object.values(p.prog).reduce((a,x)=>a+e5(x),0)+(typeof trazoStars==="function"?trazoStars(p):0)}
+const LV=[[0,"Huevito"],[16,"Pichón"],[48,"Colibrí volador"],[110,"Colibrí veloz"],[205,"Colibrí arcoíris"],[320,"Colibrí dorado"]];
 function level(st){let i=0;LV.forEach((l,k)=>{if(st>=l[0])i=k});return{name:LV[i][1],next:LV[i+1]?LV[i+1][0]:null,from:LV[i][0]}}
 
 /* ========= Voz y sonidos ========= */
@@ -118,7 +118,7 @@ civ:`<svg viewBox="0 0 40 40"><path d="M20 34S6 25 6 15a7 7 0 0 1 14-2a7 7 0 0 1
 rel:`<svg viewBox="0 0 40 40"><path d="M17 5h6v9h9v6h-9v15h-6V20H8v-6h9z" fill="currentColor"/></svg>`,
 com:`<svg viewBox="0 0 40 40"><circle cx="20" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M9 17h22c0 9-5 13-11 13S9 26 9 17z" fill="currentColor"/><path d="M18 30h4v4h-4zM13 37c0-3 3-4 7-4s7 1 7 4z" fill="currentColor"/></svg>`};
 const sv=s=>`--sc:var(--${s.col||s.c||s.id});--ss:var(--${s.col||s.c||s.id}-s)`;
-function stars(n,size){return`<span class="st" aria-label="${n} de 3 estrellas">${[0,1,2].map(i=>icon(i<n?"star":"starO",size||22)).join("")}</span>`}
+function stars(n,size){return`<span class="st" aria-label="${n} de 5 estrellas">${[0,1,2,3,4].map(i=>icon(i<n?"star":"starO",size||22)).join("")}</span>`}
 function pencil(s,p){const pr=subjProg(s,p),pc=pr.t?Math.round(pr.d/pr.t*100):0;return`<div class="pencil" role="img" aria-label="${pr.d} de ${pr.t} lecciones"><div class="pb"><i style="width:${pc}%"></i></div><div class="tip"></div></div><span class="pmeta">${pr.d} de ${pr.t} lecciones</span>`}
 
 function gicon(s,gone){return gone?`<span class="ico gone">${icon(s)}<svg class="x" viewBox="0 0 40 40"><path d="M9 9l22 22M31 9L9 31" stroke="var(--bad)" stroke-width="4" stroke-linecap="round"/></svg></span>`:`<span class="ico">${icon(s)}</span>`}
@@ -181,7 +181,7 @@ function sayBtn(t){const k=SAY.push(t)-1;return`<button class="spk" data-act="sa
 const TIPS=["Antes de estudiar, ofrécele tu trabajo a Dios.","Estudiar bien también es una forma de amar a Dios.","San Juan Bosco decía: estén siempre alegres.","Si algo te cuesta, pídele ayuda a tu ángel de la guarda.","Si te equivocas, no pasa nada: así aprende tu cerebro.","Toca «Escuchar» y yo te leo las instrucciones.","Un poquito cada día es mejor que mucho en un solo día.","Entre lección y lección, toma agua y estírate.","¿Sabías que los colibríes aletean más de 50 veces por segundo?","Cuando termines, cuéntale a alguien de tu casa lo que aprendiste."];
 const PRAISE=["¡Gracias a Dios, lo lograste!","¡Excelente!","¡Muy bien!","¡Lo lograste!","¡Eres un campeón!","¡Bravo!","¡Así se hace!"];
 const TRY=["¡Casi! Inténtalo otra vez.","Respira y vuelve a intentarlo.","¡Uy! Revisa con calma."];
-const MSG=["","¡Buen trabajo! Repasa otra vez y ganarás más estrellas.","¡Muy bien! Ya casi eres experto.","¡Perfecto! ¡Eres una estrella!"];
+const MSG=["","¡No te rindas! Vuelve a leer la lección con calma e inténtalo otra vez.","¡Vas empezando! Repasa la lección y ganarás más estrellas.","¡Buen trabajo! Repasa lo que fallaste y subirás más.","¡Muy bien! Ya casi eres experto.","¡Excelente! ¡Dominas esta lección!"];
 const DAYROT=["rel","cie","his","civ","com","cie","his"];
 
 function isDark(){return S.theme==="dark"||(S.theme!=="light"&&(()=>{try{return matchMedia("(prefers-color-scheme: dark)").matches}catch(e){return false}})())}
@@ -201,8 +201,8 @@ if(ex.k==="ord")X.pool=shuf(ex.items.map((t,i)=>({t,id:i}))).map((o,i)=>({t:o.t,
 if(ex.k==="b")X.pool=shuf([...ex.a,...ex.x]).map((t,i)=>({t,id:i}));
 if(ex.k==="s")X.items=shuf(ex.items.map(([t,g],i)=>({t,g,id:i})));
 begin();drawEx();scrollTo(0,0);auto(qText())}
-function qText(){const ex=X.ex;let t=ex.q;if(ex.k==="c"&&X.opts.some(o=>o.t.length>3))t+=". Las opciones son: "+X.opts.map(o=>o.t).join("; ");if(ex.k==="tf")t+=". ¿Verdadero o falso?";return t}
-function ansText(ex){switch(ex.k){case"c":return ex.o[0];case"tf":return ex.a?"Verdadero":"Falso";case"n":return String(ex.a);case"ord":return ex.items.join(" → ");case"b":return ex.a.join("");case"s":return ex.items.map(([t,g])=>`${strip(t)}: ${ex.g[g]}`).join(" · ")}return""}
+function qText(){const ex=X.ex;let t=ex.q;if(VEX[ex.k])return VEX[ex.k].t(ex);if(ex.k==="c"&&X.opts.some(o=>o.t.length>3))t+=". Las opciones son: "+X.opts.map(o=>o.t).join("; ");if(ex.k==="tf")t+=". ¿Verdadero o falso?";return t}
+function ansText(ex){if(VEX[ex.k])return VEX[ex.k].a(ex);switch(ex.k){case"c":return ex.o[0];case"tf":return ex.a?"Verdadero":"Falso";case"n":return String(ex.a);case"ord":return ex.items.join(" → ");case"b":return ex.a.join("");case"s":return ex.items.map(([t,g])=>`${strip(t)}: ${ex.g[g]}`).join(" · ")}return""}
 
 function answer(ok){if(X.done)return;if(X.tries===0&&!X.logged){X.logged=true;try{logFirst(ok)}catch(e){}}if(ok){X.done=true;X.ok=true;X.msg=pick(PRAISE);if(X.tries===0)LS.first++;SND.ok()}else{X.tries++;SND.bad();X.msg=pick(TRY);if(X.tries>=2)X.done=true}
 drawEx();const f=$(".fb");if(f)try{f.scrollIntoView({block:"nearest",behavior:"smooth"})}catch(e){}
@@ -212,6 +212,7 @@ if(ex.k==="n"){if(!X.num)return;ok=+X.num===+ex.a;if(!ok)X.num=""}
 else if(ex.k==="ord")ok=X.built.length===ex.items.length&&X.built.every((id,j)=>X.pool[id].t===ex.items[j]);
 else if(ex.k==="b")ok=X.built.map(id=>X.pool[id].t).join("")===ex.a.join("");
 else if(ex.k==="s"){X.badRows=X.items.filter(it=>X.assign[it.id]!==it.g).map(it=>it.id);ok=!X.badRows.length}
+else if(VEX[ex.k]&&VEX[ex.k].c)ok=VEX[ex.k].c(ex);
 answer(ok)}
 
 /* ========= Perfiles y zona de papás ========= */

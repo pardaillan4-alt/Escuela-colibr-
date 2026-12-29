@@ -39,7 +39,7 @@ function guiaHTML(id){const r=LIDX[id];if(!r)return"";const{s,l}=r,c=s.c||s.id,T
  const prog=(p.prog||{})[id],txtL=l.t+" "+pg.map(q=>strip((q.h||"")+" "+(q.p||""))).join(" "),cand=T.casa.map(x=>Array.isArray(x)?x:[x,null]),rel=cand.filter(([t,re])=>re&&re.test(txtL)).map(x=>x[0]),gen=cand.filter(([t,re])=>!re).map(x=>x[0]),pool=rel.length?rel:(gen.length?gen:cand.map(x=>x[0])),acts=[pool[h0%pool.length],pool[(h0+1)%pool.length]].filter((x,i,a)=>a.indexOf(x)===i);
  const sec=(ic,t,b)=>`<div class="fbox" style="margin:8px 0"><span style="font-size:24px">${ic}</span><div><p class="pk">${t}</p>${b}</div></div>`;
  return`<p class="eyebrow">Guía para papás · ${s.n}${s.g?` · ${gName(s.g)}`:""}</p><h2>${esc(l.t)}</h2>
- ${prog?`<p class="note">${esc(p.name)} ya hizo esta lección${prog.stars?` (${"★".repeat(prog.stars)})`:""}.</p>`:""}
+ ${prog?`<p class="note">${esc(p.name)} ya hizo esta lección${prog.stars?` (${"★".repeat(e5(prog))}${"☆".repeat(5-e5(prog))}${prog.uc!=null?", calificación "+calT(prog.uc):""})`:""}.</p>`:""}
  ${sec("🎯","Lo que debe quedar claro",`<ul style="margin:4px 0;padding-left:18px">${cl.map(x=>`<li>${x}</li>`).join("")}</ul>`)}
  ${main.length&&piz?sec("📖","Idea principal de la lección",main.slice(0,2).map(p=>`<p><b>${p.h}.</b> ${strip(p.p||"").slice(0,260)}${strip(p.p||"").length>260?"…":""}</p>`).join("")):""}
  ${sec("🗣️","Cómo explicarlo en casa",`<ul style="margin:4px 0;padding-left:18px">${T.como.map(x=>`<li>${x}</li>`).join("")}</ul>`)}

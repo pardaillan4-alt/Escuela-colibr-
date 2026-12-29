@@ -1,6 +1,6 @@
 /* ========= Álbum de estampas de santos =========
-   Cada 5 estrellas que gana el niño se desbloquea una estampa nueva, en el orden de la lista. */
-const STAR_PER=5;
+   Cada 8 estrellas que gana el niño se desbloquea una estampa nueva, en el orden de la lista. */
+const STAR_PER=8;
 const ALBUM=[
 ["San José","0319","#8a5a33","family","Esposo de María y papá de Jesús en la tierra. Patrono de las familias y de los trabajadores."],
 ["Nuestra Señora de Guadalupe","1212","#1f8a86","flower","Se apareció a San Juan Diego en el Tepeyac en 1531. Madre de México y de América."],
