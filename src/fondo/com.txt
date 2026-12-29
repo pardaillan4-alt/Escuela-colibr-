@@ -145,6 +145,9 @@ Por eso es patrono de los papás, de los trabajadores y de toda la Iglesia.
 +m El mapa de Jesús niño
 De Nazaret a Belén, a Egipto y de regreso. Toca «Seguir»:
 >sim viaje jesus
++ Haz tu nacimiento
+Arma el portal de Belén con su pesebre, los animales, los pastores y los Reyes. Acuesta al Niño en **Nochebuena** y cuenta la historia con tus manos.
+>taller nacimiento
 :v 👨‍👩‍👧 Sagrada Familia = Jesús, María y José; 🪚 carpintero = quien trabaja con madera; 🌙 patrono = santo que protege a un grupo de personas
 #pc18
 =1

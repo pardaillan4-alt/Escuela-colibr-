@@ -1119,6 +1119,9 @@ Se abre el telón. Lo que va entre paréntesis no se dice: **se hace**.
 Represéntenla en la sala. Solo necesitan un plato vacío… y migajas.
 +h Teatro en la sala
 >prueba 🛏️ una sábana, 🪑 dos sillas, 🎭 disfraces de casa|Cuelga la sábana: es el telón.|Escojan un cuento corto.|Repartan personajes y ensayen dos veces.|¡Función para la familia!||Los nervios se quitan al empezar.||Al actuar aprendes a hablar fuerte, claro y mirando al público.
++ Tu teatro de títeres
+Arma un teatro con dos escenarios y diez títeres. Tú haces las **voces** y mueves a los personajes.
+>taller teatro
 :v 🖼️ viñeta = cada cuadro de la historieta; 💬 globo = donde se escribe lo que dicen; 📜 guion = texto de una obra; 💥 onomatopeya = palabra que imita un sonido
 #e54
 =1

@@ -420,6 +420,9 @@ La fiesta se llama **Epifanía**, que quiere decir «se muestra»: Jesús se mue
 +m ¡Ya vienen los Reyes!
 Toca la **corona** y mira quién llega.
 >sim tres belen
++ Haz tu nacimiento
+Arma el portal de Belén con su pesebre, los animales, los pastores y los Reyes. Acuesta al Niño en **Nochebuena** y cuenta la historia con tus manos.
+>taller nacimiento
 :v 💨 incienso = resina que se quema y perfuma, se usa para alabar a Dios; 🌟 Epifanía = fiesta en que Jesús se muestra a todos los pueblos; 🙇 adorar = reconocer que solo Dios es Dios
 #r24
 ~1 Un niño como tú

@@ -147,13 +147,14 @@ T3.nombre={n:"Nombre",s:"lo que lee la voz",t:"texto al abrir",alto:330,cam:[dis
 
 ## Taller de cartón
 
-Manualidades que se imprimen, se recortan y se arman de verdad. En una lección se pone con `>taller balanza` o `>taller arca`.
+Manualidades que se imprimen, se recortan y se arman de verdad. En una lección se pone con `>taller balanza` (o `arca`, `nacimiento`, `reloj`, `orbita`, `teatro`).
 
 | Archivo | Qué tiene |
 |---|---|
 | `herramientas/taller/piezas.py` | Las medidas de cada pieza en milímetros. Genera `src/taller/piezas.js` (no se edita a mano) |
 | `src/taller/arte.js` | El dibujo impreso de cada pieza y las figuras de papel, a color y para colorear |
 | `src/taller/armado-3d.js` | El armado paso a paso en 3D (`>sim tres armar balanza`) |
+| `src/taller/proyectos.js` | Nacimiento, reloj, Sol-Tierra-Luna y teatro: sus dibujos, textos, miniaturas y armado. Para agregar otro proyecto, empieza por aquí |
 | `src/taller/taller.js` | Textos, materiales, avisos y pantallas. Las lecciones donde sirve cada proyecto van en `lec` |
 | `herramientas/taller/hojas.js`, `hojas.css` | El acomodo de las hojas tamaño carta |
 | `herramientas/taller/plantillas.py` | Hace los PDF de `cuadernos/Taller-….pdf` |

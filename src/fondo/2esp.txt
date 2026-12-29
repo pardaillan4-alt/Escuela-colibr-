@@ -688,6 +688,9 @@ En la fábula, la liebre perdió por **presumida**. Aquí corren otros animales.
 >sim tres carrera 5
 +h Mi propia fábula
 >prueba 📝 papel, 🖍️ colores|Escoge la moraleja: «Compartir da más alegría que tener».|Escoge dos animales muy diferentes.|Piensa en un problema entre ellos.|Escribe el final y pon la moraleja.||¡Ya eres fabulista!||Los que escriben fábulas empiezan **por el final**: primero deciden qué quieren enseñar.
++ Cuenta la fábula con títeres
+Arma un teatro con dos escenarios y diez títeres. Tú haces las **voces** y mueves a los personajes.
+>taller teatro
 :v 🐢 fábula = cuento corto con animales y una enseñanza; 💡 moraleja = la enseñanza del final; 🐜 constancia = seguir sin rendirse
 #2e37
 =1

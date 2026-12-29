@@ -352,6 +352,9 @@ Los animales que despiertan de noche se llaman **nocturnos**.
 +m La Tierra gira
 El Sol no se mueve de su lugar: **la que da vueltas es la Tierra**. Mueve la hora y sigue a México.
 >sim globo dia
++ El Sol, la Tierra y la Luna en tus manos
+Con dos brazos que giran verás por qué hay **día y noche**, y cómo la Luna acompaña a la Tierra alrededor del Sol.
+>taller orbita
 :v 🌍 girar = dar vueltas sobre uno mismo; 🌅 amanecer = cuando empieza el día; 🌇 atardecer = cuando termina; 🦉 nocturno = que está despierto de noche
 #c21
 ~1 El Sol, nuestra estrella

@@ -42,7 +42,7 @@ Se usan en `>escena`, `>dialogo`, `>historia`, `>cuento` y `>charla`.
 | `arcanoe` | El arca de Noé | 4 |
 | `ark` | El arca de Noé, en inglés | 0 |
 | `armadura` | La armadura de Dios | 4 |
-| `armar` | a=>({balanza:"Arma la balanza",arca:"Arma el arca"})[a]||"Taller de cartón" | 0 |
+| `armar` | a=>({balanza:"Arma la balanza",arca:"Arma el arca"})[a]||(ARMA[a]&&ARMA[a].n)||"Taller de cartón" | 0 |
 | `arpa` | El arpa de David | 6 |
 | `atmosfera` | La cobija de la Tierra | 1 |
 | `atomo` | El átomo | 0 |

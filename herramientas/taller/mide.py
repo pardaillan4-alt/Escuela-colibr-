@@ -14,7 +14,7 @@ MITADES = {'arcoiris': 2}  # se imprime en dos hojas, con el contorno completo r
 def caja(c): return max(c[0::2]) - min(c[0::2]), max(c[1::2]) - min(c[1::2])
 
 mal = 0
-for archivo, p in (('Taller-Balanza-del-colibri', 'balanza'), ('Taller-Arca-de-Noe', 'arca')):
+for archivo, p in (('Taller-Balanza-del-colibri', 'balanza'), ('Taller-Arca-de-Noe', 'arca'), ('Taller-Nacimiento', 'nacimiento'), ('Taller-Reloj', 'reloj'), ('Taller-Sol-Tierra-y-Luna', 'orbita'), ('Taller-Teatro-de-titeres', 'teatro')):
     for cola in ('', '-para-colorear'):
         d = pymupdf.open(os.path.join(R, 'cuadernos', archivo + cola + '.pdf')); vistos = {}
         for n, pg in enumerate(d, 1):

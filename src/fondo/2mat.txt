@@ -1137,6 +1137,9 @@ Cuenta de 5 en 5 desde el 3 hasta el 12: **45 minutos**.
 Fíjate en el **cero** del 7:05. Sin él, parecería 7:5.
 +h ¿Cuánto dura un minuto?
 >prueba ⏱️ un reloj con segundos, 🙈 los ojos cerrados|Cierra los ojos.|Cuando creas que pasó un minuto, ábrelos.|¿Cuántos segundos pasaron?|Inténtalo otra vez, parado en un pie.||¡Parado en un pie parece mucho más largo!||El reloj siempre va igual. Lo que cambia es cómo lo **sentimos** nosotros.
++ Tu propio reloj
+Este reloj de cartón tiene manecillas de verdad. Muévelas y di la hora en **voz alta**.
+>taller reloj
 :v ⏱️ minuto = 60 segundos; ⌛ duración = cuánto tarda algo; 🕒 cuarto de hora = 15 minutos; 🔢 digital = reloj con puros números
 #2m54
 =1

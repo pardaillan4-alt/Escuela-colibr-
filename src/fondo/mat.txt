@@ -1644,6 +1644,9 @@ El reloj da **dos vueltas** cada día. Por eso hay dos ocho:
 Son las 4 en punto. La tarea dura 2 horas. ¿A qué hora termino?
 >recta 1..12/1/1|4>6:+2 horas|*6
 ¡A las **6**!
++ Tu propio reloj
+Este reloj de cartón tiene manecillas de verdad. Muévelas y di la hora en **voz alta**.
+>taller reloj
 :v 🕛 en punto = la larga en el 12; 🌞 mediodía = las 12 del día; 🌑 medianoche = las 12 de la noche
 #m60
 =1

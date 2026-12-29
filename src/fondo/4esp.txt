@@ -577,6 +577,9 @@ Fíjate en tres cosas del guion: el **nombre** de quien habla, lo que dice y la 
 >sim tres teatro rey
 +h El taller de los ruidos
 >prueba 🍚 arroz en una charola, 🥥 dos mitades de coco o dos vasos, 📄 una radiografía o lámina de plástico, 👟 unos zapatos, 🎤 un celular para grabar|Arroz que cae despacio: **lluvia**.|Vasos contra la mesa: un **caballo**.|Sacudir la lámina: **truenos**.|Zapatos en las manos: alguien que se **acerca**.|Graba treinta segundos de una historia **solo** con ruidos.||¿Qué entendió quien la escuchó?||A esto se dedican de verdad en el cine. Se llaman artistas de **foley**. ¡Casi ningún ruido de las películas es el original!
++ Tu teatro de títeres
+Arma un teatro con dos escenarios y diez títeres. Tú haces las **voces** y mueves a los personajes.
+>taller teatro
 :v 💬 acotación = indicación entre paréntesis para el actor; 🎭 pastorela = obra sobre los pastores que van a Belén; 🧰 utilería = objetos que usan los actores; 🎬 escena = parte de una obra
 
 #4e20

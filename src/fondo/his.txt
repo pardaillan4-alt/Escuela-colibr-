@@ -414,6 +414,9 @@ Prende la **estrella**. ¿Quién llega primero, los pastores o los Reyes?
 >sim tres belen
 +h Prepara tu corazón para el Niño Jesús
 >prueba 📦 una cajita, 🌾 tiras de papel amarillo|Pon la cajita junto al nacimiento: es el pesebre.|Cada vez que hagas algo bueno, mete una tira de «paja».|En Nochebuena, acuesta ahí al Niño Jesús.||El pesebre queda suavecito.||Cada acto de amor es un regalo para Jesús: así se prepara el corazón en Adviento.
++ Haz tu nacimiento
+Arma el portal de Belén con su pesebre, los animales, los pastores y los Reyes. Acuesta al Niño en **Nochebuena** y cuenta la historia con tus manos.
+>taller nacimiento
 :v 🕯️ peregrino = persona que viaja a un lugar santo; 🐂 pesebre = cajón donde comen los animales, ahí acostaron a Jesús; 🎶 villancico = canción de Navidad
 #h20
 =1

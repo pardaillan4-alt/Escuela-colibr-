@@ -125,6 +125,61 @@ g = g.buffer(3.8, quad_segs=24).buffer(-2, quad_segs=24)
 g = max(getattr(g, 'geoms', [g]), key=lambda q: q.area)
 pieza('arca', 'paloma', Polygon(g.exterior), 'Paloma', .3, 'cartulina')
 
+# ------------------------------------------------------------------ Piezas que se repiten
+def ranuras(x, alto): return par(rect(R, alto + 1.02, x, (alto + 1) / 2 - .01))            # desde abajo
+def ranuras_arriba(x, H, desde): return par(box(x - R / 2, desde, x + R / 2, H + 1))       # desde arriba
+def suave(g, r=2): return g.buffer(-r, quad_segs=12).buffer(r, quad_segs=12)               # puntas romas
+def capsula(a, b, r): return LineString([(a, 0), (b, 0)]).buffer(r, quad_segs=32)
+def charola(l, a, b):
+    """cajita sin tapa: fondo de l por a, bordes de b y cuatro pestañas"""
+    base = unary_union([rect(l, a), rect(l + 2 * b, a), rect(l, a + 2 * b)]); pes = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            y0 = sy * a / 2; pes.append([(sx * l / 2, y0), (sx * (l / 2 + b), y0), (sx * (l / 2 + b - 3), y0 + sy * 8), (sx * (l / 2 + 3), y0 + sy * 8)])
+    dob = [(-l/2, -a/2, l/2, -a/2), (-l/2, a/2, l/2, a/2), (-l/2, -a/2, -l/2, a/2), (l/2, -a/2, l/2, a/2)] + [(*t[0], *t[1]) for t in pes]
+    return unary_union([base] + [Polygon(t).buffer(.001) for t in pes]), dob, pes
+
+# ------------------------------------------------------------------ Nacimiento
+MW, ALE, CUM = 74, 70, 112
+gable = poli((-MW, 0), (MW, 0), (MW, ALE), (0, CUM), (-MW, ALE))
+fondo_n = gable.difference(ranuras(62, 35))
+pieza('nacimiento', 'fondo', fondo_n, 'Fondo del portal', T, 'carton')
+pieza('nacimiento', 'frente', fondo_n.difference(Polygon(camino((-50, -1), (50, -1), (50, 48), (0, 84, -50, 48)))), 'Frente del portal', T, 'carton')
+pieza('nacimiento', 'costado', rect(84, ALE, 0, ALE / 2).difference(ranuras_arriba(30, ALE, 34)), 'Costado', T, 'carton', 2)
+FN = round((MW + 9) * math.hypot(1, (CUM - ALE) / MW), 1)
+pieza('nacimiento', 'techo', rect(76, 2 * FN), 'Techo de paja', .5, 'cartulina', 1, [(-38, 0, 38, 0)])
+est = Polygon([((22 if i % 2 == 0 else 10) * math.sin(i * math.pi / 5), 34 + (22 if i % 2 == 0 else 10) * math.cos(i * math.pi / 5)) for i in range(10)])
+pieza('nacimiento', 'estrella', suave(unary_union([est, box(-6, 0, 6, 30)]), 1.6), 'Estrella de Belén', T, 'carton')
+g_, d_, p_ = charola(46, 24, 15)
+pieza('nacimiento', 'pesebre', g_, 'Pesebre', .4, 'cartulina', 1, d_, p_)
+pieza('nacimiento', 'nino', rect(66, 22), 'Niño Jesús', .4, 'cartulina', 1, [(-22, -11, -22, 11), (22, -11, 22, 11)])
+
+# ------------------------------------------------------------------ Reloj
+CY = 96
+cara = unary_union([circ(86, 0, CY), par(circ(20, 60, CY + 72)), box(-52, 0, 52, 40)]).difference(ranuras(38, 15)).difference(circ(1.5, 0, CY))
+pieza('reloj', 'cara', cara, 'Cara del reloj', T, 'carton')
+pieza('reloj', 'pie', poli((-42, 0), (42, 0), (28, 30), (-28, 30)).difference(box(-R / 2, 15, R / 2, 31)), 'Pie', T, 'carton', 2)
+mano = lambda l, a, p: suave(unary_union([circ(7), box(-a, 0, a, l - 14), poli((-p, l - 16), (p, l - 16), (0, l + 3))]).buffer(1).buffer(-1), .8).difference(circ(1.5))
+pieza('reloj', 'minutero', mano(72, 3, 7.5), 'Minutero (la larga)', .5, 'cartulina')
+pieza('reloj', 'horaria', mano(47, 4.5, 10), 'Horaria (la corta)', .5, 'cartulina')
+
+# ------------------------------------------------------------------ Sol, Tierra y Luna
+AS = 145
+pieza('orbita', 'brazo', capsula(0, AS, 10).difference(circ(1.5)).difference(circ(1.5, AS, 0)), 'Brazo largo', T, 'carton')
+pieza('orbita', 'bracito', capsula(0, 50, 7).difference(circ(1.5)), 'Brazo corto', T, 'carton')
+ray = [Polygon([(r_ * math.cos(a_), r_ * math.sin(a_)) for r_, a_ in ((30, w - .19), (52, w), (30, w + .19))]) for w in (i * math.pi / 8 for i in range(16))]
+pieza('orbita', 'sol', suave(unary_union([circ(37)] + ray), 1.2).difference(circ(1.5)), 'Sol', T, 'carton')
+pieza('orbita', 'dianoche', circ(34).difference(circ(1.5)), 'Día y noche', .3, 'cartulina')
+pieza('orbita', 'tierra', circ(22).difference(circ(1.5)), 'Tierra', .3, 'cartulina')
+pieza('orbita', 'luna', circ(9), 'Luna', .3, 'cartulina')
+
+# ------------------------------------------------------------------ Teatro de títeres
+boca = Polygon(camino((-62, 26), (62, 26), (62, 112), (0, 134, -62, 112)))
+pieza('teatro', 'frente', Polygon(camino((-92, 0), (92, 0), (92, 150), (0, 204, -92, 150))).difference(ranuras(78, 30)).difference(boca), 'Frente del teatro', T, 'carton')
+pieza('teatro', 'fondo', rect(184, 140, 0, 70).difference(ranuras(78, 30)), 'Fondo: el bosque', T, 'carton')
+pieza('teatro', 'costado', poli((-52, 0), (52, 0), (42, 60), (-42, 60)).difference(ranuras_arriba(30, 60, 29)), 'Costado', T, 'carton', 2)
+pieza('teatro', 'pueblo', rect(136, 128, 0, 76), 'Fondo: el pueblo', .3, 'cartulina', 1, [(-68, 126, 68, 126)])
+
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
     js = '/* Contornos del Taller de cartón, en milímetros. Los calcula herramientas/taller/piezas.py: no se editan a mano.\n   c = contorno, h = huecos, d = dobleces, p = pestañas, g = grueso, m = material, x = cuántas. */\nconst TPZ=' + json.dumps(PZ, ensure_ascii=False, separators=(',', ':')).replace('.0,', ',').replace('.0]', ']') + ';\n'
