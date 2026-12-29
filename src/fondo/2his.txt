@@ -197,6 +197,9 @@ Es día de tianguis. Toca cada verdura y **aprende** algo de ella.
 >sim tres stand veg es
 +h El tianguis de mi casa
 >prueba 🥔 verduras y juguetes, 🏷️ papelitos con precio, 🫘 frijoles como dinero|Pongan dos puestos.|Cada quien recibe 20 frijoles.|Compren, vendan y den cambio.|Luego jueguen sin frijoles, solo con trueque.||¿Con cuál fue más fácil?||El dinero hace más fácil comprar, pero ser **honesto** es lo que hace que la gente regrese.
++ Abre tu tiendita
+Doce productos con precio y **dinero de juguete**. Vende, cobra y da el cambio con papá o mamá.
+>taller tiendita
 :v 🧺 tianguis = mercado que se pone un día y se quita; 🔄 trueque = cambiar una cosa por otra; 🫘 cacao = semilla del chocolate, antes usada como dinero; ⚖️ justo = lo correcto para los dos
 #2h18
 =1

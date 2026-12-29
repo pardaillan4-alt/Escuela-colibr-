@@ -742,6 +742,9 @@ Toda la Misa, momento por **momento**. ¿Sabes cuándo ponerte de pie?
 >sim tres misa
 +h Detective de la Misa
 >prueba 📝 una libreta chiquita|El domingo, anota de qué color va vestido el padre.|Escucha una frase del Evangelio y guárdala.|Fíjate cuándo suena la campanita.|De regreso a casa, cuéntale a tu familia lo que descubriste.||Se pasa más rápido y entiendes mucho más.||Cuando buscas algo, tu mente y tu corazón están despiertos.
++ Construye tu parroquia
+Tu parroquia tiene puertas que se abren, campana, altar y bancas. Quítale el techo y busca el **sagrario**.
+>taller parroquia
 :v 🍞 consagración = el pan y el vino se convierten en Jesús; 📖 homilía = la explicación del Evangelio que da el padre; 🙌 liturgia = la oración oficial de la Iglesia
 #pc10
 =1

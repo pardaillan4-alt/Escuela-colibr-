@@ -89,6 +89,7 @@ const luz=(T,c)=>new T.MeshLambertMaterial({color:c}),suav=x=>x*x*(3-2*x),ir=(a,
 const charola=(T,q,p,k,l,a,co)=>{const E=q.E,f=o=>tramo(T,q,p,k,{b:co,...o}),B=[[0,-l,1],[0,l,-1]],C=[[1,-a,1],[1,a,-1]],n=junta(T,f({c:[...B,...C]}),bisagra(T,f({c:[[0,l,1],...C]}),l*E,0,0,0,-65*G,0),bisagra(T,f({c:[[0,-l,-1],...C]}),-l*E,0,0,0,65*G,0),bisagra(T,f({c:[[1,a,1],...B]}),0,a*E,0,65*G,0,0),bisagra(T,f({c:[[1,-a,-1],...B]}),0,-a*E,0,-65*G,0,0));n.rotation.x=-90*G;const g=new T.Group();g.add(n);return g};
 const techo2=(T,q,p,k,an)=>{const f=o=>tramo(T,q,p,k,o),g=junta(T,bisagra(T,f({c:[[1,0,-1]]}),0,0,0,-an*G,0,0),bisagra(T,f({c:[[1,0,1]]}),0,0,0,-(180-an)*G,0,0));return g};
 const broche=(T,q)=>{const m=new T.Mesh(new T.SphereGeometry(4.500*q.E,18,10).scale(1,1,.45),luz(T,"#e3b53a"));m.castShadow=true;return m};
+Object.assign(T3.armar.K,{charola,techo2,luz,suav});
 A.nacimiento={n:"Arma el nacimiento",E:.0305,R:6.7,cam:[17.500,-9,16,[0,1.600,.8]],
  haz(T,q,on){const E=q.E,t=(k,o)=>tramo(T,q,"nacimiento",k,o);[-1,1].forEach(s=>{const c=t("costado");c.rotation.y=s*90*G;on(c,{e:0,d:[s*60,0,0],es:{0:[s*62,0,0]}})});
   on(t("fondo"),{e:1,d:[0,95,0],es:{0:[0,0,-30]}});on(t("frente"),{e:2,d:[0,95,0],es:{0:[0,0,30]}});

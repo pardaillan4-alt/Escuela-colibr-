@@ -283,6 +283,9 @@ El coyote come conejos, y el conejo come pasto. ¿Qué pasa si falta alguien?
 +m Corre, nada, vuela, salta
 Cada animal tiene el cuerpo que necesita para **moverse**. ¿Con qué parte se empuja cada uno?
 >sim tres andar
++ Arma dos dinosaurios
+Estos **dinosaurios** comían plantas. Se arman con puras ranuras, ¡y se paran solos!
+>taller dinos
 :v 🐄 herbívoro = come plantas; 🐆 carnívoro = come otros animales; 🐻 omnívoro = come plantas y animales; 🐕 doméstico = vive con las personas
 #c19
 =1

@@ -180,6 +180,53 @@ pieza('teatro', 'fondo', rect(184, 140, 0, 70).difference(ranuras(78, 30)), 'Fon
 pieza('teatro', 'costado', poli((-52, 0), (52, 0), (42, 60), (-42, 60)).difference(ranuras_arriba(30, 60, 29)), 'Costado', T, 'carton', 2)
 pieza('teatro', 'pueblo', rect(136, 128, 0, 76), 'Fondo: el pueblo', .3, 'cartulina', 1, [(-68, 126, 68, 126)])
 
+# ------------------------------------------------------------------ Parroquia
+nave = poli((-58, 0), (58, 0), (58, 70), (0, 104), (-58, 70)).difference(ranuras(48, 35))
+pieza('parroquia', 'fondo', nave, 'Fondo con el altar', T, 'carton')
+pieza('parroquia', 'frente', nave.difference(Polygon(camino((-18, -1), (18, -1), (18, 36), (0, 52, -18, 36)))), 'Frente', T, 'carton')
+tor = unary_union([box(-20, 0, 20, 146), poli((-23, 146), (23, 146), (0, 172)), box(-2.8, 165, 2.8, 190), box(-8, 177, 8, 182.6)])
+pieza('parroquia', 'torre', tor.difference(Polygon(camino((-10, 106), (10, 106), (10, 126), (0, 136, -10, 126)))).difference(box(8 - R / 2, -1, 8 + R / 2, 72)), 'Torre', T, 'carton')
+pieza('parroquia', 'costado', rect(120, 70, 0, 35).difference(ranuras_arriba(50, 70, 34)), 'Costado', T, 'carton', 2)
+FP = round(66 * math.hypot(1, 34 / 58), 1)
+pieza('parroquia', 'techo', rect(108, 2 * FP), 'Techo', .5, 'cartulina', 1, [(-54, 0, 54, 0)])
+g_, d_, p_ = charola(40, 18, 22)
+pieza('parroquia', 'altar', g_, 'Altar', .4, 'cartulina', 1, d_, p_)
+pieza('parroquia', 'hoja', box(-8, 0, 18, 56), 'Puerta', .4, 'cartulina', 2, [(0, 0, 0, 56)])
+pieza('parroquia', 'banca', box(-18, 0, 18, 50), 'Banca', .4, 'cartulina', 4, [(-18, 9, 18, 9), (-18, 19, 18, 19), (-18, 30, 18, 30)])
+pieza('parroquia', 'campana', suave(unary_union([poli((-8, -14), (8, -14), (5, 0), (-5, 0)), circ(5, 0, 0), circ(2.6, 0, -14.5)]), .8).difference(circ(1, 0, 1.5)), 'Campana', .4, 'cartulina')
+
+# ------------------------------------------------------------------ Pirámide (pura cartulina)
+for i, l in enumerate((128, 102, 76, 50)):
+    g_, d_, p_ = charola(l, l, 18)
+    pieza('piramide', 'piso%d' % (i + 1), g_, 'Piso %d' % (i + 1), .4, 'cartulina', 1, d_, p_)
+g_, d_, p_ = charola(28, 28, 20)
+pieza('piramide', 'templo', g_, 'Templo', .4, 'cartulina', 1, d_, p_)
+LR = round(math.hypot(52, 72), 1)
+pieza('piramide', 'escalera', box(-12, -8, 12, LR + 8), 'Escalera', .4, 'cartulina', 4, [(-12, 0, 12, 0), (-12, LR, 12, LR)])
+
+# ------------------------------------------------------------------ Tiendita
+pieza('tiendita', 'fondo', rect(184, 176, 0, 88).difference(ranuras(78, 75)), 'Fondo con repisas', T, 'carton')
+pieza('tiendita', 'frente', rect(184, 60, 0, 30).difference(ranuras(78, 30)), 'Frente del mostrador', T, 'carton')
+ce = poli((-50, 0), (45, 0), (45, 60), (-12, 60), (-12, 116), (45, 110), (45, 132), (-35, 150), (-50, 150)).buffer(3).buffer(-6).buffer(3)
+pieza('tiendita', 'costado', ce.difference(box(-35 - R / 2, 74, -35 + R / 2, 160)).difference(box(35 - R / 2, 29, 35 + R / 2, 70)), 'Costado', T, 'carton', 2)
+pieza('tiendita', 'mesa', rect(184, 52), 'Mostrador', T, 'carton')
+on = [(95, 84), (-95, 84), (-95, -8)]
+for i in range(10): on += [(-95 + 19 * i + 9.5 - 9.5 * math.cos(a), -8 - 9 * math.sin(a)) for a in [j * math.pi / 12 for j in range(1, 13)]]
+pieza('tiendita', 'toldo', Polygon(on + [(95, -8)]).buffer(0), 'Toldo', .4, 'cartulina', 1, [(-95, 0, 95, 0)])
+
+# ------------------------------------------------------------------ Dinosaurios
+def cuerpo(P): return unary_union([unary_union([circ(a[2], a[0], a[1]), circ(b[2], b[0], b[1])]).convex_hull for a, b in zip(P, P[1:])])
+def placa(x, b, h, g=0):
+    w = h * .42; q = [(-w * .6, -6), (-w, h * .5), (0, h), (w, h * .5), (w * .6, -6)]; c, s = math.cos(g), math.sin(g)
+    return poli(*[(x + u * c - v * s, b + u * s + v * c) for u, v in q])
+dip = cuerpo([(-90, 30, 2.6), (-70, 38, 4.6), (-48, 48, 9), (-25, 57, 17), (0, 59, 20), (24, 57, 17), (42, 70, 10), (56, 90, 7.5), (68, 106, 7), (78, 113, 8.5), (88, 110, 6)])
+est_ = unary_union([cuerpo([(-88, 30, 2.6), (-62, 42, 6.5), (-38, 53, 14), (-10, 59, 22), (18, 57, 19), (38, 47, 12.5), (54, 35, 8), (68, 27, 7.5), (78, 24, 5)])]
+    + [placa(*z) for z in ((-54, 52, 15, .35), (-36, 67, 21, .3), (-15, 81, 27, .1), (9, 80, 26, -.15), (30, 67, 20, -.5), (46, 51, 13, -.6))] + [placa(-80, 36, 13, .5), placa(-72, 39, 13, .35)])
+pata = poli((-26, 0), (-26, 44), (-17, 62), (17, 62), (26, 44), (26, 0)).difference(Polygon(camino((-9, -1), (9, -1), (9, 26), (0, 35, -9, 26)))).difference(box(-R / 2, 49, R / 2, 63))
+for k, g_, n_ in (('cuello', dip, 'Cuello largo'), ('placas', est_, 'Estegosaurio')):
+    pieza('dinos', k, suave(g_.buffer(1.5).buffer(-1.5), 1.2).difference(par(box(22 - R / 2, 20, 22 + R / 2, 50))), n_, T, 'carton')
+    pieza('dinos', 'patas_' + k, suave(pata, 1), 'Patas', T, 'carton', 2)
+
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
     js = '/* Contornos del Taller de cartón, en milímetros. Los calcula herramientas/taller/piezas.py: no se editan a mano.\n   c = contorno, h = huecos, d = dobleces, p = pestañas, g = grueso, m = material, x = cuántas. */\nconst TPZ=' + json.dumps(PZ, ensure_ascii=False, separators=(',', ':')).replace('.0,', ',').replace('.0]', ']') + ';\n'

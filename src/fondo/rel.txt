@@ -638,6 +638,9 @@ No hace falta que haya Misa para entrar. Si pasas frente a un templo abierto, pu
 +m Un vitral hecho por ti
 Escoge un color y toca los vidrios. ¡Mira la luz en el piso!
 >sim vitral paloma
++ Construye tu parroquia
+Tu parroquia tiene puertas que se abren, campana, altar y bancas. Quítale el techo y busca el **sagrario**.
+>taller parroquia
 :v 🏮 Sagrario = cajita preciosa donde se guarda a Jesús Eucaristía; 📖 ambón = lugar desde donde se lee la Palabra de Dios; 🧎 genuflexión = doblar la rodilla hasta el piso para adorar a Dios
 #r29
 =1

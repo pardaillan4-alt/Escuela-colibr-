@@ -799,6 +799,9 @@ Jesús alabó a una viuda que dio **dos moneditas**: era todo lo que tenía.
 +m Paga lo justo
 Hay varias formas de juntar la misma cantidad. ¿Con cuántas monedas lo logras?
 >sim tres tiendita monedas
++ Abre tu tiendita
+Doce productos con precio y **dinero de juguete**. Vende, cobra y da el cambio con papá o mamá.
+>taller tiendita
 :v 💵 billete = dinero de papel o plástico; 🪙 moneda = dinero de metal; 🔄 cambio = lo que te regresan; 🐷 ahorro = dinero que guardas
 #2m41
 =1

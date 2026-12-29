@@ -341,6 +341,9 @@ Antes de Teotihuacan y de los mayas estuvieron los **olmecas**. Mira cómo hací
 >sim tres olmeca
 +h Tus dos ruedas
 >prueba 📄 cartulina, ✂️ tijeras, 📎 dos broches, 🖍️ colores|Haz una rueda de **8** espacios y otra de **6**.|Ponle un color al espacio número 1 de cada una.|Colócalas tocándose, con los dos números 1 juntos.|Gíralas un espacio cada vez y cuenta.||¿Cuántos pasos para que los dos «1» se junten otra vez?||**24**. Es el primer número que está en las dos tablas, la del 8 y la del 6. ¡Los mayas y los mexicas hacían esa cuenta con 365 y 260!
++ Construye la pirámide
+Arma **El Castillo** de Chichén Itzá con pura cartulina: cuatro pisos, cuatro escaleras y su templo hasta arriba.
+>taller piramide
 :v 🌎 Mesoamérica = región de los grandes pueblos del maíz; 🏜️ Aridoamérica = la región seca del norte; 📅 Fuego Nuevo = fiesta de cada 52 años; 🌋 volumen = todo el espacio que ocupa algo
 
 #4h10

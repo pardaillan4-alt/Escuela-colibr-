@@ -308,6 +308,9 @@ Un año entero en una pirámide… y dos tardes con **serpiente**.
 >sim tres chichen
 +h Tu edad en maya
 >prueba 🫘 frijoles, 🥢 palitos, 🐚 una conchita o botón|El frijol vale 1. El palito vale 5.|Escribe tu edad.|Escribe la edad de tu hermano o de tu primo.|¿Puedes escribir el 19 con las menos piezas posibles?||El 19 lleva tres palitos y cuatro frijoles.||Es un sistema muy inteligente: con solo **tres** signos se escribe cualquier número.
++ Construye la pirámide
+Arma **El Castillo** de Chichén Itzá con pura cartulina: cuatro pisos, cuatro escaleras y su templo hasta arriba.
+>taller piramide
 :v 🪶 quetzal = ave de plumas verdes larguísimas; ✍️ glifo = dibujo que se lee; ☀️ sequía = mucho tiempo sin lluvia; ⭐ astronomía = estudio del cielo
 
 #3h5

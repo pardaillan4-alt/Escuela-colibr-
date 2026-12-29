@@ -13,7 +13,8 @@ FOTO = """async([p,u])=>{const mide=ms=>new Promise(r=>setTimeout(r,ms));app(`<a
  const F={p:[]};q.ir(q.P.length,0);q.cab=null;const C=q.A.cam;q.A.foto?q.camara(...q.A.foto):q.camara(C[0]*1.33,C[1],C[2]+2,[C[3][0],C[3][1]-.25,C[3][2]]);await mide(80);F.fin=saca();q.fl=1;for(let i=0;i<q.P.length;i++){q.ir(i,0);q.cab=null;q.u=u[i];await mide(40);F.p.push(saca())}return F}"""
 # qué tan avanzado se fotografía cada paso (0 = la pieza apenas llega, 1 = ya en su lugar)
 AV = {'balanza': [.3, .3, .3, .3, .3, .3, .62, .3, 1], 'arca': [.3, .22, .22, .25, .3, .3, .25, .3, .25, 1],
-      'nacimiento': [.3, .25, .25, .25, .3, .3, .3, 1], 'reloj': [.3, .3, .3, .3, .3], 'orbita': [.3, .3, .5, .3, .3], 'teatro': [.3, .25, .25, .3, 1, .7]}
+      'nacimiento': [.3, .25, .25, .25, .3, .3, .3, 1], 'reloj': [.3, .3, .3, .3, .3], 'orbita': [.3, .3, .5, .3, .3], 'teatro': [.3, .25, .25, .3, 1, .7],
+      'parroquia': [.3, .3, .3, .3, .3, .3, .3, .3, 1], 'piramide': [.3, .3, .3, .3, .3, .3], 'tiendita': [.3, .3, .3, .3, .3, 1], 'dinos': [.3, .3, .3, .3]}
 
 async def main(cuales):
     async with async_playwright() as pw:

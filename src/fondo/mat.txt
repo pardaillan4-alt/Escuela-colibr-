@@ -1697,6 +1697,9 @@ Hace mucho la gente **cambiaba** cosas: «Te doy dos gallinas por un costal de m
 +m La tiendita de don Chucho
 Ponle las monedas en el plato. Tiene que ser **lo justo**.
 >sim tres tiendita monedas
++ Abre tu tiendita
+Doce productos con precio y **dinero de juguete**. Vende, cobra y da el cambio con papá o mamá.
+>taller tiendita
 :v 🪙 peso = la moneda de México; 💵 billete = dinero de papel o plástico; 🔄 cambio = lo que te regresan al pagar de más
 #m52
 =1
