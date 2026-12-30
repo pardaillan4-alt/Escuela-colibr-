@@ -352,6 +352,9 @@ Quita a la rana. ¿Qué pasa con los chapulines? ¿Y con las **plantas**?
 >sim tres cadena
 +h La cadena de papel
 >prueba 📄 tiras de papel de colores, 🩹 pegamento|Dibuja un ser vivo en cada tira: sol, planta, herbívoro, carnívoro.|Haz eslabones y únelos en orden.|Cuelga la cadena.|Ahora corta el eslabón de la planta.||¡Todo lo que estaba abajo se cae!||Así pasa en la naturaleza: si falta uno, los demás lo resienten.
++ Arma tu selva
+Plantas, un **tapir** que se las come y un **jaguar** que caza: con estos animales de cartón puedes formar una cadena alimentaria.
+>taller selva
 :v 🔗 cadena alimentaria = quién se alimenta de quién; 🐇 herbívoro = come plantas; 🐺 carnívoro = come animales; 🍄 descomponedor = convierte lo muerto en tierra
 #2c7
 =1

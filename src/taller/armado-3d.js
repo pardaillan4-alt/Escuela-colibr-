@@ -73,7 +73,7 @@ const BT=q=>`<button type="button" data-k="a"${q.i<1?" disabled":""}>◀ Atrás<
 T3.armar={n:a=>({balanza:"Arma la balanza",arca:"Arma el arca"})[a]||(ARMA[a]&&ARMA[a].n)||"Taller de cartón",s:a=>ARMA[String(a).split(" ").pop()]?ARMA[String(a).split(" ").pop()].t:"",alto:372,R:6.8,gira:5,amin:3,amax:70,cielo:["#cfe6f7","#fbf6ea"],
  cam:a=>ARMA[a].cam,t:a=>ARMA[a].t,
  ctr:a=>simSeg("b",[["a","◀ Atrás"],["s","▶️ Empieza"]],"",1)+`<div class="tj" hidden>${simSeg("j",ARMA[a].jue,"",1)}</div>`,
- arma(k,q,a){const T=k.T,A=ARMA[a];q.A=A;q.P=A.pasos;q.E=A.E;q.tx={};q.i=q.P.length;q.u=1;q.O=[];k.isla(A.R*1.02,"#e6c08a","#b98a55",.55,64);
+ arma(k,q,a){const T=k.T,A=ARMA[a];q.A=A;q.P=A.pasos;q.E=A.E;q.tx={};q.i=q.P.length;q.u=1;q.O=[];k.isla(A.R*1.02,...(A.su||["#e6c08a","#b98a55"]),.55,64);
   const on=(g,o)=>{g._o=o;if(!o.loc)q.raiz.add(g);q.O.push(g);const L=Object.keys(o.es).map(Number).sort((x,y)=>y-x);g._b=o.es[L[0]];g._en=i=>o.es[L.find(z=>z<=i)]||o.es[L[L.length-1]]};tramoMat(T,q);A.haz(T,q,on);q.pone()},
  listo(q,U,a){U.$('[data-g="b"]').innerHTML=BT(q);U.$('[data-g="b"] button').disabled=true;const A=q.A,jue=v=>{const d=U.$(".tj");if(d)d.hidden=!v};q.ir=(i,h)=>{q.quieto();q.i=i;q.u=0;const f=i>=q.P.length;U.$('[data-g="b"]').innerHTML=BT(q);jue(f);if(f){q.u=1;q.cab=null;U.t(A.fin,h);q.camara(...A.cam)}else{const p=q.P[i];q.cab=p[0];U.t(`**${i+1}. ${p[0]}.** ${p[1]}`,h);q.camara(...p[2])}q.sucio()};
   U.seg("b",k=>{if(k==="a"){if(q.i>0)q.ir(q.i-1,1)}else if(q.i>=q.P.length){if(q.ini){q.ini=0}q.ir(0,1);SND.tap()}else{const n=q.i+1;n>=q.P.length?SND.win():SND.tap();q.ir(n,1)}});

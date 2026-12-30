@@ -243,6 +243,9 @@ México le reza a sus difuntos con flores, luz y pan. Pon cada cosa y aprende su
 >sim tres ofrenda
 +h Papel picado
 >prueba 📄 papel de China de colores, ✂️ tijeras|Dobla el papel a la mitad tres veces.|Corta triángulos, medias lunas y gotas en los dobleces.|Haz picos en la orilla de abajo.|Ábrelo con mucho cuidado.|Cuélgalo de un hilo.||¡El dibujo se repite solo!||Cada doblez hace un espejo. Con tres dobleces, un corte se vuelve **ocho**.
++ Construye un pueblo de fiesta
+El kiosco, el papel picado y el mercado son parte de nuestras **tradiciones**. Ármalos con cartón de caja.
+>taller pueblo
 :v 💃 danza = baile con historia y sentido; ⛪ santo patrono = santo que cuida a un pueblo; 🏺 artesanía = objeto hecho a mano con arte; 🎁 tradición = lo que se pasa de padres a hijos
 
 #3h14

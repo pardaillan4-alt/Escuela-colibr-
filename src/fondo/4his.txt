@@ -56,6 +56,9 @@ Sube la barra hasta que las casas se vuelvan cuadros. Luego contesta **solo** co
 >sim tres plano
 +h Croquis con pasos
 >prueba 📄 papel, ✏️ lápiz, 👟 tus pies, 🧑 un adulto|Escoge un destino cerca de tu casa.|Camina con un adulto y cuenta los **pasos** de cada cuadra.|Dibuja: 1 cm por cada 50 pasos.|Marca tres cosas fáciles de ver y el norte.|Dáselo a alguien que no conozca el lugar.||¿Llegó sin preguntarte?||Si se perdió, tu croquis tiene un **hueco**. Pregúntale dónde dudó y agrégalo ahí.
++ Haz el croquis de un pueblito
+Arma este pueblo y míralo desde arriba. Luego dibuja su **croquis**: iglesia, kiosco, mercado y casas.
+>taller pueblo
 :v 🗺️ croquis = dibujo sencillo para ubicarse; ⭐ Estrella Polar = la que marca el norte; 🛰️ GPS = sistema de satélites que dice dónde estás; 🌹 rosa de los vientos = dibujo con los puntos cardinales
 
 #4h3

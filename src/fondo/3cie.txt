@@ -357,6 +357,9 @@ El **ajolote** solo vive ahí, y quedan muy pocos. Conoce su laguna y luego visi
 >sim tres habitat laguna
 +h Embajador de una especie
 >prueba 📄 cartulina, 🖍️ colores, 📚 un libro o internet con tus papás|Escoge una especie en peligro que **no** sea famosa.|Averigua: dónde vive, qué come y qué la amenaza.|Haz un cartel con una petición concreta.|Pégalo donde lo vea mucha gente.||¡Ahora alguien más la conoce!||Nadie cuida lo que no conoce. Presentarla ya es ayudarla.
++ Construye una selva
+El **jaguar** y el **tapir** viven en las selvas de México y están en peligro. Ármalos y cuéntale a alguien por qué hay que cuidarlos.
+>taller selva
 :v 🌎 ecosistema = seres vivos y lugar, trabajando juntos; 🇲🇽 megadiverso = con muchísimas especies; ⚠️ en peligro de extinción = que puede desaparecer; 🏞️ área protegida = lugar donde se cuida la naturaleza
 #3c7
 =1

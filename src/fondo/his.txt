@@ -184,6 +184,9 @@ En un croquis usamos **símbolos**: dibujitos sencillos que quieren decir algo.
 +m Un paseo por el pueblo
 Toca cada lugar. ¿Cuáles hay en **tu** comunidad?
 >sim tres town es
++ Tu pueblito de cartón
+Iglesia, kiosco, mercado y casas: así es la **plaza** de muchos pueblos. Ármala y acomoda a los vecinos.
+>taller pueblo
 :v 🏘️ comunidad = personas que viven en un mismo lugar y se ayudan; 🗺️ croquis = dibujo sencillo de un lugar visto desde arriba; 🔣 símbolo = dibujito que quiere decir algo
 #h11
 =1

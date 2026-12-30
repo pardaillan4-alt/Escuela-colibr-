@@ -288,6 +288,9 @@ México tiene casi todos. Recórrelos y luego caza al **perdido**.
 >sim tres habitat bosque
 +h Dos esponjas en el desierto
 >prueba 🧽 dos esponjas iguales, 💧 agua, 🛍️ papel encerado o plástico, ⚖️ una báscula de cocina|Mójalas igual y exprímelas poquito.|Envuelve **una** en papel encerado. La otra, sin nada.|Déjalas al sol tres horas.|Pésalas o tócalas.||La envuelta sigue **mojada**. La otra se secó.||Acabas de comprobar para qué sirve la cáscara encerada del sahuaro.
++ La selva en tu mesa
+Una ceiba, una cascada y ocho animales. Acomoda a cada uno en su **piso**: el suelo, las ramas o la copa.
+>taller selva
 :v 🌎 ecosistema = seres vivos y lugar, que se ayudan; 🏜️ adaptación = truco del cuerpo para vivir en un lugar; 🇲🇽 megadiverso = con muchísimas especies; 🪸 pólipo = animalito que construye el coral
 
 #4c10

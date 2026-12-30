@@ -268,22 +268,22 @@ pieza('granja', 'bebedero', g_, 'Bebedero', .4, 'cartulina', 1, d_, p_)
 # L = largo del lomo, w = medio ancho, H = alto del lomo, yb = panza, hl = alto del hueco entre las patas, lw = ancho de cada pata, xc = dónde va la cara
 ANI = {'vaca': dict(L=66, w=20, H=48, yb=20, hl=17, lw=13, xc=50, yc=54), 'caballo': dict(L=66, w=17, H=56, yb=27, hl=23, lw=11.5, xc=50, yc=79),
        'cerdo': dict(L=58, w=20, H=41, yb=13, hl=10, lw=14, xc=41, yc=28), 'oveja': dict(L=56, w=21, H=46, yb=18, hl=15, lw=12, xc=44, yc=43)}
-def xpata(a): return a['L'] / 2 - 11
+def xpata(a): return a['L'] / 2 - a.get('px', 11)
 def lomo_y(a): return a['H'] - a['w'], a['yb'] + 3                       # donde empieza la curva y hasta dónde baja el lomo
-def animal(k, extra, cara):
+def animal(k, extra, cara, proy='granja'):
     a = ANI[k]; L2, w, H, yb = a['L'] / 2, a['w'], a['H'], a['yb']; ym = (yb + H) / 2
     fuera = extra.difference(box(-L2 - .8, H, L2 + .8, 200))             # nada tapa el lugar del lomo
     cu = suave(unary_union([box(-L2 - 3, yb, L2 + 3, H).buffer(-5).buffer(5), box(-L2, yb + 4, L2, H), fuera]).buffer(2).buffer(-2), 1.4)
     cu = unary_union([cu, box(-L2, H - 6, L2, H)])
     cu = cu.difference(unary_union([box(s * xpata(a) - R / 2, yb - 9, s * xpata(a) + R / 2, ym) for s in (-1, 1)]))
     cu = cu.difference(box(a['xc'] - R / 2, a['yc'], a['xc'] + R / 2, 200))
-    pieza('granja', k, cu, k.capitalize() + ': cuerpo', T, 'carton')
+    pieza(proy, k, cu, k.capitalize() + ': cuerpo', T, 'carton')
     yc = H - w; g = w - a['lw']
     pa = Polygon(camino((-w, 0), (w, 0), (w, yc), (0, H, -w, yc))).difference(Polygon(camino((-g, -1), (g, -1), (g, a['hl'] - g), (0, a['hl'], -g, a['hl'] - g))))
-    pieza('granja', k + '_patas', pa.difference(box(-R / 2, ym, R / 2, H + 1)), k.capitalize() + ': patas', T, 'carton', 2)
+    pieza(proy, k + '_patas', pa.difference(box(-R / 2, ym, R / 2, H + 1)), k.capitalize() + ': patas', T, 'carton', 2)
     y0, y1 = lomo_y(a); S = round(math.pi * (w + .4) + 2 * (y0 - y1), 1)
-    pieza('granja', k + '_lomo', rect(a['L'], S), k.capitalize() + ': lomo', .4, 'cartulina')
-    pieza('granja', k + '_cara', suave(cara.buffer(1).buffer(-1), 1).difference(box(-R / 2, 0, R / 2, a['yc'])), k.capitalize() + ': cara', T, 'carton')
+    pieza(proy, k + '_lomo', rect(a['L'], S), k.capitalize() + ': lomo', .4, 'cartulina')
+    pieza(proy, k + '_cara', suave(cara.buffer(1).buffer(-1), 1).difference(box(-R / 2, 0, R / 2, a['yc'])), k.capitalize() + ': cara', T, 'carton')
 def elip(rx, ry, x=0, y=0): return affinity.scale(circ(1, x, y), rx, ry, origin=(x, y))
 def gira(g, a, x, y): return affinity.rotate(g, a, origin=(x, y))
 animal('vaca', unary_union([cuerpo([(28, 36, 10), (42, 49, 11), (50, 54, 11), (60, 47, 8)]), cuerpo([(-33, 43, 4), (-41, 38, 3.4), (-43, 24, 3.6), (-43, 17, 4.6)])]),
@@ -302,6 +302,108 @@ ave('gallina', 'Gallina', unary_union([cuerpo([(-12, 19, 13), (4, 18, 14), (14, 
 ave('gallo', 'Gallo', unary_union([cuerpo([(-12, 20, 13), (4, 20, 14), (15, 36, 9), (19, 48, 8)]), cuerpo([(-16, 26, 10), (-27, 41, 8), (-35, 43, 6)]), cuerpo([(-18, 24, 8), (-33, 30, 5.5)]), poli((25, 51), (34, 47), (25, 44)), circ(4, 13, 57), circ(4.4, 19, 58.5), circ(3.6, 24.5, 56.5), circ(3.4, 25, 39)]), (-10, 7))
 apo = Polygon(camino((-13, 0), (13, 0), (15.5, 13), (0, 27, -15.5, 13))).difference(box(-R / 2, 12, R / 2, 30))
 pieza('granja', 'apoyo', apo, 'Apoyo', T, 'carton', 4)
+
+# ------------------------------------------------------------------ Pueblito
+def octa(r): return Polygon([pol(r, 22.5 + 45 * i) for i in range(8)])
+def cono_plano(proy, k, n, rb, alto, r0=0, lados=0, x=1):
+    """cono (o pirámide de «lados» caras) abierto en plano, con su pestaña; r0 = punta que se quita"""
+    l = math.hypot(rb, alto); a = 2 * math.degrees(math.asin(rb * math.sin(math.pi / lados) / l)) * lados if lados else 360 * rb / l
+    m = lados or 60; fuera = [pol(l, a * i / m) for i in range(m + 1)]; dentro = [pol(r0, a * (m - i) / m) for i in range(m + 1)] if r0 else [(0, 0)]
+    q = max(r0, 5) + 2; ta = 9 / l * 57.3
+    pes = [pol(q, a), pol(l - 1.5, a), pol(l - 4, a + ta), pol(q + 4, a + ta * 1.3)]
+    dob = [(*pol(q, a), *pol(l - 1.5, a))] + ([(0, 0, *pol(l, a * i / lados)) for i in range(1, lados)] if lados else [])
+    pieza(proy, k, unary_union([Polygon(fuera + dentro), Polygon(pes).buffer(.001)]), n, .4, 'cartulina', x, dob, [pes])
+nave_p = unary_union([box(-54, 0, 54, 62), circ(50, 0, 62)]).intersection(box(-54, 0, 54, 200))
+igl = unary_union([nave_p, par(unary_union([box(45, 0, 69, 126), Polygon(camino((44, 126), (70, 126), (70, 129), (57, 145, 44, 129)))])), box(-3, 108, 3, 134), box(-9, 119, 9, 125)])
+pieza('pueblo', 'iglesia', igl.difference(ranuras(46, 31)).difference(Polygon(camino((-15, -1), (15, -1), (15, 32), (0, 47, -15, 32)))), 'Iglesia: frente', T, 'carton')
+pieza('pueblo', 'fondo', nave_p.difference(ranuras(46, 31)), 'Iglesia: atrás', T, 'carton')
+pieza('pueblo', 'costado', rect(118, 62, 0, 31).difference(ranuras_arriba(48, 62, 30)), 'Iglesia: costado', T, 'carton', 2)
+pieza('pueblo', 'boveda', rect(100, round(math.pi * 50.6 + 16, 1)), 'Iglesia: techo', .5, 'cartulina')
+pieza('pueblo', 'base', octa(52), 'Kiosco: piso', T, 'carton', 2)
+arc = poli((-42, 0), (42, 0), (42, 66), (0, 87), (-42, 66)).difference(Polygon(camino((-33, -1), (33, -1), (33, 44), (0, 57, -33, 44))))
+pieza('pueblo', 'arco_a', arc.difference(box(-R / 2, 72, R / 2, 90)), 'Kiosco: arco 1', T, 'carton')
+pieza('pueblo', 'arco_b', arc.difference(box(-R / 2, 50, R / 2, 73)), 'Kiosco: arco 2', T, 'carton')
+cono_plano('pueblo', 'techo_k', 'Kiosco: techo', 56, 28, 0, 8)
+cA, cB, cH, cG = 46, 34, 40, 54
+net = unary_union([box(0, 0, 160, cH), poli((cA, cH - .01), (cA + cB, cH - .01), (cA + cB / 2, cG)), poli((126, cH - .01), (160, cH - .01), (143, cG))])
+pes = [(160, 1.5), (168, 4), (168, cH - 5), (160, cH - 2)]
+for k, n in (('casa1', 'Casa rosa'), ('casa2', 'Casa azul')):
+    pieza('pueblo', k, unary_union([net, Polygon(pes).buffer(.001)]), n, .4, 'cartulina', 1, [(x, 0, x, cH) for x in (46, 80, 126)] + [(160, 1.5, 160, cH - 2)], [pes])
+FC = round(22 * math.hypot(1, 14 / 17), 1)
+pieza('pueblo', 'techo_c', rect(56, 2 * FC), 'Techo de casa', .4, 'cartulina', 2, [(-28, 0, 28, 0)])
+pieza('pueblo', 'lado', rect(42, 26, 0, 13).difference(ranuras_arriba(13, 26, 12)), 'Puesto: lado', T, 'carton', 4)
+pu = rect(76, 52, 0, 26).difference(ranuras(30, 13)).difference(box(-27, 26, 27, 44))
+fo_ = rect(76, 60, 0, 30).difference(ranuras(30, 13))
+for k, n in (('f', 'Frutas'), ('a', 'Barro')):
+    pieza('pueblo', 'frente_' + k, pu, n + ': frente', T, 'carton'); pieza('pueblo', 'fondo_' + k, fo_, n + ': atrás', T, 'carton')
+on = [(41, 44), (-41, 44), (-41, 0)]
+for i in range(8): on += [(-41 + 10.25 * i + 5.125 - 5.125 * math.cos(a), -4 * (1 if a else 1) - 5 * math.sin(a)) for a in [j * math.pi / 8 for j in range(0, 9)]]
+pieza('pueblo', 'toldo', Polygon(on + [(41, 0)]).buffer(0), 'Toldo', .4, 'cartulina', 2, [(-41, 0, 41, 0)])
+pieza('pueblo', 'poste', suave(unary_union([box(-5, 0, 5, 92), poli((-22, 0), (22, 0), (5, 20), (-5, 20))]), 1).difference(box(-R / 2, -1, R / 2, 9)), 'Poste', T, 'carton', 2)
+pieza('pueblo', 'pie', suave(poli((-22, 0), (22, 0), (6, 19), (-6, 19)), 1).difference(box(-R / 2, 8, R / 2, 20)), 'Pie del poste', T, 'carton', 2)
+pp = [(65, 0), (-65, 0)]
+for i in range(5): pp += [(-65 + 26 * i, -14)] + [(-65 + 26 * i + 6.5 * j, -14 - (6 if j % 2 else 0)) for j in (1, 2, 3)] + [(-65 + 26 * (i + 1), -14)]
+pieza('pueblo', 'picado', Polygon(pp).buffer(0), 'Papel picado', .3, 'cartulina')
+def nop():
+    E = lambda rx, ry, x, y, a: affinity.rotate(affinity.scale(circ(1, x, y), rx, ry, origin=(x, y)), a, origin=(x, y))
+    return suave(unary_union([E(13, 21, 0, 21, 0), E(11, 17, 0, 53, 0), E(9.5, 14, -17, 44, 38), E(9.5, 14, 17, 46, -38), E(7, 10, -29, 57, 30), E(7, 10, 28, 60, -20), box(-19, 0, 19, 7)]).intersection(box(-60, 0, 60, 100)), 1.2)
+pieza('pueblo', 'nopal_a', nop().difference(box(-R / 2, -1, R / 2, 36)), 'Nopal 1', T, 'carton')
+pieza('pueblo', 'nopal_b', nop().difference(box(-R / 2, 35, R / 2, 90)), 'Nopal 2', T, 'carton')
+cono_plano('pueblo', 'falda', 'Señora: vestido', 17, 46, 6); cono_plano('pueblo', 'jorongo', 'Señor: jorongo', 17, 46, 6)
+def elip(rx, ry, x=0, y=0): return affinity.scale(circ(1, x, y), rx, ry, origin=(x, y))
+def gira(g, a, x, y): return affinity.rotate(g, a, origin=(x, y))
+cue = box(-2.6, -9, 2.6, 4)
+ella = suave(unary_union([elip(8.5, 9.5, 0, 11), elip(10.5, 9.5, 0, 14), par(box(6.5, -1, 11, 13)), circ(4.5, -5, 22), cue]), .6)
+el = suave(unary_union([elip(8.5, 9.5, 0, 11), elip(20, 4.2, 0, 17), Polygon(camino((-9, 16), (9, 16), (7, 26), (0, 30, -7, 26))), cue]), .6)
+for k, g_, n in (('ella', ella, 'Señora'), ('el', el, 'Señor')):
+    pieza('pueblo', 'cara_' + k, g_, n + ': cara', .3, 'cartulina'); pieza('pueblo', 'nuca_' + k, espejo(g_), n + ': por atrás', .3, 'cartulina')
+ANI.update(burro=dict(L=60, w=17, H=50, yb=24, hl=20, lw=11.5, xc=47, yc=70, px=8), perro=dict(L=46, w=14, H=36, yb=17, hl=13, lw=9.5, xc=37, yc=45, px=8))
+animal('burro', unary_union([cuerpo([(22, 38, 12), (35, 56, 10.5), (45, 71, 10.5), (57, 59, 7.5)]), cuerpo([(-29, 44, 4), (-38, 38, 3.5), (-40, 24, 4.2)])]),
+       unary_union([elip(10, 17, 0, 68), elip(10, 8.5, 0, 57), par(gira(elip(4.6, 15, 9.5, 91), -14, 9.5, 91))]), 'pueblo')
+animal('perro', unary_union([cuerpo([(17, 27, 8.5), (28, 39, 8), (37, 46, 9), (48, 41, 6)]), cuerpo([(-21, 31, 4), (-30, 37, 3.3), (-33, 46, 3.3)])]),
+       unary_union([elip(9.5, 10, 0, 46), elip(7, 6.5, 0, 38), par(poli((2, 52), (10.5, 48), (12.5, 67)))]), 'pueblo')
+
+# ------------------------------------------------------------------ Selva
+rama = lambda s: cuerpo([(0, 84, 9), (s * 24, 104, 8), (s * 44, 114, 8), (s * 60, 115, 7)])
+ceiba = unary_union([Polygon(camino((-46, 0), (46, 0), (46, 4), (18, 14, 12, 46), (11, 162), (-11, 162), (-12, 46), (-18, 14, -46, 4))), rama(1), rama(-1), par(box(34, 108, 62, 122))])
+ceiba = unary_union([suave(ceiba.buffer(2).buffer(-2), 1.5), box(-10, 140, 10, 162), box(-9, 161, 9, 172)])
+pieza('selva', 'ceiba_a', ceiba.difference(box(-R / 2, 74, R / 2, 180)), 'Ceiba 1', T, 'carton')
+pieza('selva', 'ceiba_b', ceiba.difference(box(-R / 2, -1, R / 2, 75)), 'Ceiba 2', T, 'carton')
+nb = unary_union([circ(40)] + [circ(21, *pol(40, 24 + 45 * i)) for i in range(8)])
+pieza('selva', 'copa', suave(nb, 2).difference(unary_union([rect(18.8, R), rect(R, 18.8)])), 'Copa de la ceiba', T, 'carton')
+rf = suave(poli((-65, 0), (65, 0), (63, 40), (53, 66), (46, 92), (6, 96), (-6, 76), (-30, 72), (-50, 54), (-63, 28)), 3)
+pieza('selva', 'roca_frente', unary_union([rf, box(-60, 0, 60, 8)]).difference(ranuras(54, 20)).difference(Polygon(camino((-41, -1), (-1, -1), (-1, 28), (-21, 50, -41, 28)))), 'Cascada: frente', T, 'carton')
+rb = suave(poli((-65, 0), (65, 0), (61, 50), (50, 88), (32, 116), (6, 106), (-18, 112), (-42, 84), (-60, 48)), 3)
+pieza('selva', 'roca_fondo', unary_union([rb, box(-60, 0, 60, 8)]).difference(ranuras(54, 20)), 'Cascada: atrás', T, 'carton')
+pieza('selva', 'roca_lado', suave(poli((-37, 0), (37, 0), (37, 40), (20, 47), (-6, 42), (-37, 48)), 2).union(box(-35, 0, 35, 6)).difference(par(box(26 - R / 2, 19, 26 + R / 2, 80))), 'Cascada: lado', T, 'carton', 2)
+pieza('selva', 'agua', box(-15, -112, 15, 12), 'Agua', .3, 'cartulina', 1, [(-15, 0, 15, 0)])
+pieza('selva', 'poza', suave(unary_union([elip(46, 26), circ(16, -34, -8), circ(17, 32, 10)]), 3), 'Poza', .3, 'cartulina')
+hoja_ = lambda a, l, w: affinity.rotate(affinity.scale(circ(1), w, l / 2).buffer(0), 0).__class__(affinity.rotate(affinity.translate(affinity.scale(circ(1), w, l / 2, origin=(0, 0)), 0, l / 2), a, origin=(0, 0)).exterior)
+plan = suave(unary_union([affinity.translate(hoja_(a, l, w), 0, 2) for a, l, w in ((0, 50, 9), (32, 47, 8.5), (-32, 47, 8.5), (62, 40, 7.5), (-62, 40, 7.5))] + [box(-20, 0, 20, 8)]).intersection(box(-60, 0, 60, 90)), 1.2)
+pieza('selva', 'planta_a', plan.difference(box(-R / 2, -1, R / 2, 25)), 'Planta 1', T, 'carton', 2)
+pieza('selva', 'planta_b', plan.difference(box(-R / 2, 24, R / 2, 90)), 'Planta 2', T, 'carton', 2)
+ANI.update(jaguar=dict(L=70, w=18, H=44, yb=19, hl=15, lw=12.5, xc=51, yc=50), tapir=dict(L=66, w=20, H=46, yb=17, hl=13, lw=13.5, xc=48, yc=40), cocodrilo=dict(L=78, w=19, H=26, yb=8, hl=6, lw=13, xc=55, yc=18))
+animal('jaguar', unary_union([cuerpo([(28, 32, 11), (42, 44, 11), (51, 50, 11.5), (62, 44, 8)]), cuerpo([(-34, 38, 5), (-46, 30, 4.2), (-56, 31, 4.2), (-62, 41, 4.8)])]),
+       unary_union([elip(15.5, 14.5, 0, 50), elip(9.5, 7, 0, 41), par(circ(5.5, 12, 62))]), 'selva')
+animal('tapir', unary_union([cuerpo([(28, 31, 13), (42, 39, 12), (52, 36, 9.5), (62, 28, 6), (66, 21, 4.6)]), cuerpo([(-32, 38, 5), (-37, 33, 4.5)])]),
+       unary_union([elip(12.5, 14, 0, 40), par(gira(elip(5, 7, 12, 54), -18, 12, 54))]), 'selva')
+animal('cocodrilo', unary_union([cuerpo([(36, 17, 9), (55, 17, 9), (74, 13, 6.5), (84, 12.5, 6)]), cuerpo([(-38, 17, 9), (-58, 13, 7), (-78, 10, 4.5)])]),
+       unary_union([elip(14, 9.5, 0, 19), par(circ(5.5, 8.5, 28))]), 'selva')
+mo = suave(unary_union([elip(15, 23, 0, 22), box(-15, 0, 15, 8), cuerpo([(-10, 8, 6), (-26, 8, 4.6), (-38, 18, 4.4), (-39, 34, 4.4), (-30, 43, 4.4), (-22, 37, 4.2)])]).intersection(box(-60, 0, 60, 90)), 1.2)
+pieza('selva', 'mono', mo.difference(box(-R / 2, 22, R / 2, 80)), 'Mono: cuerpo', T, 'carton')
+mf = suave(unary_union([elip(13.5, 21, 0, 25), circ(14, 0, 56), box(-8, 36, 8, 50), par(circ(6, 16, 57)), par(cuerpo([(9, 38, 6), (21, 30, 5.5), (22, 18, 5.5)])), par(cuerpo([(8, 12, 8), (20, 6, 6.5)])), box(-24, 0, 24, 6)]).intersection(box(-60, 0, 60, 90)), 1.2)
+pieza('selva', 'mono_frente', mf.difference(box(-R / 2, -1, R / 2, 23)), 'Mono: frente', T, 'carton')
+def pajaro(k, n, g):
+    g = suave(unary_union([cuerpo([(-9, 21, 13.5), (4, 28, 12.5), (11, 42, 9.5)]), g]).buffer(1.5).buffer(-1.5), 1.1)
+    pieza('selva', k, g.difference(box(2 - R / 2, -60, 2 + R / 2, 19)).difference(box(-10 - R / 2, 24, -10 + R / 2, 80)), n, T, 'carton')
+    pieza('selva', k + '_alas', Polygon(camino((-22, 16), (-9, 11), (9, 11), (22, 16), (17, 34, 0, 37), (-17, 34, -22, 16))).difference(box(-R / 2, 0, R / 2, 25)), n + ': alas', T, 'carton')
+pajaro('tucan', 'Tucán', unary_union([cuerpo([(-14, 15, 7), (-34, 2, 5.5)]), cuerpo([(16, 43, 7.5), (36, 43, 6.5), (50, 36, 4)])]))
+pajaro('guacamaya', 'Guacamaya', unary_union([cuerpo([(-13, 13, 7), (-26, -10, 5.8), (-34, -30, 4.6)]), circ(6.5, 20, 41), cuerpo([(21, 40, 5), (23, 33, 3.6)])]))
+def espiral(u): t = 6 * math.pi * u; return t, 40 - 11 * t / (2 * math.pi)
+ex = [pol(espiral(i / 180)[1], math.degrees(espiral(i / 180)[0])) for i in range(181)]; inn = [pol(espiral(i / 180)[1] - 9.4 * (1 - .55 * max(0, i / 180 - .75) / .25), math.degrees(espiral(i / 180)[0])) for i in range(180, -1, -1)]
+pieza('selva', 'serpiente', unary_union([Polygon(ex + inn).buffer(0), elip(7, 9, 36, -6)]), 'Serpiente', .3, 'cartulina')
+ma = par(unary_union([elip(9, 8, 9, 6), elip(7, 6.5, 7.5, -5), box(-.5, -8, 3, 9)]).buffer(.05))
+pieza('selva', 'mariposa', suave(ma, .8), 'Mariposa', .3, 'cartulina', 3, [(0, -8, 0, 9)])
 
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
