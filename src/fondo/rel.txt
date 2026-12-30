@@ -194,6 +194,9 @@ Dios no los abandonó. Ese mismo día prometió que nacería alguien que vencer�
 +m ¿Cómo se llama este?
 Dios le encargó a Adán ponerles **nombre** a los animales. ¡Imagínate! Toca cada uno. Si tú fueras Adán, ¿qué nombre le pondrías?
 >sim tres habitat selva
++ Arma el Paraíso
+El árbol, Adán y Eva, y los animales en **paz**.
+>taller paraiso
 :v 🐍 demonio = ángel que se rebeló contra Dios y quiere engañarnos; 💔 pecado = desobedecer a Dios a propósito; ✝️ Salvador = el que nos rescata: Jesús
 #r16
 =1
@@ -310,6 +313,9 @@ David también se equivocó, y muy feo. Pero supo **pedir perdón** con todo el 
 +m Una honda y una piedra
 El gigante traía lanza, espada y casco. David traía a **Dios**.
 >sim tres david
++ El gigante en cartón
+Arma la escena y cuenta cómo David confió en **Dios**.
+>taller goliat
 :v 🪨 honda = tira de cuero para lanzar piedras; 🎶 salmo = oración que se canta; 👑 ungir = poner aceite a alguien para una misión de Dios
 #r21
 ~1 Jonás huye de Dios
@@ -452,6 +458,9 @@ El Evangelio dice que Jesús crecía «en estatura, en sabiduría y en gracia».
 +m Pasa, estás en su casa
 Aquí creció Jesús. Asómate a cada **rincón**.
 >sim tres nazaret
++ El taller de san José
+Arma en cartón la casa donde Jesús aprendió a **trabajar**.
+>taller jose
 :v 🏛️ Templo de Jerusalén = la casa de oración más importante del pueblo de Jesús; 🪚 carpintero = quien trabaja la madera; 🏡 vida oculta = los años tranquilos de Jesús en Nazaret
 #r7
 =1
@@ -499,6 +508,9 @@ Desde hace dos mil años, la Iglesia es como esa barca. Ha pasado muchas torment
 +m Despierta a Jesús
 ¡Qué olas! Toca el botón cuando ya no **aguantes**.
 >sim tres tormenta
++ Otra vez en la barca
+Otra noche, Jesús llegó caminando sobre el **agua**. Arma esa escena.
+>taller mar
 :v ⛵ barca = barco pequeño de los pescadores; 🌊 lago de Galilea = lago grande donde Jesús pasó mucho tiempo; 😌 confianza = estar tranquilo porque alguien me cuida
 #r26
 =1

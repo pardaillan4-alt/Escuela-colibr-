@@ -233,6 +233,9 @@ Jesús también trabajó con sus manos. Aprendió el oficio de carpintero con sa
 +m ¿Y si un día no van?
 Quita la luz, el agua o el camión de la basura. Así se entiende cuánto hace **cada** trabajador.
 >sim tres servicios
++ El santo de los campesinos
+San Isidro trabajaba la **tierra**. Arma su yunta de bueyes en cartón.
+>taller isidro
 :v 🔨 oficio = trabajo que se aprende practicando; 🥖 bienes = cosas que se fabrican o se siembran; 🤝 servicio = trabajo que ayuda a los demás
 #h16
 =1

@@ -787,6 +787,9 @@ En México se hablan 68 lenguas indígenas. Busca **Oaxaca**, Yucatán y Puebla.
 >sim tres mexico
 +h El mapa de los decires
 >prueba 🗺️ un mapa de México, 📄 papelitos, 📞 familiares que vivan en otros lugares|Escoge cinco cosas: el pan, un niño, el popote, el columpio, la tienda.|Pregunta a parientes o vecinos de otros estados cómo les dicen.|Pega cada palabra en su lugar.|¿Cuál tuvo **más** nombres?||¿Alguno te dio risa?||Al de allá le dan risa las **tuyas**. Así de rica es nuestra lengua: alcanza para todos y sobra.
++ La torre de las lenguas
+La Biblia cuenta que en **Babel** la gente dejó de entenderse. Arma la torre en cartón.
+>taller babel
 :v 🗣️ variante = manera distinta de hablar la misma lengua; 🌽 nahuatlismo = palabra del náhuatl que usamos en español; 📉 lengua en riesgo = la que tiene muy pocos hablantes; 🧳 extranjerismo = palabra que viene de otro idioma
 
 #4e27

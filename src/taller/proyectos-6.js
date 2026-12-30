@@ -24,6 +24,7 @@ Object.assign(GRJ,{dragon:{L:80,w:24,H:50,yb:18,xc:64,px:10},lobo:{L:56,w:15,H:4
  manos=(A,c,L)=>A.f(c,L.map(([x,y,r=4.200])=>tCir(x,y,r)).join("")),
  N1=nino("#e5606a","#4a6a9a","#6b4226",P1),N2=nino("#f0c84f","#6b5a48","#2f221c",P2),N3=nino("#5fb0a0","#4a5568","#c98a3a",P1),
  manz=(A,x,y)=>{A.f("#d8343f",tCir(x,y,3.800));A.f("#ffffff",tCir(x-1.200,y+1.300,.9))},flo=(A,x,y)=>tFlor(A,x,y,2.600,"#ffffff");
+tArte.h={P1,P2,ORO,ojos,cara,fleco,halo,plumas,estrella,pasto,piedra,arbol,perro,manos,manz,flo};/* también los usan proyectos-7.js y -8.js */
 Object.assign(TPA,{
 miguel:{
  miguel(A){A.f("#c9303a",A.o);A.f("#eef6fd",tCir(-18,8,9)+tCir(-6,6,10)+tCir(8,7,10)+tCir(20,8,9));A.f("#eef6fd",tRec(60,9,0,2));halo(A,84);
@@ -115,6 +116,7 @@ const tarima=(T,q,p,k,pon,x,z,w,alto,E)=>{const t=n=>tramo(T,q,p,k+"_"+n);for(co
 const cruz=(T,q,p,a,b,pon,x,z,r,e)=>{pon(tramo(T,q,p,b),x,0,z,e,[0,2,0],(r+90)*G);pon(tramo(T,q,p,a),x,0,z,e,[0,70,0],r*G)};
 const baja=(q,o,k)=>{if(q[o]>0){q[o]=window.T3Q?0:Math.max(0,q[o]-k);return true}return false},sig=(q,o,m,k)=>{if(Math.abs(q[o]-q[m])>.004){q[o]=window.T3Q?q[m]:q[o]+(q[m]-q[o])*Math.min(1,k);return true}q[o]=q[m];return false};
 const lee=(q,U,L)=>{q.k=(q.k+1)%L.length;U.t(L[q.k],1)},ALT=(q,L,f)=>L.forEach(g=>g.position.y=(g._b[1]+f)*q.E);
+Object.assign(T3.armar.K,{dos,santo,tarima,cruz,baja,sig,lee,ALT});
 A.miguel={n:"Arma a San Miguel",su:["#d9cbb5","#a8967a"],E:.0295,R:6.200,cam:[17.500,-6,16,[0,1.900,.1]],
  haz(T,q,on){const pon=ponedor(T,on),t=k=>tramo(T,q,"miguel",k),X=34,Z=-52;tarima(T,q,"miguel","pena",pon,X,Z,92,40,[0,1,2]);
   q.sm=santo(T,q,"miguel","miguel",pon,X,44,Z+6,0,[3,4]);q.al=pon(t("miguel_alas"),X,44,Z-8,5,[0,70,0]);q.sm.push(q.al);

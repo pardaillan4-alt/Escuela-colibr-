@@ -19,7 +19,11 @@ AV = {'balanza': [.3, .3, .3, .3, .3, .3, .62, .3, 1], 'arca': [.3, .22, .22, .2
       'pueblo': [.3, .25, .25, .25, .3, .3, .25, .3, .25, .3, .3, 1, .3, .3, .3],
       'selva': [.3, .25, .25, .3, .25, .3, .3, 1, .3, .3, .3, .25, .3, .3],
       'miguel': [.3, .25, .25, .3, .25, .25, .3, .25, .3, .25, .3, .3], 'francisco': [1, .3, .25, .3, .25, .3, .25, .3, .25, .3],
-      'tepeyac': [.3, .25, .25, .3, .25, .25, .3, .25, .3, .25, .25], 'bosco': [.3, .25, .3, .25, .3, .25, .3, .25, .3, .25, .3]}
+      'tepeyac': [.3, .25, .25, .3, .25, .25, .3, .25, .3, .25, .25], 'bosco': [.3, .25, .3, .25, .3, .25, .3, .25, .3, .25, .3],
+      'jose': [.3, .25, .3, .25, .3, .3, .25, .3, .25, .3], 'isidro': [.3, .3, .25, .3, .25, .25, .3, .25, .3, .25, .25, .35],
+      'martin': [.3, .25, .3, .25, .3, .25, .3, .25, .3, .35], 'jorge': [.3, .22, .3, .25, .3, .25, .25, .3, .25, .3, .25],
+      'paraiso': [.25, .3, .4, .3, .25, .3, .25, .3, .25, .3], 'babel': [.35, .3, .35, .3, .3, .3, .3, .4, .3, .25, .3, .25, .3, .25],
+      'goliat': [.3, .25, .3, .3, .22, .3, .25, .3, .25, .3, .25, .3], 'mar': [.3, .25, .25, .3, .3, .3, .3, .25, .3, .25], 'cena': [.3, .22, .3, .25, .3, .25, .3, .25, .3, .3]}
 
 async def main(cuales):
     async with async_playwright() as pw:
@@ -41,7 +45,7 @@ async def main(cuales):
                 await d.evaluate("document.fonts.ready"); await d.wait_for_timeout(500)
                 sale = os.path.join(R, 'cuadernos', nombre + cola + '.pdf')
                 await d.pdf(path=sale, prefer_css_page_size=True, print_background=True, tagged=True)
-                await d.close(); print(os.path.relpath(sale, R), round(os.path.getsize(sale) / 1024), 'KB')
+                await d.close(); print(await g.evaluate("JSON.stringify(window.TCUENTA||'')") if modo == 'linea' else '', os.path.relpath(sale, R), round(os.path.getsize(sale) / 1024), 'KB')
         await b.close()
 
 asyncio.run(main([a for a in sys.argv[1:] if a in AV] or list(AV)))

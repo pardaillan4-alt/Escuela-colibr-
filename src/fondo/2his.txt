@@ -170,6 +170,9 @@ La miel, el atún, el chocolate… Todo lo trajo el **trabajo** de alguien. Sigu
 >sim tres origen
 +h Sigue la pista
 >prueba 🥫 cinco productos de tu cocina, ✏️ una hoja|Busca en la etiqueta dónde lo hicieron.|Escribe: producto y lugar.|Encuentra cada lugar en un mapa.|¿Cuál viajó más lejos?||¡Tu cocina está llena de viajeros!||Casi todo lo que comemos lo hizo alguien que no conocemos.
++ Del campo a tu mesa
+Arma en cartón la yunta de san Isidro, patrono de los **campesinos**.
+>taller isidro
 :v 🏺 bien = cosa que alguien hace; 🤝 servicio = trabajo que ayuda a otros; 🌾 cosechar = recoger lo que se sembró; ⚙️ molino = lugar donde el maíz se vuelve masa
 #2h13
 =1

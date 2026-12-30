@@ -306,6 +306,9 @@ Los que gritaban eran **pescadores**. Toca el botón y mira la cara del lago.
 >sim tres tormenta
 +h Cazador de milagros
 >prueba 📓 una libreta, ✏️ lápiz, 📅 una semana|Cada noche escribe algo que te asombró.|Puede ser un amanecer, un perdón, un bebé.|Al final de la semana léelos todos.||¿Cuántos juntaste?||Un milagro grande pasa pocas veces. Pero Dios **sostiene** el mundo a cada segundo. Que tu corazón lata también es regalo suyo.
++ Un milagro en cartón
+Jesús camina sobre el mar y salva a san **Pedro**. Ármalo.
+>taller mar
 :v ✨ signo = señal que apunta a algo más grande; 🏺 tinaja = olla muy grande de barro; 🛏️ paralítico = que no puede mover las piernas; 🤒 leproso = enfermo de la piel al que nadie quería acercarse
 
 #3r6
@@ -570,6 +573,9 @@ Cada pico de la piñata es un pecado capital. ¿Con qué se le **gana**?
 >sim tres pinata
 +h El dado de las virtudes
 >prueba 🎲 un dado, 📄 una hoja, ✏️ lápiz|Escribe seis retos: 1, dar las gracias tres veces. 2, prestar algo. 3, no quejarme. 4, ayudar sin que me pidan. 5, comer lo que no me gusta. 6, pedir perdón.|Tira el dado cada mañana.|Cumple el reto **ese** día.|En la noche pon una estrella si lo lograste.||¿Cuál número te da miedo que salga? ¡Ese es el que más te sirve!||Las virtudes son como los músculos: solo crecen cuando **pesa**.
++ Valiente como san Jorge
+La **fortaleza** es la virtud de los valientes. Arma a san Jorge en cartón.
+>taller jorge
 :v 🔁 hábito = lo que haces casi sin pensar; 💪 virtud = hábito de hacer el bien; 🌱 capital = que es cabeza o raíz de otros; 🙇 humildad = saber quién soy, ni más ni menos
 
 #3r19

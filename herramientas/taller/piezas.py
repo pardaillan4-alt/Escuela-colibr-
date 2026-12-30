@@ -491,6 +491,158 @@ OT = round(44 * math.hypot(1, .6), 1)
 pieza('bosco', 'casa_techo', rect(166, 2 * OT), 'Oratorio: techo', .5, 'cartulina', 1, [(-83, 0, 83, 0)])
 arbolito('bosco')
 
+# ------------------------------------------------------------------ Más santos y escenas de la Biblia
+# cu(...): cuerpo de una persona con túnica (la cara va en y=75). d, i = brazos (a la izquierda y a la derecha de quien mira)
+BR = dict(alto=[(13, 53, 6), (26, 62, 5.4), (29, 76, 5)], abre=[(13, 53, 6), (26, 42, 5.4), (35, 36, 4.8)], baja=[(13, 53, 6), (21, 40, 5.4), (21, 28, 5)], tiende=[(13, 53, 6), (28, 51, 5.4), (40, 55, 4.8)], cadera=[(13, 54, 6), (24, 44, 5.4), (20, 34, 5)])
+def cu(d=None, i=None, halo=1, w=20, velo=0):
+    g = [poli((-w, 0), (w, 0), (15, 58), (-15, 58)), circ(9, -7, 53), circ(9, 7, 53), box(-5, 54, 5, 68), HALO(75) if halo else circ(11, 0, 75)]
+    if d: g.append(cuerpo([(-x, y, r) for x, y, r in BR[d]]))
+    if i: g.append(cuerpo(BR[i]))
+    if velo: g.append(poli((-13, 74), (13, 74), (16, 52), (-16, 52)))
+    return unary_union(g)
+def esc(g, e, x=0, y=0): return affinity.translate(affinity.scale(g, e, e, origin=(0, 0)), x, y)
+def mesa(proy, k, n, l, f, h):
+    """mesa o caja: dos tablas largas (l), dos cortas (f) y su tapa"""
+    fr = box(-l / 2 - 8, 0, l / 2 + 8, h).difference(ranuras(l / 2, h / 2))
+    pieza(proy, k + '_larga', fr, n + ': lado largo', T, 'carton', 2)
+    pieza(proy, k + '_corta', box(-f / 2 - 7, 0, f / 2 + 7, h).difference(ranuras_arriba(f / 2, h, h / 2 - .3)), n + ': lado corto', T, 'carton', 2)
+    pieza(proy, k + '_tapa', suave(rect(l + 26, f + 22), 4), n + ': tapa', T, 'carton')
+def pared(proy, k, n, g, xs, x=1):
+    """tabla que se para con pies cruzados en xs"""
+    pieza(proy, k, unary_union([g, box(xs[0] - 9, 0, xs[0] + 9, 14), box(xs[-1] - 9, 0, xs[-1] + 9, 14)]).difference(unary_union([box(q - R / 2, -1, q + R / 2, 9.2) for q in xs])), n, T, 'carton', x)
+def pies(proy, x, a=22):
+    pieza(proy, 'pie', suave(poli((-a, 0), (a, 0), (a * .5, 18), (-a * .5, 18)), 1).difference(box(-R / 2, 8.9, R / 2, 20)), 'Pie', T, 'carton', x)
+mata = suave(unary_union([circ(12, -13, 14), circ(13, 0, 23), circ(12, 13, 14), box(-18, 0, 18, 12)]).intersection(box(-60, 0, 60, 60)), 1.2)
+def matas(proy, x):
+    pieza(proy, 'mata_a', mata.difference(box(-R / 2, -1, R / 2, 18.3)), 'Mata A', T, 'carton', x); pieza(proy, 'mata_b', mata.difference(box(-R / 2, 17.7, R / 2, 60)), 'Mata B', T, 'carton', x)
+def bestia(k, como, forma, cara, proy, n, e=1):
+    """animal de cuatro patas nuevo a partir de sus medidas, con escala"""
+    m = lambda v: round(v * e, 1); d = {q: m(v) for q, v in como.items() if q != 'px'}; d['px'] = como.get('px', 11) if e == 1 else m(como.get('px', 11)); ANI[k] = d; ANN[k] = n
+    animal(k, esc(forma, e), esc(cara, e), proy)
+
+# San José
+santo('jose', 'jose', 'San José', unary_union([cu('alto', 'abre'), cuerpo([(-30, 40, 2.9), (-30, 104, 2.9)]), circ(7, -30, 104), circ(5, -24, 97), circ(5, -36, 97)]), 26, 46)
+santo('jose', 'maria', 'La Virgen María', cu(None, 'abre', 1, 21, 1), 26, 46)
+santo('jose', 'nino', 'El Niño Jesús', esc(cu('alto', 'abre'), .62), 17, 28)
+mesa('jose', 'banco', 'Banco', 76, 30, 28)
+pieza('jose', 'taller_fondo', unary_union([box(-88, 0, 88, 84), poli((-88, 83.9), (88, 83.9), (0, 108))]).difference(ranuras(78, 30)), 'Taller: pared', T, 'carton')
+pieza('jose', 'taller_lado', poli((-34, 0), (34, 0), (34, 60), (-34, 84)).difference(box(-22 - R / 2, 29.7, -22 + R / 2, 90)), 'Taller: lado', T, 'carton', 2)
+
+# San Isidro
+santo('isidro', 'isidro', 'San Isidro', unary_union([cu('alto', None), cuerpo([(-29, 3, 2.9), (-29, 100, 2.9)]), poli((-44, 94), (-22, 97), (-22, 104), (-44, 101))]), 26, 46)
+santo('isidro', 'angel', 'El ángel', cu('tiende', 'abre'), 28, 46, 14)
+tallo('isidro', 'angel_alas', 'El ángel: alas', par(ala_m))
+bestia('buey', dict(L=66, w=20, H=48, yb=20, hl=17, lw=13, xc=50, yc=54), unary_union([cuerpo([(28, 36, 10), (42, 49, 11), (50, 54, 11), (60, 47, 8)]), cuerpo([(-33, 43, 4), (-41, 38, 3.4), (-43, 24, 3.6), (-43, 17, 4.6)])]),
+       unary_union([elip(13, 16, 0, 55), elip(13, 9, 0, 44), par(gira(elip(8.5, 4.6, 17, 58), -12, 17, 58)), par(cuerpo([(8, 67, 4), (19, 71, 3.4), (23, 80, 2.7)]))]), 'isidro', 'Buey')
+for k in ('buey', 'buey_lomo', 'buey_cara'): PZ['isidro'][k]['x'] = 2
+PZ['isidro']['buey_patas']['x'] = 4
+pieza('isidro', 'yugo', suave(rect(98, 16, 0, 8), 3).difference(par(box(28 - R / 2, -1, 28 + R / 2, 8))), 'Yugo', T, 'carton')
+ara = suave(unary_union([cuerpo([(-44, 48, 3.4), (-30, 30, 3.6), (-16, 12, 4)]), cuerpo([(-20, 14, 4.4), (22, 26, 3.4), (46, 34, 3.4)]), poli((-34, 0), (-2, 0), (-6, 14), (-24, 16))]), 1)
+pieza('isidro', 'arado', ara.difference(box(-17 - R / 2, -1, -17 + R / 2, 7)), 'Arado', T, 'carton'); pieza('isidro', 'arado_pie', suave(poli((-15, 0), (15, 0), (9, 14), (-9, 14)), 1).difference(box(-R / 2, 6.7, R / 2, 20)), 'Pie del arado', T, 'carton')
+matas('isidro', 3)
+
+# San Martín de Porres
+santo('martin', 'martin', 'San Martín', unary_union([cu('abre', 'baja'), cuerpo([(25, 14, 2.9), (25, 88, 2.9)]), poli((17, 0), (33, 0), (29, 18), (21, 18))]), 26, 46)
+bestia('perrito', dict(L=56, w=15, H=43, yb=21, hl=16.5, lw=10, xc=44, yc=51, px=9), unary_union([cuerpo([(20, 33, 10), (33, 45, 9), (44, 52, 9.5), (57, 46, 5.8)]), cuerpo([(-27, 37, 5), (-36, 46, 4.4), (-36, 57, 4)])]),
+       unary_union([elip(10.5, 10.5, 0, 52), elip(7, 7, 0, 44), par(gira(elip(4.6, 10, 12, 50), 12, 12, 50))]), 'martin', 'Perro', .85)
+bestia('gato', dict(L=50, w=14, H=38, yb=18, hl=14, lw=9.5, xc=40, yc=44, px=9), unary_union([cuerpo([(18, 28, 9), (30, 38, 8.5), (40, 44, 9.5), (47, 41, 6)]), cuerpo([(-23, 32, 4.2), (-33, 38, 3.8), (-33, 52, 3.8), (-26, 60, 3.8)])]),
+       unary_union([elip(12, 10.5, 0, 43), par(poli((2.5, 50), (11, 47), (10.5, 62)))]), 'martin', 'Gato', .85)
+rat = suave(unary_union([elip(14, 9.5, 0, 9), cuerpo([(8, 9, 8), (20, 8, 3.6)]), circ(5, 9, 18), cuerpo([(-12, 6, 3.4), (-24, 5, 2.6), (-33, 10, 2.6)])]).intersection(box(-60, 1, 60, 60)), .8)
+pieza('martin', 'raton', rat.difference(box(-R / 2 - 1, 0, R / 2 - 1, 7)), 'Ratón', T, 'carton'); pieza('martin', 'raton_pie', suave(poli((-11, 1), (11, 1), (9, 15), (-9, 15)), 1).difference(box(-R / 2, 6.7, R / 2, 20)), 'Pie del ratón', T, 'carton')
+pieza('martin', 'plato', elip(24, 17), 'Plato', T, 'carton')
+arc_ = unary_union([box(-78, 0, 78, 92), box(-20, 90, 20, 106), poli((-20, 105.9), (20, 105.9), (0, 118))]).difference(Polygon(camino((-22, -1), (22, -1), (22, 38), (0, 62, -22, 38))))
+pared('martin', 'convento', 'Convento', arc_, (-52, 52)); pies('martin', 2)
+
+# San Jorge: el jinete es una silueta de frente que se monta en el lomo, como una silla
+bestia('corcel', dict(L=66, w=17, H=56, yb=27, hl=23, lw=11.5, xc=50, yc=79), unary_union([cuerpo([(24, 42, 14), (38, 64, 11.5), (47, 80, 11), (60, 66, 7.5)]), cuerpo([(-32, 50, 5), (-42, 46, 5), (-47, 32, 5.5), (-46, 18, 4.5)])]),
+       unary_union([elip(10.5, 18, 0, 77), elip(9.5, 8, 0, 64), par(poli((3, 90), (11.5, 86), (10, 102))), circ(6, 0, 94)]), 'jorge', 'Caballo')
+jin = unary_union([elip(27, 24, 0, 40), par(cuerpo([(20, 38, 7), (24, 24, 5.6), (24, 14, 6)])), poli((-14, 50), (14, 50), (16, 92), (-16, 92)), circ(9, -7, 90), circ(9, 7, 90), box(-5, 90, 5, 104), HALO(112),
+      cuerpo([(-13, 90, 6), (-27, 84, 5.6), (-32, 98, 5.2)]), cuerpo([(-32, 58, 3), (-32, 144, 3)]), cuerpo([(-34, 142, 3.4), (-30, 142, 3.4)]), cuerpo([(13, 90, 6), (24, 76, 6)]), circ(13.5, 25, 74)])
+jin = suave(jin, 1.2).difference(unary_union([circ(17.9, 0, 39), box(-17.9, -5, 17.9, 39)]))
+pieza('jorge', 'jorge', jin, 'San Jorge: frente', T, 'carton'); pieza('jorge', 'jorge_atras', espejo(jin), 'San Jorge: por atrás', .3, 'cartulina')
+bestia('dragoncito', dict(L=80, w=24, H=50, yb=18, hl=14, lw=15, xc=64, yc=74, px=10), unary_union([cuerpo([(33, 37, 13), (48, 51, 11.5), (56, 67, 10.5), (64, 75, 11), (80, 70, 7.5)]), cuerpo([(-38, 38, 10), (-58, 26, 8), (-76, 21, 6.5), (-89, 28, 4.6)]), poli((-85, 25), (-101, 27), (-92, 44))]),
+       unary_union([elip(14, 13, 0, 75), elip(9.5, 8, 0, 65), par(cuerpo([(7, 84, 4), (13, 97, 2.9)])), par(poli((9, 82), (25, 80), (9, 66)))]), 'jorge', 'Dragón', .82)
+def almena(w, h, n):
+    p = w / (2 * n - 1); return unary_union([box(-w / 2, 0, w / 2, h)] + [box(-w / 2 + 2 * i * p, h - .1, -w / 2 + (2 * i + 1) * p, h + 9) for i in range(n)])
+ca = almena(100, 84, 4)
+pieza('jorge', 'castillo_frente', ca.difference(ranuras(40, 42)).difference(Polygon(camino((-13, -1), (13, -1), (13, 26), (0, 40, -13, 26)))), 'Castillo: frente', T, 'carton')
+pieza('jorge', 'castillo_fondo', ca.difference(ranuras(40, 42)), 'Castillo: atrás', T, 'carton')
+pieza('jorge', 'castillo_lado', almena(76, 84, 3).difference(par(box(30.3 - R / 2, 41.7, 30.3 + R / 2, 100))), 'Castillo: lado', T, 'carton', 2)
+
+# El Paraíso: Adán y Eva salen de entre las matas
+mt = unary_union([circ(13, -16, 14), circ(13, 16, 14), circ(14, -7, 27), circ(14, 8, 27), box(-22, 0, 22, 14)]).intersection(box(-60, 0, 60, 90))
+def ser(d, i, pelo=0):
+    g = [mt, poli((-11, 20), (11, 20), (14, 58), (-14, 58)), circ(8, -7, 53), circ(8, 7, 53), box(-5, 54, 5, 68), circ(11, 0, 75), cuerpo([(-x, y, r) for x, y, r in BR[d]]), cuerpo(BR[i])]
+    if pelo: g.append(poli((-13, 74), (13, 74), (15, 48), (-15, 48)))
+    return unary_union(g)
+santo('paraiso', 'adan', 'Adán', ser('alto', 'abre'), 26, 46); santo('paraiso', 'eva', 'Eva', ser('abre', 'alto', 1), 26, 46)
+arbolito('paraiso')
+pieza('paraiso', 'serpiente', unary_union([Polygon(ex + inn).buffer(0), elip(7, 9, 36, -6)]), 'Serpiente', .3, 'cartulina')
+bestia('leon', dict(L=68, w=18, H=46, yb=21, hl=17, lw=12.5, xc=47, yc=54), unary_union([cuerpo([(24, 33, 13), (38, 46, 15), (47, 54, 15), (62, 48, 8)]), cuerpo([(-31, 39, 4.6), (-42, 32, 3.8), (-52, 38, 3.8)]), circ(6, -56, 43)]),
+       unary_union([circ(20, 0, 55), elip(10, 8, 0, 44)]), 'paraiso', 'León')
+bestia('cordero', dict(L=56, w=21, H=46, yb=18, hl=15, lw=12, xc=44, yc=43), unary_union([cuerpo([(27, 34, 11), (43, 43, 10), (53, 37, 7)]), cuerpo([(-28, 38, 6), (-35, 35, 5.5)])]),
+       unary_union([elip(10.5, 15, 0, 41), par(gira(elip(8, 4.2, 14.5, 46), -14, 14.5, 46)), circ(8, -7, 55), circ(8, 7, 55), circ(8.5, 0, 59)]), 'paraiso', 'Cordero', .74)
+pav = unary_union([circ(36, 0, 34).intersection(box(-50, 16, 50, 90)), poli((-34, 22), (34, 22), (10, 2), (-10, 2)), elip(10, 14, 0, 16), box(-14, 0, 14, 9)] + [circ(5, *(lambda a: (36 * math.cos(a), 34 + 36 * math.sin(a)))(math.radians(20 + 23.3 * i))) for i in range(7)])
+pieza('paraiso', 'pavo', suave(pav, 1).difference(box(-R / 2, -1, R / 2, 9.2)), 'Pavo real', T, 'carton'); pies('paraiso', 1, 16)
+matas('paraiso', 2)
+
+# Torre de Babel: cilindros de cartulina con pisos de cartón
+for k, r_, h_, m in (('banda1', 52, 34, 2), ('banda2', 40, 30, 2), ('banda3', 29, 28, 1), ('banda4', 19, 26, 1)):
+    l = round(2 * math.pi * r_ / m, 1); u = 9 if k != 'banda3' else 8; pes = [(l, 2), (l + u, 4), (l + u, h_ - 9), (l, h_ - 6)]
+    g = box(0, 0, l, h_)
+    if k == 'banda4':
+        g = Polygon([(0, 0), (l, 0), (l, 19), (l - 14, 19), (l - 14, 26), (l - 34, 26), (l - 34, 14), (l - 52, 14), (l - 52, 22), (40, 22), (40, 26), (20, 26), (20, 17), (8, 17), (8, 19), (0, 19)]); pes = [(l, 2), (l + u, 4), (l + u, 14), (l, 16)]
+    pieza('babel', k, unary_union([g, Polygon(pes).buffer(.001)]), 'Torre: vuelta ' + k[-1], .4, 'cartulina', m, [(l, 2, l, pes[3][1])], [pes])
+for i, r_ in enumerate((55, 43, 32)): pieza('babel', 'piso%d' % (i + 1), circ(r_), 'Torre: piso %d' % (i + 1), T, 'carton')
+esq = suave(poli((-11, 0), (11, 0), (9, 76), (-9, 76)), 2)
+for y_ in (10, 23, 36, 49, 62): esq = esq.difference(box(-5.2, y_, 5.2, y_ + 7.5))
+pieza('babel', 'escalera', esq, 'Escalera', T, 'carton')
+for k, n, a, b in (('uno', 'Hombre 1', 'alto', 'cadera'), ('dos', 'Hombre 2', 'abre', 'alto'), ('tres', 'Mujer', 'cadera', 'abre'), ('cuatro', 'Hombre 3', 'abre', 'tiende')): santo('babel', k, n, esc(cu(a, b, 0, 20, k == 'tres'), .66), 18, 30)
+bestia('burrito', dict(L=60, w=17, H=50, yb=24, hl=20, lw=11.5, xc=47, yc=70, px=8), unary_union([cuerpo([(22, 38, 12), (35, 56, 10.5), (45, 71, 10.5), (57, 59, 7.5)]), cuerpo([(-29, 44, 4), (-38, 38, 3.5), (-40, 24, 4.2)])]),
+       unary_union([elip(10, 17, 0, 68), elip(10, 8.5, 0, 57), par(gira(elip(4.6, 15, 9.5, 91), -14, 9.5, 91))]), 'babel', 'Burro', .8)
+
+# David y Goliat
+santo('goliat', 'goliat', 'Goliat', esc(unary_union([cu('alto', 'abre', 0, 19), elip(12.5, 13.5, 0, 77), circ(4, 0, 90), cuerpo([(-29, 12, 2.4), (-29, 94, 2.4)]), circ(3, -29, 94), circ(14, 27, 42)]), 1.6), 38, 72)
+santo('goliat', 'david', 'David', esc(unary_union([cu('alto', 'baja', 1, 17), cuerpo([(-29, 78, 5), (-31, 92, 4.6)])]), .78), 20, 36)
+bestia('ovejita', dict(L=56, w=21, H=46, yb=18, hl=15, lw=12, xc=44, yc=43), unary_union([cuerpo([(27, 34, 11), (43, 43, 10), (53, 37, 7)]), cuerpo([(-28, 38, 6), (-35, 35, 5.5)])]),
+       unary_union([elip(10.5, 15, 0, 41), par(gira(elip(8, 4.2, 14.5, 46), -14, 14.5, 46)), circ(8, -7, 55), circ(8, 7, 55), circ(8.5, 0, 59)]), 'goliat', 'Oveja', .8)
+pared('goliat', 'monte', 'Montes', suave(Polygon(camino((-90, 0), (90, 0), (88, 22), (60, 62, 34, 40), (14, 78, -22, 74), (-48, 70, -60, 44), (-80, 40, -90, 18))), 2), (-58, 58)); pies('goliat', 2)
+pieza('goliat', 'tienda', rect(62, 88), 'Tienda', .4, 'cartulina', 1, [(-31, 0, 31, 0)])
+pieza('goliat', 'arroyo', suave(unary_union([elip(50, 13), circ(12, -40, 5), circ(13, 38, -5)]), 3), 'Arroyo', .3, 'cartulina')
+
+for k in ('ovejita', 'ovejita_lomo', 'ovejita_cara'): PZ['goliat'][k]['x'] = 2
+PZ['goliat']['ovejita_patas']['x'] = 4
+
+# Jesús camina sobre el mar
+casco = suave(Polygon(camino((-60, 0), (60, 0), (80, 12, 90, 40), (68, 32, 44, 28), (-44, 28), (-68, 32, -90, 40), (-80, 12, -60, 0))), 1.2)
+pieza('mar', 'casco', casco.difference(ranuras(38, 13)), 'Barca: costado', T, 'carton', 2)
+pieza('mar', 'cuaderna', rect(56, 26, 0, 13).difference(unary_union([box(q - R / 2, 12.7, q + R / 2, 30) for q in (-21, 0, 21)])), 'Barca: travesaño', T, 'carton', 2)
+trip = unary_union([box(-56, 0, 56, 22), cuerpo([(12, 6, 3.4), (12, 132, 3.2)]), cuerpo([(-14, 122, 2.8), (38, 122, 2.8)])] + [esc(cu(a, b, 0), .6, x_, 12) for x_, a, b in ((-38, 'alto', 'abre'), (-10, 'baja', 'cadera'), (38, 'abre', 'alto'))])
+trip = suave(trip.buffer(1.2).buffer(-1.2), 1).difference(ranuras(38, 13))
+pieza('mar', 'apostoles', Polygon(trip.exterior), 'Los apóstoles y el mástil', T, 'carton')
+pieza('mar', 'vela', Polygon(camino((-25, 0), (25, 0), (28, 26, 25, 50), (-25, 50), (-28, 26, -25, 0))), 'Vela', .3, 'cartulina')
+on_ = [(94, 0), (-94, 0), (-94, 12)]
+for i in range(8): x_ = -94 + 23.5 * i; on_ += [(x_ + 6, 14), (x_ + 13, 21), (x_ + 19, 21.5), (x_ + 21.5, 17), (x_ + 18, 14), (x_ + 23.5, 12)]
+ol = suave(Polygon(on_).buffer(0), .8)
+pieza('mar', 'ola', ol.difference(ranuras(60, 7)), 'Ola', T, 'carton', 3); pieza('mar', 'ola_pie', suave(poli((-20, 0), (20, 0), (13, 14), (-13, 14)), 1).difference(box(-R / 2, 6.7, R / 2, 20)), 'Pie de ola', T, 'carton', 6)
+santo('mar', 'jesus', 'Jesús', cu('tiende', 'abre'), 26, 46)
+ag = unary_union([elip(27, 10, 0, 6), circ(8, -20, 9), circ(8, 20, 9)]).intersection(box(-60, 0, 60, 60))
+santo('mar', 'pedro', 'San Pedro', unary_union([esc(cu('alto', 'alto', 1), .92, 0, -14).intersection(box(-60, 0, 60, 120)), ag]), 24, 40)
+
+# La Última Cena
+mesa('cena', 'mesa', 'Mesa', 150, 26, 34)
+santo('cena', 'jesus', 'Jesús', cu('alto', 'abre'), 24, 46)
+seis = unary_union([box(-42, 0, 42, 46)] + [esc(cu(None, None, 1, 18), .74, x_, y_) for x_, y_ in ((-29, 4), (0, 4), (29, 4), (-16, 24), (14, 24), (38, 22))])
+seis = suave(seis.buffer(1.2).buffer(-1.2), 1)
+for k, n in (('doce_a', 'Seis apóstoles'), ('doce_b', 'Los otros seis')): pared('cena', k, n, seis if k == 'doce_a' else espejo(seis), (-28, 28))
+pies('cena', 4)
+cz = unary_union([poli((-12, 8), (12, 8), (3, 13), (-3, 13)), box(-3, 8, 3, 22), circ(4.6, 0, 17), Polygon(camino((-11, 38), (11, 38), (12, 21, 0, 20), (-12, 21, -11, 38)))]).intersection(box(-60, 0, 60, 60))
+pieza('cena', 'caliz', suave(unary_union([cz, box(-12, 0, 12, 9)]), .7).difference(box(-R / 2, -1, R / 2, 4.6)), 'Cáliz', T, 'carton')
+pieza('cena', 'pan', suave(unary_union([elip(17, 10, 0, 9), box(-12, 0, 12, 6)]).intersection(box(-60, 0, 60, 60)), .8).difference(box(-R / 2, -1, R / 2, 4.6)), 'Pan', T, 'carton')
+pieza('cena', 'pie_chico', suave(poli((-11, 0), (11, 0), (8, 9), (-8, 9)), .7).difference(box(-R / 2, 4.3, R / 2, 20)), 'Pie chico', T, 'carton', 2)
+pieza('cena', 'sala', box(-92, 0, 92, 116).difference(ranuras(84, 40)), 'Sala: pared', T, 'carton')
+pieza('cena', 'sala_lado', poli((-30, 0), (30, 0), (30, 60), (-30, 116)).difference(box(-20 - R / 2, 39.7, -20 + R / 2, 130)), 'Sala: lado', T, 'carton', 2)
+
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
     js = '/* Contornos del Taller de cartón, en milímetros. Los calcula herramientas/taller/piezas.py: no se editan a mano.\n   c = contorno, h = huecos, d = dobleces, p = pestañas, g = grueso, m = material, x = cuántas. */\nconst TPZ=' + json.dumps(PZ, ensure_ascii=False, separators=(',', ':')).replace('.0,', ',').replace('.0]', ']') + ';\n'

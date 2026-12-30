@@ -83,6 +83,9 @@ Para que haya pecado hay que **saber** que está mal y **querer** hacerlo.
 +m Todo empezó por amor
 Dios no **necesitaba** nada. Hizo el mundo para compartir su alegría.
 >sim tres creacion
++ El Paraíso en cartón
+Ármalo y cuenta la historia con tus **palabras**.
+>taller paraiso
 :v 🍎 pecado original = el primer pecado, que heredamos al nacer; 🕊️ libertad = poder elegir el bien; ⏸️ omisión = no hacer el bien que debía
 #pc15
 =1
@@ -219,6 +222,9 @@ Lo creemos porque **Jesús lo dijo**, y Jesús no miente.
 + El delantal de Jesús
 Antes de cenar se quitó el manto, se amarró una toalla y lavó los pies de sus amigos, ¡incluso los de Judas, que lo iba a traicionar!
 >dialogo m.sorpresa: ¿También a Judas?|ma: También. Jesús ama hasta a quien lo traiciona.|m: Entonces comulgar y ayudar van juntos.|ma: Exacto. Quien recibe a Jesús aprende a **servir**.
++ Arma la Última Cena
+La mesa, el pan, el **cáliz** y los doce apóstoles.
+>taller cena
 :v 🍞 instituir = empezar algo para que dure siempre; 🍷 cáliz = copa sagrada de la Misa; 🙏 sacerdocio = la misión de celebrar los sacramentos
 #pc20
 =1

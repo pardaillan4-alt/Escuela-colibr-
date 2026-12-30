@@ -239,6 +239,9 @@ David cuidaba ovejas, y mientras cantaba. Hay un salmo para cada cosa que **sien
 >sim tres arpa
 +h Escribe tu propio salmo
 >prueba ✏️ papel y lápiz|Empieza con: «Señor, Tú eres como…» y compáralo con algo fuerte o tierno.|Sigue: «Cuando tengo miedo, Tú…».|Agrega: «Gracias por…».|Termina: «Por siempre cantaré tu nombre».|Ponle música.||¡Ya eres salmista como David!||Los salmos son oraciones para cuando estás feliz, triste, enojado o agradecido.
++ Del rebaño a la batalla
+Arma a David, sus **ovejas** y el gigante.
+>taller goliat
 :v 🎵 salmo = oración que se canta; 🪨 honda = tira para lanzar piedras; 🫗 ungir = poner aceite para dar una misión; 🐑 pastor = quien cuida a las ovejas
 #2r16
 =1 >dialogo di: Pídeme lo que quieras.|ry[Salomón]: Señor, soy muy joven. Dame un corazón que sepa **escuchar** y distinguir el bien del mal.|di: Como no pediste riquezas, te doy sabiduría… ¡y también riquezas!
@@ -541,6 +544,9 @@ Tenían miedo. Estaban encerrados. Y de pronto, un **viento**…
 >sim tres cenaculo
 +h El rehilete
 >prueba 📄 papel rojo cuadrado, 📌 una tachuela, ✏️ un lápiz|Corta de las esquinas hacia el centro, sin llegar.|Dobla una punta sí y otra no al centro y clava la tachuela en la goma del lápiz.|Escribe un don en cada aspa.|Sopla o corre con él.||¡Gira aunque no veas el aire!||Así es el Espíritu Santo: no lo ves, pero **mueve** tu vida si te dejas.
++ Al revés que en Babel
+En la **Torre de Babel** nadie se entendió; en Pentecostés, todos. Arma la torre.
+>taller babel
 :v 🔥 Pentecostés = «día cincuenta» después de la Pascua; 🎁 don = regalo de Dios; ⛪ Iglesia = la familia de los bautizados; 9️⃣ novena = nueve días de oración
 #2r23
 =1

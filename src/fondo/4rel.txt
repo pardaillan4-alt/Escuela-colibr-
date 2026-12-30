@@ -58,6 +58,9 @@ Lo repite una y otra vez. Al llegar al ser humano dice: «**muy** bueno».
 >sim tres creacion
 +h La ventana sucia
 >prueba 🔦 una linterna, 🥛 un vaso de vidrio limpio, 🟫 lodo o pintura lavable, 🧽 agua y trapo|En lo oscuro, pasa la luz por el vaso limpio: brilla en la pared.|Embarra el vaso de lodo y prueba otra vez.|¿Se apagó la linterna?|Lávalo y repite.||La luz **nunca** se apagó. Lo que estorbaba era el lodo.||Dios jamás deja de amarnos. El pecado no lo apaga a Él: nos tapa a **nosotros**. El Bautismo y la Confesión son el agua.
++ El Paraíso en cartón
+Arma la escena y explícale a alguien qué **promesa** hizo Dios.
+>taller paraiso
 :v 🌱 gracia = la vida de Dios en mí; 😤 soberbia = querer ser más que Dios y que los demás; 🍎 pecado original = la herida con la que todos nacemos; 🐍 tentación = invitación a hacer el mal
 
 #4r3
@@ -520,6 +523,9 @@ Cada objeto tiene un nombre y una razón. ¿Cuántos puedes **encontrar**?
 >sim tres altar
 +h Diez minutos con Él
 >prueba ⛪ una iglesia abierta, 🧑 un adulto, 📄 cuatro preguntas en un papel|Busquen la lucecita **roja**: ahí está el sagrario.|Haz la genuflexión despacio, hasta el piso.|Siéntate y platica: ¿Qué te agradezco? ¿Qué me duele? ¿Por quién te pido? ¿Qué me quieres decir?|La última, contéstala en **silencio**.||¿Se te hicieron largos o cortos?||Un campesino de Ars pasaba horas ahí. «¿Qué le dice?», le preguntaron. «Nada. Yo lo miro y **Él me mira**».
++ La primera Misa
+Arma en cartón la noche en que Jesús nos dio la **Eucaristía**.
+>taller cena
 :v 🍞 transubstanciación = cambio del pan y el vino en el Cuerpo y la Sangre de Cristo; 🔔 consagración = momento en que sucede; 🏠 sagrario = casita donde se guarda la Eucaristía; 🙌 Amén = así es, lo creo
 
 #4r18
