@@ -1255,6 +1255,9 @@ Estos **no** son prismas ni pirámides. Son **cuerpos redondos**.
 Trata de apilar **pelotas**. ¡Se caen y dejan huecos! Los prismas se acomodan perfecto. En cambio, una burbuja es esfera, porque así guarda más aire con menos jabón. Cada forma tiene su **trabajo**.
 +h Autopsia de una caja
 >prueba 📦 una caja de cereal vacía, ✂️ tijeras|Ábrela con cuidado por las pestañas.|Extiéndela sobre la mesa.|Pinta de un color las caras **iguales**.|¿Cuántos pares hay?||Tres pares: adelante y atrás, los lados, y arriba y abajo.||Esa hoja se llama **plantilla** o desarrollo. Alguien la diseñó para que, al doblarla, quedara una caja.
++ Un cilindro y un cono de verdad
+El silo de esta granja es un **cilindro** con un **cono** encima. Al armarlo verás de qué figuras planas salen: un rectángulo y un pedazo de círculo.
+>taller granja
 
 #3mP5
 =1

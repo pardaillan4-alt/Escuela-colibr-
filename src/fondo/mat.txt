@@ -1349,6 +1349,9 @@ Para hacer una torre necesitas caras **planas** arriba y abajo.
 >dialogo m: Entonces la lata de chiles es dos cosas.|ab: Por eso en la tienda las ponen paradas. Si las acostaran, ¡se saldrían rodando!
 +h La rampa
 >prueba 📕 un libro, 📚 otros para subirlo, 🎲🥫⚽ cosas de la casa|Haz una rampa con el libro.|Pon arriba un cubo, una lata y una pelota.|Antes de soltarlos, di qué va a pasar.||La pelota y la lata acostada bajan rodando. El cubo se desliza o se queda.||Las caras curvas tocan la rampa en muy poquito y por eso ruedan.
++ Un cilindro y un cono de verdad
+El silo de esta granja es un **cilindro** con un **cono** encima. Mira cómo salen de dos piezas planas.
+>taller granja
 :v 🎲 cara plana = lisa como una mesa; ⚽ superficie curva = redonda; 👣 huella = marca que deja al apoyarse
 #m58
 =1

@@ -227,6 +227,82 @@ for k, g_, n_ in (('cuello', dip, 'Cuello largo'), ('placas', est_, 'Estegosauri
     pieza('dinos', k, suave(g_.buffer(1.5).buffer(-1.5), 1.2).difference(par(box(22 - R / 2, 20, 22 + R / 2, 50))), n_, T, 'carton')
     pieza('dinos', 'patas_' + k, suave(pata, 1), 'Patas', T, 'carton', 2)
 
+# ------------------------------------------------------------------ Granja
+# Granero de techo quebrado: x = ancho, el techo dobla en (±50, 100) y en la cumbre (0, 122)
+gr = poli((-75, 0), (75, 0), (75, 62), (50, 100), (0, 122), (-50, 100), (-75, 62)).difference(ranuras(63, 31))
+pieza('granja', 'fondo', gr, 'Granero: atrás', T, 'carton')
+pieza('granja', 'frente', gr.difference(box(-26, -1, 26, 54)), 'Granero: frente', T, 'carton')
+pieza('granja', 'costado', rect(126, 62, 0, 31).difference(ranuras_arriba(50, 62, 30)), 'Granero: costado', T, 'carton', 2)
+S1 = round(math.hypot(50, 22), 1); S2 = round(math.hypot(25, 38) + 9, 1)
+pieza('granja', 'techo', rect(116, 2 * (S1 + S2)), 'Techo del granero', .5, 'cartulina', 1, [(-58, y, 58, y) for y in (-S1, 0, S1)])
+pieza('granja', 'hoja', box(-8, 0, 25.5, 53), 'Puerta', .4, 'cartulina', 2, [(0, 0, 0, 53)])
+# Silo: un rectángulo que se enrolla y un pedazo de círculo que se hace cono
+SR, SH, CB, CA_ = 25.0, 116, 30.0, 24.0
+SL = 2 * math.pi * SR; CS = math.hypot(CB, CA_); CG = 360 * CB / CS
+pes = [(SL, 2), (SL + 10, 4), (SL + 10, SH - 4), (SL, SH - 2)]
+pieza('granja', 'silo', unary_union([box(0, 0, SL, SH), Polygon(pes).buffer(.001)]), 'Silo', .4, 'cartulina', 1, (), [pes])
+def pol(r, g): return (r * math.cos(math.radians(g)), r * math.sin(math.radians(g)))
+gajo = Polygon([(0, 0)] + [pol(CS, CG * i / 120) for i in range(121)])
+pes = [pol(7, CG), pol(CS - 1.5, CG), pol(CS - 4, CG + 13), pol(12, CG + 13)]
+pieza('granja', 'cono', unary_union([gajo, Polygon(pes).buffer(.001)]), 'Techo del silo', .4, 'cartulina', 1, [(*pol(7, CG), *pol(CS - 1.5, CG))], [pes])
+# Corral: cuatro cercas que se cruzan
+def cerca(l, n, extra=9):
+    """tabla de l de largo con n picos de estaca"""
+    a = l / 2 + extra; paso = 2 * a / n; P = [(-a, 0), (a, 0)]
+    for i in range(n):
+        x = a - paso * i; P += [(x, 27), (x - paso / 2, 35)]
+    return Polygon(P + [(-a, 27)])
+pieza('granja', 'cerca_fondo', cerca(140, 12).difference(ranuras(70, 15)), 'Cerca de atrás', T, 'carton')
+pieza('granja', 'cerca_frente', cerca(140, 12).difference(ranuras(70, 15)).difference(box(-25.3, 8, 25.3, 40)), 'Cerca con entrada', T, 'carton')
+pieza('granja', 'cerca_lado', cerca(100, 9).difference(ranuras_arriba(50, 40, 14)), 'Cerca de un lado', T, 'carton', 2)
+# Manzano: dos siluetas cruzadas
+copa = unary_union([circ(24, -20, 74), circ(24, 20, 74), circ(27, 0, 92), circ(20, 0, 66)])
+tronco = Polygon(camino((-31, 0), (31, 0), (31, 5), (13, 9, 10, 26), (10, 60), (-10, 60), (-10, 26), (-13, 9, -31, 5)))
+man = suave(unary_union([copa, tronco]), 1.5)
+pieza('granja', 'arbol_a', man.difference(box(-R / 2, -1, R / 2, 60)), 'Manzano 1', T, 'carton')
+pieza('granja', 'arbol_b', man.difference(box(-R / 2, 59, R / 2, 130)), 'Manzano 2', T, 'carton')
+g_, d_, p_ = charola(40, 18, 11)
+pieza('granja', 'bebedero', g_, 'Bebedero', .4, 'cartulina', 1, d_, p_)
+
+# Animales de cuatro patas: un cuerpo de lado, dos pares de patas que lo cruzan, un lomo curvo y una cara de frente.
+# L = largo del lomo, w = medio ancho, H = alto del lomo, yb = panza, hl = alto del hueco entre las patas, lw = ancho de cada pata, xc = dónde va la cara
+ANI = {'vaca': dict(L=66, w=20, H=48, yb=20, hl=17, lw=13, xc=50, yc=54), 'caballo': dict(L=66, w=17, H=56, yb=27, hl=23, lw=11.5, xc=50, yc=79),
+       'cerdo': dict(L=58, w=20, H=41, yb=13, hl=10, lw=14, xc=41, yc=28), 'oveja': dict(L=56, w=21, H=46, yb=18, hl=15, lw=12, xc=44, yc=43)}
+def xpata(a): return a['L'] / 2 - 11
+def lomo_y(a): return a['H'] - a['w'], a['yb'] + 3                       # donde empieza la curva y hasta dónde baja el lomo
+def animal(k, extra, cara):
+    a = ANI[k]; L2, w, H, yb = a['L'] / 2, a['w'], a['H'], a['yb']; ym = (yb + H) / 2
+    fuera = extra.difference(box(-L2 - .8, H, L2 + .8, 200))             # nada tapa el lugar del lomo
+    cu = suave(unary_union([box(-L2 - 3, yb, L2 + 3, H).buffer(-5).buffer(5), box(-L2, yb + 4, L2, H), fuera]).buffer(2).buffer(-2), 1.4)
+    cu = unary_union([cu, box(-L2, H - 6, L2, H)])
+    cu = cu.difference(unary_union([box(s * xpata(a) - R / 2, yb - 9, s * xpata(a) + R / 2, ym) for s in (-1, 1)]))
+    cu = cu.difference(box(a['xc'] - R / 2, a['yc'], a['xc'] + R / 2, 200))
+    pieza('granja', k, cu, k.capitalize() + ': cuerpo', T, 'carton')
+    yc = H - w; g = w - a['lw']
+    pa = Polygon(camino((-w, 0), (w, 0), (w, yc), (0, H, -w, yc))).difference(Polygon(camino((-g, -1), (g, -1), (g, a['hl'] - g), (0, a['hl'], -g, a['hl'] - g))))
+    pieza('granja', k + '_patas', pa.difference(box(-R / 2, ym, R / 2, H + 1)), k.capitalize() + ': patas', T, 'carton', 2)
+    y0, y1 = lomo_y(a); S = round(math.pi * (w + .4) + 2 * (y0 - y1), 1)
+    pieza('granja', k + '_lomo', rect(a['L'], S), k.capitalize() + ': lomo', .4, 'cartulina')
+    pieza('granja', k + '_cara', suave(cara.buffer(1).buffer(-1), 1).difference(box(-R / 2, 0, R / 2, a['yc'])), k.capitalize() + ': cara', T, 'carton')
+def elip(rx, ry, x=0, y=0): return affinity.scale(circ(1, x, y), rx, ry, origin=(x, y))
+def gira(g, a, x, y): return affinity.rotate(g, a, origin=(x, y))
+animal('vaca', unary_union([cuerpo([(28, 36, 10), (42, 49, 11), (50, 54, 11), (60, 47, 8)]), cuerpo([(-33, 43, 4), (-41, 38, 3.4), (-43, 24, 3.6), (-43, 17, 4.6)])]),
+       unary_union([elip(13, 16, 0, 55), elip(13, 9, 0, 44), par(gira(elip(8.5, 4.6, 17, 60), -12, 17, 60)), par(cuerpo([(8, 67, 4), (14, 72, 3.2), (15, 78, 2.6)]))]))
+animal('caballo', unary_union([cuerpo([(24, 42, 14), (38, 64, 11.5), (47, 80, 11), (60, 66, 7.5)]), cuerpo([(-32, 50, 5), (-42, 46, 5), (-47, 32, 5.5), (-46, 18, 4.5)])]),
+       unary_union([elip(10.5, 18, 0, 77), elip(9.5, 8, 0, 64), par(poli((3, 90), (11.5, 86), (10, 102))), circ(6, 0, 94)]))
+animal('cerdo', unary_union([cuerpo([(27, 27, 14), (41, 28, 13.5), (52, 24, 7.5)]), cuerpo([(-29, 33, 3.6), (-37, 35, 3), (-39, 40, 3)])]),
+       unary_union([elip(17, 15, 0, 28), par(poli((4, 38), (16, 33), (15, 50)))]))
+animal('oveja', unary_union([cuerpo([(27, 34, 11), (43, 43, 10), (53, 37, 7)]), cuerpo([(-28, 38, 6), (-35, 35, 5.5)])]),
+       unary_union([elip(10.5, 15, 0, 41), par(gira(elip(8, 4.2, 14.5, 46), -14, 14.5, 46)), circ(8, -7, 55), circ(8, 7, 55), circ(8.5, 0, 59)]))
+# Gallina y gallo: echados en su panza redonda, con dos apoyos
+def ave(k, n, cu, xs):
+    cu = suave(unary_union([cu, box(-17, 0, 13, 12)]).intersection(box(-90, 0, 90, 120)).buffer(1.2).buffer(-1.2), 1)
+    pieza('granja', k, cu.difference(unary_union([box(x - R / 2, -1, x + R / 2, 13) for x in xs])), n, T, 'carton')
+ave('gallina', 'Gallina', unary_union([cuerpo([(-12, 19, 13), (4, 18, 14), (14, 30, 8.5), (18, 39, 7.5)]), cuerpo([(-16, 24, 9), (-26, 34, 6)]), poli((23, 42), (31, 38), (23, 35)), circ(3.4, 15, 47.5), circ(3.4, 20, 47)]), (-10, 7))
+ave('gallo', 'Gallo', unary_union([cuerpo([(-12, 20, 13), (4, 20, 14), (15, 36, 9), (19, 48, 8)]), cuerpo([(-16, 26, 10), (-27, 41, 8), (-35, 43, 6)]), cuerpo([(-18, 24, 8), (-33, 30, 5.5)]), poli((25, 51), (34, 47), (25, 44)), circ(4, 13, 57), circ(4.4, 19, 58.5), circ(3.6, 24.5, 56.5), circ(3.4, 25, 39)]), (-10, 7))
+apo = Polygon(camino((-13, 0), (13, 0), (15.5, 13), (0, 27, -15.5, 13))).difference(box(-R / 2, 12, R / 2, 30))
+pieza('granja', 'apoyo', apo, 'Apoyo', T, 'carton', 4)
+
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
     js = '/* Contornos del Taller de cartón, en milímetros. Los calcula herramientas/taller/piezas.py: no se editan a mano.\n   c = contorno, h = huecos, d = dobleces, p = pestañas, g = grueso, m = material, x = cuántas. */\nconst TPZ=' + json.dumps(PZ, ensure_ascii=False, separators=(',', ':')).replace('.0,', ',').replace('.0]', ']') + ';\n'

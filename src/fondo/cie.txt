@@ -589,6 +589,9 @@ El papa Francisco decía que tirar comida es como robársela a quien tiene hambr
 +m Antes de llegar a tu mesa
 Mira el producto y busca **de dónde** salió. La tienda no cuenta.
 >sim tres origen
++ Arma tu propia granja
+La leche, los huevos y la lana vienen de **animales** como estos. ¡Se arman pieza por pieza y se paran en sus patas!
+>taller granja
 :v 🏭 industrializado = alimento preparado en una fábrica; 📅 caducidad = último día en que se puede comer; 🥭 temporada = la época del año en que se da una fruta
 #c24
 =1

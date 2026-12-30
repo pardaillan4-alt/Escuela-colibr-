@@ -180,6 +180,9 @@ El mismo valle fue campo y luego ciudad. ¿Qué se **ganó**? ¿Qué se perdió?
 >sim tres paisaje
 +h Un día sin el campo
 >prueba 📄 una hoja, ✏️ lápiz|Haz una lista de todo lo que comiste y te pusiste hoy.|Tacha lo que viene del campo. ¡Fíjate en el algodón, la leche y el huevo!|Mira qué quedó sin tachar.||¿Qué te quedaba para desayunar?||Casi todo lo que comes y mucho de lo que te vistes empezó en un surco o en un corral.
++ Construye una granja
+Granero, silo, corral y animales: así se guarda y se cuida lo que da el **campo**. Ármala con cartón de caja.
+>taller granja
 :v 🌾 rural = del campo; 🏙️ urbano = de la ciudad; 🏭 industria = trabajo de transformar materiales en cosas; 🤝 servicio = trabajo que ayuda a otros, como curar o enseñar
 
 #3h12

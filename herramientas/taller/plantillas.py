@@ -14,7 +14,8 @@ FOTO = """async([p,u])=>{const mide=ms=>new Promise(r=>setTimeout(r,ms));app(`<a
 # qué tan avanzado se fotografía cada paso (0 = la pieza apenas llega, 1 = ya en su lugar)
 AV = {'balanza': [.3, .3, .3, .3, .3, .3, .62, .3, 1], 'arca': [.3, .22, .22, .25, .3, .3, .25, .3, .25, 1],
       'nacimiento': [.3, .25, .25, .25, .3, .3, .3, 1], 'reloj': [.3, .3, .3, .3, .3], 'orbita': [.3, .3, .5, .3, .3], 'teatro': [.3, .25, .25, .3, 1, .7],
-      'parroquia': [.3, .3, .3, .3, .3, .3, .3, .3, 1], 'piramide': [.3, .3, .3, .3, .3, .3], 'tiendita': [.3, .3, .3, .3, .3, 1], 'dinos': [.3, .3, .3, .3]}
+      'parroquia': [.3, .3, .3, .3, .3, .3, .3, .3, 1], 'piramide': [.3, .3, .3, .3, .3, .3], 'tiendita': [.3, .3, .3, .3, .3, 1], 'dinos': [.3, .3, .3, .3],
+      'granja': [.3, .25, .25, .3, .25, .3, .3, .3, 1, .3, .3, .3, .35]}
 
 async def main(cuales):
     async with async_playwright() as pw:
