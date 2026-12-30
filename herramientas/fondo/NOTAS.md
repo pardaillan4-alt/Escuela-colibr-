@@ -147,7 +147,7 @@ T3.nombre={n:"Nombre",s:"lo que lee la voz",t:"texto al abrir",alto:330,cam:[dis
 
 ## Taller de cartón
 
-Manualidades que se imprimen, se recortan y se arman de verdad. En una lección se pone con `>taller balanza` (o `arca`, `nacimiento`, `reloj`, `orbita`, `teatro`, `parroquia`, `piramide`, `tiendita`, `dinos`, `granja`, `pueblo`, `selva`).
+Manualidades que se imprimen, se recortan y se arman de verdad. En una lección se pone con `>taller balanza` (o `arca`, `nacimiento`, `reloj`, `orbita`, `teatro`, `parroquia`, `piramide`, `tiendita`, `dinos`, `granja`, `pueblo`, `selva`, `miguel`, `francisco`, `tepeyac`, `bosco`).
 
 | Archivo | Qué tiene |
 |---|---|
@@ -158,6 +158,7 @@ Manualidades que se imprimen, se recortan y se arman de verdad. En una lección 
 | `src/taller/proyectos-2.js` | Parroquia, pirámide, tiendita y dinosaurios, con el mismo orden |
 | `src/taller/proyectos-3.js` | La granja. Sus animales salen de `ANI` en `piezas.py`: para otro, se cambia la silueta de la cabeza y la cola |
 | `src/taller/proyectos-4.js`, `proyectos-5.js` | El pueblito y la selva. Los conos y pirámides salen de `cono_plano` en `piezas.py`; los animales, igual que en la granja |
+| `src/taller/proyectos-6.js` | Santos con su historia. Para otro santo: `santo(...)` en `piezas.py` (silueta de frente, atrás y base) y su dibujo con `cara`, `halo` y `manos`. Sus hojas se acomodan solas (`auto` en `hojas.js`) |
 | `src/taller/taller.js` | Textos, materiales, avisos y pantallas. Las lecciones donde sirve cada proyecto van en `lec` |
 | `herramientas/taller/hojas.js`, `hojas.css` | El acomodo de las hojas tamaño carta |
 | `herramientas/taller/plantillas.py` | Hace los PDF de `cuadernos/Taller-….pdf` |

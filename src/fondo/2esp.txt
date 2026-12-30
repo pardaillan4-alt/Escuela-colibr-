@@ -737,6 +737,9 @@ La tela de la tilma normalmente dura unos **20 o 30 años**. ¡Esta tiene casi 5
 +m Sube al cerro con Juan Diego
 Acompáñalo en el camino, paso por paso. Busca el momento de las **rosas** y el de la tilma.
 >sim tres tepeyac
++ Cuenta la leyenda con figuras
+Arma la escena y ve moviendo a san **Juan Diego** mientras cuentas qué pasó primero, después y al final.
+>taller tepeyac
 :v 🧥 tilma = manto que usaban los indígenas; ⛪ ermita = capilla pequeña; 🌹 Tepeyac = el cerro de las apariciones; 👑 obispo = sacerdote que cuida a toda una diócesis
 #2e38
 =1 >esquema historieta
@@ -993,6 +996,9 @@ Cada santo de este retablo es una **biografía**. Toca a uno y apunta tres datos
 >sim tres retablo jovenes
 +h La línea de mi vida
 >prueba 📜 una tira larga de papel, 📷 fotos, 🖍️ colores|Marca un punto por cada año que tienes.|Pregunta a tus papás qué pasó en cada uno.|Pega fotos o dibujos.|Deja espacio al final… ¡falta mucho!||Verás que en pocos años ya pasaron muchísimas cosas.||Dios va escribiendo tu historia contigo, **un día a la vez**.
++ Arma el oratorio de Don Bosco
+El patio, tres muchachos y **Grigio**, el perro gris. Úsalos para contar su vida.
+>taller bosco
 :v 📘 biografía = la vida de alguien contada por otro; 📔 autobiografía = la vida contada por uno mismo; 🌟 legado = lo bueno que alguien nos dejó
 #2e48
 =1

@@ -70,6 +70,9 @@ Dios hizo cosas preciosas donde casi **nadie** las ve. Toca cada animal y dile: 
 >sim tres habitat mar
 +h El rosario de los gracias
 >prueba 📿 un rosario o diez piedritas|Siéntate con tu familia.|Por turnos, cada quien toca una cuenta y dice «gracias, Dios, por…».|No se vale repetir.||¡Se acaban las diez y todavía se les ocurren más!||Cuando empezamos a buscar lo bueno, nos damos cuenta de todo lo que tenemos.
++ San Francisco y las criaturas
+Él llamaba **hermanos** a los animales, porque todos venimos del mismo Padre. Arma su escena en cartón.
+>taller francisco
 :v 🌍 creación = todo lo que hizo Dios; 🎁 don = regalo que viene de Dios; 😮 asombro = sorpresa bonita ante algo grande o hermoso
 #r12
 ~1 El día más importante de mi vida
@@ -612,6 +615,9 @@ Los santos están vivos con Dios. Cuando les pides algo, ellos **rezan por ti**.
 +m La pared de los amigos
 Estos amigos ya están en el **Cielo** y piden por ti. Tócalos para conocerlos.
 >sim tres retablo
++ Arma a san Miguel Arcángel
+Con sus alas, su escudo y un dragón que se arma pieza por pieza. **¿Quién como Dios?** ¡Nadie!
+>taller miguel
 :v 😇 santo = amigo de Dios que ya está en el cielo; 📯 arcángel = ángel con una misión muy importante; 🙏 interceder = pedir a Dios por alguien
 #r28
 =1

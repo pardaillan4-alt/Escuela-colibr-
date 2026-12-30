@@ -270,6 +270,7 @@ ANI = {'vaca': dict(L=66, w=20, H=48, yb=20, hl=17, lw=13, xc=50, yc=54), 'cabal
        'cerdo': dict(L=58, w=20, H=41, yb=13, hl=10, lw=14, xc=41, yc=28), 'oveja': dict(L=56, w=21, H=46, yb=18, hl=15, lw=12, xc=44, yc=43)}
 def xpata(a): return a['L'] / 2 - a.get('px', 11)
 def lomo_y(a): return a['H'] - a['w'], a['yb'] + 3                       # donde empieza la curva y hasta dónde baja el lomo
+ANN = {'dragon': 'Dragón', 'perro': 'Xolo'}
 def animal(k, extra, cara, proy='granja'):
     a = ANI[k]; L2, w, H, yb = a['L'] / 2, a['w'], a['H'], a['yb']; ym = (yb + H) / 2
     fuera = extra.difference(box(-L2 - .8, H, L2 + .8, 200))             # nada tapa el lugar del lomo
@@ -277,13 +278,13 @@ def animal(k, extra, cara, proy='granja'):
     cu = unary_union([cu, box(-L2, H - 6, L2, H)])
     cu = cu.difference(unary_union([box(s * xpata(a) - R / 2, yb - 9, s * xpata(a) + R / 2, ym) for s in (-1, 1)]))
     cu = cu.difference(box(a['xc'] - R / 2, a['yc'], a['xc'] + R / 2, 200))
-    pieza(proy, k, cu, k.capitalize() + ': cuerpo', T, 'carton')
+    pieza(proy, k, cu, ANN.get(k, k.capitalize()) + ': cuerpo', T, 'carton')
     yc = H - w; g = w - a['lw']
     pa = Polygon(camino((-w, 0), (w, 0), (w, yc), (0, H, -w, yc))).difference(Polygon(camino((-g, -1), (g, -1), (g, a['hl'] - g), (0, a['hl'], -g, a['hl'] - g))))
-    pieza(proy, k + '_patas', pa.difference(box(-R / 2, ym, R / 2, H + 1)), k.capitalize() + ': patas', T, 'carton', 2)
+    pieza(proy, k + '_patas', pa.difference(box(-R / 2, ym, R / 2, H + 1)), ANN.get(k, k.capitalize()) + ': patas', T, 'carton', 2)
     y0, y1 = lomo_y(a); S = round(math.pi * (w + .4) + 2 * (y0 - y1), 1)
-    pieza(proy, k + '_lomo', rect(a['L'], S), k.capitalize() + ': lomo', .4, 'cartulina')
-    pieza(proy, k + '_cara', suave(cara.buffer(1).buffer(-1), 1).difference(box(-R / 2, 0, R / 2, a['yc'])), k.capitalize() + ': cara', T, 'carton')
+    pieza(proy, k + '_lomo', rect(a['L'], S), ANN.get(k, k.capitalize()) + ': lomo', .4, 'cartulina')
+    pieza(proy, k + '_cara', suave(cara.buffer(1).buffer(-1), 1).difference(box(-R / 2, 0, R / 2, a['yc'])), ANN.get(k, k.capitalize()) + ': cara', T, 'carton')
 def elip(rx, ry, x=0, y=0): return affinity.scale(circ(1, x, y), rx, ry, origin=(x, y))
 def gira(g, a, x, y): return affinity.rotate(g, a, origin=(x, y))
 animal('vaca', unary_union([cuerpo([(28, 36, 10), (42, 49, 11), (50, 54, 11), (60, 47, 8)]), cuerpo([(-33, 43, 4), (-41, 38, 3.4), (-43, 24, 3.6), (-43, 17, 4.6)])]),
@@ -404,6 +405,91 @@ ex = [pol(espiral(i / 180)[1], math.degrees(espiral(i / 180)[0])) for i in range
 pieza('selva', 'serpiente', unary_union([Polygon(ex + inn).buffer(0), elip(7, 9, 36, -6)]), 'Serpiente', .3, 'cartulina')
 ma = par(unary_union([elip(9, 8, 9, 6), elip(7, 6.5, 7.5, -5), box(-.5, -8, 3, 9)]).buffer(.05))
 pieza('selva', 'mariposa', suave(ma, .8), 'Mariposa', .3, 'cartulina', 3, [(0, -8, 0, 9)])
+
+# ------------------------------------------------------------------ Santos
+# Cada santo: silueta de frente (cartón), su dibujo de atrás (cartulina) y un «lado» que la cruza por debajo del pecho, para no partir la cara
+def santo(proy, k, n, g, dep=26, h=46, alas=0):
+    g = suave(g.buffer(1.2).buffer(-1.2), 1.2)
+    fr = g.difference(box(-R / 2, -1, R / 2, h / 2 + .3))
+    pieza(proy, k, fr, n + ': frente', T, 'carton'); pieza(proy, k + '_atras', espejo(fr), n + ': por atrás', .3, 'cartulina')
+    la = Polygon(camino((-dep, 0), (dep, 0), (dep * .62, h * .86), (0, h, -dep * .62, h * .86))).difference(box(-R / 2, h / 2 - .3, R / 2, h + 1))
+    if alas: la = Polygon([(-dep, 0), (dep, 0), (alas + 10, h), (-dep * .55, h)]).difference(box(-R / 2, h / 2 - .3, R / 2, h + 1)).difference(box(alas - R / 2, h / 2 - .3, alas + R / 2, h + 1))
+    pieza(proy, k + '_lado', la, n + ': base', T, 'carton')
+def tallo(proy, k, n, g, h=46):
+    """alas o rayos: van detrás, con un tallo que entra en la segunda ranura de la base"""
+    pieza(proy, k, unary_union([suave(g, 1.5), box(-13, 0, 13, 60)]).difference(box(-R / 2, -1, R / 2, h / 2 + .3)), n, T, 'carton')
+def tarima(proy, k, n, frente, fondo, tapa, w, alto):
+    """dos tablas cruzadas con dos lados, y una tapa encima para poner al santo"""
+    ab = alto / 2
+    for q, g, m in (('frente', frente, 'adelante'), ('fondo', fondo, 'atrás')):
+        pieza(proy, k + '_' + q, unary_union([suave(g, 2), box(-w / 2 - 8, 0, w / 2 + 8, 6)]).difference(ranuras(w / 2, ab)), n + ': ' + m, T, 'carton')
+    pieza(proy, k + '_lado', box(-40, 0, 40, alto).difference(ranuras_arriba(30, alto, ab - .3)), n + ': lado', T, 'carton', 2)
+    pieza(proy, k + '_tapa', suave(tapa, 3), n + ': tapa', T, 'carton')
+HALO = lambda y, r=15.5: circ(r, 0, y)
+
+# San Miguel. La espada es parte de la silueta: 6 mm de ancho, de cartón y con la punta redonda.
+santo('miguel', 'miguel', 'San Miguel', unary_union([elip(28, 9.5, 0, 8), poli((-18, 6), (18, 6), (15, 60), (-15, 60)), poli((-14, 30), (14, 30), (16, 66), (-16, 66)), box(-5, 60, 5, 76), HALO(84),
+      cuerpo([(-13, 62, 6), (-27, 72, 5.4), (-31, 88, 5.4)]), cuerpo([(-31, 86, 3.4), (-37, 122, 3.1)]), cuerpo([(-39, 95, 2.8), (-26, 97, 2.8)]), cuerpo([(13, 62, 6), (25, 50, 6)]), circ(14.5, 25, 48)]), 28, 46, 14)
+ala_m = Polygon(camino((6, 62), (18, 92), (34, 112, 56, 114), (60, 100, 54, 84), (56, 72, 46, 64), (46, 54, 36, 50), (32, 40, 22, 38), (6, 34)))
+tallo('miguel', 'miguel_alas', 'San Miguel: alas', par(ala_m))
+pf = poli((-60, 0), (60, 0), (57, 20), (50, 40), (-50, 40), (-58, 18))
+tarima('miguel', 'pena', 'Peña', pf, pf, unary_union([elip(60, 38)] + [circ(15, *pol(q, 30 + 45 * i)) for i, q in enumerate((44, 32, 32, 44, 44, 32, 32, 44))]), 92, 40)
+ANI.update(dragon=dict(L=80, w=24, H=50, yb=18, hl=14, lw=15, xc=64, yc=74, px=10))
+animal('dragon', unary_union([cuerpo([(33, 37, 13), (48, 51, 11.5), (56, 67, 10.5), (64, 75, 11), (80, 70, 7.5)]), cuerpo([(-38, 38, 10), (-58, 26, 8), (-76, 21, 6.5), (-89, 28, 4.6)]), poli((-85, 25), (-101, 27), (-92, 44))]),
+       unary_union([elip(14, 13, 0, 75), elip(9.5, 8, 0, 65), par(cuerpo([(7, 84, 4), (13, 97, 2.9)])), par(poli((9, 82), (25, 80), (9, 66)))]), 'miguel')
+da = Polygon([(0, 0), (28, 0), (47, 16), (40, 23), (54, 40), (38, 41), (40, 58), (23, 47), (9, 54), (5, 24)])
+pieza('miguel', 'dragon_ala', unary_union([suave(da, 1.2), box(0, 0, 27, 8), poli((2, .01), (26, .01), (23, -8), (5, -8))]), 'Dragón: ala', .4, 'cartulina', 2, [(2, 0, 26, 0)], [[(2, 0), (26, 0), (23, -8), (5, -8)]])
+nu = unary_union([circ(13, -20, 14), circ(17, -2, 20), circ(13, 18, 15), box(-24, 1, 22, 16)])
+pieza('miguel', 'nube', suave(nu, 1.5).intersection(box(-60, 1, 60, 60)).difference(box(-R / 2, 0, R / 2, 12)), 'Nube', T, 'carton', 2)
+pieza('miguel', 'nube_pie', suave(poli((-18, 1), (18, 1), (12, 24), (-12, 24)), 1.5).difference(box(-R / 2, 11.5, R / 2, 30)), 'Pie de nube', T, 'carton', 2)
+
+# San Francisco
+santo('francisco', 'francisco', 'San Francisco', unary_union([poli((-20, 0), (20, 0), (15, 58), (-15, 58)), circ(9, -7, 53), circ(9, 7, 53), box(-5, 54, 5, 68), HALO(75), cuerpo([(-13, 53, 6), (-27, 48, 5.4), (-37, 58, 4.8)]), cuerpo([(13, 53, 6), (26, 42, 5.4), (35, 36, 4.8)])]), 26, 46)
+def can(k, proy, e):
+    e2 = lambda g: affinity.scale(g, e, e, origin=(0, 0)); m = lambda v: round(v * e, 1)
+    ANI[k] = dict(L=m(56), w=m(15), H=m(43), yb=m(21), hl=m(16.5), lw=m(10), xc=m(44), yc=m(51), px=9)
+    animal(k, e2(unary_union([cuerpo([(20, 33, 10), (33, 45, 9), (44, 52, 9.5), (57, 46, 5.8)]), cuerpo([(-27, 37, 5.5), (-38, 29, 6), (-45, 18, 4.2)])])),
+           e2(unary_union([elip(10.5, 10.5, 0, 52), elip(6.5, 7, 0, 44), par(poli((2.5, 58), (11.5, 54), (11, 71)))])), proy)
+can('lobo', 'francisco', 1)
+def arbolito(proy):
+    pieza(proy, 'arbol_a', man.difference(box(-R / 2, -1, R / 2, 60)), 'Árbol 1', T, 'carton'); pieza(proy, 'arbol_b', man.difference(box(-R / 2, 59, R / 2, 130)), 'Árbol 2', T, 'carton')
+arbolito('francisco')
+pes = [(160, 1.5), (168, 4), (168, cH - 5), (160, cH - 2)]
+pieza('francisco', 'capilla', unary_union([net, Polygon(pes).buffer(.001)]), 'Capilla', .4, 'cartulina', 1, [(x, 0, x, cH) for x in (46, 80, 126)] + [(160, 1.5, 160, cH - 2)], [pes])
+pieza('francisco', 'capilla_techo', rect(56, 2 * FC), 'Capilla: techo', .4, 'cartulina', 1, [(-28, 0, 28, 0)])
+av = unary_union([cuerpo([(-4, 10, 8), (6, 14, 7), (10, 21, 6)]), cuerpo([(-9, 10, 4.5), (-22, 14, 3.4)]), poli((14, 24), (21, 20.5), (14, 17)), box(-9, 1.5, 8, 7)])
+pieza('francisco', 'ave', suave(av, .8).difference(box(-R / 2 - 1, 0, R / 2 - 1, 7)), 'Avecita', T, 'carton', 3)
+pieza('francisco', 'ave_pie', suave(poli((-13, 1.5), (13, 1.5), (8, 14), (-8, 14)), .8).difference(box(-R / 2, 6.7, R / 2, 20)), 'Pie de avecita', T, 'carton', 3)
+pieza('francisco', 'ave_alas', par(unary_union([Polygon(camino((-.1, -6), (12, -9, 23, -3), (16, 5, -.1, 6)))]).buffer(.02)), 'Alitas', .3, 'cartulina', 3, [(0, -6, 0, 6)])
+
+# El Tepeyac
+santo('tepeyac', 'virgen', 'Virgen', unary_union([elip(19, 9, 0, 9), Polygon(camino((-19, 12), (19, 12), (23, 40, 18, 66), (11, 84), (0, 95, -11, 84), (-18, 66), (-23, 40, -19, 12)))]), 24, 46, 13)
+ray = Polygon([((34 if i % 2 else 28) * math.cos(math.pi * i / 22), 54 + (54 if i % 2 else 47) * math.sin(math.pi * i / 22)) for i in range(44)])
+tallo('tepeyac', 'rayos', 'Rayos', ray)
+hf = poli((-66, 0), (66, 0), (62, 14), (50, 26), (46, 34), (-46, 34), (-54, 24), (-63, 12))
+hb = Polygon(camino((-90, 0), (90, 0), (86, 18), (58, 44), (30, 74), (0, 86, -30, 72), (-52, 52), (-84, 20)))
+tarima('tepeyac', 'cerro', 'Cerro', hf, hb, unary_union([elip(56, 38), circ(15, -40, 14), circ(15, 38, -14)]), 88, 34)
+santo('tepeyac', 'diego', 'San Juan Diego', unary_union([poli((-15, 0), (15, 0), (14, 34), (-14, 34)), poli((-20, 20), (20, 20), (17, 60), (-17, 60)), circ(9, -8, 55), circ(9, 8, 55), box(-5, 54, 5, 68), HALO(75), par(cuerpo([(14, 54, 6), (24, 45, 5.4), (21, 36, 5.2)]))]), 24, 44)
+pieza('tepeyac', 'tilma', suave(box(-34, 0, 34, 42), 2), 'Tilma', .4, 'cartulina', 1, [(0, 0, 0, 42)])
+pieza('tepeyac', 'nopal_a', nop().difference(box(-R / 2, -1, R / 2, 36)), 'Nopal 1', T, 'carton'); pieza('tepeyac', 'nopal_b', nop().difference(box(-R / 2, 35, R / 2, 90)), 'Nopal 2', T, 'carton')
+ro = suave(unary_union([circ(12, -13, 14), circ(13, 0, 23), circ(12, 13, 14), box(-18, 0, 18, 12)]).intersection(box(-60, 0, 60, 60)), 1.2)
+pieza('tepeyac', 'rosal_a', ro.difference(box(-R / 2, -1, R / 2, 18.3)), 'Rosal 1', T, 'carton', 2); pieza('tepeyac', 'rosal_b', ro.difference(box(-R / 2, 17.7, R / 2, 60)), 'Rosal 2', T, 'carton', 2)
+
+# Don Bosco
+santo('bosco', 'bosco', 'Don Bosco', unary_union([poli((-19, 0), (19, 0), (15, 58), (-15, 58)), circ(8, -8, 53), circ(8, 8, 53), box(-5, 54, 5, 68), HALO(75), cuerpo([(-13, 53, 6), (-26, 62, 5.4), (-29, 76, 5)]), cuerpo([(13, 53, 6), (25, 42, 5.4), (32, 33, 4.8)])]), 26, 46)
+can('grigio', 'bosco', 1.08)
+nic = unary_union([poli((-10, 0), (10, 0), (9, 34), (-9, 34)), box(-3.5, 32, 3.5, 40), circ(9.5, 0, 45)])
+santo('bosco', 'nino1', 'Luis', unary_union([nic, par(cuerpo([(8, 30, 4.2), (17, 38, 3.8), (19, 49, 3.8)]))]), 14, 24)
+santo('bosco', 'nino2', 'Carlos', unary_union([nic, cuerpo([(-8, 30, 4.2), (-16, 22, 3.8), (-12, 15, 3.8)]), cuerpo([(8, 30, 4.2), (17, 24, 3.8), (24, 28, 3.8)])]), 14, 24)
+santo('bosco', 'nino3', 'Beto', unary_union([nic, cuerpo([(8, 30, 4.2), (16, 21, 3.8), (17, 13, 3.8)]), cuerpo([(-8, 30, 4.2), (-18, 36, 3.8), (-24, 45, 3.8)])]), 14, 24)
+def arcada(): return unary_union([Polygon(camino((x - 16, -1), (x + 16, -1), (x + 16, 28), (x, 44, x - 16, 28))) for x in (-42, 0, 42)])
+po_ = box(-80, 0, 80, 60)
+pieza('bosco', 'casa_frente', po_.difference(ranuras(69, 30)).difference(arcada()), 'Oratorio: frente', T, 'carton')
+pieza('bosco', 'casa_fondo', po_.difference(ranuras(69, 30)), 'Oratorio: atrás', T, 'carton')
+pieza('bosco', 'casa_lado', poli((-41, 0), (41, 0), (41, 53.4), (0, 78), (-41, 53.4)).difference(par(box(30 - R / 2, 29.7, 30 + R / 2, 90))), 'Oratorio: lado', T, 'carton', 2)
+OT = round(44 * math.hypot(1, .6), 1)
+pieza('bosco', 'casa_techo', rect(166, 2 * OT), 'Oratorio: techo', .5, 'cartulina', 1, [(-83, 0, 83, 0)])
+arbolito('bosco')
 
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}

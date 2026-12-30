@@ -1166,6 +1166,9 @@ Francisco no solo regañó: **preguntó por qué**.
 La gente se quedó detrás de la muralla. Él salió **solo**. Acompáñalo hasta el bosque y mira qué hizo el lobo.
 >sim tres lobo
 ? ¿Quién cumplió su parte del trato? | Los dos: el lobo dejó de atacar y el pueblo le dio de comer.
++ Arma el cuento
+Aquí están **san Francisco**, el lobo y las avecitas. Ármalos y vuelve a contar la historia con tus palabras.
+>taller francisco
 :v 🐺 feroz = que ataca y da miedo; 🤝 trato = acuerdo entre dos; 🕊️ manso = tranquilo, que no hace daño; 🙏 criatura = todo lo que Dios creó
 #e55
 =1

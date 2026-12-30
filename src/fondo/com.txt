@@ -59,6 +59,9 @@ Tu ángel no es de adorno. Puedes platicar con él.
 +m Suben y bajan
 Los ángeles van y vienen entre el Cielo y la **tierra**. Jacob los vio en un sueño.
 >sim tres jacob
++ San Miguel vence al dragón
+Ármalo en cartón y cuenta la batalla de **Apocalipsis 12**. Después récenle juntos.
+>taller miguel
 :v 👼 espíritu = ser que existe sin cuerpo; 📯 arcángel = ángel con una misión muy grande; ⚔️ soberbia = creerse más que Dios y que los demás
 #pc2
 =1
@@ -335,6 +338,9 @@ Para los pueblos indígenas, la imagen era como una carta con dibujos:
 +m Una mamá en el Tepeyac
 «¿No estoy yo aquí, que soy tu **Madre**?».
 >sim tres tepeyac
++ Nuestra Madre en el Tepeyac
+Arma esta escena para tu altarcito. Al terminar, recen un **avemaría**.
+>taller tepeyac
 :v 👑 Madre de Dios = María, porque su hijo Jesús es Dios; ☁️ Asunción = Dios la llevó al Cielo en cuerpo y alma; 🧥 tilma = manto que usaba san Juan Diego
 #pc26
 =1
