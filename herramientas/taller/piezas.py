@@ -643,6 +643,38 @@ pieza('cena', 'pie_chico', suave(poli((-11, 0), (11, 0), (8, 9), (-8, 9)), .7).d
 pieza('cena', 'sala', box(-92, 0, 92, 116).difference(ranuras(84, 40)), 'Sala: pared', T, 'carton')
 pieza('cena', 'sala_lado', poli((-30, 0), (30, 0), (30, 60), (-30, 116)).difference(box(-20 - R / 2, 39.7, -20 + R / 2, 130)), 'Sala: lado', T, 'carton', 2)
 
+# ------------------------------------------------------------------ Sistema solar que gira
+# Un lápiz es el eje. Los brazos se ensartan del más largo (abajo) al más corto (arriba): así ningún planeta choca con otro brazo.
+# SOLAR: nombre, órbita (mm), radio, alto del centro sobre su brazo
+SOLAR = [('mercurio', 'Mercurio', 39, 8, 15), ('venus', 'Venus', 60, 10, 18), ('tierra', 'Tierra', 84, 11, 19), ('marte', 'Marte', 107, 8.5, 16),
+         ('jupiter', 'Júpiter', 142, 23, 31), ('saturno', 'Saturno', 175, 18, 64), ('urano', 'Urano', 197, 13, 21), ('neptuno', 'Neptuno', 227, 13, 23)]
+LAP = 4.2          # radio del agujero para el lápiz
+def brazo(x0, r, cubo=1):
+    g = [box(x0, -7.5, r + 10, 7.5)]
+    if cubo: g.append(circ(16))
+    g = unary_union(g).difference(box(r - 5.3, -R / 2, r + 20, R / 2))
+    return g.difference(circ(LAP)) if cubo else g
+for k, n, o, r, c in SOLAR:
+    if k == 'neptuno':
+        pieza('solar', 'brazo_neptuno', unary_union([circ(16), box(0, -7.5, 130, 7.5)]).difference(circ(LAP)), 'Brazo de Neptuno: cerca', T, 'carton')
+        pieza('solar', 'brazo_neptuno_b', brazo(90, o, 0), 'Brazo de Neptuno: lejos', T, 'carton')
+    else: pieza('solar', 'brazo_' + k, brazo(0, o), 'Brazo de ' + n, T, 'carton')
+    w = 6 if k == 'saturno' else 7; d = [circ(r, 0, c), box(-w, 0, w, c)]; a = [box(-5, -4, 5, .1)]; b = []
+    if k == 'saturno': d += [box(-21, c - 3.5, 21, c - .3)]
+    if k == 'tierra': b = [box(-2.6, c + 9, 2.6, c + 20), circ(5.5, 0, c + 22)]
+    pieza('solar', k + '_a', unary_union(d + a).difference(box(-R / 2, c - .1, R / 2, c + 60)), n + ': pieza 1', T, 'carton')
+    pieza('solar', k + '_b', unary_union(d + b).difference(box(-R / 2, -1, R / 2, c + .1)), n + ': pieza 2', T, 'carton')
+pieza('solar', 'anillo', circ(32).difference(circ(18.7)), 'Anillos de Saturno', .3, 'cartulina')
+ray = [(0, 0)] * 0
+for i in range(24): q_ = math.pi * i / 12; ray.append(((31 if i % 2 == 0 else 26.5) * math.cos(q_), 28 + (31 if i % 2 == 0 else 26.5) * math.sin(q_)))
+so = suave(Polygon(ray), 1.5).intersection(box(-60, 0, 60, 90)); hueco = box(-LAP, -1, LAP, 24)
+pieza('solar', 'sol_a', so.difference(hueco).difference(box(-R / 2, -1, R / 2, 38.1)), 'Sol: pieza 1', T, 'carton')
+pieza('solar', 'sol_b', so.difference(hueco).difference(box(-R / 2, 37.9, R / 2, 90)), 'Sol: pieza 2', T, 'carton')
+pieza('solar', 'tapa', circ(16).difference(circ(LAP)), 'Tapa', T, 'carton')
+pb = suave(Polygon(camino((-82, 0), (82, 0), (82, 9), (48, 14, 24, 46), (-24, 46), (-48, 14, -82, 9))), 1).difference(box(-LAP, 24, LAP, 60))
+pieza('solar', 'base_a', pb.difference(box(-R / 2, -1, R / 2, 12.1)), 'Base: pieza 1', T, 'carton')
+pieza('solar', 'base_b', pb.difference(box(-R / 2, 11.9, R / 2, 60)), 'Base: pieza 2', T, 'carton')
+
 if __name__ == '__main__':
     AREAS = {p: {k: v.pop('area') for k, v in d.items()} for p, d in PZ.items()}
     js = '/* Contornos del Taller de cartón, en milímetros. Los calcula herramientas/taller/piezas.py: no se editan a mano.\n   c = contorno, h = huecos, d = dobleces, p = pestañas, g = grueso, m = material, x = cuántas. */\nconst TPZ=' + json.dumps(PZ, ensure_ascii=False, separators=(',', ':')).replace('.0,', ',').replace('.0]', ']') + ';\n'

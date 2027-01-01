@@ -383,6 +383,9 @@ La Luna siempre es redonda. Al girar alrededor de la Tierra, el Sol le alumbra u
 +m La Luna cambia de forma
 La Luna no se encoge ni se muerde. Siempre es redonda, pero a veces solo vemos un pedacito iluminado. Arrástrala con tu dedo:
 >sim luna
++ El Sol y sus planetas
+Arma en cartón el **Sol** con los planetas que le dan vueltas.
+>taller solar
 :v ⭐ estrella = bola enorme de gas que da su propia luz; 🪞 reflejar = devolver la luz, como un espejo; 🌗 fases = las formas en que vemos la Luna
 #c9
 =1
